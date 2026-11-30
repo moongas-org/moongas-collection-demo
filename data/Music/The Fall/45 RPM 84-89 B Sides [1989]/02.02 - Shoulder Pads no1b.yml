@@ -35,3 +35,126 @@ mediaFileData:
   year: 1989
   duration: 305.6848979591837
   modTime: 2026-02-01 21:26:53.753489+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/38IPfJZadf6dIK6lHNTSGt
+    trackId: 38IPfJZadf6dIK6lHNTSGt
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBAZP8600061&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6WoTvA9qinpHtSRJuldYh6
+              href: https://api.spotify.com/v1/artists/6WoTvA9qinpHtSRJuldYh6
+              id: 6WoTvA9qinpHtSRJuldYh6
+              name: The Fall
+              type: artist
+              uri: spotify:artist:6WoTvA9qinpHtSRJuldYh6
+            external_urls:
+              spotify: https://open.spotify.com/album/4kDQTFjZDTUV0Px6RQx8I7
+            href: https://api.spotify.com/v1/albums/4kDQTFjZDTUV0Px6RQx8I7
+            id: 4kDQTFjZDTUV0Px6RQx8I7
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739f3937b918890336801d0f8b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029f3937b918890336801d0f8b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519f3937b918890336801d0f8b
+            is_playable: true
+            name: Hey! Luciani
+            release_date: '1986-12-08'
+            release_date_precision: day
+            total_tracks: 3
+            type: album
+            uri: spotify:album:4kDQTFjZDTUV0Px6RQx8I7
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6WoTvA9qinpHtSRJuldYh6
+            href: https://api.spotify.com/v1/artists/6WoTvA9qinpHtSRJuldYh6
+            id: 6WoTvA9qinpHtSRJuldYh6
+            name: The Fall
+            type: artist
+            uri: spotify:artist:6WoTvA9qinpHtSRJuldYh6
+          disc_number: 1
+          duration_ms: 305600
+          explicit: false
+          external_ids:
+            isrc: GBAZP8600061
+          external_urls:
+            spotify: https://open.spotify.com/track/38IPfJZadf6dIK6lHNTSGt
+          href: https://api.spotify.com/v1/tracks/38IPfJZadf6dIK6lHNTSGt
+          id: 38IPfJZadf6dIK6lHNTSGt
+          is_local: false
+          is_playable: true
+          name: 'Shoulder Pads #1b'
+          track_number: 3
+          type: track
+          uri: spotify:track:38IPfJZadf6dIK6lHNTSGt
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6WoTvA9qinpHtSRJuldYh6
+              href: https://api.spotify.com/v1/artists/6WoTvA9qinpHtSRJuldYh6
+              id: 6WoTvA9qinpHtSRJuldYh6
+              name: The Fall
+              type: artist
+              uri: spotify:artist:6WoTvA9qinpHtSRJuldYh6
+            external_urls:
+              spotify: https://open.spotify.com/album/26ScLv7U0l4iOTmVPnRPSG
+            href: https://api.spotify.com/v1/albums/26ScLv7U0l4iOTmVPnRPSG
+            id: 26ScLv7U0l4iOTmVPnRPSG
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273547e1428b0ecbaa9486644ef
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02547e1428b0ecbaa9486644ef
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851547e1428b0ecbaa9486644ef
+            is_playable: true
+            name: '45 84 89 : B Sides'
+            release_date: '1990-12-10'
+            release_date_precision: day
+            total_tracks: 31
+            type: album
+            uri: spotify:album:26ScLv7U0l4iOTmVPnRPSG
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6WoTvA9qinpHtSRJuldYh6
+            href: https://api.spotify.com/v1/artists/6WoTvA9qinpHtSRJuldYh6
+            id: 6WoTvA9qinpHtSRJuldYh6
+            name: The Fall
+            type: artist
+            uri: spotify:artist:6WoTvA9qinpHtSRJuldYh6
+          disc_number: 2
+          duration_ms: 305600
+          explicit: false
+          external_ids:
+            isrc: GBAZP8600061
+          external_urls:
+            spotify: https://open.spotify.com/track/4UT9EaR9S82sYhBpJUG5Pl
+          href: https://api.spotify.com/v1/tracks/4UT9EaR9S82sYhBpJUG5Pl
+          id: 4UT9EaR9S82sYhBpJUG5Pl
+          is_local: false
+          is_playable: true
+          name: 'Shoulder Pads #1b'
+          track_number: 2
+          type: track
+          uri: spotify:track:4UT9EaR9S82sYhBpJUG5Pl
+    isrc: GBAZP8600061

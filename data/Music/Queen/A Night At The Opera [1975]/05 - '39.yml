@@ -120,3 +120,72 @@ mediaFileData:
   year: 1975
   duration: 218.04
   modTime: 2025-01-05 21:00:46.634335+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7HSyTPAqQLUjVEgvVJGedi
+    trackId: 7HSyTPAqQLUjVEgvVJGedi
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBUM71404712&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d
+              href: https://api.spotify.com/v1/artists/1dfeR4HaWDbWqFHLkxsg1d
+              id: 1dfeR4HaWDbWqFHLkxsg1d
+              name: Queen
+              type: artist
+              uri: spotify:artist:1dfeR4HaWDbWqFHLkxsg1d
+            external_urls:
+              spotify: https://open.spotify.com/album/3QW0W6hmzD6k9eH52tkYoU
+            href: https://api.spotify.com/v1/albums/3QW0W6hmzD6k9eH52tkYoU
+            id: 3QW0W6hmzD6k9eH52tkYoU
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733f09cc300a20f013c8634b89
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023f09cc300a20f013c8634b89
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513f09cc300a20f013c8634b89
+            is_playable: true
+            name: Queen Forever (Deluxe Edition)
+            release_date: '2014-01-01'
+            release_date_precision: day
+            total_tracks: 36
+            type: album
+            uri: spotify:album:3QW0W6hmzD6k9eH52tkYoU
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d
+            href: https://api.spotify.com/v1/artists/1dfeR4HaWDbWqFHLkxsg1d
+            id: 1dfeR4HaWDbWqFHLkxsg1d
+            name: Queen
+            type: artist
+            uri: spotify:artist:1dfeR4HaWDbWqFHLkxsg1d
+          disc_number: 2
+          duration_ms: 210813
+          explicit: false
+          external_ids:
+            isrc: GBUM71404712
+          external_urls:
+            spotify: https://open.spotify.com/track/7HSyTPAqQLUjVEgvVJGedi
+          href: https://api.spotify.com/v1/tracks/7HSyTPAqQLUjVEgvVJGedi
+          id: 7HSyTPAqQLUjVEgvVJGedi
+          is_local: false
+          is_playable: true
+          name: "'39"
+          track_number: 8
+          type: track
+          uri: spotify:track:7HSyTPAqQLUjVEgvVJGedi
+    isrc: GBUM71404712

@@ -47,3 +47,72 @@ mediaFileData:
   year: 2000
   duration: 289.25097505668936
   modTime: 2023-05-01 01:05:27.130000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4MakOrVUEGO75hQ9rik4Ze
+    trackId: 4MakOrVUEGO75hQ9rik4Ze
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSRE11600101&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6Ghvu1VvMGScGpOUJBAHNH
+              href: https://api.spotify.com/v1/artists/6Ghvu1VvMGScGpOUJBAHNH
+              id: 6Ghvu1VvMGScGpOUJBAHNH
+              name: Deftones
+              type: artist
+              uri: spotify:artist:6Ghvu1VvMGScGpOUJBAHNH
+            external_urls:
+              spotify: https://open.spotify.com/album/57KFwKnC0ZjaIQGnhE7ops
+            href: https://api.spotify.com/v1/albums/57KFwKnC0ZjaIQGnhE7ops
+            id: 57KFwKnC0ZjaIQGnhE7ops
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2732d2a14f4550af3fa08b5ea45
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e022d2a14f4550af3fa08b5ea45
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048512d2a14f4550af3fa08b5ea45
+            is_playable: true
+            name: White Pony (20th Anniversary Deluxe Edition)
+            release_date: '2020-12-11'
+            release_date_precision: day
+            total_tracks: 22
+            type: album
+            uri: spotify:album:57KFwKnC0ZjaIQGnhE7ops
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6Ghvu1VvMGScGpOUJBAHNH
+            href: https://api.spotify.com/v1/artists/6Ghvu1VvMGScGpOUJBAHNH
+            id: 6Ghvu1VvMGScGpOUJBAHNH
+            name: Deftones
+            type: artist
+            uri: spotify:artist:6Ghvu1VvMGScGpOUJBAHNH
+          disc_number: 1
+          duration_ms: 289253
+          explicit: false
+          external_ids:
+            isrc: USRE11600101
+          external_urls:
+            spotify: https://open.spotify.com/track/4MakOrVUEGO75hQ9rik4Ze
+          href: https://api.spotify.com/v1/tracks/4MakOrVUEGO75hQ9rik4Ze
+          id: 4MakOrVUEGO75hQ9rik4Ze
+          is_local: false
+          is_playable: true
+          name: Knife Prty
+          track_number: 7
+          type: track
+          uri: spotify:track:4MakOrVUEGO75hQ9rik4Ze
+    isrc: USRE11600101

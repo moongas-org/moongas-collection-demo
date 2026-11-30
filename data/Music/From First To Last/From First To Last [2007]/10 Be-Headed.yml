@@ -41,3 +41,126 @@ mediaFileData:
   year: 2008
   duration: 223.72426303854874
   modTime: 2023-04-28 01:13:42.250000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/12Cb7PTFRqaEy3wJJNzYyi
+    trackId: 12Cb7PTFRqaEy3wJJNzYyi
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSUM70766143&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5n71fmAB8Un2IfAPn64erN
+              href: https://api.spotify.com/v1/artists/5n71fmAB8Un2IfAPn64erN
+              id: 5n71fmAB8Un2IfAPn64erN
+              name: From First To Last
+              type: artist
+              uri: spotify:artist:5n71fmAB8Un2IfAPn64erN
+            external_urls:
+              spotify: https://open.spotify.com/album/799TGyJWzmF4THZpj9aCel
+            href: https://api.spotify.com/v1/albums/799TGyJWzmF4THZpj9aCel
+            id: 799TGyJWzmF4THZpj9aCel
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27393389f9f7c795a53afdb6a64
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0293389f9f7c795a53afdb6a64
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485193389f9f7c795a53afdb6a64
+            is_playable: true
+            name: From First To Last
+            release_date: '2008'
+            release_date_precision: year
+            total_tracks: 11
+            type: album
+            uri: spotify:album:799TGyJWzmF4THZpj9aCel
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5n71fmAB8Un2IfAPn64erN
+            href: https://api.spotify.com/v1/artists/5n71fmAB8Un2IfAPn64erN
+            id: 5n71fmAB8Un2IfAPn64erN
+            name: From First To Last
+            type: artist
+            uri: spotify:artist:5n71fmAB8Un2IfAPn64erN
+          disc_number: 1
+          duration_ms: 223666
+          explicit: true
+          external_ids:
+            isrc: USUM70766143
+          external_urls:
+            spotify: https://open.spotify.com/track/12Cb7PTFRqaEy3wJJNzYyi
+          href: https://api.spotify.com/v1/tracks/12Cb7PTFRqaEy3wJJNzYyi
+          id: 12Cb7PTFRqaEy3wJJNzYyi
+          is_local: false
+          is_playable: true
+          name: Be-Headed (Marathon Man)
+          track_number: 10
+          type: track
+          uri: spotify:track:12Cb7PTFRqaEy3wJJNzYyi
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5n71fmAB8Un2IfAPn64erN
+              href: https://api.spotify.com/v1/artists/5n71fmAB8Un2IfAPn64erN
+              id: 5n71fmAB8Un2IfAPn64erN
+              name: From First To Last
+              type: artist
+              uri: spotify:artist:5n71fmAB8Un2IfAPn64erN
+            external_urls:
+              spotify: https://open.spotify.com/album/6OtVmCfaILzUwBBwiJxuvz
+            href: https://api.spotify.com/v1/albums/6OtVmCfaILzUwBBwiJxuvz
+            id: 6OtVmCfaILzUwBBwiJxuvz
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273616b6e307ddaeaf9ae74ed82
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02616b6e307ddaeaf9ae74ed82
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851616b6e307ddaeaf9ae74ed82
+            is_playable: true
+            name: From First To Last
+            release_date: '2008-01-01'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:6OtVmCfaILzUwBBwiJxuvz
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5n71fmAB8Un2IfAPn64erN
+            href: https://api.spotify.com/v1/artists/5n71fmAB8Un2IfAPn64erN
+            id: 5n71fmAB8Un2IfAPn64erN
+            name: From First To Last
+            type: artist
+            uri: spotify:artist:5n71fmAB8Un2IfAPn64erN
+          disc_number: 1
+          duration_ms: 223666
+          explicit: true
+          external_ids:
+            isrc: USUM70766143
+          external_urls:
+            spotify: https://open.spotify.com/track/09GGCLh9KzCcQDIVxwYytz
+          href: https://api.spotify.com/v1/tracks/09GGCLh9KzCcQDIVxwYytz
+          id: 09GGCLh9KzCcQDIVxwYytz
+          is_local: false
+          is_playable: true
+          name: Be-Headed (Marathon Man)
+          track_number: 10
+          type: track
+          uri: spotify:track:09GGCLh9KzCcQDIVxwYytz
+    isrc: USUM70766143

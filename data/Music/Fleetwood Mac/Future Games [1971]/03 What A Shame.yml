@@ -56,3 +56,72 @@ mediaFileData:
   year: 1971
   duration: 139.6408125
   modTime: 2022-01-29 18:46:23.060000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5wqtOvdY2hUQOkEMq33k1Y
+    trackId: 5wqtOvdY2hUQOkEMq33k1Y
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSRE10100449&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X
+              href: https://api.spotify.com/v1/artists/08GQAI4eElDnROBrJRGE0X
+              id: 08GQAI4eElDnROBrJRGE0X
+              name: Fleetwood Mac
+              type: artist
+              uri: spotify:artist:08GQAI4eElDnROBrJRGE0X
+            external_urls:
+              spotify: https://open.spotify.com/album/0mrtsupVI772qJdmW17yP0
+            href: https://api.spotify.com/v1/albums/0mrtsupVI772qJdmW17yP0
+            id: 0mrtsupVI772qJdmW17yP0
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730d116fde15778231adc7c780
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020d116fde15778231adc7c780
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510d116fde15778231adc7c780
+            is_playable: true
+            name: Future Games
+            release_date: '1971-09-03'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:0mrtsupVI772qJdmW17yP0
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X
+            href: https://api.spotify.com/v1/artists/08GQAI4eElDnROBrJRGE0X
+            id: 08GQAI4eElDnROBrJRGE0X
+            name: Fleetwood Mac
+            type: artist
+            uri: spotify:artist:08GQAI4eElDnROBrJRGE0X
+          disc_number: 1
+          duration_ms: 135649
+          explicit: false
+          external_ids:
+            isrc: USRE10100449
+          external_urls:
+            spotify: https://open.spotify.com/track/5wqtOvdY2hUQOkEMq33k1Y
+          href: https://api.spotify.com/v1/tracks/5wqtOvdY2hUQOkEMq33k1Y
+          id: 5wqtOvdY2hUQOkEMq33k1Y
+          is_local: false
+          is_playable: true
+          name: What a Shame
+          track_number: 3
+          type: track
+          uri: spotify:track:5wqtOvdY2hUQOkEMq33k1Y
+    isrc: USRE10100449

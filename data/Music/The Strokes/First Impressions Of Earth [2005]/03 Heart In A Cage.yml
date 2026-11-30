@@ -73,3 +73,126 @@ mediaFileData:
   year: 2006
   duration: 210.04908333333333
   modTime: 2023-05-14 02:40:55.220000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3mYCd23hPxJW5okSvMoy3x
+    trackId: 3mYCd23hPxJW5okSvMoy3x
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSRC10503560&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0epOFNiUfyON9EYx7Tpr6V
+              href: https://api.spotify.com/v1/artists/0epOFNiUfyON9EYx7Tpr6V
+              id: 0epOFNiUfyON9EYx7Tpr6V
+              name: The Strokes
+              type: artist
+              uri: spotify:artist:0epOFNiUfyON9EYx7Tpr6V
+            external_urls:
+              spotify: https://open.spotify.com/album/1HQ61my1h3VWp2EBWKlp0n
+            href: https://api.spotify.com/v1/albums/1HQ61my1h3VWp2EBWKlp0n
+            id: 1HQ61my1h3VWp2EBWKlp0n
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736898a982ff3c6049ba52586c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026898a982ff3c6049ba52586c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516898a982ff3c6049ba52586c
+            is_playable: true
+            name: First Impressions Of Earth
+            release_date: '2006-01-03'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:1HQ61my1h3VWp2EBWKlp0n
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0epOFNiUfyON9EYx7Tpr6V
+            href: https://api.spotify.com/v1/artists/0epOFNiUfyON9EYx7Tpr6V
+            id: 0epOFNiUfyON9EYx7Tpr6V
+            name: The Strokes
+            type: artist
+            uri: spotify:artist:0epOFNiUfyON9EYx7Tpr6V
+          disc_number: 1
+          duration_ms: 206173
+          explicit: true
+          external_ids:
+            isrc: USRC10503560
+          external_urls:
+            spotify: https://open.spotify.com/track/3mYCd23hPxJW5okSvMoy3x
+          href: https://api.spotify.com/v1/tracks/3mYCd23hPxJW5okSvMoy3x
+          id: 3mYCd23hPxJW5okSvMoy3x
+          is_local: false
+          is_playable: true
+          name: Heart In a Cage
+          track_number: 3
+          type: track
+          uri: spotify:track:3mYCd23hPxJW5okSvMoy3x
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0epOFNiUfyON9EYx7Tpr6V
+              href: https://api.spotify.com/v1/artists/0epOFNiUfyON9EYx7Tpr6V
+              id: 0epOFNiUfyON9EYx7Tpr6V
+              name: The Strokes
+              type: artist
+              uri: spotify:artist:0epOFNiUfyON9EYx7Tpr6V
+            external_urls:
+              spotify: https://open.spotify.com/album/2j5jqlI0NvqlXAy9C740pZ
+            href: https://api.spotify.com/v1/albums/2j5jqlI0NvqlXAy9C740pZ
+            id: 2j5jqlI0NvqlXAy9C740pZ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f71abcb4d9ba0fbbc62fe867
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f71abcb4d9ba0fbbc62fe867
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f71abcb4d9ba0fbbc62fe867
+            is_playable: true
+            name: The Singles - Volume 01
+            release_date: '2023-02-24'
+            release_date_precision: day
+            total_tracks: 21
+            type: album
+            uri: spotify:album:2j5jqlI0NvqlXAy9C740pZ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0epOFNiUfyON9EYx7Tpr6V
+            href: https://api.spotify.com/v1/artists/0epOFNiUfyON9EYx7Tpr6V
+            id: 0epOFNiUfyON9EYx7Tpr6V
+            name: The Strokes
+            type: artist
+            uri: spotify:artist:0epOFNiUfyON9EYx7Tpr6V
+          disc_number: 9
+          duration_ms: 206428
+          explicit: true
+          external_ids:
+            isrc: USRC10503560
+          external_urls:
+            spotify: https://open.spotify.com/track/3gTqF4Y2IzGuHbAcbjlv69
+          href: https://api.spotify.com/v1/tracks/3gTqF4Y2IzGuHbAcbjlv69
+          id: 3gTqF4Y2IzGuHbAcbjlv69
+          is_local: false
+          is_playable: true
+          name: Heart In a Cage
+          track_number: 1
+          type: track
+          uri: spotify:track:3gTqF4Y2IzGuHbAcbjlv69
+    isrc: USRC10503560

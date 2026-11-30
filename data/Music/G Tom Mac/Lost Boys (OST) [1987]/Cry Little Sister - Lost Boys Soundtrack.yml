@@ -42,3 +42,72 @@ mediaFileData:
   year: 1987
   duration: 302.05387755102043
   modTime: 2024-05-26 22:40:22.845683+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1IA1bevX8DfUY86sN3o3CH
+    trackId: 1IA1bevX8DfUY86sN3o3CH
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSAT20108641&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/4KFyuG1e7yTOknV9Pm893S
+            href: https://api.spotify.com/v1/albums/4KFyuG1e7yTOknV9Pm893S
+            id: 4KFyuG1e7yTOknV9Pm893S
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739747d32371a2d8ae811d32b4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029747d32371a2d8ae811d32b4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519747d32371a2d8ae811d32b4
+            is_playable: true
+            name: The Lost Boys Original Motion Picture Soundtrack
+            release_date: '1987-06-15'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:4KFyuG1e7yTOknV9Pm893S
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1r3bb9hTIXRWwvtYaKzNzP
+            href: https://api.spotify.com/v1/artists/1r3bb9hTIXRWwvtYaKzNzP
+            id: 1r3bb9hTIXRWwvtYaKzNzP
+            name: Gerard McMann
+            type: artist
+            uri: spotify:artist:1r3bb9hTIXRWwvtYaKzNzP
+          disc_number: 1
+          duration_ms: 286133
+          explicit: false
+          external_ids:
+            isrc: USAT20108641
+          external_urls:
+            spotify: https://open.spotify.com/track/1IA1bevX8DfUY86sN3o3CH
+          href: https://api.spotify.com/v1/tracks/1IA1bevX8DfUY86sN3o3CH
+          id: 1IA1bevX8DfUY86sN3o3CH
+          is_local: false
+          is_playable: true
+          name: Cry Little Sister - Theme from ''Lost Boys''
+          track_number: 6
+          type: track
+          uri: spotify:track:1IA1bevX8DfUY86sN3o3CH
+    isrc: USAT20108641

@@ -84,3 +84,72 @@ mediaFileData:
   year: 1985
   duration: 360.264
   modTime: 2024-10-24 00:34:34.427205+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4tB9asvvfvdF7MiMRJx6Y7
+    trackId: 4tB9asvvfvdF7MiMRJx6Y7
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSWR31653190&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0grZF2s6ADKiTGwf8EVZEY
+              href: https://api.spotify.com/v1/artists/0grZF2s6ADKiTGwf8EVZEY
+              id: 0grZF2s6ADKiTGwf8EVZEY
+              name: Mantronix
+              type: artist
+              uri: spotify:artist:0grZF2s6ADKiTGwf8EVZEY
+            external_urls:
+              spotify: https://open.spotify.com/album/7rBXrY7O0tsZCrxkOZHFhl
+            href: https://api.spotify.com/v1/albums/7rBXrY7O0tsZCrxkOZHFhl
+            id: 7rBXrY7O0tsZCrxkOZHFhl
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27380c51326c6834eb5f604eebe
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0280c51326c6834eb5f604eebe
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485180c51326c6834eb5f604eebe
+            is_playable: true
+            name: King of the Beats (Anthology 1985-1988)
+            release_date: '2012-03-15'
+            release_date_precision: day
+            total_tracks: 23
+            type: album
+            uri: spotify:album:7rBXrY7O0tsZCrxkOZHFhl
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0grZF2s6ADKiTGwf8EVZEY
+            href: https://api.spotify.com/v1/artists/0grZF2s6ADKiTGwf8EVZEY
+            id: 0grZF2s6ADKiTGwf8EVZEY
+            name: Mantronix
+            type: artist
+            uri: spotify:artist:0grZF2s6ADKiTGwf8EVZEY
+          disc_number: 1
+          duration_ms: 325893
+          explicit: false
+          external_ids:
+            isrc: USWR31653190
+          external_urls:
+            spotify: https://open.spotify.com/track/4tB9asvvfvdF7MiMRJx6Y7
+          href: https://api.spotify.com/v1/tracks/4tB9asvvfvdF7MiMRJx6Y7
+          id: 4tB9asvvfvdF7MiMRJx6Y7
+          is_local: false
+          is_playable: true
+          name: Bassline
+          track_number: 1
+          type: track
+          uri: spotify:track:4tB9asvvfvdF7MiMRJx6Y7
+    isrc: USWR31653190

@@ -58,3 +58,126 @@ mediaFileData:
   year: 1985
   duration: 219.984
   modTime: 2024-01-14 23:35:37.377089+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5JwK7v6XhG0YgqDuCgzOy8
+    trackId: 5JwK7v6XhG0YgqDuCgzOy8
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSWB19900874&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2x9SpqnPi8rlE9pjHBwmSC
+              href: https://api.spotify.com/v1/artists/2x9SpqnPi8rlE9pjHBwmSC
+              id: 2x9SpqnPi8rlE9pjHBwmSC
+              name: Talking Heads
+              type: artist
+              uri: spotify:artist:2x9SpqnPi8rlE9pjHBwmSC
+            external_urls:
+              spotify: https://open.spotify.com/album/7IMqoztesjFDgyeibke8Jz
+            href: https://api.spotify.com/v1/albums/7IMqoztesjFDgyeibke8Jz
+            id: 7IMqoztesjFDgyeibke8Jz
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ffc1aa3a9e2d29a2d940ae31
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ffc1aa3a9e2d29a2d940ae31
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ffc1aa3a9e2d29a2d940ae31
+            is_playable: true
+            name: Little Creatures
+            release_date: '1985-07-10'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:7IMqoztesjFDgyeibke8Jz
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2x9SpqnPi8rlE9pjHBwmSC
+            href: https://api.spotify.com/v1/artists/2x9SpqnPi8rlE9pjHBwmSC
+            id: 2x9SpqnPi8rlE9pjHBwmSC
+            name: Talking Heads
+            type: artist
+            uri: spotify:artist:2x9SpqnPi8rlE9pjHBwmSC
+          disc_number: 1
+          duration_ms: 219200
+          explicit: false
+          external_ids:
+            isrc: USWB19900874
+          external_urls:
+            spotify: https://open.spotify.com/track/5JwK7v6XhG0YgqDuCgzOy8
+          href: https://api.spotify.com/v1/tracks/5JwK7v6XhG0YgqDuCgzOy8
+          id: 5JwK7v6XhG0YgqDuCgzOy8
+          is_local: false
+          is_playable: true
+          name: And She Was
+          track_number: 1
+          type: track
+          uri: spotify:track:5JwK7v6XhG0YgqDuCgzOy8
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2x9SpqnPi8rlE9pjHBwmSC
+              href: https://api.spotify.com/v1/artists/2x9SpqnPi8rlE9pjHBwmSC
+              id: 2x9SpqnPi8rlE9pjHBwmSC
+              name: Talking Heads
+              type: artist
+              uri: spotify:artist:2x9SpqnPi8rlE9pjHBwmSC
+            external_urls:
+              spotify: https://open.spotify.com/album/4ksJGDgtixAqJ390XWv0Ua
+            href: https://api.spotify.com/v1/albums/4ksJGDgtixAqJ390XWv0Ua
+            id: 4ksJGDgtixAqJ390XWv0Ua
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273df41d17685628baac4c51a38
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02df41d17685628baac4c51a38
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851df41d17685628baac4c51a38
+            is_playable: true
+            name: Popular Favorites 1976 - 1992 / Sand in the Vaseline
+            release_date: '1992-10-13'
+            release_date_precision: day
+            total_tracks: 33
+            type: album
+            uri: spotify:album:4ksJGDgtixAqJ390XWv0Ua
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2x9SpqnPi8rlE9pjHBwmSC
+            href: https://api.spotify.com/v1/artists/2x9SpqnPi8rlE9pjHBwmSC
+            id: 2x9SpqnPi8rlE9pjHBwmSC
+            name: Talking Heads
+            type: artist
+            uri: spotify:artist:2x9SpqnPi8rlE9pjHBwmSC
+          disc_number: 1
+          duration_ms: 219400
+          explicit: false
+          external_ids:
+            isrc: USWB19900874
+          external_urls:
+            spotify: https://open.spotify.com/track/7DEALnmykcLQmUWMHN7UmS
+          href: https://api.spotify.com/v1/tracks/7DEALnmykcLQmUWMHN7UmS
+          id: 7DEALnmykcLQmUWMHN7UmS
+          is_local: false
+          is_playable: true
+          name: And She Was
+          track_number: 21
+          type: track
+          uri: spotify:track:7DEALnmykcLQmUWMHN7UmS
+    isrc: USWB19900874

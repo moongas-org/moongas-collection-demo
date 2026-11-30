@@ -52,3 +52,72 @@ mediaFileData:
   year: 2009
   duration: 196.59755
   modTime: 2026-09-01 01:03:53.950925+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3iqWcsc5tCfJoxrC7ccDUo
+    trackId: 3iqWcsc5tCfJoxrC7ccDUo
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBUM70810795&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5TfnQ0Ai1cEbKY5katFK14
+              href: https://api.spotify.com/v1/artists/5TfnQ0Ai1cEbKY5katFK14
+              id: 5TfnQ0Ai1cEbKY5katFK14
+              name: Ladyhawke
+              type: artist
+              uri: spotify:artist:5TfnQ0Ai1cEbKY5katFK14
+            external_urls:
+              spotify: https://open.spotify.com/album/0AvEEMu6w6U9neLNaHu4G8
+            href: https://api.spotify.com/v1/albums/0AvEEMu6w6U9neLNaHu4G8
+            id: 0AvEEMu6w6U9neLNaHu4G8
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27319ffe963dd1fe46e235ee7f7
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0219ffe963dd1fe46e235ee7f7
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485119ffe963dd1fe46e235ee7f7
+            is_playable: true
+            name: Ladyhawke
+            release_date: '2008-01-01'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:0AvEEMu6w6U9neLNaHu4G8
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5TfnQ0Ai1cEbKY5katFK14
+            href: https://api.spotify.com/v1/artists/5TfnQ0Ai1cEbKY5katFK14
+            id: 5TfnQ0Ai1cEbKY5katFK14
+            name: Ladyhawke
+            type: artist
+            uri: spotify:artist:5TfnQ0Ai1cEbKY5katFK14
+          disc_number: 1
+          duration_ms: 196546
+          explicit: false
+          external_ids:
+            isrc: GBUM70810795
+          external_urls:
+            spotify: https://open.spotify.com/track/3iqWcsc5tCfJoxrC7ccDUo
+          href: https://api.spotify.com/v1/tracks/3iqWcsc5tCfJoxrC7ccDUo
+          id: 3iqWcsc5tCfJoxrC7ccDUo
+          is_local: false
+          is_playable: true
+          name: Another Runaway
+          track_number: 5
+          type: track
+          uri: spotify:track:3iqWcsc5tCfJoxrC7ccDUo
+    isrc: GBUM70810795

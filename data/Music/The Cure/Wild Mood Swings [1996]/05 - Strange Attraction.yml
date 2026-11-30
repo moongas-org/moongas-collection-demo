@@ -52,3 +52,126 @@ mediaFileData:
   year: 1996
   duration: 261.816
   modTime: 2024-11-01 19:09:49.802655+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/32oRyHfX5qwuZfCzeGdlNg
+    trackId: 32oRyHfX5qwuZfCzeGdlNg
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSEE19694709&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7bu3H8JO7d0UbMoVzbo70s
+              href: https://api.spotify.com/v1/artists/7bu3H8JO7d0UbMoVzbo70s
+              id: 7bu3H8JO7d0UbMoVzbo70s
+              name: The Cure
+              type: artist
+              uri: spotify:artist:7bu3H8JO7d0UbMoVzbo70s
+            external_urls:
+              spotify: https://open.spotify.com/album/0BRThmbAV1p2CxAuxgpHRj
+            href: https://api.spotify.com/v1/albums/0BRThmbAV1p2CxAuxgpHRj
+            id: 0BRThmbAV1p2CxAuxgpHRj
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2732780880a9583a363c28c60d5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e022780880a9583a363c28c60d5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048512780880a9583a363c28c60d5
+            is_playable: true
+            name: Galore
+            release_date: '1997-10-17'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:0BRThmbAV1p2CxAuxgpHRj
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7bu3H8JO7d0UbMoVzbo70s
+            href: https://api.spotify.com/v1/artists/7bu3H8JO7d0UbMoVzbo70s
+            id: 7bu3H8JO7d0UbMoVzbo70s
+            name: The Cure
+            type: artist
+            uri: spotify:artist:7bu3H8JO7d0UbMoVzbo70s
+          disc_number: 1
+          duration_ms: 261773
+          explicit: false
+          external_ids:
+            isrc: USEE19694709
+          external_urls:
+            spotify: https://open.spotify.com/track/32oRyHfX5qwuZfCzeGdlNg
+          href: https://api.spotify.com/v1/tracks/32oRyHfX5qwuZfCzeGdlNg
+          id: 32oRyHfX5qwuZfCzeGdlNg
+          is_local: false
+          is_playable: true
+          name: Strange Attraction
+          track_number: 16
+          type: track
+          uri: spotify:track:32oRyHfX5qwuZfCzeGdlNg
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7bu3H8JO7d0UbMoVzbo70s
+              href: https://api.spotify.com/v1/artists/7bu3H8JO7d0UbMoVzbo70s
+              id: 7bu3H8JO7d0UbMoVzbo70s
+              name: The Cure
+              type: artist
+              uri: spotify:artist:7bu3H8JO7d0UbMoVzbo70s
+            external_urls:
+              spotify: https://open.spotify.com/album/69XNTota6w88wrLZt4AX9n
+            href: https://api.spotify.com/v1/albums/69XNTota6w88wrLZt4AX9n
+            id: 69XNTota6w88wrLZt4AX9n
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2732c453181005423b9ea3daa6b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e022c453181005423b9ea3daa6b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048512c453181005423b9ea3daa6b
+            is_playable: true
+            name: Wild Mood Swings
+            release_date: '1996-05-06'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:69XNTota6w88wrLZt4AX9n
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7bu3H8JO7d0UbMoVzbo70s
+            href: https://api.spotify.com/v1/artists/7bu3H8JO7d0UbMoVzbo70s
+            id: 7bu3H8JO7d0UbMoVzbo70s
+            name: The Cure
+            type: artist
+            uri: spotify:artist:7bu3H8JO7d0UbMoVzbo70s
+          disc_number: 1
+          duration_ms: 261773
+          explicit: false
+          external_ids:
+            isrc: USEE19694709
+          external_urls:
+            spotify: https://open.spotify.com/track/53pV2CrAU8x6eZ7SaPLRaf
+          href: https://api.spotify.com/v1/tracks/53pV2CrAU8x6eZ7SaPLRaf
+          id: 53pV2CrAU8x6eZ7SaPLRaf
+          is_local: false
+          is_playable: true
+          name: Strange Attraction
+          track_number: 5
+          type: track
+          uri: spotify:track:53pV2CrAU8x6eZ7SaPLRaf
+    isrc: USEE19694709

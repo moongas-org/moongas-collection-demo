@@ -63,3 +63,72 @@ mediaFileData:
   year: 1982
   duration: 312.4245
   modTime: 2023-08-26 13:44:18+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/20efeySIfZoiSaISGLBbNs
+    trackId: 20efeySIfZoiSaISGLBbNs
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM10501511&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm
+              href: https://api.spotify.com/v1/artists/3fMbdgg4jU18AjLCKBhRSm
+              id: 3fMbdgg4jU18AjLCKBhRSm
+              name: Michael Jackson
+              type: artist
+              uri: spotify:artist:3fMbdgg4jU18AjLCKBhRSm
+            external_urls:
+              spotify: https://open.spotify.com/album/77dNyQA0z8dV33M4so4eRY
+            href: https://api.spotify.com/v1/albums/77dNyQA0z8dV33M4so4eRY
+            id: 77dNyQA0z8dV33M4so4eRY
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736c1748b440eb462a19f24eec
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026c1748b440eb462a19f24eec
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516c1748b440eb462a19f24eec
+            is_playable: true
+            name: The Essential Michael Jackson
+            release_date: '2005-07-19'
+            release_date_precision: day
+            total_tracks: 38
+            type: album
+            uri: spotify:album:77dNyQA0z8dV33M4so4eRY
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm
+            href: https://api.spotify.com/v1/artists/3fMbdgg4jU18AjLCKBhRSm
+            id: 3fMbdgg4jU18AjLCKBhRSm
+            name: Michael Jackson
+            type: artist
+            uri: spotify:artist:3fMbdgg4jU18AjLCKBhRSm
+          disc_number: 1
+          duration_ms: 312967
+          explicit: false
+          external_ids:
+            isrc: USSM10501511
+          external_urls:
+            spotify: https://open.spotify.com/track/20efeySIfZoiSaISGLBbNs
+          href: https://api.spotify.com/v1/tracks/20efeySIfZoiSaISGLBbNs
+          id: 20efeySIfZoiSaISGLBbNs
+          is_local: false
+          is_playable: true
+          name: Thriller - Single Version
+          track_number: 21
+          type: track
+          uri: spotify:track:20efeySIfZoiSaISGLBbNs
+    isrc: USSM10501511

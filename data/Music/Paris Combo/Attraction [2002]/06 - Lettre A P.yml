@@ -37,3 +37,126 @@ mediaFileData:
   year: 2002
   duration: 222.69387755102042
   modTime: 2025-11-01 08:52:20.155947+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/56j3S6jECUqwOExBifwy4B
+    trackId: 56j3S6jECUqwOExBifwy4B
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AFRZ020101010&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5xDjKV6UvzyrI3RnwHq02G
+              href: https://api.spotify.com/v1/artists/5xDjKV6UvzyrI3RnwHq02G
+              id: 5xDjKV6UvzyrI3RnwHq02G
+              name: Paris Combo
+              type: artist
+              uri: spotify:artist:5xDjKV6UvzyrI3RnwHq02G
+            external_urls:
+              spotify: https://open.spotify.com/album/4Th7DyvnAE6nMqjTrNnsqS
+            href: https://api.spotify.com/v1/albums/4Th7DyvnAE6nMqjTrNnsqS
+            id: 4Th7DyvnAE6nMqjTrNnsqS
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273fafa4386845fd5bc5645dbc1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02fafa4386845fd5bc5645dbc1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851fafa4386845fd5bc5645dbc1
+            is_playable: true
+            name: Attraction
+            release_date: '2001-01-01'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:4Th7DyvnAE6nMqjTrNnsqS
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5xDjKV6UvzyrI3RnwHq02G
+            href: https://api.spotify.com/v1/artists/5xDjKV6UvzyrI3RnwHq02G
+            id: 5xDjKV6UvzyrI3RnwHq02G
+            name: Paris Combo
+            type: artist
+            uri: spotify:artist:5xDjKV6UvzyrI3RnwHq02G
+          disc_number: 1
+          duration_ms: 222666
+          explicit: false
+          external_ids:
+            isrc: FRZ020101010
+          external_urls:
+            spotify: https://open.spotify.com/track/56j3S6jECUqwOExBifwy4B
+          href: https://api.spotify.com/v1/tracks/56j3S6jECUqwOExBifwy4B
+          id: 56j3S6jECUqwOExBifwy4B
+          is_local: false
+          is_playable: true
+          name: Lettre A P
+          track_number: 6
+          type: track
+          uri: spotify:track:56j3S6jECUqwOExBifwy4B
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/0W1l1BjOO1gWpLT006JplW
+            href: https://api.spotify.com/v1/albums/0W1l1BjOO1gWpLT006JplW
+            id: 0W1l1BjOO1gWpLT006JplW
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27394b38e9ded20cacfee38b930
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0294b38e9ded20cacfee38b930
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485194b38e9ded20cacfee38b930
+            is_playable: true
+            name: French Jazz Café
+            release_date: '2026-05-01'
+            release_date_precision: day
+            total_tracks: 45
+            type: album
+            uri: spotify:album:0W1l1BjOO1gWpLT006JplW
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5xDjKV6UvzyrI3RnwHq02G
+            href: https://api.spotify.com/v1/artists/5xDjKV6UvzyrI3RnwHq02G
+            id: 5xDjKV6UvzyrI3RnwHq02G
+            name: Paris Combo
+            type: artist
+            uri: spotify:artist:5xDjKV6UvzyrI3RnwHq02G
+          disc_number: 1
+          duration_ms: 222666
+          explicit: false
+          external_ids:
+            isrc: FRZ020101010
+          external_urls:
+            spotify: https://open.spotify.com/track/3M4gvXFO0arzUW1HqCFOXk
+          href: https://api.spotify.com/v1/tracks/3M4gvXFO0arzUW1HqCFOXk
+          id: 3M4gvXFO0arzUW1HqCFOXk
+          is_local: false
+          is_playable: true
+          name: Lettre A P
+          track_number: 16
+          type: track
+          uri: spotify:track:3M4gvXFO0arzUW1HqCFOXk
+    isrc: FRZ020101010

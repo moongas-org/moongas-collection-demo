@@ -41,3 +41,126 @@ mediaFileData:
   year: 1981
   duration: 241.728
   modTime: 2025-01-04 16:04:55.027817+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0b3ocWDAK1ou8BDsDNMoIA
+    trackId: 0b3ocWDAK1ou8BDsDNMoIA
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM19801925&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0PFtn5NtBbbUNbU9EAmIWF
+              href: https://api.spotify.com/v1/artists/0PFtn5NtBbbUNbU9EAmIWF
+              id: 0PFtn5NtBbbUNbU9EAmIWF
+              name: TOTO
+              type: artist
+              uri: spotify:artist:0PFtn5NtBbbUNbU9EAmIWF
+            external_urls:
+              spotify: https://open.spotify.com/album/3jGdfUMsS63FBYhBidKX3J
+            href: https://api.spotify.com/v1/albums/3jGdfUMsS63FBYhBidKX3J
+            id: 3jGdfUMsS63FBYhBidKX3J
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2732846ead9990cff0044be43c2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e022846ead9990cff0044be43c2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048512846ead9990cff0044be43c2
+            is_playable: true
+            name: Turn Back
+            release_date: '1981'
+            release_date_precision: year
+            total_tracks: 8
+            type: album
+            uri: spotify:album:3jGdfUMsS63FBYhBidKX3J
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0PFtn5NtBbbUNbU9EAmIWF
+            href: https://api.spotify.com/v1/artists/0PFtn5NtBbbUNbU9EAmIWF
+            id: 0PFtn5NtBbbUNbU9EAmIWF
+            name: TOTO
+            type: artist
+            uri: spotify:artist:0PFtn5NtBbbUNbU9EAmIWF
+          disc_number: 1
+          duration_ms: 240120
+          explicit: false
+          external_ids:
+            isrc: USSM19801925
+          external_urls:
+            spotify: https://open.spotify.com/track/0b3ocWDAK1ou8BDsDNMoIA
+          href: https://api.spotify.com/v1/tracks/0b3ocWDAK1ou8BDsDNMoIA
+          id: 0b3ocWDAK1ou8BDsDNMoIA
+          is_local: false
+          is_playable: true
+          name: Gift with a Golden Gun
+          track_number: 1
+          type: track
+          uri: spotify:track:0b3ocWDAK1ou8BDsDNMoIA
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0PFtn5NtBbbUNbU9EAmIWF
+              href: https://api.spotify.com/v1/artists/0PFtn5NtBbbUNbU9EAmIWF
+              id: 0PFtn5NtBbbUNbU9EAmIWF
+              name: TOTO
+              type: artist
+              uri: spotify:artist:0PFtn5NtBbbUNbU9EAmIWF
+            external_urls:
+              spotify: https://open.spotify.com/album/5QB4Ykf95muHSKHmc4oOL3
+            href: https://api.spotify.com/v1/albums/5QB4Ykf95muHSKHmc4oOL3
+            id: 5QB4Ykf95muHSKHmc4oOL3
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27352cc0969572e48332f0bf982
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0252cc0969572e48332f0bf982
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485152cc0969572e48332f0bf982
+            is_playable: true
+            name: The Essential Toto
+            release_date: '2014-06-23'
+            release_date_precision: day
+            total_tracks: 33
+            type: album
+            uri: spotify:album:5QB4Ykf95muHSKHmc4oOL3
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0PFtn5NtBbbUNbU9EAmIWF
+            href: https://api.spotify.com/v1/artists/0PFtn5NtBbbUNbU9EAmIWF
+            id: 0PFtn5NtBbbUNbU9EAmIWF
+            name: TOTO
+            type: artist
+            uri: spotify:artist:0PFtn5NtBbbUNbU9EAmIWF
+          disc_number: 1
+          duration_ms: 240906
+          explicit: false
+          external_ids:
+            isrc: USSM19801925
+          external_urls:
+            spotify: https://open.spotify.com/track/0fLJ9i92lWAY22eBFIfmhN
+          href: https://api.spotify.com/v1/tracks/0fLJ9i92lWAY22eBFIfmhN
+          id: 0fLJ9i92lWAY22eBFIfmhN
+          is_local: false
+          is_playable: true
+          name: Gift with a Golden Gun
+          track_number: 7
+          type: track
+          uri: spotify:track:0fLJ9i92lWAY22eBFIfmhN
+    isrc: USSM19801925

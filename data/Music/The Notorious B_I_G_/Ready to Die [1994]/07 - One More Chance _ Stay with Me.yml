@@ -93,3 +93,72 @@ mediaFileData:
   year: 1994
   duration: 268.7738775510204
   modTime: 2024-05-13 12:37:10.553022+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4kmkBiSzljQBG8XlqXIu6I
+    trackId: 4kmkBiSzljQBG8XlqXIu6I
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSRH11603906&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/0nMUIR8UgQFOMM6JASbTm5
+            href: https://api.spotify.com/v1/albums/0nMUIR8UgQFOMM6JASbTm5
+            id: 0nMUIR8UgQFOMM6JASbTm5
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f8373456a306c5f2ec3fbfb3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f8373456a306c5f2ec3fbfb3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f8373456a306c5f2ec3fbfb3
+            is_playable: true
+            name: Bad Boy 20th Anniversary Box Set Edition
+            release_date: '2016-08-12'
+            release_date_precision: day
+            total_tracks: 80
+            type: album
+            uri: spotify:album:0nMUIR8UgQFOMM6JASbTm5
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5me0Irg2ANcsgc93uaYrpb
+            href: https://api.spotify.com/v1/artists/5me0Irg2ANcsgc93uaYrpb
+            id: 5me0Irg2ANcsgc93uaYrpb
+            name: The Notorious B.I.G.
+            type: artist
+            uri: spotify:artist:5me0Irg2ANcsgc93uaYrpb
+          disc_number: 2
+          duration_ms: 277324
+          explicit: false
+          external_ids:
+            isrc: USRH11603906
+          external_urls:
+            spotify: https://open.spotify.com/track/4kmkBiSzljQBG8XlqXIu6I
+          href: https://api.spotify.com/v1/tracks/4kmkBiSzljQBG8XlqXIu6I
+          id: 4kmkBiSzljQBG8XlqXIu6I
+          is_local: false
+          is_playable: true
+          name: One More Chance / Stay with Me - Remix; 2016 Remaster
+          track_number: 6
+          type: track
+          uri: spotify:track:4kmkBiSzljQBG8XlqXIu6I
+    isrc: USRH11603906

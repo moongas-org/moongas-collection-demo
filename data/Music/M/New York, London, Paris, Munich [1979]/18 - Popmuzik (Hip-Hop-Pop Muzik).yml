@@ -172,3 +172,126 @@ mediaFileData:
   year: 1997
   duration: 190.96
   modTime: 2024-02-15 21:46:16.550148+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/05KvLUwSFq3jAfNtFNFYBp
+    trackId: 05KvLUwSFq3jAfNtFNFYBp
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBGHQ7900001&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4ZYjW9vY2BTk1er3xomkwI
+              href: https://api.spotify.com/v1/artists/4ZYjW9vY2BTk1er3xomkwI
+              id: 4ZYjW9vY2BTk1er3xomkwI
+              name: M / Robin Scott
+              type: artist
+              uri: spotify:artist:4ZYjW9vY2BTk1er3xomkwI
+            external_urls:
+              spotify: https://open.spotify.com/album/3r7w4QFbTk0l41US0AxfNZ
+            href: https://api.spotify.com/v1/albums/3r7w4QFbTk0l41US0AxfNZ
+            id: 3r7w4QFbTk0l41US0AxfNZ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731ab93d3630a78b631637a2a3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021ab93d3630a78b631637a2a3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511ab93d3630a78b631637a2a3
+            is_playable: true
+            name: Pop Muzik - The Remix Album
+            release_date: '2009-09-27'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:3r7w4QFbTk0l41US0AxfNZ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4ZYjW9vY2BTk1er3xomkwI
+            href: https://api.spotify.com/v1/artists/4ZYjW9vY2BTk1er3xomkwI
+            id: 4ZYjW9vY2BTk1er3xomkwI
+            name: M / Robin Scott
+            type: artist
+            uri: spotify:artist:4ZYjW9vY2BTk1er3xomkwI
+          disc_number: 1
+          duration_ms: 296266
+          explicit: false
+          external_ids:
+            isrc: GBGHQ7900001
+          external_urls:
+            spotify: https://open.spotify.com/track/05KvLUwSFq3jAfNtFNFYBp
+          href: https://api.spotify.com/v1/tracks/05KvLUwSFq3jAfNtFNFYBp
+          id: 05KvLUwSFq3jAfNtFNFYBp
+          is_local: false
+          is_playable: true
+          name: Pop Muzik
+          track_number: 1
+          type: track
+          uri: spotify:track:05KvLUwSFq3jAfNtFNFYBp
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/3X2XQxdHaOTZLBQz3jlJ4n
+            href: https://api.spotify.com/v1/albums/3X2XQxdHaOTZLBQz3jlJ4n
+            id: 3X2XQxdHaOTZLBQz3jlJ4n
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731aac1a2a12652e23e7a5277a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021aac1a2a12652e23e7a5277a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511aac1a2a12652e23e7a5277a
+            is_playable: true
+            name: Ultimate 70s
+            release_date: '2022-04-22'
+            release_date_precision: day
+            total_tracks: 50
+            type: album
+            uri: spotify:album:3X2XQxdHaOTZLBQz3jlJ4n
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4ZYjW9vY2BTk1er3xomkwI
+            href: https://api.spotify.com/v1/artists/4ZYjW9vY2BTk1er3xomkwI
+            id: 4ZYjW9vY2BTk1er3xomkwI
+            name: M / Robin Scott
+            type: artist
+            uri: spotify:artist:4ZYjW9vY2BTk1er3xomkwI
+          disc_number: 1
+          duration_ms: 296266
+          explicit: false
+          external_ids:
+            isrc: GBGHQ7900001
+          external_urls:
+            spotify: https://open.spotify.com/track/0LK162qYCykeg4rZXRvh0i
+          href: https://api.spotify.com/v1/tracks/0LK162qYCykeg4rZXRvh0i
+          id: 0LK162qYCykeg4rZXRvh0i
+          is_local: false
+          is_playable: true
+          name: Pop Muzik
+          track_number: 10
+          type: track
+          uri: spotify:track:0LK162qYCykeg4rZXRvh0i
+    isrc: GBGHQ7900001

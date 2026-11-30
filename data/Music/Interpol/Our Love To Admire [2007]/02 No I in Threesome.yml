@@ -73,3 +73,72 @@ mediaFileData:
   year: 2007
   duration: 230.985
   modTime: 2023-05-14 14:37:02.390000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5ReVynYIFVieuBH9EHOTbj
+    trackId: 5ReVynYIFVieuBH9EHOTbj
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSCA20703925&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3WaJSfKnzc65VDgmj2zU8B
+              href: https://api.spotify.com/v1/artists/3WaJSfKnzc65VDgmj2zU8B
+              id: 3WaJSfKnzc65VDgmj2zU8B
+              name: Interpol
+              type: artist
+              uri: spotify:artist:3WaJSfKnzc65VDgmj2zU8B
+            external_urls:
+              spotify: https://open.spotify.com/album/1gsoIHeBan6QywhysNgApK
+            href: https://api.spotify.com/v1/albums/1gsoIHeBan6QywhysNgApK
+            id: 1gsoIHeBan6QywhysNgApK
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27358e444706a30b99f8d5fd8c9
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0258e444706a30b99f8d5fd8c9
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485158e444706a30b99f8d5fd8c9
+            is_playable: true
+            name: Our Love To Admire
+            release_date: '2007-07-10'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:1gsoIHeBan6QywhysNgApK
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3WaJSfKnzc65VDgmj2zU8B
+            href: https://api.spotify.com/v1/artists/3WaJSfKnzc65VDgmj2zU8B
+            id: 3WaJSfKnzc65VDgmj2zU8B
+            name: Interpol
+            type: artist
+            uri: spotify:artist:3WaJSfKnzc65VDgmj2zU8B
+          disc_number: 1
+          duration_ms: 231533
+          explicit: false
+          external_ids:
+            isrc: USCA20703925
+          external_urls:
+            spotify: https://open.spotify.com/track/5ReVynYIFVieuBH9EHOTbj
+          href: https://api.spotify.com/v1/tracks/5ReVynYIFVieuBH9EHOTbj
+          id: 5ReVynYIFVieuBH9EHOTbj
+          is_local: false
+          is_playable: true
+          name: No I In Threesome
+          track_number: 2
+          type: track
+          uri: spotify:track:5ReVynYIFVieuBH9EHOTbj
+    isrc: USCA20703925

@@ -58,3 +58,72 @@ mediaFileData:
   year: 2024
   duration: 273.408
   modTime: 2024-05-30 19:56:56.598186+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6ZWalyzfVcNCc1XwKnnyyn
+    trackId: 6ZWalyzfVcNCc1XwKnnyyn
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSUG12408506&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg
+              href: https://api.spotify.com/v1/artists/2YZyLoL8N0Wb9xBt1NhZWg
+              id: 2YZyLoL8N0Wb9xBt1NhZWg
+              name: Kendrick Lamar
+              type: artist
+              uri: spotify:artist:2YZyLoL8N0Wb9xBt1NhZWg
+            external_urls:
+              spotify: https://open.spotify.com/album/5byFy9HKnSNfmI0Vw7sv15
+            href: https://api.spotify.com/v1/albums/5byFy9HKnSNfmI0Vw7sv15
+            id: 5byFy9HKnSNfmI0Vw7sv15
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d8f7fca7d1217d1f99bb2213
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d8f7fca7d1217d1f99bb2213
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d8f7fca7d1217d1f99bb2213
+            is_playable: true
+            name: Not Like Us
+            release_date: '2024-05-03'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:5byFy9HKnSNfmI0Vw7sv15
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg
+            href: https://api.spotify.com/v1/artists/2YZyLoL8N0Wb9xBt1NhZWg
+            id: 2YZyLoL8N0Wb9xBt1NhZWg
+            name: Kendrick Lamar
+            type: artist
+            uri: spotify:artist:2YZyLoL8N0Wb9xBt1NhZWg
+          disc_number: 1
+          duration_ms: 274192
+          explicit: false
+          external_ids:
+            isrc: USUG12408506
+          external_urls:
+            spotify: https://open.spotify.com/track/6ZWalyzfVcNCc1XwKnnyyn
+          href: https://api.spotify.com/v1/tracks/6ZWalyzfVcNCc1XwKnnyyn
+          id: 6ZWalyzfVcNCc1XwKnnyyn
+          is_local: false
+          is_playable: true
+          name: Not Like Us
+          track_number: 1
+          type: track
+          uri: spotify:track:6ZWalyzfVcNCc1XwKnnyyn
+    isrc: USUG12408506

@@ -34,3 +34,72 @@ mediaFileData:
   year: 1991
   duration: 165.12
   modTime: 2024-04-10 23:13:20.464233+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/52C79qdQe7LviRlJPjLjhU
+    trackId: 52C79qdQe7LviRlJPjLjhU
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AFRZ189110009&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6jq7GptAwkoFiunDhZYqQ2
+              href: https://api.spotify.com/v1/artists/6jq7GptAwkoFiunDhZYqQ2
+              id: 6jq7GptAwkoFiunDhZYqQ2
+              name: Mano Negra
+              type: artist
+              uri: spotify:artist:6jq7GptAwkoFiunDhZYqQ2
+            external_urls:
+              spotify: https://open.spotify.com/album/5VMwAEtDGtNchZp8PCnx50
+            href: https://api.spotify.com/v1/albums/5VMwAEtDGtNchZp8PCnx50
+            id: 5VMwAEtDGtNchZp8PCnx50
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27310bcce9ccaccc979d7358a17
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0210bcce9ccaccc979d7358a17
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485110bcce9ccaccc979d7358a17
+            is_playable: true
+            name: King Of Bongo
+            release_date: '1991-04-01'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:5VMwAEtDGtNchZp8PCnx50
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6jq7GptAwkoFiunDhZYqQ2
+            href: https://api.spotify.com/v1/artists/6jq7GptAwkoFiunDhZYqQ2
+            id: 6jq7GptAwkoFiunDhZYqQ2
+            name: Mano Negra
+            type: artist
+            uri: spotify:artist:6jq7GptAwkoFiunDhZYqQ2
+          disc_number: 1
+          duration_ms: 164333
+          explicit: false
+          external_ids:
+            isrc: FRZ189110009
+          external_urls:
+            spotify: https://open.spotify.com/track/52C79qdQe7LviRlJPjLjhU
+          href: https://api.spotify.com/v1/tracks/52C79qdQe7LviRlJPjLjhU
+          id: 52C79qdQe7LviRlJPjLjhU
+          is_local: false
+          is_playable: true
+          name: Mad Man's Dead
+          track_number: 8
+          type: track
+          uri: spotify:track:52C79qdQe7LviRlJPjLjhU
+    isrc: FRZ189110009

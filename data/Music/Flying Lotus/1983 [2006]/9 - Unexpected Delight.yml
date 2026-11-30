@@ -37,3 +37,79 @@ mediaFileData:
   year: 2006
   duration: 206.15836734693877
   modTime: 2025-03-22 20:15:04.015086+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/24cHjF2ZktXtLh2UUiFh4h
+    trackId: 24cHjF2ZktXtLh2UUiFh4h
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBCFB2500636&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/29XOeO6KIWxGthejQqn793
+              href: https://api.spotify.com/v1/artists/29XOeO6KIWxGthejQqn793
+              id: 29XOeO6KIWxGthejQqn793
+              name: Flying Lotus
+              type: artist
+              uri: spotify:artist:29XOeO6KIWxGthejQqn793
+            external_urls:
+              spotify: https://open.spotify.com/album/2WdDBUfqvkdZ7hsudUNs5m
+            href: https://api.spotify.com/v1/albums/2WdDBUfqvkdZ7hsudUNs5m
+            id: 2WdDBUfqvkdZ7hsudUNs5m
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736f842c9eac41960e2cbe7261
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026f842c9eac41960e2cbe7261
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516f842c9eac41960e2cbe7261
+            is_playable: true
+            name: '1983'
+            release_date: '2026-04-17'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:2WdDBUfqvkdZ7hsudUNs5m
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/29XOeO6KIWxGthejQqn793
+            href: https://api.spotify.com/v1/artists/29XOeO6KIWxGthejQqn793
+            id: 29XOeO6KIWxGthejQqn793
+            name: Flying Lotus
+            type: artist
+            uri: spotify:artist:29XOeO6KIWxGthejQqn793
+          - external_urls:
+              spotify: https://open.spotify.com/artist/67OokTsDsLUvJI6oIxCigq
+            href: https://api.spotify.com/v1/artists/67OokTsDsLUvJI6oIxCigq
+            id: 67OokTsDsLUvJI6oIxCigq
+            name: Laura Darlington
+            type: artist
+            uri: spotify:artist:67OokTsDsLUvJI6oIxCigq
+          disc_number: 1
+          duration_ms: 208530
+          explicit: false
+          external_ids:
+            isrc: GBCFB2500636
+          external_urls:
+            spotify: https://open.spotify.com/track/24cHjF2ZktXtLh2UUiFh4h
+          href: https://api.spotify.com/v1/tracks/24cHjF2ZktXtLh2UUiFh4h
+          id: 24cHjF2ZktXtLh2UUiFh4h
+          is_local: false
+          is_playable: true
+          name: Unexpected Delight
+          track_number: 10
+          type: track
+          uri: spotify:track:24cHjF2ZktXtLh2UUiFh4h
+    isrc: GBCFB2500636

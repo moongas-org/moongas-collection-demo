@@ -34,3 +34,72 @@ mediaFileData:
   year: 2020
   duration: 209.08409375
   modTime: 2023-07-17 00:40:22+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/25jjlbeWgoqGqRMumZiMee
+    trackId: 25jjlbeWgoqGqRMumZiMee
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUS27Q1947808&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6hAUCkzZpoYGObd8qFW5TT
+              href: https://api.spotify.com/v1/artists/6hAUCkzZpoYGObd8qFW5TT
+              id: 6hAUCkzZpoYGObd8qFW5TT
+              name: Pokey LaFarge
+              type: artist
+              uri: spotify:artist:6hAUCkzZpoYGObd8qFW5TT
+            external_urls:
+              spotify: https://open.spotify.com/album/2VZSwNWt46ZvR5Vv0hixtP
+            href: https://api.spotify.com/v1/albums/2VZSwNWt46ZvR5Vv0hixtP
+            id: 2VZSwNWt46ZvR5Vv0hixtP
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a63eb14092507e8ee33ea761
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a63eb14092507e8ee33ea761
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a63eb14092507e8ee33ea761
+            is_playable: true
+            name: Rock Bottom Rhapsody
+            release_date: '2020-04-10'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:2VZSwNWt46ZvR5Vv0hixtP
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6hAUCkzZpoYGObd8qFW5TT
+            href: https://api.spotify.com/v1/artists/6hAUCkzZpoYGObd8qFW5TT
+            id: 6hAUCkzZpoYGObd8qFW5TT
+            name: Pokey LaFarge
+            type: artist
+            uri: spotify:artist:6hAUCkzZpoYGObd8qFW5TT
+          disc_number: 1
+          duration_ms: 209021
+          explicit: false
+          external_ids:
+            isrc: US27Q1947808
+          external_urls:
+            spotify: https://open.spotify.com/track/25jjlbeWgoqGqRMumZiMee
+          href: https://api.spotify.com/v1/tracks/25jjlbeWgoqGqRMumZiMee
+          id: 25jjlbeWgoqGqRMumZiMee
+          is_local: false
+          is_playable: true
+          name: Just The Same
+          track_number: 8
+          type: track
+          uri: spotify:track:25jjlbeWgoqGqRMumZiMee
+    isrc: US27Q1947808

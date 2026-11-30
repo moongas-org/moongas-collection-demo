@@ -61,3 +61,126 @@ mediaFileData:
   year: 1970
   duration: 176.04
   modTime: 2024-02-18 22:39:51.604808+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7G0Gsre6tTX9G4Lsb0dkli
+    trackId: 7G0Gsre6tTX9G4Lsb0dkli
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBA177000040&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5BcZ22XONcRoLhTbZRuME1
+              href: https://api.spotify.com/v1/artists/5BcZ22XONcRoLhTbZRuME1
+              id: 5BcZ22XONcRoLhTbZRuME1
+              name: The Moody Blues
+              type: artist
+              uri: spotify:artist:5BcZ22XONcRoLhTbZRuME1
+            external_urls:
+              spotify: https://open.spotify.com/album/1TOvW3icPZmigoT9CrRav5
+            href: https://api.spotify.com/v1/albums/1TOvW3icPZmigoT9CrRav5
+            id: 1TOvW3icPZmigoT9CrRav5
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27318e30bcbca2863f0ea6191be
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0218e30bcbca2863f0ea6191be
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485118e30bcbca2863f0ea6191be
+            is_playable: true
+            name: A Question Of Balance
+            release_date: '1970-08-07'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:1TOvW3icPZmigoT9CrRav5
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5BcZ22XONcRoLhTbZRuME1
+            href: https://api.spotify.com/v1/artists/5BcZ22XONcRoLhTbZRuME1
+            id: 5BcZ22XONcRoLhTbZRuME1
+            name: The Moody Blues
+            type: artist
+            uri: spotify:artist:5BcZ22XONcRoLhTbZRuME1
+          disc_number: 1
+          duration_ms: 176053
+          explicit: false
+          external_ids:
+            isrc: GBA177000040
+          external_urls:
+            spotify: https://open.spotify.com/track/7G0Gsre6tTX9G4Lsb0dkli
+          href: https://api.spotify.com/v1/tracks/7G0Gsre6tTX9G4Lsb0dkli
+          id: 7G0Gsre6tTX9G4Lsb0dkli
+          is_local: false
+          is_playable: true
+          name: And The Tide Rushes In
+          track_number: 3
+          type: track
+          uri: spotify:track:7G0Gsre6tTX9G4Lsb0dkli
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5BcZ22XONcRoLhTbZRuME1
+              href: https://api.spotify.com/v1/artists/5BcZ22XONcRoLhTbZRuME1
+              id: 5BcZ22XONcRoLhTbZRuME1
+              name: The Moody Blues
+              type: artist
+              uri: spotify:artist:5BcZ22XONcRoLhTbZRuME1
+            external_urls:
+              spotify: https://open.spotify.com/album/76RVTxYdQyWUObd6tr3E4U
+            href: https://api.spotify.com/v1/albums/76RVTxYdQyWUObd6tr3E4U
+            id: 76RVTxYdQyWUObd6tr3E4U
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735c062fd04e93bef473399ecb
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025c062fd04e93bef473399ecb
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515c062fd04e93bef473399ecb
+            is_playable: true
+            name: This Is The Moody Blues
+            release_date: '1974-10-08'
+            release_date_precision: day
+            total_tracks: 26
+            type: album
+            uri: spotify:album:76RVTxYdQyWUObd6tr3E4U
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5BcZ22XONcRoLhTbZRuME1
+            href: https://api.spotify.com/v1/artists/5BcZ22XONcRoLhTbZRuME1
+            id: 5BcZ22XONcRoLhTbZRuME1
+            name: The Moody Blues
+            type: artist
+            uri: spotify:artist:5BcZ22XONcRoLhTbZRuME1
+          disc_number: 2
+          duration_ms: 176000
+          explicit: false
+          external_ids:
+            isrc: GBA177000040
+          external_urls:
+            spotify: https://open.spotify.com/track/6Zmc9UbynJ2PhBGvRCQL3U
+          href: https://api.spotify.com/v1/tracks/6Zmc9UbynJ2PhBGvRCQL3U
+          id: 6Zmc9UbynJ2PhBGvRCQL3U
+          is_local: false
+          is_playable: true
+          name: And The Tide Rushes In
+          track_number: 3
+          type: track
+          uri: spotify:track:6Zmc9UbynJ2PhBGvRCQL3U
+    isrc: GBA177000040

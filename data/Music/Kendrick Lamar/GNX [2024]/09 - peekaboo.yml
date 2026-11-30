@@ -61,3 +61,79 @@ mediaFileData:
   year: 2024
   duration: 155.952
   modTime: 2025-03-16 18:18:09.510118+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/10tTkKxYPgeYkuMwGnqRND
+    trackId: 10tTkKxYPgeYkuMwGnqRND
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSUG12408514&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg
+              href: https://api.spotify.com/v1/artists/2YZyLoL8N0Wb9xBt1NhZWg
+              id: 2YZyLoL8N0Wb9xBt1NhZWg
+              name: Kendrick Lamar
+              type: artist
+              uri: spotify:artist:2YZyLoL8N0Wb9xBt1NhZWg
+            external_urls:
+              spotify: https://open.spotify.com/album/1Ss0ArMRr91m83mOgRBjSZ
+            href: https://api.spotify.com/v1/albums/1Ss0ArMRr91m83mOgRBjSZ
+            id: 1Ss0ArMRr91m83mOgRBjSZ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737e5e269471fe4a43a42e2f15
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027e5e269471fe4a43a42e2f15
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517e5e269471fe4a43a42e2f15
+            is_playable: true
+            name: GNX
+            release_date: '2024-11-21'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:1Ss0ArMRr91m83mOgRBjSZ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg
+            href: https://api.spotify.com/v1/artists/2YZyLoL8N0Wb9xBt1NhZWg
+            id: 2YZyLoL8N0Wb9xBt1NhZWg
+            name: Kendrick Lamar
+            type: artist
+            uri: spotify:artist:2YZyLoL8N0Wb9xBt1NhZWg
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6fqjJNsLs7g6F3PXy01Xnw
+            href: https://api.spotify.com/v1/artists/6fqjJNsLs7g6F3PXy01Xnw
+            id: 6fqjJNsLs7g6F3PXy01Xnw
+            name: AZ Chike
+            type: artist
+            uri: spotify:artist:6fqjJNsLs7g6F3PXy01Xnw
+          disc_number: 1
+          duration_ms: 155917
+          explicit: false
+          external_ids:
+            isrc: USUG12408514
+          external_urls:
+            spotify: https://open.spotify.com/track/10tTkKxYPgeYkuMwGnqRND
+          href: https://api.spotify.com/v1/tracks/10tTkKxYPgeYkuMwGnqRND
+          id: 10tTkKxYPgeYkuMwGnqRND
+          is_local: false
+          is_playable: true
+          name: peekaboo (feat. azchike)
+          track_number: 9
+          type: track
+          uri: spotify:track:10tTkKxYPgeYkuMwGnqRND
+    isrc: USUG12408514

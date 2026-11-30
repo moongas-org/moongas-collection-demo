@@ -42,3 +42,72 @@ mediaFileData:
   year: 1990
   duration: 255.24
   modTime: 2025-01-09 21:27:02.372279+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1oEBIuhvnh9efwHZ3FpFqE
+    trackId: 1oEBIuhvnh9efwHZ3FpFqE
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSWB10000042&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/0b4ra3AmRuo9qt7TspaZeP
+            href: https://api.spotify.com/v1/albums/0b4ra3AmRuo9qt7TspaZeP
+            id: 0b4ra3AmRuo9qt7TspaZeP
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730f512e4d04cacb438ad0495c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020f512e4d04cacb438ad0495c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510f512e4d04cacb438ad0495c
+            is_playable: true
+            name: Boyz N The Hood (Music from the Motion Picture)
+            release_date: '1991-01-01'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:0b4ra3AmRuo9qt7TspaZeP
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3Mcii5XWf6E0lrY3Uky4cA
+            href: https://api.spotify.com/v1/artists/3Mcii5XWf6E0lrY3Uky4cA
+            id: 3Mcii5XWf6E0lrY3Uky4cA
+            name: Ice Cube
+            type: artist
+            uri: spotify:artist:3Mcii5XWf6E0lrY3Uky4cA
+          disc_number: 1
+          duration_ms: 220426
+          explicit: true
+          external_ids:
+            isrc: USWB10000042
+          external_urls:
+            spotify: https://open.spotify.com/track/1oEBIuhvnh9efwHZ3FpFqE
+          href: https://api.spotify.com/v1/tracks/1oEBIuhvnh9efwHZ3FpFqE
+          id: 1oEBIuhvnh9efwHZ3FpFqE
+          is_local: false
+          is_playable: true
+          name: How To Survive In South Central
+          track_number: 1
+          type: track
+          uri: spotify:track:1oEBIuhvnh9efwHZ3FpFqE
+    isrc: USWB10000042

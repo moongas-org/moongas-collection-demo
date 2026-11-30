@@ -84,3 +84,126 @@ mediaFileData:
   year: 1973
   duration: 621.035125
   modTime: 2023-08-13 21:34:08+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4WyVRn3L2uXnSUkY762gqN
+    trackId: 4WyVRn3L2uXnSUkY762gqN
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM17300167&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2ZvrvbQNrHKwjT7qfGFFUW
+              href: https://api.spotify.com/v1/artists/2ZvrvbQNrHKwjT7qfGFFUW
+              id: 2ZvrvbQNrHKwjT7qfGFFUW
+              name: Herbie Hancock
+              type: artist
+              uri: spotify:artist:2ZvrvbQNrHKwjT7qfGFFUW
+            external_urls:
+              spotify: https://open.spotify.com/album/5fmIolILp5NAtNYiRPjhzA
+            href: https://api.spotify.com/v1/albums/5fmIolILp5NAtNYiRPjhzA
+            id: 5fmIolILp5NAtNYiRPjhzA
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b170840d6fdbc754ba304058
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b170840d6fdbc754ba304058
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b170840d6fdbc754ba304058
+            is_playable: true
+            name: Head Hunters
+            release_date: '1973-10-26'
+            release_date_precision: day
+            total_tracks: 4
+            type: album
+            uri: spotify:album:5fmIolILp5NAtNYiRPjhzA
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2ZvrvbQNrHKwjT7qfGFFUW
+            href: https://api.spotify.com/v1/artists/2ZvrvbQNrHKwjT7qfGFFUW
+            id: 2ZvrvbQNrHKwjT7qfGFFUW
+            name: Herbie Hancock
+            type: artist
+            uri: spotify:artist:2ZvrvbQNrHKwjT7qfGFFUW
+          disc_number: 1
+          duration_ms: 621121
+          explicit: false
+          external_ids:
+            isrc: USSM17300167
+          external_urls:
+            spotify: https://open.spotify.com/track/4WyVRn3L2uXnSUkY762gqN
+          href: https://api.spotify.com/v1/tracks/4WyVRn3L2uXnSUkY762gqN
+          id: 4WyVRn3L2uXnSUkY762gqN
+          is_local: false
+          is_playable: true
+          name: Sly
+          track_number: 3
+          type: track
+          uri: spotify:track:4WyVRn3L2uXnSUkY762gqN
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/2Dxl5x43PXL3Mdsfrp7sFL
+            href: https://api.spotify.com/v1/albums/2Dxl5x43PXL3Mdsfrp7sFL
+            id: 2Dxl5x43PXL3Mdsfrp7sFL
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27335c0d305a1ccf1fbbd183f5c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0235c0d305a1ccf1fbbd183f5c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485135c0d305a1ccf1fbbd183f5c
+            is_playable: true
+            name: The Perfect Jazz Collection - 25 Original Albums
+            release_date: '2010-09-20'
+            release_date_precision: day
+            total_tracks: 299
+            type: album
+            uri: spotify:album:2Dxl5x43PXL3Mdsfrp7sFL
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2ZvrvbQNrHKwjT7qfGFFUW
+            href: https://api.spotify.com/v1/artists/2ZvrvbQNrHKwjT7qfGFFUW
+            id: 2ZvrvbQNrHKwjT7qfGFFUW
+            name: Herbie Hancock
+            type: artist
+            uri: spotify:artist:2ZvrvbQNrHKwjT7qfGFFUW
+          disc_number: 20
+          duration_ms: 615893
+          explicit: false
+          external_ids:
+            isrc: USSM17300167
+          external_urls:
+            spotify: https://open.spotify.com/track/1kDmK4zY61B7fKt7Z4GtFo
+          href: https://api.spotify.com/v1/tracks/1kDmK4zY61B7fKt7Z4GtFo
+          id: 1kDmK4zY61B7fKt7Z4GtFo
+          is_local: false
+          is_playable: true
+          name: Sly
+          track_number: 3
+          type: track
+          uri: spotify:track:1kDmK4zY61B7fKt7Z4GtFo
+    isrc: USSM17300167

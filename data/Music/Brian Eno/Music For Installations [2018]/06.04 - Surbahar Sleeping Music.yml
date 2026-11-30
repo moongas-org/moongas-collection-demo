@@ -34,3 +34,72 @@ mediaFileData:
   year: 2018
   duration: 1089.9866666666667
   modTime: 2025-02-06 01:12:16.520762+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6EzG9Wwd8Ph4R5hnulRJ5D
+    trackId: 6EzG9Wwd8Ph4R5hnulRJ5D
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGB2DY1700347&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7MSUfLeTdDEoZiJPDSBXgi
+              href: https://api.spotify.com/v1/artists/7MSUfLeTdDEoZiJPDSBXgi
+              id: 7MSUfLeTdDEoZiJPDSBXgi
+              name: Brian Eno
+              type: artist
+              uri: spotify:artist:7MSUfLeTdDEoZiJPDSBXgi
+            external_urls:
+              spotify: https://open.spotify.com/album/3z6IlwN9dnSMNXDI2nMbfq
+            href: https://api.spotify.com/v1/albums/3z6IlwN9dnSMNXDI2nMbfq
+            id: 3z6IlwN9dnSMNXDI2nMbfq
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273df7d9a2a64aceb3dd84ab761
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02df7d9a2a64aceb3dd84ab761
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851df7d9a2a64aceb3dd84ab761
+            is_playable: true
+            name: Music For Installations
+            release_date: '2018-05-04'
+            release_date_precision: day
+            total_tracks: 24
+            type: album
+            uri: spotify:album:3z6IlwN9dnSMNXDI2nMbfq
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7MSUfLeTdDEoZiJPDSBXgi
+            href: https://api.spotify.com/v1/artists/7MSUfLeTdDEoZiJPDSBXgi
+            id: 7MSUfLeTdDEoZiJPDSBXgi
+            name: Brian Eno
+            type: artist
+            uri: spotify:artist:7MSUfLeTdDEoZiJPDSBXgi
+          disc_number: 6
+          duration_ms: 1089970
+          explicit: false
+          external_ids:
+            isrc: GB2DY1700347
+          external_urls:
+            spotify: https://open.spotify.com/track/6EzG9Wwd8Ph4R5hnulRJ5D
+          href: https://api.spotify.com/v1/tracks/6EzG9Wwd8Ph4R5hnulRJ5D
+          id: 6EzG9Wwd8Ph4R5hnulRJ5D
+          is_local: false
+          is_playable: true
+          name: Surbahar Sleeping Music
+          track_number: 4
+          type: track
+          uri: spotify:track:6EzG9Wwd8Ph4R5hnulRJ5D
+    isrc: GB2DY1700347

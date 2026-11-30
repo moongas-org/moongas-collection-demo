@@ -135,3 +135,126 @@ mediaFileData:
   year: 1992
   duration: 314.2
   modTime: 2025-12-09 03:04:57.253694+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3FUS56gKr9mVBmzvlnodlh
+    trackId: 3FUS56gKr9mVBmzvlnodlh
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM19200317&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2d0hyoQ5ynDBnkvAbJKORj
+              href: https://api.spotify.com/v1/artists/2d0hyoQ5ynDBnkvAbJKORj
+              id: 2d0hyoQ5ynDBnkvAbJKORj
+              name: Rage Against The Machine
+              type: artist
+              uri: spotify:artist:2d0hyoQ5ynDBnkvAbJKORj
+            external_urls:
+              spotify: https://open.spotify.com/album/4LaRYkT4oy47wEuQgkLBul
+            href: https://api.spotify.com/v1/albums/4LaRYkT4oy47wEuQgkLBul
+            id: 4LaRYkT4oy47wEuQgkLBul
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ee4644e12bef70636167c6bd
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ee4644e12bef70636167c6bd
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ee4644e12bef70636167c6bd
+            is_playable: true
+            name: Rage Against The Machine
+            release_date: '1992-11-03'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:4LaRYkT4oy47wEuQgkLBul
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2d0hyoQ5ynDBnkvAbJKORj
+            href: https://api.spotify.com/v1/artists/2d0hyoQ5ynDBnkvAbJKORj
+            id: 2d0hyoQ5ynDBnkvAbJKORj
+            name: Rage Against The Machine
+            type: artist
+            uri: spotify:artist:2d0hyoQ5ynDBnkvAbJKORj
+          disc_number: 1
+          duration_ms: 313936
+          explicit: true
+          external_ids:
+            isrc: USSM19200317
+          external_urls:
+            spotify: https://open.spotify.com/track/3FUS56gKr9mVBmzvlnodlh
+          href: https://api.spotify.com/v1/tracks/3FUS56gKr9mVBmzvlnodlh
+          id: 3FUS56gKr9mVBmzvlnodlh
+          is_local: false
+          is_playable: true
+          name: Killing In the Name
+          track_number: 2
+          type: track
+          uri: spotify:track:3FUS56gKr9mVBmzvlnodlh
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/4TolSIc0n1yb3G9hfxsrZe
+            href: https://api.spotify.com/v1/albums/4TolSIc0n1yb3G9hfxsrZe
+            id: 4TolSIc0n1yb3G9hfxsrZe
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27361a9ac8dc4b06655f37b6bd7
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0261a9ac8dc4b06655f37b6bd7
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485161a9ac8dc4b06655f37b6bd7
+            is_playable: true
+            name: 90s Hits / Top 100 Songs
+            release_date: '2023-06-13'
+            release_date_precision: day
+            total_tracks: 84
+            type: album
+            uri: spotify:album:4TolSIc0n1yb3G9hfxsrZe
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2d0hyoQ5ynDBnkvAbJKORj
+            href: https://api.spotify.com/v1/artists/2d0hyoQ5ynDBnkvAbJKORj
+            id: 2d0hyoQ5ynDBnkvAbJKORj
+            name: Rage Against The Machine
+            type: artist
+            uri: spotify:artist:2d0hyoQ5ynDBnkvAbJKORj
+          disc_number: 1
+          duration_ms: 313936
+          explicit: true
+          external_ids:
+            isrc: USSM19200317
+          external_urls:
+            spotify: https://open.spotify.com/track/7DiHATtoHNKeSewxUjY51a
+          href: https://api.spotify.com/v1/tracks/7DiHATtoHNKeSewxUjY51a
+          id: 7DiHATtoHNKeSewxUjY51a
+          is_local: false
+          is_playable: true
+          name: Killing In the Name
+          track_number: 71
+          type: track
+          uri: spotify:track:7DiHATtoHNKeSewxUjY51a
+    isrc: USSM19200317

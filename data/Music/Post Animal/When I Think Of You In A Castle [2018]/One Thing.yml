@@ -34,3 +34,72 @@ mediaFileData:
   year: 2018
   duration: 200.352
   modTime: 2024-01-15 01:38:10.900604+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3czegqMWtqcit5Roxveds1
+    trackId: 3czegqMWtqcit5Roxveds1
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUS3R41835109&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4iaDWP59Z3e62DW7YWDbIE
+              href: https://api.spotify.com/v1/artists/4iaDWP59Z3e62DW7YWDbIE
+              id: 4iaDWP59Z3e62DW7YWDbIE
+              name: Post Animal
+              type: artist
+              uri: spotify:artist:4iaDWP59Z3e62DW7YWDbIE
+            external_urls:
+              spotify: https://open.spotify.com/album/6mYWg8zDohA3MhzBbbHt1F
+            href: https://api.spotify.com/v1/albums/6mYWg8zDohA3MhzBbbHt1F
+            id: 6mYWg8zDohA3MhzBbbHt1F
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27389f2e8a92c414f33f28a6808
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0289f2e8a92c414f33f28a6808
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485189f2e8a92c414f33f28a6808
+            is_playable: true
+            name: When I Think Of You In A Castle
+            release_date: '2018-04-20'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:6mYWg8zDohA3MhzBbbHt1F
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4iaDWP59Z3e62DW7YWDbIE
+            href: https://api.spotify.com/v1/artists/4iaDWP59Z3e62DW7YWDbIE
+            id: 4iaDWP59Z3e62DW7YWDbIE
+            name: Post Animal
+            type: artist
+            uri: spotify:artist:4iaDWP59Z3e62DW7YWDbIE
+          disc_number: 1
+          duration_ms: 200280
+          explicit: false
+          external_ids:
+            isrc: US3R41835109
+          external_urls:
+            spotify: https://open.spotify.com/track/3czegqMWtqcit5Roxveds1
+          href: https://api.spotify.com/v1/tracks/3czegqMWtqcit5Roxveds1
+          id: 3czegqMWtqcit5Roxveds1
+          is_local: false
+          is_playable: true
+          name: One Thing
+          track_number: 9
+          type: track
+          uri: spotify:track:3czegqMWtqcit5Roxveds1
+    isrc: US3R41835109

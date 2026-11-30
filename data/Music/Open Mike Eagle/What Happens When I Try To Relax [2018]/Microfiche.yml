@@ -34,3 +34,72 @@ mediaFileData:
   year: 2018
   duration: 180.8348299319728
   modTime: 2023-08-08 18:35:16+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6N65mpGyL5xi1m13sMUuGN
+    trackId: 6N65mpGyL5xi1m13sMUuGN
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSA2B1802906&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5CuU6SRJjbbZL926nSGGxX
+              href: https://api.spotify.com/v1/artists/5CuU6SRJjbbZL926nSGGxX
+              id: 5CuU6SRJjbbZL926nSGGxX
+              name: Open Mike Eagle
+              type: artist
+              uri: spotify:artist:5CuU6SRJjbbZL926nSGGxX
+            external_urls:
+              spotify: https://open.spotify.com/album/0A92L1Hi5oydYcILnybAj4
+            href: https://api.spotify.com/v1/albums/0A92L1Hi5oydYcILnybAj4
+            id: 0A92L1Hi5oydYcILnybAj4
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730fe02a5b654824f1ec5ba075
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020fe02a5b654824f1ec5ba075
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510fe02a5b654824f1ec5ba075
+            is_playable: true
+            name: What Happens When I Try to Relax
+            release_date: '2018-10-19'
+            release_date_precision: day
+            total_tracks: 6
+            type: album
+            uri: spotify:album:0A92L1Hi5oydYcILnybAj4
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5CuU6SRJjbbZL926nSGGxX
+            href: https://api.spotify.com/v1/artists/5CuU6SRJjbbZL926nSGGxX
+            id: 5CuU6SRJjbbZL926nSGGxX
+            name: Open Mike Eagle
+            type: artist
+            uri: spotify:artist:5CuU6SRJjbbZL926nSGGxX
+          disc_number: 1
+          duration_ms: 180834
+          explicit: false
+          external_ids:
+            isrc: USA2B1802906
+          external_urls:
+            spotify: https://open.spotify.com/track/6N65mpGyL5xi1m13sMUuGN
+          href: https://api.spotify.com/v1/tracks/6N65mpGyL5xi1m13sMUuGN
+          id: 6N65mpGyL5xi1m13sMUuGN
+          is_local: false
+          is_playable: true
+          name: Microfiche
+          track_number: 3
+          type: track
+          uri: spotify:track:6N65mpGyL5xi1m13sMUuGN
+    isrc: USA2B1802906

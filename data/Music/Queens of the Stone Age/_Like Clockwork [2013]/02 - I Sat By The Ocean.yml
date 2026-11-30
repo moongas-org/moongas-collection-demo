@@ -67,3 +67,72 @@ mediaFileData:
   year: 2013
   duration: 235.704
   modTime: 2024-08-23 01:59:45.738991+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1D3YGmST01Ba0WRiT7THPG
+    trackId: 1D3YGmST01Ba0WRiT7THPG
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSMTD1303752&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4pejUc4iciQfgdX6OKulQn
+              href: https://api.spotify.com/v1/artists/4pejUc4iciQfgdX6OKulQn
+              id: 4pejUc4iciQfgdX6OKulQn
+              name: Queens of the Stone Age
+              type: artist
+              uri: spotify:artist:4pejUc4iciQfgdX6OKulQn
+            external_urls:
+              spotify: https://open.spotify.com/album/5T5NM01392dvvd4EhGrCnj
+            href: https://api.spotify.com/v1/albums/5T5NM01392dvvd4EhGrCnj
+            id: 5T5NM01392dvvd4EhGrCnj
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a705b56a83b703453d8ddd04
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a705b56a83b703453d8ddd04
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a705b56a83b703453d8ddd04
+            is_playable: true
+            name: '...Like Clockwork'
+            release_date: '2013-06-03'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:5T5NM01392dvvd4EhGrCnj
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4pejUc4iciQfgdX6OKulQn
+            href: https://api.spotify.com/v1/artists/4pejUc4iciQfgdX6OKulQn
+            id: 4pejUc4iciQfgdX6OKulQn
+            name: Queens of the Stone Age
+            type: artist
+            uri: spotify:artist:4pejUc4iciQfgdX6OKulQn
+          disc_number: 1
+          duration_ms: 235586
+          explicit: false
+          external_ids:
+            isrc: USMTD1303752
+          external_urls:
+            spotify: https://open.spotify.com/track/1D3YGmST01Ba0WRiT7THPG
+          href: https://api.spotify.com/v1/tracks/1D3YGmST01Ba0WRiT7THPG
+          id: 1D3YGmST01Ba0WRiT7THPG
+          is_local: false
+          is_playable: true
+          name: I Sat by the Ocean
+          track_number: 2
+          type: track
+          uri: spotify:track:1D3YGmST01Ba0WRiT7THPG
+    isrc: USMTD1303752

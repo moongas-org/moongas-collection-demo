@@ -63,3 +63,72 @@ mediaFileData:
   year: 2010
   duration: 436.104
   modTime: 2024-03-03 13:36:56.176970+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3iohh4bLsUKefmjHw5jhbq
+    trackId: 3iohh4bLsUKefmjHw5jhbq
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AAUUM71000141&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb
+              href: https://api.spotify.com/v1/artists/5INjqkS1o8h1imAzPqGZBb
+              id: 5INjqkS1o8h1imAzPqGZBb
+              name: Tame Impala
+              type: artist
+              uri: spotify:artist:5INjqkS1o8h1imAzPqGZBb
+            external_urls:
+              spotify: https://open.spotify.com/album/1DNSmmRLfv97Yjq7MTFWng
+            href: https://api.spotify.com/v1/albums/1DNSmmRLfv97Yjq7MTFWng
+            id: 1DNSmmRLfv97Yjq7MTFWng
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273176e82d09ac75d62810f0056
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02176e82d09ac75d62810f0056
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851176e82d09ac75d62810f0056
+            is_playable: true
+            name: InnerSpeaker
+            release_date: '2010-05-21'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:1DNSmmRLfv97Yjq7MTFWng
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb
+            href: https://api.spotify.com/v1/artists/5INjqkS1o8h1imAzPqGZBb
+            id: 5INjqkS1o8h1imAzPqGZBb
+            name: Tame Impala
+            type: artist
+            uri: spotify:artist:5INjqkS1o8h1imAzPqGZBb
+          disc_number: 1
+          duration_ms: 435106
+          explicit: false
+          external_ids:
+            isrc: AUUM71000141
+          external_urls:
+            spotify: https://open.spotify.com/track/3iohh4bLsUKefmjHw5jhbq
+          href: https://api.spotify.com/v1/tracks/3iohh4bLsUKefmjHw5jhbq
+          id: 3iohh4bLsUKefmjHw5jhbq
+          is_local: false
+          is_playable: true
+          name: Runway Houses City Clouds
+          track_number: 10
+          type: track
+          uri: spotify:track:3iohh4bLsUKefmjHw5jhbq
+    isrc: AUUM71000141

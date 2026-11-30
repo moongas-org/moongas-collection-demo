@@ -52,3 +52,288 @@ mediaFileData:
   year: 1977
   duration: 271.90859375
   modTime: 2025-01-11 02:02:34.901495+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1QgLpUJsmrLG61KDVGT0Ux
+    trackId: 1QgLpUJsmrLG61KDVGT0Ux
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSMC17647234&type=track
+        limit: 5
+        next: https://api.spotify.com/v1/search?offset=5&limit=5&query=isrc%3AUSMC17647234&type=track
+        offset: 0
+        previous:
+        total: 6
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6P7H3ai06vU1sGvdpBwDmE
+              href: https://api.spotify.com/v1/artists/6P7H3ai06vU1sGvdpBwDmE
+              id: 6P7H3ai06vU1sGvdpBwDmE
+              name: Steely Dan
+              type: artist
+              uri: spotify:artist:6P7H3ai06vU1sGvdpBwDmE
+            external_urls:
+              spotify: https://open.spotify.com/album/1hOK2ey9W76x9GnftSRgrw
+            href: https://api.spotify.com/v1/albums/1hOK2ey9W76x9GnftSRgrw
+            id: 1hOK2ey9W76x9GnftSRgrw
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cf39e4261576717ff4737bb6
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cf39e4261576717ff4737bb6
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cf39e4261576717ff4737bb6
+            is_playable: true
+            name: Aja
+            release_date: '1977-09-23'
+            release_date_precision: day
+            total_tracks: 7
+            type: album
+            uri: spotify:album:1hOK2ey9W76x9GnftSRgrw
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6P7H3ai06vU1sGvdpBwDmE
+            href: https://api.spotify.com/v1/artists/6P7H3ai06vU1sGvdpBwDmE
+            id: 6P7H3ai06vU1sGvdpBwDmE
+            name: Steely Dan
+            type: artist
+            uri: spotify:artist:6P7H3ai06vU1sGvdpBwDmE
+          disc_number: 1
+          duration_ms: 273506
+          explicit: false
+          external_ids:
+            isrc: USMC17647234
+          external_urls:
+            spotify: https://open.spotify.com/track/1QgLpUJsmrLG61KDVGT0Ux
+          href: https://api.spotify.com/v1/tracks/1QgLpUJsmrLG61KDVGT0Ux
+          id: 1QgLpUJsmrLG61KDVGT0Ux
+          is_local: false
+          is_playable: true
+          name: Josie
+          track_number: 7
+          type: track
+          uri: spotify:track:1QgLpUJsmrLG61KDVGT0Ux
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6P7H3ai06vU1sGvdpBwDmE
+              href: https://api.spotify.com/v1/artists/6P7H3ai06vU1sGvdpBwDmE
+              id: 6P7H3ai06vU1sGvdpBwDmE
+              name: Steely Dan
+              type: artist
+              uri: spotify:artist:6P7H3ai06vU1sGvdpBwDmE
+            external_urls:
+              spotify: https://open.spotify.com/album/5bpFfYgL1au22XwLG4KOnq
+            href: https://api.spotify.com/v1/albums/5bpFfYgL1au22XwLG4KOnq
+            id: 5bpFfYgL1au22XwLG4KOnq
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f802651f718fbf0b155a5c02
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f802651f718fbf0b155a5c02
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f802651f718fbf0b155a5c02
+            is_playable: true
+            name: Citizen 1972-1980
+            release_date: '1993-12-15'
+            release_date_precision: day
+            total_tracks: 66
+            type: album
+            uri: spotify:album:5bpFfYgL1au22XwLG4KOnq
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6P7H3ai06vU1sGvdpBwDmE
+            href: https://api.spotify.com/v1/artists/6P7H3ai06vU1sGvdpBwDmE
+            id: 6P7H3ai06vU1sGvdpBwDmE
+            name: Steely Dan
+            type: artist
+            uri: spotify:artist:6P7H3ai06vU1sGvdpBwDmE
+          disc_number: 4
+          duration_ms: 270600
+          explicit: false
+          external_ids:
+            isrc: USMC17647234
+          external_urls:
+            spotify: https://open.spotify.com/track/6EO0oCrQrCetYMf8ZBRz3P
+          href: https://api.spotify.com/v1/tracks/6EO0oCrQrCetYMf8ZBRz3P
+          id: 6EO0oCrQrCetYMf8ZBRz3P
+          is_local: false
+          is_playable: true
+          name: Josie
+          track_number: 4
+          type: track
+          uri: spotify:track:6EO0oCrQrCetYMf8ZBRz3P
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6P7H3ai06vU1sGvdpBwDmE
+              href: https://api.spotify.com/v1/artists/6P7H3ai06vU1sGvdpBwDmE
+              id: 6P7H3ai06vU1sGvdpBwDmE
+              name: Steely Dan
+              type: artist
+              uri: spotify:artist:6P7H3ai06vU1sGvdpBwDmE
+            external_urls:
+              spotify: https://open.spotify.com/album/13uQy10krUEHsHAh42gvFP
+            href: https://api.spotify.com/v1/albums/13uQy10krUEHsHAh42gvFP
+            id: 13uQy10krUEHsHAh42gvFP
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735d640518db0adf2dc0e4e46e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025d640518db0adf2dc0e4e46e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515d640518db0adf2dc0e4e46e
+            is_playable: true
+            name: 'Showbiz Kids: The Steely Dan Story 1972 - 1980'
+            release_date: '2000-01-01'
+            release_date_precision: day
+            total_tracks: 33
+            type: album
+            uri: spotify:album:13uQy10krUEHsHAh42gvFP
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6P7H3ai06vU1sGvdpBwDmE
+            href: https://api.spotify.com/v1/artists/6P7H3ai06vU1sGvdpBwDmE
+            id: 6P7H3ai06vU1sGvdpBwDmE
+            name: Steely Dan
+            type: artist
+            uri: spotify:artist:6P7H3ai06vU1sGvdpBwDmE
+          disc_number: 2
+          duration_ms: 275933
+          explicit: false
+          external_ids:
+            isrc: USMC17647234
+          external_urls:
+            spotify: https://open.spotify.com/track/7C6DXsIsQQ2ZPbhd9fhuJc
+          href: https://api.spotify.com/v1/tracks/7C6DXsIsQQ2ZPbhd9fhuJc
+          id: 7C6DXsIsQQ2ZPbhd9fhuJc
+          is_local: false
+          is_playable: true
+          name: Josie
+          track_number: 10
+          type: track
+          uri: spotify:track:7C6DXsIsQQ2ZPbhd9fhuJc
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/4QWo5TAArJHd76F15h61Gq
+            href: https://api.spotify.com/v1/albums/4QWo5TAArJHd76F15h61Gq
+            id: 4QWo5TAArJHd76F15h61Gq
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27360b0b9066f14a2d01ba258e3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0260b0b9066f14a2d01ba258e3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485160b0b9066f14a2d01ba258e3
+            is_playable: true
+            name: Girl Talk
+            release_date: '2020-05-15'
+            release_date_precision: day
+            total_tracks: 48
+            type: album
+            uri: spotify:album:4QWo5TAArJHd76F15h61Gq
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6P7H3ai06vU1sGvdpBwDmE
+            href: https://api.spotify.com/v1/artists/6P7H3ai06vU1sGvdpBwDmE
+            id: 6P7H3ai06vU1sGvdpBwDmE
+            name: Steely Dan
+            type: artist
+            uri: spotify:artist:6P7H3ai06vU1sGvdpBwDmE
+          disc_number: 1
+          duration_ms: 270760
+          explicit: false
+          external_ids:
+            isrc: USMC17647234
+          external_urls:
+            spotify: https://open.spotify.com/track/1MVTSNBvuY8xiCMHMt3iqt
+          href: https://api.spotify.com/v1/tracks/1MVTSNBvuY8xiCMHMt3iqt
+          id: 1MVTSNBvuY8xiCMHMt3iqt
+          is_local: false
+          is_playable: true
+          name: Josie
+          track_number: 43
+          type: track
+          uri: spotify:track:1MVTSNBvuY8xiCMHMt3iqt
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/6Y9tSI0nMt329IrHH0fEko
+            href: https://api.spotify.com/v1/albums/6Y9tSI0nMt329IrHH0fEko
+            id: 6Y9tSI0nMt329IrHH0fEko
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736670b08ab748e6afb455b0cd
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026670b08ab748e6afb455b0cd
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516670b08ab748e6afb455b0cd
+            is_playable: true
+            name: Rolitas para Caminar
+            release_date: '2025-12-12'
+            release_date_precision: day
+            total_tracks: 32
+            type: album
+            uri: spotify:album:6Y9tSI0nMt329IrHH0fEko
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6P7H3ai06vU1sGvdpBwDmE
+            href: https://api.spotify.com/v1/artists/6P7H3ai06vU1sGvdpBwDmE
+            id: 6P7H3ai06vU1sGvdpBwDmE
+            name: Steely Dan
+            type: artist
+            uri: spotify:artist:6P7H3ai06vU1sGvdpBwDmE
+          disc_number: 1
+          duration_ms: 270760
+          explicit: false
+          external_ids:
+            isrc: USMC17647234
+          external_urls:
+            spotify: https://open.spotify.com/track/13DcYXwUh6QvnHY727bETX
+          href: https://api.spotify.com/v1/tracks/13DcYXwUh6QvnHY727bETX
+          id: 13DcYXwUh6QvnHY727bETX
+          is_local: false
+          is_playable: true
+          name: Josie
+          track_number: 21
+          type: track
+          uri: spotify:track:13DcYXwUh6QvnHY727bETX
+    isrc: USMC17647234

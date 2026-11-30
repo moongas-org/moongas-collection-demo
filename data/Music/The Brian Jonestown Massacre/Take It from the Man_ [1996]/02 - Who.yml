@@ -41,3 +41,72 @@ mediaFileData:
   year: 1996
   duration: 172.752
   modTime: 2024-10-03 02:03:49.932579+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1BPPAXi6zhVDZUY6yqz5c4
+    trackId: 1BPPAXi6zhVDZUY6yqz5c4
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBSLX0810126&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/30uiS1n3uIGXJEYFR1GVDy
+              href: https://api.spotify.com/v1/artists/30uiS1n3uIGXJEYFR1GVDy
+              id: 30uiS1n3uIGXJEYFR1GVDy
+              name: The Brian Jonestown Massacre
+              type: artist
+              uri: spotify:artist:30uiS1n3uIGXJEYFR1GVDy
+            external_urls:
+              spotify: https://open.spotify.com/album/6pIjvPGKYXRswZXK78TeIN
+            href: https://api.spotify.com/v1/albums/6pIjvPGKYXRswZXK78TeIN
+            id: 6pIjvPGKYXRswZXK78TeIN
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27398e121a3b4da8786274de928
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0298e121a3b4da8786274de928
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485198e121a3b4da8786274de928
+            is_playable: true
+            name: Take It From The Man
+            release_date: '2008-06-09'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:6pIjvPGKYXRswZXK78TeIN
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/30uiS1n3uIGXJEYFR1GVDy
+            href: https://api.spotify.com/v1/artists/30uiS1n3uIGXJEYFR1GVDy
+            id: 30uiS1n3uIGXJEYFR1GVDy
+            name: The Brian Jonestown Massacre
+            type: artist
+            uri: spotify:artist:30uiS1n3uIGXJEYFR1GVDy
+          disc_number: 1
+          duration_ms: 172706
+          explicit: false
+          external_ids:
+            isrc: GBSLX0810126
+          external_urls:
+            spotify: https://open.spotify.com/track/1BPPAXi6zhVDZUY6yqz5c4
+          href: https://api.spotify.com/v1/tracks/1BPPAXi6zhVDZUY6yqz5c4
+          id: 1BPPAXi6zhVDZUY6yqz5c4
+          is_local: false
+          is_playable: true
+          name: Who?
+          track_number: 2
+          type: track
+          uri: spotify:track:1BPPAXi6zhVDZUY6yqz5c4
+    isrc: GBSLX0810126

@@ -82,3 +82,72 @@ mediaFileData:
   year: 1978
   duration: 339.3066666666667
   modTime: 2024-10-26 13:50:49.104643+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3rJP8Esnv6ZLr13nMYZ35V
+    trackId: 3rJP8Esnv6ZLr13nMYZ35V
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBAPA7800009&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6UL7BodGc5iVmQGlMwHR0g
+              href: https://api.spotify.com/v1/artists/6UL7BodGc5iVmQGlMwHR0g
+              id: 6UL7BodGc5iVmQGlMwHR0g
+              name: Steel Pulse
+              type: artist
+              uri: spotify:artist:6UL7BodGc5iVmQGlMwHR0g
+            external_urls:
+              spotify: https://open.spotify.com/album/2AmHSmroi01mQ9yDUqyhuv
+            href: https://api.spotify.com/v1/albums/2AmHSmroi01mQ9yDUqyhuv
+            id: 2AmHSmroi01mQ9yDUqyhuv
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273082fb191d07d4a2386068a6d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02082fb191d07d4a2386068a6d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851082fb191d07d4a2386068a6d
+            is_playable: true
+            name: Handsworth Revolution (Deluxe Edition)
+            release_date: '2015-03-23'
+            release_date_precision: day
+            total_tracks: 30
+            type: album
+            uri: spotify:album:2AmHSmroi01mQ9yDUqyhuv
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6UL7BodGc5iVmQGlMwHR0g
+            href: https://api.spotify.com/v1/artists/6UL7BodGc5iVmQGlMwHR0g
+            id: 6UL7BodGc5iVmQGlMwHR0g
+            name: Steel Pulse
+            type: artist
+            uri: spotify:artist:6UL7BodGc5iVmQGlMwHR0g
+          disc_number: 1
+          duration_ms: 333946
+          explicit: false
+          external_ids:
+            isrc: GBAPA7800009
+          external_urls:
+            spotify: https://open.spotify.com/track/3rJP8Esnv6ZLr13nMYZ35V
+          href: https://api.spotify.com/v1/tracks/3rJP8Esnv6ZLr13nMYZ35V
+          id: 3rJP8Esnv6ZLr13nMYZ35V
+          is_local: false
+          is_playable: true
+          name: Bad Man
+          track_number: 2
+          type: track
+          uri: spotify:track:3rJP8Esnv6ZLr13nMYZ35V
+    isrc: GBAPA7800009

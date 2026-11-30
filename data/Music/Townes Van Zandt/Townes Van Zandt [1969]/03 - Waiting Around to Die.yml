@@ -41,3 +41,126 @@ mediaFileData:
   year: 1969
   duration: 165.264
   modTime: 2024-02-03 17:10:47.543514+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0WCrbw47EqUCBU1cmQeoBn
+    trackId: 0WCrbw47EqUCBU1cmQeoBn
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSFP70708303&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3ZWab2LEVkNKiBPIClTwof
+              href: https://api.spotify.com/v1/artists/3ZWab2LEVkNKiBPIClTwof
+              id: 3ZWab2LEVkNKiBPIClTwof
+              name: Townes Van Zandt
+              type: artist
+              uri: spotify:artist:3ZWab2LEVkNKiBPIClTwof
+            external_urls:
+              spotify: https://open.spotify.com/album/15puoF6TmvixlIgoS58l9a
+            href: https://api.spotify.com/v1/albums/15puoF6TmvixlIgoS58l9a
+            id: 15puoF6TmvixlIgoS58l9a
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738fdd17cb58d61837fe85b091
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028fdd17cb58d61837fe85b091
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518fdd17cb58d61837fe85b091
+            is_playable: true
+            name: The Best of Townes Van Zandt
+            release_date: '2018-12-03'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:15puoF6TmvixlIgoS58l9a
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3ZWab2LEVkNKiBPIClTwof
+            href: https://api.spotify.com/v1/artists/3ZWab2LEVkNKiBPIClTwof
+            id: 3ZWab2LEVkNKiBPIClTwof
+            name: Townes Van Zandt
+            type: artist
+            uri: spotify:artist:3ZWab2LEVkNKiBPIClTwof
+          disc_number: 1
+          duration_ms: 165186
+          explicit: false
+          external_ids:
+            isrc: USFP70708303
+          external_urls:
+            spotify: https://open.spotify.com/track/0WCrbw47EqUCBU1cmQeoBn
+          href: https://api.spotify.com/v1/tracks/0WCrbw47EqUCBU1cmQeoBn
+          id: 0WCrbw47EqUCBU1cmQeoBn
+          is_local: false
+          is_playable: true
+          name: Waiting Around to Die
+          track_number: 11
+          type: track
+          uri: spotify:track:0WCrbw47EqUCBU1cmQeoBn
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3ZWab2LEVkNKiBPIClTwof
+              href: https://api.spotify.com/v1/artists/3ZWab2LEVkNKiBPIClTwof
+              id: 3ZWab2LEVkNKiBPIClTwof
+              name: Townes Van Zandt
+              type: artist
+              uri: spotify:artist:3ZWab2LEVkNKiBPIClTwof
+            external_urls:
+              spotify: https://open.spotify.com/album/6KFVwdp9yZczVIVv4glWue
+            href: https://api.spotify.com/v1/albums/6KFVwdp9yZczVIVv4glWue
+            id: 6KFVwdp9yZczVIVv4glWue
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733c883be3287c02f857e91c06
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023c883be3287c02f857e91c06
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513c883be3287c02f857e91c06
+            is_playable: true
+            name: Townes Van Zandt
+            release_date: 1969-09
+            release_date_precision: month
+            total_tracks: 10
+            type: album
+            uri: spotify:album:6KFVwdp9yZczVIVv4glWue
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3ZWab2LEVkNKiBPIClTwof
+            href: https://api.spotify.com/v1/artists/3ZWab2LEVkNKiBPIClTwof
+            id: 3ZWab2LEVkNKiBPIClTwof
+            name: Townes Van Zandt
+            type: artist
+            uri: spotify:artist:3ZWab2LEVkNKiBPIClTwof
+          disc_number: 1
+          duration_ms: 165186
+          explicit: false
+          external_ids:
+            isrc: USFP70708303
+          external_urls:
+            spotify: https://open.spotify.com/track/7gtrXOGETM9OkerNjNXeie
+          href: https://api.spotify.com/v1/tracks/7gtrXOGETM9OkerNjNXeie
+          id: 7gtrXOGETM9OkerNjNXeie
+          is_local: false
+          is_playable: true
+          name: Waiting Around to Die
+          track_number: 3
+          type: track
+          uri: spotify:track:7gtrXOGETM9OkerNjNXeie
+    isrc: USFP70708303

@@ -37,3 +37,126 @@ mediaFileData:
   year: 2007
   duration: 271.6933333333333
   modTime: 2023-09-17 17:35:06+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0RfxmNe7jpFUgXJ7cQF6XR
+    trackId: 0RfxmNe7jpFUgXJ7cQF6XR
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSWB10601756&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1
+              href: https://api.spotify.com/v1/artists/24XtlMhEMNdi822vi0MhY1
+              id: 24XtlMhEMNdi822vi0MhY1
+              name: Taking Back Sunday
+              type: artist
+              uri: spotify:artist:24XtlMhEMNdi822vi0MhY1
+            external_urls:
+              spotify: https://open.spotify.com/album/3t5ZnNa4NdyldNHZcFhETb
+            href: https://api.spotify.com/v1/albums/3t5ZnNa4NdyldNHZcFhETb
+            id: 3t5ZnNa4NdyldNHZcFhETb
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cf43956aaef45eb4b1283e5a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cf43956aaef45eb4b1283e5a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cf43956aaef45eb4b1283e5a
+            is_playable: true
+            name: Louder Now (Deluxe Edition)
+            release_date: '2006-04-25'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:3t5ZnNa4NdyldNHZcFhETb
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1
+            href: https://api.spotify.com/v1/artists/24XtlMhEMNdi822vi0MhY1
+            id: 24XtlMhEMNdi822vi0MhY1
+            name: Taking Back Sunday
+            type: artist
+            uri: spotify:artist:24XtlMhEMNdi822vi0MhY1
+          disc_number: 1
+          duration_ms: 271693
+          explicit: false
+          external_ids:
+            isrc: USWB10601756
+          external_urls:
+            spotify: https://open.spotify.com/track/0RfxmNe7jpFUgXJ7cQF6XR
+          href: https://api.spotify.com/v1/tracks/0RfxmNe7jpFUgXJ7cQF6XR
+          id: 0RfxmNe7jpFUgXJ7cQF6XR
+          is_local: false
+          is_playable: true
+          name: Brooklyn (If You See Something, Say Something)
+          track_number: 12
+          type: track
+          uri: spotify:track:0RfxmNe7jpFUgXJ7cQF6XR
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1
+              href: https://api.spotify.com/v1/artists/24XtlMhEMNdi822vi0MhY1
+              id: 24XtlMhEMNdi822vi0MhY1
+              name: Taking Back Sunday
+              type: artist
+              uri: spotify:artist:24XtlMhEMNdi822vi0MhY1
+            external_urls:
+              spotify: https://open.spotify.com/album/0cV3dYkX8H1m7o6BAsw0sG
+            href: https://api.spotify.com/v1/albums/0cV3dYkX8H1m7o6BAsw0sG
+            id: 0cV3dYkX8H1m7o6BAsw0sG
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ba459099d90effb71a95e69f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ba459099d90effb71a95e69f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ba459099d90effb71a95e69f
+            is_playable: true
+            name: 'Louder Now: PartTwo'
+            release_date: '2007-11-20'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:0cV3dYkX8H1m7o6BAsw0sG
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1
+            href: https://api.spotify.com/v1/artists/24XtlMhEMNdi822vi0MhY1
+            id: 24XtlMhEMNdi822vi0MhY1
+            name: Taking Back Sunday
+            type: artist
+            uri: spotify:artist:24XtlMhEMNdi822vi0MhY1
+          disc_number: 1
+          duration_ms: 271693
+          explicit: false
+          external_ids:
+            isrc: USWB10601756
+          external_urls:
+            spotify: https://open.spotify.com/track/0jjCuijvRRH2MpKPW7zzzB
+          href: https://api.spotify.com/v1/tracks/0jjCuijvRRH2MpKPW7zzzB
+          id: 0jjCuijvRRH2MpKPW7zzzB
+          is_local: false
+          is_playable: true
+          name: Brooklyn (If You See Something, Say Something)
+          track_number: 10
+          type: track
+          uri: spotify:track:0jjCuijvRRH2MpKPW7zzzB
+    isrc: USWB10601756

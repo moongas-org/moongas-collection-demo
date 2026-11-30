@@ -42,3 +42,72 @@ mediaFileData:
   year: 2004
   duration: 218.98445833333332
   modTime: 2023-02-23 00:36:47.360000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4cr7fuS36WkfFXb4Lt6DIJ
+    trackId: 4cr7fuS36WkfFXb4Lt6DIJ
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM10402969&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1yAwtBaoHLEDWAnWR87hBT
+              href: https://api.spotify.com/v1/artists/1yAwtBaoHLEDWAnWR87hBT
+              id: 1yAwtBaoHLEDWAnWR87hBT
+              name: Modest Mouse
+              type: artist
+              uri: spotify:artist:1yAwtBaoHLEDWAnWR87hBT
+            external_urls:
+              spotify: https://open.spotify.com/album/1jSTXHarvMPAUDuNCC8B9H
+            href: https://api.spotify.com/v1/albums/1jSTXHarvMPAUDuNCC8B9H
+            id: 1jSTXHarvMPAUDuNCC8B9H
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273bca897e548afce575f1660fc
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02bca897e548afce575f1660fc
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851bca897e548afce575f1660fc
+            is_playable: true
+            name: Baron Von Bullshit Rides Again
+            release_date: '2004-04-06'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:1jSTXHarvMPAUDuNCC8B9H
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1yAwtBaoHLEDWAnWR87hBT
+            href: https://api.spotify.com/v1/artists/1yAwtBaoHLEDWAnWR87hBT
+            id: 1yAwtBaoHLEDWAnWR87hBT
+            name: Modest Mouse
+            type: artist
+            uri: spotify:artist:1yAwtBaoHLEDWAnWR87hBT
+          disc_number: 1
+          duration_ms: 218866
+          explicit: false
+          external_ids:
+            isrc: USSM10402969
+          external_urls:
+            spotify: https://open.spotify.com/track/4cr7fuS36WkfFXb4Lt6DIJ
+          href: https://api.spotify.com/v1/tracks/4cr7fuS36WkfFXb4Lt6DIJ
+          id: 4cr7fuS36WkfFXb4Lt6DIJ
+          is_local: false
+          is_playable: true
+          name: Never Ending Math Equation - Live at the Social, Orlando, FL - February 2004
+          track_number: 2
+          type: track
+          uri: spotify:track:4cr7fuS36WkfFXb4Lt6DIJ
+    isrc: USSM10402969

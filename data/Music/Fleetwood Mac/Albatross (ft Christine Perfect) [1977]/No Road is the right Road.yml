@@ -45,3 +45,72 @@ mediaFileData:
   year: 1977
   duration: 172.036375
   modTime: 2025-01-11 01:13:05.727020+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0lKqucToJeUDFl4GFFHnnk
+    trackId: 0lKqucToJeUDFl4GFFHnnk
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBBBN0800009&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6RCsx4p5smZHYz2P5HLcL2
+              href: https://api.spotify.com/v1/artists/6RCsx4p5smZHYz2P5HLcL2
+              id: 6RCsx4p5smZHYz2P5HLcL2
+              name: Christine McVie
+              type: artist
+              uri: spotify:artist:6RCsx4p5smZHYz2P5HLcL2
+            external_urls:
+              spotify: https://open.spotify.com/album/5EZHyzIkskrqQwH8OrMlgp
+            href: https://api.spotify.com/v1/albums/5EZHyzIkskrqQwH8OrMlgp
+            id: 5EZHyzIkskrqQwH8OrMlgp
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273fc099508cf156764fbcbb839
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02fc099508cf156764fbcbb839
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851fc099508cf156764fbcbb839
+            is_playable: true
+            name: The Legendary Christine Perfect Album
+            release_date: '1970-12-06'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:5EZHyzIkskrqQwH8OrMlgp
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6RCsx4p5smZHYz2P5HLcL2
+            href: https://api.spotify.com/v1/artists/6RCsx4p5smZHYz2P5HLcL2
+            id: 6RCsx4p5smZHYz2P5HLcL2
+            name: Christine McVie
+            type: artist
+            uri: spotify:artist:6RCsx4p5smZHYz2P5HLcL2
+          disc_number: 1
+          duration_ms: 171933
+          explicit: false
+          external_ids:
+            isrc: GBBBN0800009
+          external_urls:
+            spotify: https://open.spotify.com/track/0lKqucToJeUDFl4GFFHnnk
+          href: https://api.spotify.com/v1/tracks/0lKqucToJeUDFl4GFFHnnk
+          id: 0lKqucToJeUDFl4GFFHnnk
+          is_local: false
+          is_playable: true
+          name: No Road is the Right Road
+          track_number: 9
+          type: track
+          uri: spotify:track:0lKqucToJeUDFl4GFFHnnk
+    isrc: GBBBN0800009

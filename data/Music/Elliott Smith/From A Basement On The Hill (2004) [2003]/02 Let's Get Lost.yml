@@ -57,3 +57,72 @@ mediaFileData:
   year: 2003
   duration: 147.3045
   modTime: 2025-01-11 01:08:45.545339+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/05xpS40JN91km5yb7XRxhw
+    trackId: 05xpS40JN91km5yb7XRxhw
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSEP40415102&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/70EYw0Bux0aNbssekhxaZy
+              href: https://api.spotify.com/v1/artists/70EYw0Bux0aNbssekhxaZy
+              id: 70EYw0Bux0aNbssekhxaZy
+              name: Tim DeLaughter
+              type: artist
+              uri: spotify:artist:70EYw0Bux0aNbssekhxaZy
+            external_urls:
+              spotify: https://open.spotify.com/album/2KRN0B3rPTWMRqA5IClwX8
+            href: https://api.spotify.com/v1/albums/2KRN0B3rPTWMRqA5IClwX8
+            id: 2KRN0B3rPTWMRqA5IClwX8
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27322be94a58f5dfdd8b212c92e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0222be94a58f5dfdd8b212c92e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485122be94a58f5dfdd8b212c92e
+            is_playable: true
+            name: Thumbsucker
+            release_date: '2005-01-01'
+            release_date_precision: day
+            total_tracks: 23
+            type: album
+            uri: spotify:album:2KRN0B3rPTWMRqA5IClwX8
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2ApaG60P4r0yhBoDCGD8YG
+            href: https://api.spotify.com/v1/artists/2ApaG60P4r0yhBoDCGD8YG
+            id: 2ApaG60P4r0yhBoDCGD8YG
+            name: Elliott Smith
+            type: artist
+            uri: spotify:artist:2ApaG60P4r0yhBoDCGD8YG
+          disc_number: 1
+          duration_ms: 145360
+          explicit: false
+          external_ids:
+            isrc: USEP40415102
+          external_urls:
+            spotify: https://open.spotify.com/track/05xpS40JN91km5yb7XRxhw
+          href: https://api.spotify.com/v1/tracks/05xpS40JN91km5yb7XRxhw
+          id: 05xpS40JN91km5yb7XRxhw
+          is_local: false
+          is_playable: true
+          name: Let's Get Lost
+          track_number: 17
+          type: track
+          uri: spotify:track:05xpS40JN91km5yb7XRxhw
+    isrc: USEP40415102

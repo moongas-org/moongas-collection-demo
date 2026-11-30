@@ -34,3 +34,72 @@ mediaFileData:
   year: 1995
   duration: 241.92
   modTime: 2023-09-24 09:41:30+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1bY2ikYj9EZs4TZSBCisSj
+    trackId: 1bY2ikYj9EZs4TZSBCisSj
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSEE10181196&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3HCpwNmFp2rvjkdjTs4uxs
+              href: https://api.spotify.com/v1/artists/3HCpwNmFp2rvjkdjTs4uxs
+              id: 3HCpwNmFp2rvjkdjTs4uxs
+              name: Kyuss
+              type: artist
+              uri: spotify:artist:3HCpwNmFp2rvjkdjTs4uxs
+            external_urls:
+              spotify: https://open.spotify.com/album/6O5lhr0v3ci9fMEIK5g5a9
+            href: https://api.spotify.com/v1/albums/6O5lhr0v3ci9fMEIK5g5a9
+            id: 6O5lhr0v3ci9fMEIK5g5a9
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735ae43c9ed3c8e26d670ad73b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025ae43c9ed3c8e26d670ad73b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515ae43c9ed3c8e26d670ad73b
+            is_playable: true
+            name: '...And the Circus Leaves Town'
+            release_date: '1995-05-30'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:6O5lhr0v3ci9fMEIK5g5a9
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3HCpwNmFp2rvjkdjTs4uxs
+            href: https://api.spotify.com/v1/artists/3HCpwNmFp2rvjkdjTs4uxs
+            id: 3HCpwNmFp2rvjkdjTs4uxs
+            name: Kyuss
+            type: artist
+            uri: spotify:artist:3HCpwNmFp2rvjkdjTs4uxs
+          disc_number: 1
+          duration_ms: 242000
+          explicit: true
+          external_ids:
+            isrc: USEE10181196
+          external_urls:
+            spotify: https://open.spotify.com/track/1bY2ikYj9EZs4TZSBCisSj
+          href: https://api.spotify.com/v1/tracks/1bY2ikYj9EZs4TZSBCisSj
+          id: 1bY2ikYj9EZs4TZSBCisSj
+          is_local: false
+          is_playable: true
+          name: Gloria Lewis
+          track_number: 4
+          type: track
+          uri: spotify:track:1bY2ikYj9EZs4TZSBCisSj
+    isrc: USEE10181196

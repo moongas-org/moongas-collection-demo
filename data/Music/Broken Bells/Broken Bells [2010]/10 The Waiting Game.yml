@@ -41,3 +41,100 @@ mediaFileData:
   year: 2010
   duration: 265.84815
   modTime: 2023-10-01 17:47:10+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6bfhBRsQyP5bIxoInk9wx0
+    trackId: 6bfhBRsQyP5bIxoInk9wx0
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM10906532&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6dgwEwnK0YtDfS9XhRwBTG
+              href: https://api.spotify.com/v1/artists/6dgwEwnK0YtDfS9XhRwBTG
+              id: 6dgwEwnK0YtDfS9XhRwBTG
+              name: Broken Bells
+              type: artist
+              uri: spotify:artist:6dgwEwnK0YtDfS9XhRwBTG
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2dBj3prW7gP9bCCOIQeDUf
+              href: https://api.spotify.com/v1/artists/2dBj3prW7gP9bCCOIQeDUf
+              id: 2dBj3prW7gP9bCCOIQeDUf
+              name: Danger Mouse
+              type: artist
+              uri: spotify:artist:2dBj3prW7gP9bCCOIQeDUf
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1og8fy01lbguVA5plZZRtd
+              href: https://api.spotify.com/v1/artists/1og8fy01lbguVA5plZZRtd
+              id: 1og8fy01lbguVA5plZZRtd
+              name: James Mercer
+              type: artist
+              uri: spotify:artist:1og8fy01lbguVA5plZZRtd
+            external_urls:
+              spotify: https://open.spotify.com/album/0X7WyEKdm5afGj1fmD7Blx
+            href: https://api.spotify.com/v1/albums/0X7WyEKdm5afGj1fmD7Blx
+            id: 0X7WyEKdm5afGj1fmD7Blx
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e198b6b9c5bfe013458e8ec9
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e198b6b9c5bfe013458e8ec9
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e198b6b9c5bfe013458e8ec9
+            is_playable: true
+            name: Broken Bells
+            release_date: '2010-03-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:0X7WyEKdm5afGj1fmD7Blx
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6dgwEwnK0YtDfS9XhRwBTG
+            href: https://api.spotify.com/v1/artists/6dgwEwnK0YtDfS9XhRwBTG
+            id: 6dgwEwnK0YtDfS9XhRwBTG
+            name: Broken Bells
+            type: artist
+            uri: spotify:artist:6dgwEwnK0YtDfS9XhRwBTG
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2dBj3prW7gP9bCCOIQeDUf
+            href: https://api.spotify.com/v1/artists/2dBj3prW7gP9bCCOIQeDUf
+            id: 2dBj3prW7gP9bCCOIQeDUf
+            name: Danger Mouse
+            type: artist
+            uri: spotify:artist:2dBj3prW7gP9bCCOIQeDUf
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1og8fy01lbguVA5plZZRtd
+            href: https://api.spotify.com/v1/artists/1og8fy01lbguVA5plZZRtd
+            id: 1og8fy01lbguVA5plZZRtd
+            name: James Mercer
+            type: artist
+            uri: spotify:artist:1og8fy01lbguVA5plZZRtd
+          disc_number: 1
+          duration_ms: 263693
+          explicit: false
+          external_ids:
+            isrc: USSM10906532
+          external_urls:
+            spotify: https://open.spotify.com/track/6bfhBRsQyP5bIxoInk9wx0
+          href: https://api.spotify.com/v1/tracks/6bfhBRsQyP5bIxoInk9wx0
+          id: 6bfhBRsQyP5bIxoInk9wx0
+          is_local: false
+          is_playable: true
+          name: Mongrel Heart
+          track_number: 9
+          type: track
+          uri: spotify:track:6bfhBRsQyP5bIxoInk9wx0
+    isrc: USSM10906532

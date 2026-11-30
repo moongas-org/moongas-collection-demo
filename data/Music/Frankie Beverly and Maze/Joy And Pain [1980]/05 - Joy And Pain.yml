@@ -121,3 +121,154 @@ mediaFileData:
   year: 1980
   duration: 433.84
   modTime: 2024-08-19 22:12:14.425188+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/14zirKMXN1nMX7nDTRlnee
+    trackId: 14zirKMXN1nMX7nDTRlnee
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSCA28900317&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3DvdryKH4O95ZnsUZJKXpt
+              href: https://api.spotify.com/v1/artists/3DvdryKH4O95ZnsUZJKXpt
+              id: 3DvdryKH4O95ZnsUZJKXpt
+              name: Maze
+              type: artist
+              uri: spotify:artist:3DvdryKH4O95ZnsUZJKXpt
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6rXycobs8wkWicUGLtmB0n
+              href: https://api.spotify.com/v1/artists/6rXycobs8wkWicUGLtmB0n
+              id: 6rXycobs8wkWicUGLtmB0n
+              name: Frankie Beverly
+              type: artist
+              uri: spotify:artist:6rXycobs8wkWicUGLtmB0n
+            external_urls:
+              spotify: https://open.spotify.com/album/2Y2gAugTCCJOoRISyOl9JP
+            href: https://api.spotify.com/v1/albums/2Y2gAugTCCJOoRISyOl9JP
+            id: 2Y2gAugTCCJOoRISyOl9JP
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a3be70b45b84f9f7a232880f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a3be70b45b84f9f7a232880f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a3be70b45b84f9f7a232880f
+            is_playable: true
+            name: Anthology
+            release_date: '1996-01-01'
+            release_date_precision: day
+            total_tracks: 20
+            type: album
+            uri: spotify:album:2Y2gAugTCCJOoRISyOl9JP
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3DvdryKH4O95ZnsUZJKXpt
+            href: https://api.spotify.com/v1/artists/3DvdryKH4O95ZnsUZJKXpt
+            id: 3DvdryKH4O95ZnsUZJKXpt
+            name: Maze
+            type: artist
+            uri: spotify:artist:3DvdryKH4O95ZnsUZJKXpt
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6rXycobs8wkWicUGLtmB0n
+            href: https://api.spotify.com/v1/artists/6rXycobs8wkWicUGLtmB0n
+            id: 6rXycobs8wkWicUGLtmB0n
+            name: Frankie Beverly
+            type: artist
+            uri: spotify:artist:6rXycobs8wkWicUGLtmB0n
+          disc_number: 1
+          duration_ms: 431266
+          explicit: false
+          external_ids:
+            isrc: USCA28900317
+          external_urls:
+            spotify: https://open.spotify.com/track/14zirKMXN1nMX7nDTRlnee
+          href: https://api.spotify.com/v1/tracks/14zirKMXN1nMX7nDTRlnee
+          id: 14zirKMXN1nMX7nDTRlnee
+          is_local: false
+          is_playable: true
+          name: Joy & Pain
+          track_number: 8
+          type: track
+          uri: spotify:track:14zirKMXN1nMX7nDTRlnee
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3DvdryKH4O95ZnsUZJKXpt
+              href: https://api.spotify.com/v1/artists/3DvdryKH4O95ZnsUZJKXpt
+              id: 3DvdryKH4O95ZnsUZJKXpt
+              name: Maze
+              type: artist
+              uri: spotify:artist:3DvdryKH4O95ZnsUZJKXpt
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6rXycobs8wkWicUGLtmB0n
+              href: https://api.spotify.com/v1/artists/6rXycobs8wkWicUGLtmB0n
+              id: 6rXycobs8wkWicUGLtmB0n
+              name: Frankie Beverly
+              type: artist
+              uri: spotify:artist:6rXycobs8wkWicUGLtmB0n
+            external_urls:
+              spotify: https://open.spotify.com/album/7Gh4T19qT1cT1ypL5J16X6
+            href: https://api.spotify.com/v1/albums/7Gh4T19qT1cT1ypL5J16X6
+            id: 7Gh4T19qT1cT1ypL5J16X6
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a2e4ca13a96828e3b0da0c3b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a2e4ca13a96828e3b0da0c3b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a2e4ca13a96828e3b0da0c3b
+            is_playable: true
+            name: 'The Greatest Hits: Lifelines Volume 1'
+            release_date: '1989-01-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:7Gh4T19qT1cT1ypL5J16X6
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3DvdryKH4O95ZnsUZJKXpt
+            href: https://api.spotify.com/v1/artists/3DvdryKH4O95ZnsUZJKXpt
+            id: 3DvdryKH4O95ZnsUZJKXpt
+            name: Maze
+            type: artist
+            uri: spotify:artist:3DvdryKH4O95ZnsUZJKXpt
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6rXycobs8wkWicUGLtmB0n
+            href: https://api.spotify.com/v1/artists/6rXycobs8wkWicUGLtmB0n
+            id: 6rXycobs8wkWicUGLtmB0n
+            name: Frankie Beverly
+            type: artist
+            uri: spotify:artist:6rXycobs8wkWicUGLtmB0n
+          disc_number: 1
+          duration_ms: 435560
+          explicit: false
+          external_ids:
+            isrc: USCA28900317
+          external_urls:
+            spotify: https://open.spotify.com/track/0v1Enol2iaIHz0ZFn8pTsJ
+          href: https://api.spotify.com/v1/tracks/0v1Enol2iaIHz0ZFn8pTsJ
+          id: 0v1Enol2iaIHz0ZFn8pTsJ
+          is_local: false
+          is_playable: true
+          name: Joy & Pain
+          track_number: 9
+          type: track
+          uri: spotify:track:0v1Enol2iaIHz0ZFn8pTsJ
+    isrc: USCA28900317

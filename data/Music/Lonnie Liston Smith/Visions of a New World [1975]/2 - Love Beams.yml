@@ -53,3 +53,86 @@ mediaFileData:
   year: 1975
   duration: 250.416
   modTime: 2025-01-12 22:41:16.932297+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/78T4FLsmE3grFnYCIpu7W7
+    trackId: 78T4FLsmE3grFnYCIpu7W7
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSRC17501660&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2hdpXvaQJHBCZIVUd6cLvK
+              href: https://api.spotify.com/v1/artists/2hdpXvaQJHBCZIVUd6cLvK
+              id: 2hdpXvaQJHBCZIVUd6cLvK
+              name: Lonnie Liston Smith
+              type: artist
+              uri: spotify:artist:2hdpXvaQJHBCZIVUd6cLvK
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1FoHP9nats6BdxFSE3b1sb
+              href: https://api.spotify.com/v1/artists/1FoHP9nats6BdxFSE3b1sb
+              id: 1FoHP9nats6BdxFSE3b1sb
+              name: The Cosmic Echoes
+              type: artist
+              uri: spotify:artist:1FoHP9nats6BdxFSE3b1sb
+            external_urls:
+              spotify: https://open.spotify.com/album/5VAwd5IGltpuBUlCgLBngP
+            href: https://api.spotify.com/v1/albums/5VAwd5IGltpuBUlCgLBngP
+            id: 5VAwd5IGltpuBUlCgLBngP
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735f923df4760c8e4905c7f5c1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025f923df4760c8e4905c7f5c1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515f923df4760c8e4905c7f5c1
+            is_playable: true
+            name: Visions of a New World
+            release_date: '1975-01-01'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:5VAwd5IGltpuBUlCgLBngP
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2hdpXvaQJHBCZIVUd6cLvK
+            href: https://api.spotify.com/v1/artists/2hdpXvaQJHBCZIVUd6cLvK
+            id: 2hdpXvaQJHBCZIVUd6cLvK
+            name: Lonnie Liston Smith
+            type: artist
+            uri: spotify:artist:2hdpXvaQJHBCZIVUd6cLvK
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1FoHP9nats6BdxFSE3b1sb
+            href: https://api.spotify.com/v1/artists/1FoHP9nats6BdxFSE3b1sb
+            id: 1FoHP9nats6BdxFSE3b1sb
+            name: The Cosmic Echoes
+            type: artist
+            uri: spotify:artist:1FoHP9nats6BdxFSE3b1sb
+          disc_number: 1
+          duration_ms: 250373
+          explicit: false
+          external_ids:
+            isrc: USRC17501660
+          external_urls:
+            spotify: https://open.spotify.com/track/78T4FLsmE3grFnYCIpu7W7
+          href: https://api.spotify.com/v1/tracks/78T4FLsmE3grFnYCIpu7W7
+          id: 78T4FLsmE3grFnYCIpu7W7
+          is_local: false
+          is_playable: true
+          name: Love Beams
+          track_number: 2
+          type: track
+          uri: spotify:track:78T4FLsmE3grFnYCIpu7W7
+    isrc: USRC17501660

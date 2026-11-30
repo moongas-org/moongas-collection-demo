@@ -38,3 +38,126 @@ mediaFileData:
   year: 2005
   duration: 380.943675
   modTime: 2025-12-09 03:02:10.949069+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2JFrlsJBH4IDt3Suot97dP
+    trackId: 2JFrlsJBH4IDt3Suot97dP
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSAT20504690&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0YrtvWJMgSdVrk3SfNjTbx
+              href: https://api.spotify.com/v1/artists/0YrtvWJMgSdVrk3SfNjTbx
+              id: 0YrtvWJMgSdVrk3SfNjTbx
+              name: Death Cab for Cutie
+              type: artist
+              uri: spotify:artist:0YrtvWJMgSdVrk3SfNjTbx
+            external_urls:
+              spotify: https://open.spotify.com/album/1NFGnxmeIEBakre4DvLaJq
+            href: https://api.spotify.com/v1/albums/1NFGnxmeIEBakre4DvLaJq
+            id: 1NFGnxmeIEBakre4DvLaJq
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c985bcc18dd81da80839e5a9
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c985bcc18dd81da80839e5a9
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c985bcc18dd81da80839e5a9
+            is_playable: true
+            name: Plans
+            release_date: '2005-08-29'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:1NFGnxmeIEBakre4DvLaJq
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0YrtvWJMgSdVrk3SfNjTbx
+            href: https://api.spotify.com/v1/artists/0YrtvWJMgSdVrk3SfNjTbx
+            id: 0YrtvWJMgSdVrk3SfNjTbx
+            name: Death Cab for Cutie
+            type: artist
+            uri: spotify:artist:0YrtvWJMgSdVrk3SfNjTbx
+          disc_number: 1
+          duration_ms: 380866
+          explicit: false
+          external_ids:
+            isrc: USAT20504690
+          external_urls:
+            spotify: https://open.spotify.com/track/2JFrlsJBH4IDt3Suot97dP
+          href: https://api.spotify.com/v1/tracks/2JFrlsJBH4IDt3Suot97dP
+          id: 2JFrlsJBH4IDt3Suot97dP
+          is_local: false
+          is_playable: true
+          name: What Sarah Said
+          track_number: 9
+          type: track
+          uri: spotify:track:2JFrlsJBH4IDt3Suot97dP
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0YrtvWJMgSdVrk3SfNjTbx
+              href: https://api.spotify.com/v1/artists/0YrtvWJMgSdVrk3SfNjTbx
+              id: 0YrtvWJMgSdVrk3SfNjTbx
+              name: Death Cab for Cutie
+              type: artist
+              uri: spotify:artist:0YrtvWJMgSdVrk3SfNjTbx
+            external_urls:
+              spotify: https://open.spotify.com/album/4guW5WPxFzHrXg04FPC9v9
+            href: https://api.spotify.com/v1/albums/4guW5WPxFzHrXg04FPC9v9
+            id: 4guW5WPxFzHrXg04FPC9v9
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273977f49e4a7170bdd03fb429b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02977f49e4a7170bdd03fb429b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851977f49e4a7170bdd03fb429b
+            is_playable: true
+            name: Plans
+            release_date: '2005-08-29'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:4guW5WPxFzHrXg04FPC9v9
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0YrtvWJMgSdVrk3SfNjTbx
+            href: https://api.spotify.com/v1/artists/0YrtvWJMgSdVrk3SfNjTbx
+            id: 0YrtvWJMgSdVrk3SfNjTbx
+            name: Death Cab for Cutie
+            type: artist
+            uri: spotify:artist:0YrtvWJMgSdVrk3SfNjTbx
+          disc_number: 1
+          duration_ms: 380866
+          explicit: false
+          external_ids:
+            isrc: USAT20504690
+          external_urls:
+            spotify: https://open.spotify.com/track/4CZqoUAQOD62IPkpN0SaQ6
+          href: https://api.spotify.com/v1/tracks/4CZqoUAQOD62IPkpN0SaQ6
+          id: 4CZqoUAQOD62IPkpN0SaQ6
+          is_local: false
+          is_playable: true
+          name: What Sarah Said
+          track_number: 9
+          type: track
+          uri: spotify:track:4CZqoUAQOD62IPkpN0SaQ6
+    isrc: USAT20504690

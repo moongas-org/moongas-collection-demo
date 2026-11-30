@@ -34,3 +34,126 @@ mediaFileData:
   year: 2026
   duration: 211.35673469387754
   modTime: 2026-09-30 22:47:36.006454+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/07fi64a3Inx9oRmPW21iHH
+    trackId: 07fi64a3Inx9oRmPW21iHH
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3ADETP62500123&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2sLMYvxNmHIYNx6re1WUM2
+              href: https://api.spotify.com/v1/artists/2sLMYvxNmHIYNx6re1WUM2
+              id: 2sLMYvxNmHIYNx6re1WUM2
+              name: Yin Yin
+              type: artist
+              uri: spotify:artist:2sLMYvxNmHIYNx6re1WUM2
+            external_urls:
+              spotify: https://open.spotify.com/album/6FcHig6HTV55TPsTQOp4so
+            href: https://api.spotify.com/v1/albums/6FcHig6HTV55TPsTQOp4so
+            id: 6FcHig6HTV55TPsTQOp4so
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738f7e6932e900acb942035633
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028f7e6932e900acb942035633
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518f7e6932e900acb942035633
+            is_playable: true
+            name: Lecker Song
+            release_date: '2025-10-29'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:6FcHig6HTV55TPsTQOp4so
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2sLMYvxNmHIYNx6re1WUM2
+            href: https://api.spotify.com/v1/artists/2sLMYvxNmHIYNx6re1WUM2
+            id: 2sLMYvxNmHIYNx6re1WUM2
+            name: Yin Yin
+            type: artist
+            uri: spotify:artist:2sLMYvxNmHIYNx6re1WUM2
+          disc_number: 1
+          duration_ms: 211304
+          explicit: false
+          external_ids:
+            isrc: DETP62500123
+          external_urls:
+            spotify: https://open.spotify.com/track/07fi64a3Inx9oRmPW21iHH
+          href: https://api.spotify.com/v1/tracks/07fi64a3Inx9oRmPW21iHH
+          id: 07fi64a3Inx9oRmPW21iHH
+          is_local: false
+          is_playable: true
+          name: Lecker Song
+          track_number: 1
+          type: track
+          uri: spotify:track:07fi64a3Inx9oRmPW21iHH
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2sLMYvxNmHIYNx6re1WUM2
+              href: https://api.spotify.com/v1/artists/2sLMYvxNmHIYNx6re1WUM2
+              id: 2sLMYvxNmHIYNx6re1WUM2
+              name: Yin Yin
+              type: artist
+              uri: spotify:artist:2sLMYvxNmHIYNx6re1WUM2
+            external_urls:
+              spotify: https://open.spotify.com/album/14miHHQBXPPlt61Ax0SK2W
+            href: https://api.spotify.com/v1/albums/14miHHQBXPPlt61Ax0SK2W
+            id: 14miHHQBXPPlt61Ax0SK2W
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739de2f98369ae09423aafbd06
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029de2f98369ae09423aafbd06
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519de2f98369ae09423aafbd06
+            is_playable: true
+            name: Yatta!
+            release_date: '2026-01-23'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:14miHHQBXPPlt61Ax0SK2W
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2sLMYvxNmHIYNx6re1WUM2
+            href: https://api.spotify.com/v1/artists/2sLMYvxNmHIYNx6re1WUM2
+            id: 2sLMYvxNmHIYNx6re1WUM2
+            name: Yin Yin
+            type: artist
+            uri: spotify:artist:2sLMYvxNmHIYNx6re1WUM2
+          disc_number: 1
+          duration_ms: 211304
+          explicit: false
+          external_ids:
+            isrc: DETP62500123
+          external_urls:
+            spotify: https://open.spotify.com/track/0j0yK5HL8h18LaEZtNR8mB
+          href: https://api.spotify.com/v1/tracks/0j0yK5HL8h18LaEZtNR8mB
+          id: 0j0yK5HL8h18LaEZtNR8mB
+          is_local: false
+          is_playable: true
+          name: Lecker Song
+          track_number: 3
+          type: track
+          uri: spotify:track:0j0yK5HL8h18LaEZtNR8mB
+    isrc: DETP62500123

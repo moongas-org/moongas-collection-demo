@@ -36,3 +36,72 @@ mediaFileData:
   year: 1990
   duration: 280.08
   modTime: 2024-01-30 01:35:24.238031+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/59Ey5lLVLlqRGadcKd7pVD
+    trackId: 59Ey5lLVLlqRGadcKd7pVD
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSPBR0420185&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6WoTvA9qinpHtSRJuldYh6
+              href: https://api.spotify.com/v1/artists/6WoTvA9qinpHtSRJuldYh6
+              id: 6WoTvA9qinpHtSRJuldYh6
+              name: The Fall
+              type: artist
+              uri: spotify:artist:6WoTvA9qinpHtSRJuldYh6
+            external_urls:
+              spotify: https://open.spotify.com/album/2aZqna48UjOVsK4hBcYGQH
+            href: https://api.spotify.com/v1/albums/2aZqna48UjOVsK4hBcYGQH
+            id: 2aZqna48UjOVsK4hBcYGQH
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733d1e964303d90cb4083248a9
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023d1e964303d90cb4083248a9
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513d1e964303d90cb4083248a9
+            is_playable: true
+            name: A Past Gone Mad
+            release_date: '2000-01-01'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:2aZqna48UjOVsK4hBcYGQH
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6WoTvA9qinpHtSRJuldYh6
+            href: https://api.spotify.com/v1/artists/6WoTvA9qinpHtSRJuldYh6
+            id: 6WoTvA9qinpHtSRJuldYh6
+            name: The Fall
+            type: artist
+            uri: spotify:artist:6WoTvA9qinpHtSRJuldYh6
+          disc_number: 1
+          duration_ms: 272186
+          explicit: false
+          external_ids:
+            isrc: USPBR0420185
+          external_urls:
+            spotify: https://open.spotify.com/track/59Ey5lLVLlqRGadcKd7pVD
+          href: https://api.spotify.com/v1/tracks/59Ey5lLVLlqRGadcKd7pVD
+          id: 59Ey5lLVLlqRGadcKd7pVD
+          is_local: false
+          is_playable: true
+          name: Bill Is Dead
+          track_number: 17
+          type: track
+          uri: spotify:track:59Ey5lLVLlqRGadcKd7pVD
+    isrc: USPBR0420185

@@ -80,3 +80,72 @@ mediaFileData:
   year: 2001
   duration: 209.2408125
   modTime: 2024-09-22 22:17:18.448703+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1420BGhbXGkIJtbtBlfpYE
+    trackId: 1420BGhbXGkIJtbtBlfpYE
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSRC10100763&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0epOFNiUfyON9EYx7Tpr6V
+              href: https://api.spotify.com/v1/artists/0epOFNiUfyON9EYx7Tpr6V
+              id: 0epOFNiUfyON9EYx7Tpr6V
+              name: The Strokes
+              type: artist
+              uri: spotify:artist:0epOFNiUfyON9EYx7Tpr6V
+            external_urls:
+              spotify: https://open.spotify.com/album/2k8KgmDp9oHrmu0MIj4XDE
+            href: https://api.spotify.com/v1/albums/2k8KgmDp9oHrmu0MIj4XDE
+            id: 2k8KgmDp9oHrmu0MIj4XDE
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27313f2466b83507515291acce4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0213f2466b83507515291acce4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485113f2466b83507515291acce4
+            is_playable: true
+            name: Is This It
+            release_date: '2001-07-30'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:2k8KgmDp9oHrmu0MIj4XDE
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0epOFNiUfyON9EYx7Tpr6V
+            href: https://api.spotify.com/v1/artists/0epOFNiUfyON9EYx7Tpr6V
+            id: 0epOFNiUfyON9EYx7Tpr6V
+            name: The Strokes
+            type: artist
+            uri: spotify:artist:0epOFNiUfyON9EYx7Tpr6V
+          disc_number: 1
+          duration_ms: 208066
+          explicit: false
+          external_ids:
+            isrc: USRC10100763
+          external_urls:
+            spotify: https://open.spotify.com/track/1420BGhbXGkIJtbtBlfpYE
+          href: https://api.spotify.com/v1/tracks/1420BGhbXGkIJtbtBlfpYE
+          id: 1420BGhbXGkIJtbtBlfpYE
+          is_local: false
+          is_playable: true
+          name: The Modern Age
+          track_number: 2
+          type: track
+          uri: spotify:track:1420BGhbXGkIJtbtBlfpYE
+    isrc: USRC10100763

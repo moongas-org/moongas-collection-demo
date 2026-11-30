@@ -89,3 +89,126 @@ mediaFileData:
   year: 1989
   duration: 225.2
   modTime: 2024-05-23 18:24:30.073954+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/28ndmDCRKWr3NCeRj1qB5P
+    trackId: 28ndmDCRKWr3NCeRj1qB5P
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBAHJ9500035&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1lYT0A0LV5DUfxr6doRP3d
+              href: https://api.spotify.com/v1/artists/1lYT0A0LV5DUfxr6doRP3d
+              id: 1lYT0A0LV5DUfxr6doRP3d
+              name: The Stone Roses
+              type: artist
+              uri: spotify:artist:1lYT0A0LV5DUfxr6doRP3d
+            external_urls:
+              spotify: https://open.spotify.com/album/1RB1lMsMcQQmcqUyP23T5f
+            href: https://api.spotify.com/v1/albums/1RB1lMsMcQQmcqUyP23T5f
+            id: 1RB1lMsMcQQmcqUyP23T5f
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e622a0939f5ff3315743303d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e622a0939f5ff3315743303d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e622a0939f5ff3315743303d
+            is_playable: true
+            name: The Very Best Of The Stone Roses
+            release_date: '2002-11-04'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:1RB1lMsMcQQmcqUyP23T5f
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1lYT0A0LV5DUfxr6doRP3d
+            href: https://api.spotify.com/v1/artists/1lYT0A0LV5DUfxr6doRP3d
+            id: 1lYT0A0LV5DUfxr6doRP3d
+            name: The Stone Roses
+            type: artist
+            uri: spotify:artist:1lYT0A0LV5DUfxr6doRP3d
+          disc_number: 1
+          duration_ms: 230426
+          explicit: false
+          external_ids:
+            isrc: GBAHJ9500035
+          external_urls:
+            spotify: https://open.spotify.com/track/28ndmDCRKWr3NCeRj1qB5P
+          href: https://api.spotify.com/v1/tracks/28ndmDCRKWr3NCeRj1qB5P
+          id: 28ndmDCRKWr3NCeRj1qB5P
+          is_local: false
+          is_playable: true
+          name: She Bangs the Drums
+          track_number: 2
+          type: track
+          uri: spotify:track:28ndmDCRKWr3NCeRj1qB5P
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/2kcUXoH9BvKlt1eEsQkRR6
+            href: https://api.spotify.com/v1/albums/2kcUXoH9BvKlt1eEsQkRR6
+            id: 2kcUXoH9BvKlt1eEsQkRR6
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273179f847e4980d1b8374e1664
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02179f847e4980d1b8374e1664
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851179f847e4980d1b8374e1664
+            is_playable: true
+            name: Coffeehouse Classics Vol. 1
+            release_date: '2018-04-10'
+            release_date_precision: day
+            total_tracks: 50
+            type: album
+            uri: spotify:album:2kcUXoH9BvKlt1eEsQkRR6
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1lYT0A0LV5DUfxr6doRP3d
+            href: https://api.spotify.com/v1/artists/1lYT0A0LV5DUfxr6doRP3d
+            id: 1lYT0A0LV5DUfxr6doRP3d
+            name: The Stone Roses
+            type: artist
+            uri: spotify:artist:1lYT0A0LV5DUfxr6doRP3d
+          disc_number: 1
+          duration_ms: 222706
+          explicit: false
+          external_ids:
+            isrc: GBAHJ9500035
+          external_urls:
+            spotify: https://open.spotify.com/track/16kNkYfDGUPuqlfsywX988
+          href: https://api.spotify.com/v1/tracks/16kNkYfDGUPuqlfsywX988
+          id: 16kNkYfDGUPuqlfsywX988
+          is_local: false
+          is_playable: true
+          name: She Bangs the Drums
+          track_number: 45
+          type: track
+          uri: spotify:track:16kNkYfDGUPuqlfsywX988
+    isrc: GBAHJ9500035

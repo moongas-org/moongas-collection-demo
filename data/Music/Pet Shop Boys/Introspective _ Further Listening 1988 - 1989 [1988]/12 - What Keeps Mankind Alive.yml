@@ -36,3 +36,72 @@ mediaFileData:
   year: 1988
   duration: 206.232
   modTime: 2025-06-14 23:46:08.835990+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4SmcJSWFPILVI7TWbogGJm
+    trackId: 4SmcJSWFPILVI7TWbogGJm
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBCEW9300014&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2ycnb8Er79LoH2AsR5ldjh
+              href: https://api.spotify.com/v1/artists/2ycnb8Er79LoH2AsR5ldjh
+              id: 2ycnb8Er79LoH2AsR5ldjh
+              name: Pet Shop Boys
+              type: artist
+              uri: spotify:artist:2ycnb8Er79LoH2AsR5ldjh
+            external_urls:
+              spotify: https://open.spotify.com/album/2R89Oil45AykZNB2VKBX53
+            href: https://api.spotify.com/v1/albums/2R89Oil45AykZNB2VKBX53
+            id: 2R89Oil45AykZNB2VKBX53
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273db9d75d51426257f1a589bee
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02db9d75d51426257f1a589bee
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851db9d75d51426257f1a589bee
+            is_playable: true
+            name: Alternative
+            release_date: '1995-07-03'
+            release_date_precision: day
+            total_tracks: 30
+            type: album
+            uri: spotify:album:2R89Oil45AykZNB2VKBX53
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2ycnb8Er79LoH2AsR5ldjh
+            href: https://api.spotify.com/v1/artists/2ycnb8Er79LoH2AsR5ldjh
+            id: 2ycnb8Er79LoH2AsR5ldjh
+            name: Pet Shop Boys
+            type: artist
+            uri: spotify:artist:2ycnb8Er79LoH2AsR5ldjh
+          disc_number: 2
+          duration_ms: 204560
+          explicit: false
+          external_ids:
+            isrc: GBCEW9300014
+          external_urls:
+            spotify: https://open.spotify.com/track/4SmcJSWFPILVI7TWbogGJm
+          href: https://api.spotify.com/v1/tracks/4SmcJSWFPILVI7TWbogGJm
+          id: 4SmcJSWFPILVI7TWbogGJm
+          is_local: false
+          is_playable: true
+          name: What Keeps Mankind Alive?
+          track_number: 8
+          type: track
+          uri: spotify:track:4SmcJSWFPILVI7TWbogGJm
+    isrc: GBCEW9300014

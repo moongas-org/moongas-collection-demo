@@ -82,3 +82,72 @@ mediaFileData:
   year: 1980
   duration: 283.08
   modTime: 2025-01-08 21:06:55.398122+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/438kAOxGJQtpEkVMom9WXJ
+    trackId: 438kAOxGJQtpEkVMom9WXJ
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSWB10502872&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2x9SpqnPi8rlE9pjHBwmSC
+              href: https://api.spotify.com/v1/artists/2x9SpqnPi8rlE9pjHBwmSC
+              id: 2x9SpqnPi8rlE9pjHBwmSC
+              name: Talking Heads
+              type: artist
+              uri: spotify:artist:2x9SpqnPi8rlE9pjHBwmSC
+            external_urls:
+              spotify: https://open.spotify.com/album/3AQgdwMNCiN7awXch5fAaG
+            href: https://api.spotify.com/v1/albums/3AQgdwMNCiN7awXch5fAaG
+            id: 3AQgdwMNCiN7awXch5fAaG
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e56fa8c916dc6ce419dcf557
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e56fa8c916dc6ce419dcf557
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e56fa8c916dc6ce419dcf557
+            is_playable: true
+            name: Remain in Light (Deluxe Version)
+            release_date: '1980-10-08'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:3AQgdwMNCiN7awXch5fAaG
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2x9SpqnPi8rlE9pjHBwmSC
+            href: https://api.spotify.com/v1/artists/2x9SpqnPi8rlE9pjHBwmSC
+            id: 2x9SpqnPi8rlE9pjHBwmSC
+            name: Talking Heads
+            type: artist
+            uri: spotify:artist:2x9SpqnPi8rlE9pjHBwmSC
+          disc_number: 1
+          duration_ms: 282906
+          explicit: false
+          external_ids:
+            isrc: USWB10502872
+          external_urls:
+            spotify: https://open.spotify.com/track/438kAOxGJQtpEkVMom9WXJ
+          href: https://api.spotify.com/v1/tracks/438kAOxGJQtpEkVMom9WXJ
+          id: 438kAOxGJQtpEkVMom9WXJ
+          is_local: false
+          is_playable: true
+          name: Listening Wind - 2005 Remaster
+          track_number: 7
+          type: track
+          uri: spotify:track:438kAOxGJQtpEkVMom9WXJ
+    isrc: USWB10502872

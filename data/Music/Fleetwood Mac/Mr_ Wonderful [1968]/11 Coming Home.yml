@@ -98,3 +98,72 @@ mediaFileData:
   year: 2004
   duration: 160.597125
   modTime: 2022-01-29 18:52:31.080000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6l7mnrTeO2UQ8cqZjaJne8
+    trackId: 6l7mnrTeO2UQ8cqZjaJne8
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSAT21500349&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7BMccF0hQFBpP6417k1OtQ
+              href: https://api.spotify.com/v1/artists/7BMccF0hQFBpP6417k1OtQ
+              id: 7BMccF0hQFBpP6417k1OtQ
+              name: Action Bronson
+              type: artist
+              uri: spotify:artist:7BMccF0hQFBpP6417k1OtQ
+            external_urls:
+              spotify: https://open.spotify.com/album/7ijgeLAW3W3vZ9jf6tozFq
+            href: https://api.spotify.com/v1/albums/7ijgeLAW3W3vZ9jf6tozFq
+            id: 7ijgeLAW3W3vZ9jf6tozFq
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730949c5a5ad8bec4bebacc47d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020949c5a5ad8bec4bebacc47d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510949c5a5ad8bec4bebacc47d
+            is_playable: true
+            name: Mr. Wonderful
+            release_date: '2015-03-23'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:7ijgeLAW3W3vZ9jf6tozFq
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7BMccF0hQFBpP6417k1OtQ
+            href: https://api.spotify.com/v1/artists/7BMccF0hQFBpP6417k1OtQ
+            id: 7BMccF0hQFBpP6417k1OtQ
+            name: Action Bronson
+            type: artist
+            uri: spotify:artist:7BMccF0hQFBpP6417k1OtQ
+          disc_number: 1
+          duration_ms: 147555
+          explicit: true
+          external_ids:
+            isrc: USAT21500349
+          external_urls:
+            spotify: https://open.spotify.com/track/6l7mnrTeO2UQ8cqZjaJne8
+          href: https://api.spotify.com/v1/tracks/6l7mnrTeO2UQ8cqZjaJne8
+          id: 6l7mnrTeO2UQ8cqZjaJne8
+          is_local: false
+          is_playable: true
+          name: Galactic Love
+          track_number: 11
+          type: track
+          uri: spotify:track:6l7mnrTeO2UQ8cqZjaJne8
+    isrc: USAT21500349

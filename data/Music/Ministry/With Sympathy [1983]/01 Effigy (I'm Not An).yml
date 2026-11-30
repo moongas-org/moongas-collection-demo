@@ -70,3 +70,72 @@ mediaFileData:
   year: 1983
   duration: 231.7322448979592
   modTime: 2025-04-12 15:59:06.883348+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4V6KKSNh9d9DUZ0UyPdG3z
+    trackId: 4V6KKSNh9d9DUZ0UyPdG3z
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSAR18300138&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1DXylZlWbVvlckNqwvjTEt
+              href: https://api.spotify.com/v1/artists/1DXylZlWbVvlckNqwvjTEt
+              id: 1DXylZlWbVvlckNqwvjTEt
+              name: Ministry
+              type: artist
+              uri: spotify:artist:1DXylZlWbVvlckNqwvjTEt
+            external_urls:
+              spotify: https://open.spotify.com/album/5dDozxDtKUzX0P9DVCG7p4
+            href: https://api.spotify.com/v1/albums/5dDozxDtKUzX0P9DVCG7p4
+            id: 5dDozxDtKUzX0P9DVCG7p4
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b8d68cd5ea344fd3ade4e646
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b8d68cd5ea344fd3ade4e646
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b8d68cd5ea344fd3ade4e646
+            is_playable: true
+            name: With Sympathy
+            release_date: '2006-04-10'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:5dDozxDtKUzX0P9DVCG7p4
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1DXylZlWbVvlckNqwvjTEt
+            href: https://api.spotify.com/v1/artists/1DXylZlWbVvlckNqwvjTEt
+            id: 1DXylZlWbVvlckNqwvjTEt
+            name: Ministry
+            type: artist
+            uri: spotify:artist:1DXylZlWbVvlckNqwvjTEt
+          disc_number: 1
+          duration_ms: 231693
+          explicit: false
+          external_ids:
+            isrc: USAR18300138
+          external_urls:
+            spotify: https://open.spotify.com/track/4V6KKSNh9d9DUZ0UyPdG3z
+          href: https://api.spotify.com/v1/tracks/4V6KKSNh9d9DUZ0UyPdG3z
+          id: 4V6KKSNh9d9DUZ0UyPdG3z
+          is_local: false
+          is_playable: true
+          name: Effigy (I'm Not An)
+          track_number: 1
+          type: track
+          uri: spotify:track:4V6KKSNh9d9DUZ0UyPdG3z
+    isrc: USAR18300138

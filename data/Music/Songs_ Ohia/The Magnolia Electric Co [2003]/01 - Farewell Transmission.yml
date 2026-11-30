@@ -34,3 +34,86 @@ mediaFileData:
   year: 2003
   duration: 442.0933333333333
   modTime: 2025-01-11 01:14:22.860645+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5Plx6OhvSukqCRdZ52wUXz
+    trackId: 5Plx6OhvSukqCRdZ52wUXz
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUS38W1330001&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3uQ5cxFHxXddqPL58egs1z
+              href: https://api.spotify.com/v1/artists/3uQ5cxFHxXddqPL58egs1z
+              id: 3uQ5cxFHxXddqPL58egs1z
+              name: 'Songs: Ohia'
+              type: artist
+              uri: spotify:artist:3uQ5cxFHxXddqPL58egs1z
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4tBNwdhdWAXGzzaPTp9dRE
+              href: https://api.spotify.com/v1/artists/4tBNwdhdWAXGzzaPTp9dRE
+              id: 4tBNwdhdWAXGzzaPTp9dRE
+              name: Jason Molina
+              type: artist
+              uri: spotify:artist:4tBNwdhdWAXGzzaPTp9dRE
+            external_urls:
+              spotify: https://open.spotify.com/album/5MqGZZtQ36zsETrTK2uy04
+            href: https://api.spotify.com/v1/albums/5MqGZZtQ36zsETrTK2uy04
+            id: 5MqGZZtQ36zsETrTK2uy04
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27389b54a2385458cbe68bc35c6
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0289b54a2385458cbe68bc35c6
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485189b54a2385458cbe68bc35c6
+            is_playable: true
+            name: Magnolia Electric Co. (Deluxe Edition)
+            release_date: '2003-03-04'
+            release_date_precision: day
+            total_tracks: 19
+            type: album
+            uri: spotify:album:5MqGZZtQ36zsETrTK2uy04
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3uQ5cxFHxXddqPL58egs1z
+            href: https://api.spotify.com/v1/artists/3uQ5cxFHxXddqPL58egs1z
+            id: 3uQ5cxFHxXddqPL58egs1z
+            name: 'Songs: Ohia'
+            type: artist
+            uri: spotify:artist:3uQ5cxFHxXddqPL58egs1z
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4tBNwdhdWAXGzzaPTp9dRE
+            href: https://api.spotify.com/v1/artists/4tBNwdhdWAXGzzaPTp9dRE
+            id: 4tBNwdhdWAXGzzaPTp9dRE
+            name: Jason Molina
+            type: artist
+            uri: spotify:artist:4tBNwdhdWAXGzzaPTp9dRE
+          disc_number: 1
+          duration_ms: 442106
+          explicit: false
+          external_ids:
+            isrc: US38W1330001
+          external_urls:
+            spotify: https://open.spotify.com/track/5Plx6OhvSukqCRdZ52wUXz
+          href: https://api.spotify.com/v1/tracks/5Plx6OhvSukqCRdZ52wUXz
+          id: 5Plx6OhvSukqCRdZ52wUXz
+          is_local: false
+          is_playable: true
+          name: Farewell Transmission
+          track_number: 1
+          type: track
+          uri: spotify:track:5Plx6OhvSukqCRdZ52wUXz
+    isrc: US38W1330001

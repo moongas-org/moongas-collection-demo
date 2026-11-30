@@ -34,3 +34,72 @@ mediaFileData:
   year: 2002
   duration: 245.88
   modTime: 2025-12-09 03:29:57.303458+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3wwoB2eYeGnuOSuIYqXEdl
+    trackId: 3wwoB2eYeGnuOSuIYqXEdl
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM10201530&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/56dO9zeHKuU5Gvfc2kxHNw
+              href: https://api.spotify.com/v1/artists/56dO9zeHKuU5Gvfc2kxHNw
+              id: 56dO9zeHKuU5Gvfc2kxHNw
+              name: Chevelle
+              type: artist
+              uri: spotify:artist:56dO9zeHKuU5Gvfc2kxHNw
+            external_urls:
+              spotify: https://open.spotify.com/album/481JiVXZYUlTtqlv9ewJXV
+            href: https://api.spotify.com/v1/albums/481JiVXZYUlTtqlv9ewJXV
+            id: 481JiVXZYUlTtqlv9ewJXV
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273bd444869348f556430c21890
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02bd444869348f556430c21890
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851bd444869348f556430c21890
+            is_playable: true
+            name: Wonder What's Next (Expanded Edition)
+            release_date: '2002'
+            release_date_precision: year
+            total_tracks: 15
+            type: album
+            uri: spotify:album:481JiVXZYUlTtqlv9ewJXV
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/56dO9zeHKuU5Gvfc2kxHNw
+            href: https://api.spotify.com/v1/artists/56dO9zeHKuU5Gvfc2kxHNw
+            id: 56dO9zeHKuU5Gvfc2kxHNw
+            name: Chevelle
+            type: artist
+            uri: spotify:artist:56dO9zeHKuU5Gvfc2kxHNw
+          disc_number: 1
+          duration_ms: 251800
+          explicit: false
+          external_ids:
+            isrc: USSM10201530
+          external_urls:
+            spotify: https://open.spotify.com/track/3wwoB2eYeGnuOSuIYqXEdl
+          href: https://api.spotify.com/v1/tracks/3wwoB2eYeGnuOSuIYqXEdl
+          id: 3wwoB2eYeGnuOSuIYqXEdl
+          is_local: false
+          is_playable: true
+          name: Closure
+          track_number: 4
+          type: track
+          uri: spotify:track:3wwoB2eYeGnuOSuIYqXEdl
+    isrc: USSM10201530

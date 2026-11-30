@@ -34,3 +34,72 @@ mediaFileData:
   year: 2016
   duration: 186.792
   modTime: 2025-06-10 22:31:03.971901+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6h1x5eJ5OhkkbAaCZi7Wtf
+    trackId: 6h1x5eJ5OhkkbAaCZi7Wtf
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSA2Z1610961&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3qYfqdVwX0fil71onLpLkh
+              href: https://api.spotify.com/v1/artists/3qYfqdVwX0fil71onLpLkh
+              id: 3qYfqdVwX0fil71onLpLkh
+              name: Thee Oh Sees
+              type: artist
+              uri: spotify:artist:3qYfqdVwX0fil71onLpLkh
+            external_urls:
+              spotify: https://open.spotify.com/album/2c49IwWfBsMlrLSsyzPoBf
+            href: https://api.spotify.com/v1/albums/2c49IwWfBsMlrLSsyzPoBf
+            id: 2c49IwWfBsMlrLSsyzPoBf
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735830fec56befee24135c67ea
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025830fec56befee24135c67ea
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515830fec56befee24135c67ea
+            is_playable: true
+            name: A Weird Exits
+            release_date: '2016-08-12'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:2c49IwWfBsMlrLSsyzPoBf
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3qYfqdVwX0fil71onLpLkh
+            href: https://api.spotify.com/v1/artists/3qYfqdVwX0fil71onLpLkh
+            id: 3qYfqdVwX0fil71onLpLkh
+            name: Thee Oh Sees
+            type: artist
+            uri: spotify:artist:3qYfqdVwX0fil71onLpLkh
+          disc_number: 1
+          duration_ms: 186746
+          explicit: false
+          external_ids:
+            isrc: USA2Z1610961
+          external_urls:
+            spotify: https://open.spotify.com/track/6h1x5eJ5OhkkbAaCZi7Wtf
+          href: https://api.spotify.com/v1/tracks/6h1x5eJ5OhkkbAaCZi7Wtf
+          id: 6h1x5eJ5OhkkbAaCZi7Wtf
+          is_local: false
+          is_playable: true
+          name: Ticklish Warrior
+          track_number: 2
+          type: track
+          uri: spotify:track:6h1x5eJ5OhkkbAaCZi7Wtf
+    isrc: USA2Z1610961

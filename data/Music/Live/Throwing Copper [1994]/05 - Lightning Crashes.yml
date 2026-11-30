@@ -163,3 +163,126 @@ mediaFileData:
   year: 1994
   duration: 325.3811875
   modTime: 2024-07-17 23:05:48.182112+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4WhVPdhUauCXoHAVKU4Va1
+    trackId: 4WhVPdhUauCXoHAVKU4Va1
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSUM71906922&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6eoJpTIlcuxJNjV5fDzDJH
+              href: https://api.spotify.com/v1/artists/6eoJpTIlcuxJNjV5fDzDJH
+              id: 6eoJpTIlcuxJNjV5fDzDJH
+              name: Live
+              type: artist
+              uri: spotify:artist:6eoJpTIlcuxJNjV5fDzDJH
+            external_urls:
+              spotify: https://open.spotify.com/album/3tsKEexbNEemfKpeckFLJh
+            href: https://api.spotify.com/v1/albums/3tsKEexbNEemfKpeckFLJh
+            id: 3tsKEexbNEemfKpeckFLJh
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c706f1951e527a7b93974851
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c706f1951e527a7b93974851
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c706f1951e527a7b93974851
+            is_playable: true
+            name: Woodstock ’94 (Live)
+            release_date: '2019-07-19'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:3tsKEexbNEemfKpeckFLJh
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6eoJpTIlcuxJNjV5fDzDJH
+            href: https://api.spotify.com/v1/artists/6eoJpTIlcuxJNjV5fDzDJH
+            id: 6eoJpTIlcuxJNjV5fDzDJH
+            name: Live
+            type: artist
+            uri: spotify:artist:6eoJpTIlcuxJNjV5fDzDJH
+          disc_number: 1
+          duration_ms: 339720
+          explicit: false
+          external_ids:
+            isrc: USUM71906922
+          external_urls:
+            spotify: https://open.spotify.com/track/4WhVPdhUauCXoHAVKU4Va1
+          href: https://api.spotify.com/v1/tracks/4WhVPdhUauCXoHAVKU4Va1
+          id: 4WhVPdhUauCXoHAVKU4Va1
+          is_local: false
+          is_playable: true
+          name: Lightning Crashes - Live At Woodstock 1994
+          track_number: 6
+          type: track
+          uri: spotify:track:4WhVPdhUauCXoHAVKU4Va1
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/1OhJRtiBwWLPK1pdp5lgwV
+            href: https://api.spotify.com/v1/albums/1OhJRtiBwWLPK1pdp5lgwV
+            id: 1OhJRtiBwWLPK1pdp5lgwV
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b4c42327266d1de2e660912a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b4c42327266d1de2e660912a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b4c42327266d1de2e660912a
+            is_playable: true
+            name: Filled With My Tears
+            release_date: '2024-12-13'
+            release_date_precision: day
+            total_tracks: 33
+            type: album
+            uri: spotify:album:1OhJRtiBwWLPK1pdp5lgwV
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6eoJpTIlcuxJNjV5fDzDJH
+            href: https://api.spotify.com/v1/artists/6eoJpTIlcuxJNjV5fDzDJH
+            id: 6eoJpTIlcuxJNjV5fDzDJH
+            name: Live
+            type: artist
+            uri: spotify:artist:6eoJpTIlcuxJNjV5fDzDJH
+          disc_number: 1
+          duration_ms: 339720
+          explicit: false
+          external_ids:
+            isrc: USUM71906922
+          external_urls:
+            spotify: https://open.spotify.com/track/2To0jODjT0LgXUObfGymtN
+          href: https://api.spotify.com/v1/tracks/2To0jODjT0LgXUObfGymtN
+          id: 2To0jODjT0LgXUObfGymtN
+          is_local: false
+          is_playable: true
+          name: Lightning Crashes - Live At Woodstock 1994
+          track_number: 13
+          type: track
+          uri: spotify:track:2To0jODjT0LgXUObfGymtN
+    isrc: USUM71906922

@@ -48,3 +48,126 @@ mediaFileData:
   year: 1973
   duration: 611.04
   modTime: 2025-04-11 19:12:34.188062+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/24hwI6OhnNKAOpRDmoSi3q
+    trackId: 24hwI6OhnNKAOpRDmoSi3q
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM17300479&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2ZvrvbQNrHKwjT7qfGFFUW
+              href: https://api.spotify.com/v1/artists/2ZvrvbQNrHKwjT7qfGFFUW
+              id: 2ZvrvbQNrHKwjT7qfGFFUW
+              name: Herbie Hancock
+              type: artist
+              uri: spotify:artist:2ZvrvbQNrHKwjT7qfGFFUW
+            external_urls:
+              spotify: https://open.spotify.com/album/0J6PpQHDOcr54tXvh1MMCr
+            href: https://api.spotify.com/v1/albums/0J6PpQHDOcr54tXvh1MMCr
+            id: 0J6PpQHDOcr54tXvh1MMCr
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27314253f911a761dbae0d91949
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0214253f911a761dbae0d91949
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485114253f911a761dbae0d91949
+            is_playable: true
+            name: Sextant
+            release_date: '1973-03-30'
+            release_date_precision: day
+            total_tracks: 3
+            type: album
+            uri: spotify:album:0J6PpQHDOcr54tXvh1MMCr
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2ZvrvbQNrHKwjT7qfGFFUW
+            href: https://api.spotify.com/v1/artists/2ZvrvbQNrHKwjT7qfGFFUW
+            id: 2ZvrvbQNrHKwjT7qfGFFUW
+            name: Herbie Hancock
+            type: artist
+            uri: spotify:artist:2ZvrvbQNrHKwjT7qfGFFUW
+          disc_number: 1
+          duration_ms: 615132
+          explicit: false
+          external_ids:
+            isrc: USSM17300479
+          external_urls:
+            spotify: https://open.spotify.com/track/24hwI6OhnNKAOpRDmoSi3q
+          href: https://api.spotify.com/v1/tracks/24hwI6OhnNKAOpRDmoSi3q
+          id: 24hwI6OhnNKAOpRDmoSi3q
+          is_local: false
+          is_playable: true
+          name: Hidden Shadows
+          track_number: 2
+          type: track
+          uri: spotify:track:24hwI6OhnNKAOpRDmoSi3q
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2ZvrvbQNrHKwjT7qfGFFUW
+              href: https://api.spotify.com/v1/artists/2ZvrvbQNrHKwjT7qfGFFUW
+              id: 2ZvrvbQNrHKwjT7qfGFFUW
+              name: Herbie Hancock
+              type: artist
+              uri: spotify:artist:2ZvrvbQNrHKwjT7qfGFFUW
+            external_urls:
+              spotify: https://open.spotify.com/album/36F03x8H4bc5B6DLVzuEqa
+            href: https://api.spotify.com/v1/albums/36F03x8H4bc5B6DLVzuEqa
+            id: 36F03x8H4bc5B6DLVzuEqa
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ee8764d765a8e989c4c36ef0
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ee8764d765a8e989c4c36ef0
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ee8764d765a8e989c4c36ef0
+            is_playable: true
+            name: The Essential Herbie Hancock
+            release_date: '2006-02-21'
+            release_date_precision: day
+            total_tracks: 20
+            type: album
+            uri: spotify:album:36F03x8H4bc5B6DLVzuEqa
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2ZvrvbQNrHKwjT7qfGFFUW
+            href: https://api.spotify.com/v1/artists/2ZvrvbQNrHKwjT7qfGFFUW
+            id: 2ZvrvbQNrHKwjT7qfGFFUW
+            name: Herbie Hancock
+            type: artist
+            uri: spotify:artist:2ZvrvbQNrHKwjT7qfGFFUW
+          disc_number: 1
+          duration_ms: 611000
+          explicit: false
+          external_ids:
+            isrc: USSM17300479
+          external_urls:
+            spotify: https://open.spotify.com/track/2IQZ7Wr0QRa9lnfBEv2TqC
+          href: https://api.spotify.com/v1/tracks/2IQZ7Wr0QRa9lnfBEv2TqC
+          id: 2IQZ7Wr0QRa9lnfBEv2TqC
+          is_local: false
+          is_playable: true
+          name: Hidden Shadows
+          track_number: 8
+          type: track
+          uri: spotify:track:2IQZ7Wr0QRa9lnfBEv2TqC
+    isrc: USSM17300479

@@ -34,3 +34,72 @@ mediaFileData:
   year: 2017
   duration: 89.472
   modTime: 2024-11-30 21:10:56.774236+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0l11X0LjNaMJnYahwcR7l1
+    trackId: 0l11X0LjNaMJnYahwcR7l1
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AFR10S1734399&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2FwDTncULUnmANIh7qKa5z
+              href: https://api.spotify.com/v1/artists/2FwDTncULUnmANIh7qKa5z
+              id: 2FwDTncULUnmANIh7qKa5z
+              name: FKJ
+              type: artist
+              uri: spotify:artist:2FwDTncULUnmANIh7qKa5z
+            external_urls:
+              spotify: https://open.spotify.com/album/0jJ7mMkCkTe7p9EJgSRxgi
+            href: https://api.spotify.com/v1/albums/0jJ7mMkCkTe7p9EJgSRxgi
+            id: 0jJ7mMkCkTe7p9EJgSRxgi
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739f1fff2e3161a5541c7194fa
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029f1fff2e3161a5541c7194fa
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519f1fff2e3161a5541c7194fa
+            is_playable: true
+            name: French Kiwi Juice
+            release_date: '2017-03-03'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:0jJ7mMkCkTe7p9EJgSRxgi
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2FwDTncULUnmANIh7qKa5z
+            href: https://api.spotify.com/v1/artists/2FwDTncULUnmANIh7qKa5z
+            id: 2FwDTncULUnmANIh7qKa5z
+            name: FKJ
+            type: artist
+            uri: spotify:artist:2FwDTncULUnmANIh7qKa5z
+          disc_number: 1
+          duration_ms: 89307
+          explicit: false
+          external_ids:
+            isrc: FR10S1734399
+          external_urls:
+            spotify: https://open.spotify.com/track/0l11X0LjNaMJnYahwcR7l1
+          href: https://api.spotify.com/v1/tracks/0l11X0LjNaMJnYahwcR7l1
+          id: 0l11X0LjNaMJnYahwcR7l1
+          is_local: false
+          is_playable: true
+          name: Lying Together - Interlude
+          track_number: 9
+          type: track
+          uri: spotify:track:0l11X0LjNaMJnYahwcR7l1
+    isrc: FR10S1734399

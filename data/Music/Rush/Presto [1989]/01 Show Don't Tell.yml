@@ -45,3 +45,72 @@ mediaFileData:
   year: 1989
   duration: 301.11345
   modTime: 2023-05-14 15:44:16.860000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2il8Yr3l1HUwxsCzsZu9ob
+    trackId: 2il8Yr3l1HUwxsCzsZu9ob
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSWWW0127370&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2Hkut4rAAyrQxRdof7FVJq
+              href: https://api.spotify.com/v1/artists/2Hkut4rAAyrQxRdof7FVJq
+              id: 2Hkut4rAAyrQxRdof7FVJq
+              name: Rush
+              type: artist
+              uri: spotify:artist:2Hkut4rAAyrQxRdof7FVJq
+            external_urls:
+              spotify: https://open.spotify.com/album/5mf2xdvPd0I88j9jxUWMNM
+            href: https://api.spotify.com/v1/albums/5mf2xdvPd0I88j9jxUWMNM
+            id: 5mf2xdvPd0I88j9jxUWMNM
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27345ad5dd576a3ea29b4d83b78
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0245ad5dd576a3ea29b4d83b78
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485145ad5dd576a3ea29b4d83b78
+            is_playable: true
+            name: Chronicles
+            release_date: '1990-01-01'
+            release_date_precision: day
+            total_tracks: 28
+            type: album
+            uri: spotify:album:5mf2xdvPd0I88j9jxUWMNM
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2Hkut4rAAyrQxRdof7FVJq
+            href: https://api.spotify.com/v1/artists/2Hkut4rAAyrQxRdof7FVJq
+            id: 2Hkut4rAAyrQxRdof7FVJq
+            name: Rush
+            type: artist
+            uri: spotify:artist:2Hkut4rAAyrQxRdof7FVJq
+          disc_number: 2
+          duration_ms: 301160
+          explicit: false
+          external_ids:
+            isrc: USWWW0127370
+          external_urls:
+            spotify: https://open.spotify.com/track/2il8Yr3l1HUwxsCzsZu9ob
+          href: https://api.spotify.com/v1/tracks/2il8Yr3l1HUwxsCzsZu9ob
+          id: 2il8Yr3l1HUwxsCzsZu9ob
+          is_local: false
+          is_playable: true
+          name: Show Don't Tell
+          track_number: 14
+          type: track
+          uri: spotify:track:2il8Yr3l1HUwxsCzsZu9ob
+    isrc: USWWW0127370

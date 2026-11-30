@@ -63,3 +63,72 @@ mediaFileData:
   year: 1996
   duration: 348.264
   modTime: 2025-08-09 19:45:52.314967+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/679zqcQuKakOGI93NPCqB8
+    trackId: 679zqcQuKakOGI93NPCqB8
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM19601760&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1w5Kfo2jwwIPruYS2UWh56
+              href: https://api.spotify.com/v1/artists/1w5Kfo2jwwIPruYS2UWh56
+              id: 1w5Kfo2jwwIPruYS2UWh56
+              name: Pearl Jam
+              type: artist
+              uri: spotify:artist:1w5Kfo2jwwIPruYS2UWh56
+            external_urls:
+              spotify: https://open.spotify.com/album/3FKhxgSZdtJBIjdHsjbxI0
+            href: https://api.spotify.com/v1/albums/3FKhxgSZdtJBIjdHsjbxI0
+            id: 3FKhxgSZdtJBIjdHsjbxI0
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730ebb30b4d3285b3017cc225b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020ebb30b4d3285b3017cc225b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510ebb30b4d3285b3017cc225b
+            is_playable: true
+            name: No Code
+            release_date: '1996-08-27'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:3FKhxgSZdtJBIjdHsjbxI0
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1w5Kfo2jwwIPruYS2UWh56
+            href: https://api.spotify.com/v1/artists/1w5Kfo2jwwIPruYS2UWh56
+            id: 1w5Kfo2jwwIPruYS2UWh56
+            name: Pearl Jam
+            type: artist
+            uri: spotify:artist:1w5Kfo2jwwIPruYS2UWh56
+          disc_number: 1
+          duration_ms: 345767
+          explicit: false
+          external_ids:
+            isrc: USSM19601760
+          external_urls:
+            spotify: https://open.spotify.com/track/679zqcQuKakOGI93NPCqB8
+          href: https://api.spotify.com/v1/tracks/679zqcQuKakOGI93NPCqB8
+          id: 679zqcQuKakOGI93NPCqB8
+          is_local: false
+          is_playable: true
+          name: Present Tense
+          track_number: 10
+          type: track
+          uri: spotify:track:679zqcQuKakOGI93NPCqB8
+    isrc: USSM19601760

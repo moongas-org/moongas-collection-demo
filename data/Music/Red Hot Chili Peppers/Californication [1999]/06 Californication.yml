@@ -100,3 +100,288 @@ mediaFileData:
   year: 1999
   duration: 321.56
   modTime: 2024-10-24 01:12:46.105492+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/34KTEhpPjq6IAgQg2yzJAL
+    trackId: 34KTEhpPjq6IAgQg2yzJAL
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSWB19900690&type=track
+        limit: 5
+        next: https://api.spotify.com/v1/search?offset=5&limit=5&query=isrc%3AUSWB19900690&type=track
+        offset: 0
+        previous:
+        total: 100
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/0fLhefnjlIV3pGNF9Wo8CD
+            href: https://api.spotify.com/v1/albums/0fLhefnjlIV3pGNF9Wo8CD
+            id: 0fLhefnjlIV3pGNF9Wo8CD
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a9249ebb15ca7a5b75f16a90
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a9249ebb15ca7a5b75f16a90
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a9249ebb15ca7a5b75f16a90
+            is_playable: true
+            name: Californication
+            release_date: '1999-06-08'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:0fLhefnjlIV3pGNF9Wo8CD
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 329733
+          explicit: false
+          external_ids:
+            isrc: USWB19900690
+          external_urls:
+            spotify: https://open.spotify.com/track/34KTEhpPjq6IAgQg2yzJAL
+          href: https://api.spotify.com/v1/tracks/34KTEhpPjq6IAgQg2yzJAL
+          id: 34KTEhpPjq6IAgQg2yzJAL
+          is_local: false
+          is_playable: true
+          name: Californication
+          track_number: 6
+          type: track
+          uri: spotify:track:34KTEhpPjq6IAgQg2yzJAL
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/53tvjWbVNZKd3CvpENkzOC
+            href: https://api.spotify.com/v1/albums/53tvjWbVNZKd3CvpENkzOC
+            id: 53tvjWbVNZKd3CvpENkzOC
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735590b4ee88187cb06a5b102d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025590b4ee88187cb06a5b102d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515590b4ee88187cb06a5b102d
+            is_playable: true
+            name: Greatest Hits
+            release_date: '2003-11-18'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:53tvjWbVNZKd3CvpENkzOC
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 329733
+          explicit: false
+          external_ids:
+            isrc: USWB19900690
+          external_urls:
+            spotify: https://open.spotify.com/track/23EKk7ESb97Z5bFBlkuM56
+          href: https://api.spotify.com/v1/tracks/23EKk7ESb97Z5bFBlkuM56
+          id: 23EKk7ESb97Z5bFBlkuM56
+          is_local: false
+          is_playable: true
+          name: Californication
+          track_number: 3
+          type: track
+          uri: spotify:track:23EKk7ESb97Z5bFBlkuM56
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/2Y9IRtehByVkegoD7TcLfi
+            href: https://api.spotify.com/v1/albums/2Y9IRtehByVkegoD7TcLfi
+            id: 2Y9IRtehByVkegoD7TcLfi
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27394d08ab63e57b0cae74e8595
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0294d08ab63e57b0cae74e8595
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485194d08ab63e57b0cae74e8595
+            is_playable: true
+            name: Californication (Deluxe Edition)
+            release_date: '1999-06-08'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:2Y9IRtehByVkegoD7TcLfi
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 329733
+          explicit: false
+          external_ids:
+            isrc: USWB19900690
+          external_urls:
+            spotify: https://open.spotify.com/track/48UPSzbZjgc449aqz8bxox
+          href: https://api.spotify.com/v1/tracks/48UPSzbZjgc449aqz8bxox
+          id: 48UPSzbZjgc449aqz8bxox
+          is_local: false
+          is_playable: true
+          name: Californication
+          track_number: 6
+          type: track
+          uri: spotify:track:48UPSzbZjgc449aqz8bxox
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/6kLm0YrEESYq7yszohzkA1
+            href: https://api.spotify.com/v1/albums/6kLm0YrEESYq7yszohzkA1
+            id: 6kLm0YrEESYq7yszohzkA1
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d7c5d13d9e92bd1704de0a6f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d7c5d13d9e92bd1704de0a6f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d7c5d13d9e92bd1704de0a6f
+            is_playable: true
+            name: Greatest Hits
+            release_date: '2003-11-18'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:6kLm0YrEESYq7yszohzkA1
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 329733
+          explicit: false
+          external_ids:
+            isrc: USWB19900690
+          external_urls:
+            spotify: https://open.spotify.com/track/0fizxCEBkB1HnvMbibyPUP
+          href: https://api.spotify.com/v1/tracks/0fizxCEBkB1HnvMbibyPUP
+          id: 0fizxCEBkB1HnvMbibyPUP
+          is_local: false
+          is_playable: true
+          name: Californication
+          track_number: 3
+          type: track
+          uri: spotify:track:0fizxCEBkB1HnvMbibyPUP
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/7aOFj1yM42sm2gzmlPidPP
+            href: https://api.spotify.com/v1/albums/7aOFj1yM42sm2gzmlPidPP
+            id: 7aOFj1yM42sm2gzmlPidPP
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f3686323bf737cb7ba3de792
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f3686323bf737cb7ba3de792
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f3686323bf737cb7ba3de792
+            is_playable: true
+            name: The Studio Album Collection 1991 - 2011
+            release_date: '2014-12-12'
+            release_date_precision: day
+            total_tracks: 103
+            type: album
+            uri: spotify:album:7aOFj1yM42sm2gzmlPidPP
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 3
+          duration_ms: 329733
+          explicit: false
+          external_ids:
+            isrc: USWB19900690
+          external_urls:
+            spotify: https://open.spotify.com/track/3yZdQkCzLVKXDEsr9672Db
+          href: https://api.spotify.com/v1/tracks/3yZdQkCzLVKXDEsr9672Db
+          id: 3yZdQkCzLVKXDEsr9672Db
+          is_local: false
+          is_playable: true
+          name: Californication
+          track_number: 6
+          type: track
+          uri: spotify:track:3yZdQkCzLVKXDEsr9672Db
+    isrc: USWB19900690

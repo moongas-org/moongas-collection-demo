@@ -102,3 +102,126 @@ mediaFileData:
   year: 1979
   duration: 268.872
   modTime: 2024-10-24 23:32:02.569513+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0bQRtVWacZ4g0usBHrqkl6
+    trackId: 0bQRtVWacZ4g0usBHrqkl6
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBAJE7800309&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3y1DgnVXqckGJrbwOKchdU
+              href: https://api.spotify.com/v1/artists/3y1DgnVXqckGJrbwOKchdU
+              id: 3y1DgnVXqckGJrbwOKchdU
+              name: Peter Green
+              type: artist
+              uri: spotify:artist:3y1DgnVXqckGJrbwOKchdU
+            external_urls:
+              spotify: https://open.spotify.com/album/6t9AXiAHR0S6BFKzVYNTQB
+            href: https://api.spotify.com/v1/albums/6t9AXiAHR0S6BFKzVYNTQB
+            id: 6t9AXiAHR0S6BFKzVYNTQB
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736c3d96ecf24f3e3c919720db
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026c3d96ecf24f3e3c919720db
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516c3d96ecf24f3e3c919720db
+            is_playable: true
+            name: In the Skies
+            release_date: '1979-01-01'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:6t9AXiAHR0S6BFKzVYNTQB
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3y1DgnVXqckGJrbwOKchdU
+            href: https://api.spotify.com/v1/artists/3y1DgnVXqckGJrbwOKchdU
+            id: 3y1DgnVXqckGJrbwOKchdU
+            name: Peter Green
+            type: artist
+            uri: spotify:artist:3y1DgnVXqckGJrbwOKchdU
+          disc_number: 1
+          duration_ms: 268840
+          explicit: false
+          external_ids:
+            isrc: GBAJE7800309
+          external_urls:
+            spotify: https://open.spotify.com/track/0bQRtVWacZ4g0usBHrqkl6
+          href: https://api.spotify.com/v1/tracks/0bQRtVWacZ4g0usBHrqkl6
+          id: 0bQRtVWacZ4g0usBHrqkl6
+          is_local: false
+          is_playable: true
+          name: Tribal Dance
+          track_number: 4
+          type: track
+          uri: spotify:track:0bQRtVWacZ4g0usBHrqkl6
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3y1DgnVXqckGJrbwOKchdU
+              href: https://api.spotify.com/v1/artists/3y1DgnVXqckGJrbwOKchdU
+              id: 3y1DgnVXqckGJrbwOKchdU
+              name: Peter Green
+              type: artist
+              uri: spotify:artist:3y1DgnVXqckGJrbwOKchdU
+            external_urls:
+              spotify: https://open.spotify.com/album/2efdXH63YudLE9KpFicOoG
+            href: https://api.spotify.com/v1/albums/2efdXH63YudLE9KpFicOoG
+            id: 2efdXH63YudLE9KpFicOoG
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739e017e05618b99bf7912f57e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029e017e05618b99bf7912f57e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519e017e05618b99bf7912f57e
+            is_playable: true
+            name: 'Man of the World: The Anthology 1968-1988'
+            release_date: '2004-05-18'
+            release_date_precision: day
+            total_tracks: 36
+            type: album
+            uri: spotify:album:2efdXH63YudLE9KpFicOoG
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3y1DgnVXqckGJrbwOKchdU
+            href: https://api.spotify.com/v1/artists/3y1DgnVXqckGJrbwOKchdU
+            id: 3y1DgnVXqckGJrbwOKchdU
+            name: Peter Green
+            type: artist
+            uri: spotify:artist:3y1DgnVXqckGJrbwOKchdU
+          disc_number: 2
+          duration_ms: 268840
+          explicit: false
+          external_ids:
+            isrc: GBAJE7800309
+          external_urls:
+            spotify: https://open.spotify.com/track/4qJMXSYAThiCFVt8CWM7cn
+          href: https://api.spotify.com/v1/tracks/4qJMXSYAThiCFVt8CWM7cn
+          id: 4qJMXSYAThiCFVt8CWM7cn
+          is_local: false
+          is_playable: true
+          name: Tribal Dance
+          track_number: 9
+          type: track
+          uri: spotify:track:4qJMXSYAThiCFVt8CWM7cn
+    isrc: GBAJE7800309

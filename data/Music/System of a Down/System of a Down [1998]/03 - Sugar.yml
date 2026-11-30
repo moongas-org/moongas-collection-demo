@@ -153,3 +153,72 @@ mediaFileData:
   year: 1999
   duration: 153.8
   modTime: 2025-01-24 01:47:46.924427+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1f7tV4BsGP7m2LiRNRLIFR
+    trackId: 1f7tV4BsGP7m2LiRNRLIFR
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM19900367&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5eAWCfyUhZtHHtBdNk56l1
+              href: https://api.spotify.com/v1/artists/5eAWCfyUhZtHHtBdNk56l1
+              id: 5eAWCfyUhZtHHtBdNk56l1
+              name: System Of A Down
+              type: artist
+              uri: spotify:artist:5eAWCfyUhZtHHtBdNk56l1
+            external_urls:
+              spotify: https://open.spotify.com/album/1GIv3kOvMfS5xGh6hNs0kb
+            href: https://api.spotify.com/v1/albums/1GIv3kOvMfS5xGh6hNs0kb
+            id: 1GIv3kOvMfS5xGh6hNs0kb
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735cf276813d20f7e7c2085d59
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025cf276813d20f7e7c2085d59
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515cf276813d20f7e7c2085d59
+            is_playable: true
+            name: System Of A Down (Deluxe)
+            release_date: '1998-06-30'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:1GIv3kOvMfS5xGh6hNs0kb
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5eAWCfyUhZtHHtBdNk56l1
+            href: https://api.spotify.com/v1/artists/5eAWCfyUhZtHHtBdNk56l1
+            id: 5eAWCfyUhZtHHtBdNk56l1
+            name: System Of A Down
+            type: artist
+            uri: spotify:artist:5eAWCfyUhZtHHtBdNk56l1
+          disc_number: 2
+          duration_ms: 147640
+          explicit: true
+          external_ids:
+            isrc: USSM19900367
+          external_urls:
+            spotify: https://open.spotify.com/track/1f7tV4BsGP7m2LiRNRLIFR
+          href: https://api.spotify.com/v1/tracks/1f7tV4BsGP7m2LiRNRLIFR
+          id: 1f7tV4BsGP7m2LiRNRLIFR
+          is_local: false
+          is_playable: true
+          name: Sugar - Live at Irving Plaza, NYC, NY - January 1999
+          track_number: 1
+          type: track
+          uri: spotify:track:1f7tV4BsGP7m2LiRNRLIFR
+    isrc: USSM19900367

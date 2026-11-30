@@ -34,3 +34,72 @@ mediaFileData:
   year: 2019
   duration: 238.75918367346938
   modTime: 2024-05-17 20:52:45.567496+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4zwq3QUKgMNk0NSLl7fpbP
+    trackId: 4zwq3QUKgMNk0NSLl7fpbP
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUKMEH1900013&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1uRxRKC7d9zwYGSRflTKDR
+              href: https://api.spotify.com/v1/artists/1uRxRKC7d9zwYGSRflTKDR
+              id: 1uRxRKC7d9zwYGSRflTKDR
+              name: SAULT
+              type: artist
+              uri: spotify:artist:1uRxRKC7d9zwYGSRflTKDR
+            external_urls:
+              spotify: https://open.spotify.com/album/57EkTny9UjqpLhFzMO4Hdb
+            href: https://api.spotify.com/v1/albums/57EkTny9UjqpLhFzMO4Hdb
+            id: 57EkTny9UjqpLhFzMO4Hdb
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736a12b209185b576cf836efe3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026a12b209185b576cf836efe3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516a12b209185b576cf836efe3
+            is_playable: true
+            name: '5'
+            release_date: '2019-05-05'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:57EkTny9UjqpLhFzMO4Hdb
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1uRxRKC7d9zwYGSRflTKDR
+            href: https://api.spotify.com/v1/artists/1uRxRKC7d9zwYGSRflTKDR
+            id: 1uRxRKC7d9zwYGSRflTKDR
+            name: SAULT
+            type: artist
+            uri: spotify:artist:1uRxRKC7d9zwYGSRflTKDR
+          disc_number: 1
+          duration_ms: 238679
+          explicit: false
+          external_ids:
+            isrc: UKMEH1900013
+          external_urls:
+            spotify: https://open.spotify.com/track/4zwq3QUKgMNk0NSLl7fpbP
+          href: https://api.spotify.com/v1/tracks/4zwq3QUKgMNk0NSLl7fpbP
+          id: 4zwq3QUKgMNk0NSLl7fpbP
+          is_local: false
+          is_playable: true
+          name: Why Why Why Why Why
+          track_number: 4
+          type: track
+          uri: spotify:track:4zwq3QUKgMNk0NSLl7fpbP
+    isrc: UKMEH1900013

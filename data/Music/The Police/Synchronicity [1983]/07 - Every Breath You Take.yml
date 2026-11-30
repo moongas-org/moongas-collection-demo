@@ -459,3 +459,72 @@ mediaFileData:
   year: 1983
   duration: 252.744
   modTime: 2024-09-25 21:32:42.327919+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/72s8HAZjlpevciwAFhhhBk
+    trackId: 72s8HAZjlpevciwAFhhhBk
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSUM71903414&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0Ty63ceoRnnJKVEYP0VQpk
+              href: https://api.spotify.com/v1/artists/0Ty63ceoRnnJKVEYP0VQpk
+              id: 0Ty63ceoRnnJKVEYP0VQpk
+              name: Sting
+              type: artist
+              uri: spotify:artist:0Ty63ceoRnnJKVEYP0VQpk
+            external_urls:
+              spotify: https://open.spotify.com/album/2ApWqsjfhuwyjooHr9YRyl
+            href: https://api.spotify.com/v1/albums/2ApWqsjfhuwyjooHr9YRyl
+            id: 2ApWqsjfhuwyjooHr9YRyl
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734c3feee4136c1b2a69086aba
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024c3feee4136c1b2a69086aba
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514c3feee4136c1b2a69086aba
+            is_playable: true
+            name: My Songs (Deluxe)
+            release_date: '2019-05-24'
+            release_date_precision: day
+            total_tracks: 19
+            type: album
+            uri: spotify:album:2ApWqsjfhuwyjooHr9YRyl
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0Ty63ceoRnnJKVEYP0VQpk
+            href: https://api.spotify.com/v1/artists/0Ty63ceoRnnJKVEYP0VQpk
+            id: 0Ty63ceoRnnJKVEYP0VQpk
+            name: Sting
+            type: artist
+            uri: spotify:artist:0Ty63ceoRnnJKVEYP0VQpk
+          disc_number: 1
+          duration_ms: 256408
+          explicit: false
+          external_ids:
+            isrc: USUM71903414
+          external_urls:
+            spotify: https://open.spotify.com/track/72s8HAZjlpevciwAFhhhBk
+          href: https://api.spotify.com/v1/tracks/72s8HAZjlpevciwAFhhhBk
+          id: 72s8HAZjlpevciwAFhhhBk
+          is_local: false
+          is_playable: true
+          name: Every Breath You Take - My Songs Version
+          track_number: 4
+          type: track
+          uri: spotify:track:72s8HAZjlpevciwAFhhhBk
+    isrc: USUM71903414

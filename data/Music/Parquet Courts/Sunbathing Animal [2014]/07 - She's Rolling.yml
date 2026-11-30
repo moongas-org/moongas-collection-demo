@@ -34,3 +34,72 @@ mediaFileData:
   year: 2014
   duration: 393.144
   modTime: 2025-01-01 20:40:07.385636+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1VCVQiTQlYJq16mCs6xjag
+    trackId: 1VCVQiTQlYJq16mCs6xjag
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSGYG0600731&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/23NIwARd4vPbxt3wwNnJ6k
+              href: https://api.spotify.com/v1/artists/23NIwARd4vPbxt3wwNnJ6k
+              id: 23NIwARd4vPbxt3wwNnJ6k
+              name: Parquet Courts
+              type: artist
+              uri: spotify:artist:23NIwARd4vPbxt3wwNnJ6k
+            external_urls:
+              spotify: https://open.spotify.com/album/3Sn6hJIAwLdrJpSXa1SEG8
+            href: https://api.spotify.com/v1/albums/3Sn6hJIAwLdrJpSXa1SEG8
+            id: 3Sn6hJIAwLdrJpSXa1SEG8
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b8eb8a5dbacf8eadcfc57c76
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b8eb8a5dbacf8eadcfc57c76
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b8eb8a5dbacf8eadcfc57c76
+            is_playable: true
+            name: Sunbathing Animal
+            release_date: '2014-06-02'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:3Sn6hJIAwLdrJpSXa1SEG8
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/23NIwARd4vPbxt3wwNnJ6k
+            href: https://api.spotify.com/v1/artists/23NIwARd4vPbxt3wwNnJ6k
+            id: 23NIwARd4vPbxt3wwNnJ6k
+            name: Parquet Courts
+            type: artist
+            uri: spotify:artist:23NIwARd4vPbxt3wwNnJ6k
+          disc_number: 1
+          duration_ms: 393120
+          explicit: false
+          external_ids:
+            isrc: USGYG0600731
+          external_urls:
+            spotify: https://open.spotify.com/track/1VCVQiTQlYJq16mCs6xjag
+          href: https://api.spotify.com/v1/tracks/1VCVQiTQlYJq16mCs6xjag
+          id: 1VCVQiTQlYJq16mCs6xjag
+          is_local: false
+          is_playable: true
+          name: She's Rolling
+          track_number: 7
+          type: track
+          uri: spotify:track:1VCVQiTQlYJq16mCs6xjag
+    isrc: USGYG0600731

@@ -47,3 +47,72 @@ mediaFileData:
   year: 2006
   duration: 258.71675
   modTime: 2023-07-17 00:33:30+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3pc2UoepV6DvT2jRfxiOuq
+    trackId: 3pc2UoepV6DvT2jRfxiOuq
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3ACAN111600503&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4DBi4EYXgiqbkxvWUXUzMi
+              href: https://api.spotify.com/v1/artists/4DBi4EYXgiqbkxvWUXUzMi
+              id: 4DBi4EYXgiqbkxvWUXUzMi
+              name: Old Crow Medicine Show
+              type: artist
+              uri: spotify:artist:4DBi4EYXgiqbkxvWUXUzMi
+            external_urls:
+              spotify: https://open.spotify.com/album/6Phil6tBFRd6aFzUbk9sC5
+            href: https://api.spotify.com/v1/albums/6Phil6tBFRd6aFzUbk9sC5
+            id: 6Phil6tBFRd6aFzUbk9sC5
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731390d7ae4f2693687a0a845e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021390d7ae4f2693687a0a845e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511390d7ae4f2693687a0a845e
+            is_playable: true
+            name: Best Of
+            release_date: '2017-02-10'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:6Phil6tBFRd6aFzUbk9sC5
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4DBi4EYXgiqbkxvWUXUzMi
+            href: https://api.spotify.com/v1/artists/4DBi4EYXgiqbkxvWUXUzMi
+            id: 4DBi4EYXgiqbkxvWUXUzMi
+            name: Old Crow Medicine Show
+            type: artist
+            uri: spotify:artist:4DBi4EYXgiqbkxvWUXUzMi
+          disc_number: 1
+          duration_ms: 258320
+          explicit: false
+          external_ids:
+            isrc: CAN111600503
+          external_urls:
+            spotify: https://open.spotify.com/track/3pc2UoepV6DvT2jRfxiOuq
+          href: https://api.spotify.com/v1/tracks/3pc2UoepV6DvT2jRfxiOuq
+          id: 3pc2UoepV6DvT2jRfxiOuq
+          is_local: false
+          is_playable: true
+          name: My Good Gal
+          track_number: 10
+          type: track
+          uri: spotify:track:3pc2UoepV6DvT2jRfxiOuq
+    isrc: CAN111600503

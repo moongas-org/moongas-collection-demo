@@ -34,3 +34,72 @@ mediaFileData:
   year: 1993
   duration: 192.13061224489795
   modTime: 2026-02-19 20:11:29.449315+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/49jjX1M1E6u4a8aqIFQmYB
+    trackId: 49jjX1M1E6u4a8aqIFQmYB
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSFW41391119&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7qpy5KY3DVrezixTl6mziA
+              href: https://api.spotify.com/v1/artists/7qpy5KY3DVrezixTl6mziA
+              id: 7qpy5KY3DVrezixTl6mziA
+              name: Propagandhi
+              type: artist
+              uri: spotify:artist:7qpy5KY3DVrezixTl6mziA
+            external_urls:
+              spotify: https://open.spotify.com/album/1YomhJOu7zq0c45WmAjSWY
+            href: https://api.spotify.com/v1/albums/1YomhJOu7zq0c45WmAjSWY
+            id: 1YomhJOu7zq0c45WmAjSWY
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ad20b1cd948e803af82130e1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ad20b1cd948e803af82130e1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ad20b1cd948e803af82130e1
+            is_playable: true
+            name: How to Clean Everything (Reissue)
+            release_date: '2013'
+            release_date_precision: year
+            total_tracks: 19
+            type: album
+            uri: spotify:album:1YomhJOu7zq0c45WmAjSWY
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7qpy5KY3DVrezixTl6mziA
+            href: https://api.spotify.com/v1/artists/7qpy5KY3DVrezixTl6mziA
+            id: 7qpy5KY3DVrezixTl6mziA
+            name: Propagandhi
+            type: artist
+            uri: spotify:artist:7qpy5KY3DVrezixTl6mziA
+          disc_number: 1
+          duration_ms: 192040
+          explicit: false
+          external_ids:
+            isrc: USFW41391119
+          external_urls:
+            spotify: https://open.spotify.com/track/49jjX1M1E6u4a8aqIFQmYB
+          href: https://api.spotify.com/v1/tracks/49jjX1M1E6u4a8aqIFQmYB
+          id: 49jjX1M1E6u4a8aqIFQmYB
+          is_local: false
+          is_playable: true
+          name: Fuck Machine (Demo)
+          track_number: 19
+          type: track
+          uri: spotify:track:49jjX1M1E6u4a8aqIFQmYB
+    isrc: USFW41391119

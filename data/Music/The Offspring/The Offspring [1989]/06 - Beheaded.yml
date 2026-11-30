@@ -48,3 +48,72 @@ mediaFileData:
   year: 1989
   duration: 171.792
   modTime: 2025-09-23 01:43:54.324208+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3xA8pKiJ1jpdzEgekhYRur
+    trackId: 3xA8pKiJ1jpdzEgekhYRur
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM19806365&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5LfGQac0EIXyAN8aUwmNAQ
+              href: https://api.spotify.com/v1/artists/5LfGQac0EIXyAN8aUwmNAQ
+              id: 5LfGQac0EIXyAN8aUwmNAQ
+              name: The Offspring
+              type: artist
+              uri: spotify:artist:5LfGQac0EIXyAN8aUwmNAQ
+            external_urls:
+              spotify: https://open.spotify.com/album/1Bycvax49QfoMUpuRT7HEB
+            href: https://api.spotify.com/v1/albums/1Bycvax49QfoMUpuRT7HEB
+            id: 1Bycvax49QfoMUpuRT7HEB
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d840a57eba646ae5bd942310
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d840a57eba646ae5bd942310
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d840a57eba646ae5bd942310
+            is_playable: true
+            name: Happy Hour!
+            release_date: '2010-08-04'
+            release_date_precision: day
+            total_tracks: 19
+            type: album
+            uri: spotify:album:1Bycvax49QfoMUpuRT7HEB
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5LfGQac0EIXyAN8aUwmNAQ
+            href: https://api.spotify.com/v1/artists/5LfGQac0EIXyAN8aUwmNAQ
+            id: 5LfGQac0EIXyAN8aUwmNAQ
+            name: The Offspring
+            type: artist
+            uri: spotify:artist:5LfGQac0EIXyAN8aUwmNAQ
+          disc_number: 1
+          duration_ms: 161066
+          explicit: false
+          external_ids:
+            isrc: USSM19806365
+          external_urls:
+            spotify: https://open.spotify.com/track/3xA8pKiJ1jpdzEgekhYRur
+          href: https://api.spotify.com/v1/tracks/3xA8pKiJ1jpdzEgekhYRur
+          id: 3xA8pKiJ1jpdzEgekhYRur
+          is_local: false
+          is_playable: true
+          name: Beheaded - 1999
+          track_number: 10
+          type: track
+          uri: spotify:track:3xA8pKiJ1jpdzEgekhYRur
+    isrc: USSM19806365

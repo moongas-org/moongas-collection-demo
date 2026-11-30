@@ -56,3 +56,72 @@ mediaFileData:
   year: 1982
   duration: 337.0057142857143
   modTime: 2026-02-19 19:44:47.171763+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1Zqngj1RHFoYW7X6PKmP2o
+    trackId: 1Zqngj1RHFoYW7X6PKmP2o
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSUG10800401&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5dbuFbrHa1SJlQhQX9OUJ2
+              href: https://api.spotify.com/v1/artists/5dbuFbrHa1SJlQhQX9OUJ2
+              id: 5dbuFbrHa1SJlQhQX9OUJ2
+              name: Don Henley
+              type: artist
+              uri: spotify:artist:5dbuFbrHa1SJlQhQX9OUJ2
+            external_urls:
+              spotify: https://open.spotify.com/album/4RFNorcvSYeK06o3DjKV4P
+            href: https://api.spotify.com/v1/albums/4RFNorcvSYeK06o3DjKV4P
+            id: 4RFNorcvSYeK06o3DjKV4P
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273eb92d8d326f4772dc2fd6cfa
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02eb92d8d326f4772dc2fd6cfa
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851eb92d8d326f4772dc2fd6cfa
+            is_playable: true
+            name: The Very Best Of
+            release_date: '2009-01-01'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:4RFNorcvSYeK06o3DjKV4P
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5dbuFbrHa1SJlQhQX9OUJ2
+            href: https://api.spotify.com/v1/artists/5dbuFbrHa1SJlQhQX9OUJ2
+            id: 5dbuFbrHa1SJlQhQX9OUJ2
+            name: Don Henley
+            type: artist
+            uri: spotify:artist:5dbuFbrHa1SJlQhQX9OUJ2
+          disc_number: 1
+          duration_ms: 336893
+          explicit: false
+          external_ids:
+            isrc: USUG10800401
+          external_urls:
+            spotify: https://open.spotify.com/track/1Zqngj1RHFoYW7X6PKmP2o
+          href: https://api.spotify.com/v1/tracks/1Zqngj1RHFoYW7X6PKmP2o
+          id: 1Zqngj1RHFoYW7X6PKmP2o
+          is_local: false
+          is_playable: true
+          name: Dirty Laundry
+          track_number: 1
+          type: track
+          uri: spotify:track:1Zqngj1RHFoYW7X6PKmP2o
+    isrc: USUG10800401

@@ -45,3 +45,72 @@ mediaFileData:
   year: 1985
   duration: 189.768
   modTime: 2025-08-30 23:41:51.252936+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1fXGaHmGufX2pu1kDeWXuv
+    trackId: 1fXGaHmGufX2pu1kDeWXuv
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSCA28500450&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5t06MTkDD3yr5LVs3YFLQC
+              href: https://api.spotify.com/v1/artists/5t06MTkDD3yr5LVs3YFLQC
+              id: 5t06MTkDD3yr5LVs3YFLQC
+              name: Divinyls
+              type: artist
+              uri: spotify:artist:5t06MTkDD3yr5LVs3YFLQC
+            external_urls:
+              spotify: https://open.spotify.com/album/1YgN7Aj8lRTqOJhxoSEIjT
+            href: https://api.spotify.com/v1/albums/1YgN7Aj8lRTqOJhxoSEIjT
+            id: 1YgN7Aj8lRTqOJhxoSEIjT
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731a81a0bd441cb9e35c85fb6e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021a81a0bd441cb9e35c85fb6e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511a81a0bd441cb9e35c85fb6e
+            is_playable: true
+            name: What A Life!
+            release_date: '1985-05-20'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:1YgN7Aj8lRTqOJhxoSEIjT
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5t06MTkDD3yr5LVs3YFLQC
+            href: https://api.spotify.com/v1/artists/5t06MTkDD3yr5LVs3YFLQC
+            id: 5t06MTkDD3yr5LVs3YFLQC
+            name: Divinyls
+            type: artist
+            uri: spotify:artist:5t06MTkDD3yr5LVs3YFLQC
+          disc_number: 1
+          duration_ms: 189733
+          explicit: false
+          external_ids:
+            isrc: USCA28500450
+          external_urls:
+            spotify: https://open.spotify.com/track/1fXGaHmGufX2pu1kDeWXuv
+          href: https://api.spotify.com/v1/tracks/1fXGaHmGufX2pu1kDeWXuv
+          id: 1fXGaHmGufX2pu1kDeWXuv
+          is_local: false
+          is_playable: true
+          name: Guillotine Day
+          track_number: 9
+          type: track
+          uri: spotify:track:1fXGaHmGufX2pu1kDeWXuv
+    isrc: USCA28500450

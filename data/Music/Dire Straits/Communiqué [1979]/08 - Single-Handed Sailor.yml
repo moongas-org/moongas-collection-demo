@@ -69,3 +69,72 @@ mediaFileData:
   year: 1979
   duration: 282.792
   modTime: 2024-01-31 01:39:50.231451+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1fBxdTUpYGQPYkOfxM9uhe
+    trackId: 1fBxdTUpYGQPYkOfxM9uhe
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBF087900665&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0WwSkZ7LtFUFjGjMZBMt6T
+              href: https://api.spotify.com/v1/artists/0WwSkZ7LtFUFjGjMZBMt6T
+              id: 0WwSkZ7LtFUFjGjMZBMt6T
+              name: Dire Straits
+              type: artist
+              uri: spotify:artist:0WwSkZ7LtFUFjGjMZBMt6T
+            external_urls:
+              spotify: https://open.spotify.com/album/6HEOoO8aHq5M88OA4teVY1
+            href: https://api.spotify.com/v1/albums/6HEOoO8aHq5M88OA4teVY1
+            id: 6HEOoO8aHq5M88OA4teVY1
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737d93116a6bcbd2ec3c79b062
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027d93116a6bcbd2ec3c79b062
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517d93116a6bcbd2ec3c79b062
+            is_playable: true
+            name: Communiqué
+            release_date: '1979-06-15'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:6HEOoO8aHq5M88OA4teVY1
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0WwSkZ7LtFUFjGjMZBMt6T
+            href: https://api.spotify.com/v1/artists/0WwSkZ7LtFUFjGjMZBMt6T
+            id: 0WwSkZ7LtFUFjGjMZBMt6T
+            name: Dire Straits
+            type: artist
+            uri: spotify:artist:0WwSkZ7LtFUFjGjMZBMt6T
+          disc_number: 1
+          duration_ms: 282760
+          explicit: false
+          external_ids:
+            isrc: GBF087900665
+          external_urls:
+            spotify: https://open.spotify.com/track/1fBxdTUpYGQPYkOfxM9uhe
+          href: https://api.spotify.com/v1/tracks/1fBxdTUpYGQPYkOfxM9uhe
+          id: 1fBxdTUpYGQPYkOfxM9uhe
+          is_local: false
+          is_playable: true
+          name: Single-Handed Sailor
+          track_number: 8
+          type: track
+          uri: spotify:track:1fBxdTUpYGQPYkOfxM9uhe
+    isrc: GBF087900665

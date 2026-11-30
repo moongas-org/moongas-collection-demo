@@ -34,3 +34,72 @@ mediaFileData:
   year: 2024
   duration: 751.64
   modTime: 2025-11-03 21:16:34.836863+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3QYhpSZ2GyoCogBYoVZg4r
+    trackId: 3QYhpSZ2GyoCogBYoVZg4r
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AFR9W12334025&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0x9HCT7ZZlOEfLSVCDi5SO
+              href: https://api.spotify.com/v1/artists/0x9HCT7ZZlOEfLSVCDi5SO
+              id: 0x9HCT7ZZlOEfLSVCDi5SO
+              name: SLIFT
+              type: artist
+              uri: spotify:artist:0x9HCT7ZZlOEfLSVCDi5SO
+            external_urls:
+              spotify: https://open.spotify.com/album/13eFPkUHYAhYQ7uSSm9It3
+            href: https://api.spotify.com/v1/albums/13eFPkUHYAhYQ7uSSm9It3
+            id: 13eFPkUHYAhYQ7uSSm9It3
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739c225c975a394c627f75d07b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029c225c975a394c627f75d07b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519c225c975a394c627f75d07b
+            is_playable: true
+            name: ILION
+            release_date: '2024-01-19'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:13eFPkUHYAhYQ7uSSm9It3
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0x9HCT7ZZlOEfLSVCDi5SO
+            href: https://api.spotify.com/v1/artists/0x9HCT7ZZlOEfLSVCDi5SO
+            id: 0x9HCT7ZZlOEfLSVCDi5SO
+            name: SLIFT
+            type: artist
+            uri: spotify:artist:0x9HCT7ZZlOEfLSVCDi5SO
+          disc_number: 1
+          duration_ms: 751640
+          explicit: false
+          external_ids:
+            isrc: FR9W12334025
+          external_urls:
+            spotify: https://open.spotify.com/track/3QYhpSZ2GyoCogBYoVZg4r
+          href: https://api.spotify.com/v1/tracks/3QYhpSZ2GyoCogBYoVZg4r
+          id: 3QYhpSZ2GyoCogBYoVZg4r
+          is_local: false
+          is_playable: true
+          name: The Words That Have Never Been Heard
+          track_number: 3
+          type: track
+          uri: spotify:track:3QYhpSZ2GyoCogBYoVZg4r
+    isrc: FR9W12334025

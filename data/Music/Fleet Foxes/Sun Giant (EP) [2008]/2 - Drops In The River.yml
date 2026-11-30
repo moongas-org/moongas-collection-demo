@@ -43,3 +43,126 @@ mediaFileData:
   year: 2008
   duration: 253.104
   modTime: 2025-01-20 21:57:29.238935+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2BsbwnwQ8IhhIAvfIT80uI
+    trackId: 2BsbwnwQ8IhhIAvfIT80uI
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSUB0878102&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4EVpmkEwrLYEg6jIsiPMIb
+              href: https://api.spotify.com/v1/artists/4EVpmkEwrLYEg6jIsiPMIb
+              id: 4EVpmkEwrLYEg6jIsiPMIb
+              name: Fleet Foxes
+              type: artist
+              uri: spotify:artist:4EVpmkEwrLYEg6jIsiPMIb
+            external_urls:
+              spotify: https://open.spotify.com/album/3vz6xBtlgVdLTRgK1CiPcF
+            href: https://api.spotify.com/v1/albums/3vz6xBtlgVdLTRgK1CiPcF
+            id: 3vz6xBtlgVdLTRgK1CiPcF
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734a8854d880d67850e1c7b98c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024a8854d880d67850e1c7b98c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514a8854d880d67850e1c7b98c
+            is_playable: true
+            name: Sun Giant
+            release_date: '2008-02-28'
+            release_date_precision: day
+            total_tracks: 5
+            type: album
+            uri: spotify:album:3vz6xBtlgVdLTRgK1CiPcF
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4EVpmkEwrLYEg6jIsiPMIb
+            href: https://api.spotify.com/v1/artists/4EVpmkEwrLYEg6jIsiPMIb
+            id: 4EVpmkEwrLYEg6jIsiPMIb
+            name: Fleet Foxes
+            type: artist
+            uri: spotify:artist:4EVpmkEwrLYEg6jIsiPMIb
+          disc_number: 1
+          duration_ms: 253080
+          explicit: false
+          external_ids:
+            isrc: USSUB0878102
+          external_urls:
+            spotify: https://open.spotify.com/track/2BsbwnwQ8IhhIAvfIT80uI
+          href: https://api.spotify.com/v1/tracks/2BsbwnwQ8IhhIAvfIT80uI
+          id: 2BsbwnwQ8IhhIAvfIT80uI
+          is_local: false
+          is_playable: true
+          name: Drops In The River
+          track_number: 2
+          type: track
+          uri: spotify:track:2BsbwnwQ8IhhIAvfIT80uI
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4EVpmkEwrLYEg6jIsiPMIb
+              href: https://api.spotify.com/v1/artists/4EVpmkEwrLYEg6jIsiPMIb
+              id: 4EVpmkEwrLYEg6jIsiPMIb
+              name: Fleet Foxes
+              type: artist
+              uri: spotify:artist:4EVpmkEwrLYEg6jIsiPMIb
+            external_urls:
+              spotify: https://open.spotify.com/album/6ou9sQOsIY5xIIX417L3ud
+            href: https://api.spotify.com/v1/albums/6ou9sQOsIY5xIIX417L3ud
+            id: 6ou9sQOsIY5xIIX417L3ud
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a36bd4a8c9d1b1b5c8c0136d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a36bd4a8c9d1b1b5c8c0136d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a36bd4a8c9d1b1b5c8c0136d
+            is_playable: true
+            name: First Collection 2006-2009
+            release_date: '2018-11-09'
+            release_date_precision: day
+            total_tracks: 30
+            type: album
+            uri: spotify:album:6ou9sQOsIY5xIIX417L3ud
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4EVpmkEwrLYEg6jIsiPMIb
+            href: https://api.spotify.com/v1/artists/4EVpmkEwrLYEg6jIsiPMIb
+            id: 4EVpmkEwrLYEg6jIsiPMIb
+            name: Fleet Foxes
+            type: artist
+            uri: spotify:artist:4EVpmkEwrLYEg6jIsiPMIb
+          disc_number: 2
+          duration_ms: 253080
+          explicit: false
+          external_ids:
+            isrc: USSUB0878102
+          external_urls:
+            spotify: https://open.spotify.com/track/129ziQrqgGBdNnhrRkGW4L
+          href: https://api.spotify.com/v1/tracks/129ziQrqgGBdNnhrRkGW4L
+          id: 129ziQrqgGBdNnhrRkGW4L
+          is_local: false
+          is_playable: true
+          name: Drops In The River
+          track_number: 2
+          type: track
+          uri: spotify:track:129ziQrqgGBdNnhrRkGW4L
+    isrc: USSUB0878102

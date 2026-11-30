@@ -75,3 +75,288 @@ mediaFileData:
   year: 1973
   duration: 209.8677551020408
   modTime: 2025-12-28 18:54:01.720449+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0ZGyV1Tycf8I4LxiLY5DkA
+    trackId: 0ZGyV1Tycf8I4LxiLY5DkA
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSWB19903511&type=track
+        limit: 5
+        next: https://api.spotify.com/v1/search?offset=5&limit=5&query=isrc%3AUSWB19903511&type=track
+        offset: 0
+        previous:
+        total: 11
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/2dpirMVpZGMvdpZAfMUOAT
+            href: https://api.spotify.com/v1/albums/2dpirMVpZGMvdpZAfMUOAT
+            id: 2dpirMVpZGMvdpZAfMUOAT
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737609439399a877ad4c0b73f2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027609439399a877ad4c0b73f2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517609439399a877ad4c0b73f2
+            is_playable: true
+            name: 70's Rock Classics
+            release_date: '2021-01-02'
+            release_date_precision: day
+            total_tracks: 58
+            type: album
+            uri: spotify:album:2dpirMVpZGMvdpZAfMUOAT
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2AM4ilv6UzW0uMRuqKtDgN
+            href: https://api.spotify.com/v1/artists/2AM4ilv6UzW0uMRuqKtDgN
+            id: 2AM4ilv6UzW0uMRuqKtDgN
+            name: ZZ Top
+            type: artist
+            uri: spotify:artist:2AM4ilv6UzW0uMRuqKtDgN
+          disc_number: 1
+          duration_ms: 234106
+          explicit: false
+          external_ids:
+            isrc: USWB19903511
+          external_urls:
+            spotify: https://open.spotify.com/track/0ZGyV1Tycf8I4LxiLY5DkA
+          href: https://api.spotify.com/v1/tracks/0ZGyV1Tycf8I4LxiLY5DkA
+          id: 0ZGyV1Tycf8I4LxiLY5DkA
+          is_local: false
+          is_playable: true
+          name: La Grange
+          track_number: 2
+          type: track
+          uri: spotify:track:0ZGyV1Tycf8I4LxiLY5DkA
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2AM4ilv6UzW0uMRuqKtDgN
+              href: https://api.spotify.com/v1/artists/2AM4ilv6UzW0uMRuqKtDgN
+              id: 2AM4ilv6UzW0uMRuqKtDgN
+              name: ZZ Top
+              type: artist
+              uri: spotify:artist:2AM4ilv6UzW0uMRuqKtDgN
+            external_urls:
+              spotify: https://open.spotify.com/album/7AKBeJDSnTiCMjhWhvwhUW
+            href: https://api.spotify.com/v1/albums/7AKBeJDSnTiCMjhWhvwhUW
+            id: 7AKBeJDSnTiCMjhWhvwhUW
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cb60a11ec1dc709fad083c5e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cb60a11ec1dc709fad083c5e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cb60a11ec1dc709fad083c5e
+            is_playable: true
+            name: The ZZ Top Sixpack
+            release_date: '1987-01-01'
+            release_date_precision: day
+            total_tracks: 59
+            type: album
+            uri: spotify:album:7AKBeJDSnTiCMjhWhvwhUW
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2AM4ilv6UzW0uMRuqKtDgN
+            href: https://api.spotify.com/v1/artists/2AM4ilv6UzW0uMRuqKtDgN
+            id: 2AM4ilv6UzW0uMRuqKtDgN
+            name: ZZ Top
+            type: artist
+            uri: spotify:artist:2AM4ilv6UzW0uMRuqKtDgN
+          disc_number: 1
+          duration_ms: 234106
+          explicit: false
+          external_ids:
+            isrc: USWB19903511
+          external_urls:
+            spotify: https://open.spotify.com/track/2Ja96UmPNkP8vyQ6YQqM7O
+          href: https://api.spotify.com/v1/tracks/2Ja96UmPNkP8vyQ6YQqM7O
+          id: 2Ja96UmPNkP8vyQ6YQqM7O
+          is_local: false
+          is_playable: true
+          name: La Grange
+          track_number: 28
+          type: track
+          uri: spotify:track:2Ja96UmPNkP8vyQ6YQqM7O
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/3SVRRiwSKE0nHxs8yIrcob
+            href: https://api.spotify.com/v1/albums/3SVRRiwSKE0nHxs8yIrcob
+            id: 3SVRRiwSKE0nHxs8yIrcob
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273836d38f47aae42716fec845e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02836d38f47aae42716fec845e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851836d38f47aae42716fec845e
+            is_playable: true
+            name: Classic Rock Hits
+            release_date: '2021-06-18'
+            release_date_precision: day
+            total_tracks: 50
+            type: album
+            uri: spotify:album:3SVRRiwSKE0nHxs8yIrcob
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2AM4ilv6UzW0uMRuqKtDgN
+            href: https://api.spotify.com/v1/artists/2AM4ilv6UzW0uMRuqKtDgN
+            id: 2AM4ilv6UzW0uMRuqKtDgN
+            name: ZZ Top
+            type: artist
+            uri: spotify:artist:2AM4ilv6UzW0uMRuqKtDgN
+          disc_number: 1
+          duration_ms: 234106
+          explicit: false
+          external_ids:
+            isrc: USWB19903511
+          external_urls:
+            spotify: https://open.spotify.com/track/0lORIEQ4LUjhxwKP3zmY0k
+          href: https://api.spotify.com/v1/tracks/0lORIEQ4LUjhxwKP3zmY0k
+          id: 0lORIEQ4LUjhxwKP3zmY0k
+          is_local: false
+          is_playable: true
+          name: La Grange
+          track_number: 3
+          type: track
+          uri: spotify:track:0lORIEQ4LUjhxwKP3zmY0k
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/2u2U1DWfYXhRpFRps3ZTKT
+            href: https://api.spotify.com/v1/albums/2u2U1DWfYXhRpFRps3ZTKT
+            id: 2u2U1DWfYXhRpFRps3ZTKT
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733a5644f0b0f73060dcb51951
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023a5644f0b0f73060dcb51951
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513a5644f0b0f73060dcb51951
+            is_playable: true
+            name: Old School Rock
+            release_date: '2022-05-06'
+            release_date_precision: day
+            total_tracks: 28
+            type: album
+            uri: spotify:album:2u2U1DWfYXhRpFRps3ZTKT
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2AM4ilv6UzW0uMRuqKtDgN
+            href: https://api.spotify.com/v1/artists/2AM4ilv6UzW0uMRuqKtDgN
+            id: 2AM4ilv6UzW0uMRuqKtDgN
+            name: ZZ Top
+            type: artist
+            uri: spotify:artist:2AM4ilv6UzW0uMRuqKtDgN
+          disc_number: 1
+          duration_ms: 234106
+          explicit: false
+          external_ids:
+            isrc: USWB19903511
+          external_urls:
+            spotify: https://open.spotify.com/track/3RdQasJQh2JQNo0G4TqAaT
+          href: https://api.spotify.com/v1/tracks/3RdQasJQh2JQNo0G4TqAaT
+          id: 3RdQasJQh2JQNo0G4TqAaT
+          is_local: false
+          is_playable: true
+          name: La Grange
+          track_number: 8
+          type: track
+          uri: spotify:track:3RdQasJQh2JQNo0G4TqAaT
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2AM4ilv6UzW0uMRuqKtDgN
+              href: https://api.spotify.com/v1/artists/2AM4ilv6UzW0uMRuqKtDgN
+              id: 2AM4ilv6UzW0uMRuqKtDgN
+              name: ZZ Top
+              type: artist
+              uri: spotify:artist:2AM4ilv6UzW0uMRuqKtDgN
+            external_urls:
+              spotify: https://open.spotify.com/album/2i4AWkzwhW5cOBqRHeg6bO
+            href: https://api.spotify.com/v1/albums/2i4AWkzwhW5cOBqRHeg6bO
+            id: 2i4AWkzwhW5cOBqRHeg6bO
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737798e81997899979da0af7ff
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027798e81997899979da0af7ff
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517798e81997899979da0af7ff
+            is_playable: true
+            name: 'Hi Five: ZZ Top'
+            release_date: '2005-07-19'
+            release_date_precision: day
+            total_tracks: 5
+            type: album
+            uri: spotify:album:2i4AWkzwhW5cOBqRHeg6bO
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2AM4ilv6UzW0uMRuqKtDgN
+            href: https://api.spotify.com/v1/artists/2AM4ilv6UzW0uMRuqKtDgN
+            id: 2AM4ilv6UzW0uMRuqKtDgN
+            name: ZZ Top
+            type: artist
+            uri: spotify:artist:2AM4ilv6UzW0uMRuqKtDgN
+          disc_number: 1
+          duration_ms: 234106
+          explicit: false
+          external_ids:
+            isrc: USWB19903511
+          external_urls:
+            spotify: https://open.spotify.com/track/6y1t8wWcfeiqLrl5uVdBOd
+          href: https://api.spotify.com/v1/tracks/6y1t8wWcfeiqLrl5uVdBOd
+          id: 6y1t8wWcfeiqLrl5uVdBOd
+          is_local: false
+          is_playable: true
+          name: La Grange
+          track_number: 3
+          type: track
+          uri: spotify:track:6y1t8wWcfeiqLrl5uVdBOd
+    isrc: USWB19903511

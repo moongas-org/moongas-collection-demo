@@ -42,3 +42,72 @@ mediaFileData:
   year: 2018
   duration: 205.05333333333334
   modTime: 2023-06-02 02:48:44+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6GQEhwaBBC1E2pzlRlGity
+    trackId: 6GQEhwaBBC1E2pzlRlGity
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AFRU702000069&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3oKRxpszQKUjjaHz388fVA
+              href: https://api.spotify.com/v1/artists/3oKRxpszQKUjjaHz388fVA
+              id: 3oKRxpszQKUjjaHz388fVA
+              name: Parcels
+              type: artist
+              uri: spotify:artist:3oKRxpszQKUjjaHz388fVA
+            external_urls:
+              spotify: https://open.spotify.com/album/4ckyPfMqe26PrOgEWdjWns
+            href: https://api.spotify.com/v1/albums/4ckyPfMqe26PrOgEWdjWns
+            id: 4ckyPfMqe26PrOgEWdjWns
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738a39d1a2a747e9c7336a25ce
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028a39d1a2a747e9c7336a25ce
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518a39d1a2a747e9c7336a25ce
+            is_playable: true
+            name: Live Vol. 1
+            release_date: '2020-04-29'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:4ckyPfMqe26PrOgEWdjWns
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3oKRxpszQKUjjaHz388fVA
+            href: https://api.spotify.com/v1/artists/3oKRxpszQKUjjaHz388fVA
+            id: 3oKRxpszQKUjjaHz388fVA
+            name: Parcels
+            type: artist
+            uri: spotify:artist:3oKRxpszQKUjjaHz388fVA
+          disc_number: 1
+          duration_ms: 205116
+          explicit: false
+          external_ids:
+            isrc: FRU702000069
+          external_urls:
+            spotify: https://open.spotify.com/track/6GQEhwaBBC1E2pzlRlGity
+          href: https://api.spotify.com/v1/tracks/6GQEhwaBBC1E2pzlRlGity
+          id: 6GQEhwaBBC1E2pzlRlGity
+          is_local: false
+          is_playable: true
+          name: Comedown - from Hansa Studios, Berlin
+          track_number: 4
+          type: track
+          uri: spotify:track:6GQEhwaBBC1E2pzlRlGity
+    isrc: FRU702000069

@@ -45,3 +45,126 @@ mediaFileData:
   year: 1975
   duration: 438.816
   modTime: 2024-02-20 21:16:05.066620+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4pTJDVolJq6Xc7PbATyzTv
+    trackId: 4pTJDVolJq6Xc7PbATyzTv
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSRH10299838&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3iDD7bnsjL9J4fO298r0L0
+              href: https://api.spotify.com/v1/artists/3iDD7bnsjL9J4fO298r0L0
+              id: 3iDD7bnsjL9J4fO298r0L0
+              name: Chicago
+              type: artist
+              uri: spotify:artist:3iDD7bnsjL9J4fO298r0L0
+            external_urls:
+              spotify: https://open.spotify.com/album/2DwjsmRTd3lcWYsemS6Oax
+            href: https://api.spotify.com/v1/albums/2DwjsmRTd3lcWYsemS6Oax
+            id: 2DwjsmRTd3lcWYsemS6Oax
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734820e7c4a2998d0a06eea546
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024820e7c4a2998d0a06eea546
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514820e7c4a2998d0a06eea546
+            is_playable: true
+            name: Chicago VIII (Expanded & Remastered)
+            release_date: '1975'
+            release_date_precision: year
+            total_tracks: 13
+            type: album
+            uri: spotify:album:2DwjsmRTd3lcWYsemS6Oax
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3iDD7bnsjL9J4fO298r0L0
+            href: https://api.spotify.com/v1/artists/3iDD7bnsjL9J4fO298r0L0
+            id: 3iDD7bnsjL9J4fO298r0L0
+            name: Chicago
+            type: artist
+            uri: spotify:artist:3iDD7bnsjL9J4fO298r0L0
+          disc_number: 1
+          duration_ms: 438773
+          explicit: false
+          external_ids:
+            isrc: USRH10299838
+          external_urls:
+            spotify: https://open.spotify.com/track/4pTJDVolJq6Xc7PbATyzTv
+          href: https://api.spotify.com/v1/tracks/4pTJDVolJq6Xc7PbATyzTv
+          id: 4pTJDVolJq6Xc7PbATyzTv
+          is_local: false
+          is_playable: true
+          name: Oh, Thank You Great Spirit
+          track_number: 7
+          type: track
+          uri: spotify:track:4pTJDVolJq6Xc7PbATyzTv
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3iDD7bnsjL9J4fO298r0L0
+              href: https://api.spotify.com/v1/artists/3iDD7bnsjL9J4fO298r0L0
+              id: 3iDD7bnsjL9J4fO298r0L0
+              name: Chicago
+              type: artist
+              uri: spotify:artist:3iDD7bnsjL9J4fO298r0L0
+            external_urls:
+              spotify: https://open.spotify.com/album/0W9z1PXTfEPCU6pT8yFxqF
+            href: https://api.spotify.com/v1/albums/0W9z1PXTfEPCU6pT8yFxqF
+            id: 0W9z1PXTfEPCU6pT8yFxqF
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27338d4ae59ce1626f3880e6c3b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0238d4ae59ce1626f3880e6c3b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485138d4ae59ce1626f3880e6c3b
+            is_playable: true
+            name: The Studio Albums 1969-1978 (Vol. 1)
+            release_date: '2015-07-10'
+            release_date_precision: day
+            total_tracks: 151
+            type: album
+            uri: spotify:album:0W9z1PXTfEPCU6pT8yFxqF
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3iDD7bnsjL9J4fO298r0L0
+            href: https://api.spotify.com/v1/artists/3iDD7bnsjL9J4fO298r0L0
+            id: 3iDD7bnsjL9J4fO298r0L0
+            name: Chicago
+            type: artist
+            uri: spotify:artist:3iDD7bnsjL9J4fO298r0L0
+          disc_number: 7
+          duration_ms: 438773
+          explicit: false
+          external_ids:
+            isrc: USRH10299838
+          external_urls:
+            spotify: https://open.spotify.com/track/60edrJwRLI7utWZx5dO3aj
+          href: https://api.spotify.com/v1/tracks/60edrJwRLI7utWZx5dO3aj
+          id: 60edrJwRLI7utWZx5dO3aj
+          is_local: false
+          is_playable: true
+          name: Oh, Thank You Great Spirit
+          track_number: 7
+          type: track
+          uri: spotify:track:60edrJwRLI7utWZx5dO3aj
+    isrc: USRH10299838

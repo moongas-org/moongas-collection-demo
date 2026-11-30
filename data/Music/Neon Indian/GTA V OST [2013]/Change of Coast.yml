@@ -54,3 +54,72 @@ mediaFileData:
   year: 2013
   duration: 192.96
   modTime: 2023-11-27 23:03:27.505463+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7kxOafRA4u3NQFFrLZIOu3
+    trackId: 7kxOafRA4u3NQFFrLZIOu3
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3ATCABQ1372649&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/31QCnHMnS7Cb4UdJkubgrr
+            href: https://api.spotify.com/v1/albums/31QCnHMnS7Cb4UdJkubgrr
+            id: 31QCnHMnS7Cb4UdJkubgrr
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273707fe4c159f0384c613dc4d2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02707fe4c159f0384c613dc4d2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851707fe4c159f0384c613dc4d2
+            is_playable: true
+            name: 'The Music of Grand Theft Auto V, Vol. 1: Original Music'
+            release_date: '2013-09-24'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:31QCnHMnS7Cb4UdJkubgrr
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0KydPQPUUoTNhmiHKOg5Er
+            href: https://api.spotify.com/v1/artists/0KydPQPUUoTNhmiHKOg5Er
+            id: 0KydPQPUUoTNhmiHKOg5Er
+            name: Neon Indian
+            type: artist
+            uri: spotify:artist:0KydPQPUUoTNhmiHKOg5Er
+          disc_number: 1
+          duration_ms: 192733
+          explicit: false
+          external_ids:
+            isrc: TCABQ1372649
+          external_urls:
+            spotify: https://open.spotify.com/track/7kxOafRA4u3NQFFrLZIOu3
+          href: https://api.spotify.com/v1/tracks/7kxOafRA4u3NQFFrLZIOu3
+          id: 7kxOafRA4u3NQFFrLZIOu3
+          is_local: false
+          is_playable: true
+          name: Change Of Coast
+          track_number: 4
+          type: track
+          uri: spotify:track:7kxOafRA4u3NQFFrLZIOu3
+    isrc: TCABQ1372649

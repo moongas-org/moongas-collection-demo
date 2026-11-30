@@ -84,3 +84,72 @@ mediaFileData:
   year: 1978
   duration: 253.464
   modTime: 2024-02-01 01:07:50.491923+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7f8mgCngOGhoRNAmhN6GIo
+    trackId: 7f8mgCngOGhoRNAmhN6GIo
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBF089601039&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0WwSkZ7LtFUFjGjMZBMt6T
+              href: https://api.spotify.com/v1/artists/0WwSkZ7LtFUFjGjMZBMt6T
+              id: 0WwSkZ7LtFUFjGjMZBMt6T
+              name: Dire Straits
+              type: artist
+              uri: spotify:artist:0WwSkZ7LtFUFjGjMZBMt6T
+            external_urls:
+              spotify: https://open.spotify.com/album/4dKdxly4ji1vfl7sEYuqBe
+            href: https://api.spotify.com/v1/albums/4dKdxly4ji1vfl7sEYuqBe
+            id: 4dKdxly4ji1vfl7sEYuqBe
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27305b07080bdc2dd0e2cf6f008
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0205b07080bdc2dd0e2cf6f008
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485105b07080bdc2dd0e2cf6f008
+            is_playable: true
+            name: Dire Straits
+            release_date: '1978-10-07'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:4dKdxly4ji1vfl7sEYuqBe
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0WwSkZ7LtFUFjGjMZBMt6T
+            href: https://api.spotify.com/v1/artists/0WwSkZ7LtFUFjGjMZBMt6T
+            id: 0WwSkZ7LtFUFjGjMZBMt6T
+            name: Dire Straits
+            type: artist
+            uri: spotify:artist:0WwSkZ7LtFUFjGjMZBMt6T
+          disc_number: 1
+          duration_ms: 253426
+          explicit: false
+          external_ids:
+            isrc: GBF089601039
+          external_urls:
+            spotify: https://open.spotify.com/track/7f8mgCngOGhoRNAmhN6GIo
+          href: https://api.spotify.com/v1/tracks/7f8mgCngOGhoRNAmhN6GIo
+          id: 7f8mgCngOGhoRNAmhN6GIo
+          is_local: false
+          is_playable: true
+          name: Six Blade Knife
+          track_number: 4
+          type: track
+          uri: spotify:track:7f8mgCngOGhoRNAmhN6GIo
+    isrc: GBF089601039

@@ -41,3 +41,126 @@ mediaFileData:
   year: 2017
   duration: 255.6
   modTime: 2023-05-30 10:31:38+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6aNwbCxOHhSSfD42CbZlQA
+    trackId: 6aNwbCxOHhSSfD42CbZlQA
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBYEJ1100223&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/77mJc3M7ZT5oOVM7gNdXim
+              href: https://api.spotify.com/v1/artists/77mJc3M7ZT5oOVM7gNdXim
+              id: 77mJc3M7ZT5oOVM7gNdXim
+              name: Her's
+              type: artist
+              uri: spotify:artist:77mJc3M7ZT5oOVM7gNdXim
+            external_urls:
+              spotify: https://open.spotify.com/album/7rTvsHCbQASThlNMjZH5b7
+            href: https://api.spotify.com/v1/albums/7rTvsHCbQASThlNMjZH5b7
+            id: 7rTvsHCbQASThlNMjZH5b7
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cd96562ee4d171b69231af16
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cd96562ee4d171b69231af16
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cd96562ee4d171b69231af16
+            is_playable: true
+            name: What Once Was
+            release_date: '2016-04-29'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:7rTvsHCbQASThlNMjZH5b7
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/77mJc3M7ZT5oOVM7gNdXim
+            href: https://api.spotify.com/v1/artists/77mJc3M7ZT5oOVM7gNdXim
+            id: 77mJc3M7ZT5oOVM7gNdXim
+            name: Her's
+            type: artist
+            uri: spotify:artist:77mJc3M7ZT5oOVM7gNdXim
+          disc_number: 1
+          duration_ms: 255067
+          explicit: false
+          external_ids:
+            isrc: GBYEJ1100223
+          external_urls:
+            spotify: https://open.spotify.com/track/6aNwbCxOHhSSfD42CbZlQA
+          href: https://api.spotify.com/v1/tracks/6aNwbCxOHhSSfD42CbZlQA
+          id: 6aNwbCxOHhSSfD42CbZlQA
+          is_local: false
+          is_playable: true
+          name: What Once Was
+          track_number: 1
+          type: track
+          uri: spotify:track:6aNwbCxOHhSSfD42CbZlQA
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/77mJc3M7ZT5oOVM7gNdXim
+              href: https://api.spotify.com/v1/artists/77mJc3M7ZT5oOVM7gNdXim
+              id: 77mJc3M7ZT5oOVM7gNdXim
+              name: Her's
+              type: artist
+              uri: spotify:artist:77mJc3M7ZT5oOVM7gNdXim
+            external_urls:
+              spotify: https://open.spotify.com/album/03gwRG5IvkStFnjPmgjElw
+            href: https://api.spotify.com/v1/albums/03gwRG5IvkStFnjPmgjElw
+            id: 03gwRG5IvkStFnjPmgjElw
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273fc1bc1cf80c431c2bdbde601
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02fc1bc1cf80c431c2bdbde601
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851fc1bc1cf80c431c2bdbde601
+            is_playable: true
+            name: Songs of Her's
+            release_date: '2017-05-12'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:03gwRG5IvkStFnjPmgjElw
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/77mJc3M7ZT5oOVM7gNdXim
+            href: https://api.spotify.com/v1/artists/77mJc3M7ZT5oOVM7gNdXim
+            id: 77mJc3M7ZT5oOVM7gNdXim
+            name: Her's
+            type: artist
+            uri: spotify:artist:77mJc3M7ZT5oOVM7gNdXim
+          disc_number: 1
+          duration_ms: 255067
+          explicit: false
+          external_ids:
+            isrc: GBYEJ1100223
+          external_urls:
+            spotify: https://open.spotify.com/track/1XrSjpNe49IiygZfzb74pk
+          href: https://api.spotify.com/v1/tracks/1XrSjpNe49IiygZfzb74pk
+          id: 1XrSjpNe49IiygZfzb74pk
+          is_local: false
+          is_playable: true
+          name: What Once Was
+          track_number: 7
+          type: track
+          uri: spotify:track:1XrSjpNe49IiygZfzb74pk
+    isrc: GBYEJ1100223

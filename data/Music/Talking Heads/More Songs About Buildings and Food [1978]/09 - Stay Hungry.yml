@@ -62,3 +62,72 @@ mediaFileData:
   year: 1978
   duration: 160.6008163265306
   modTime: 2023-04-23 15:37:20.050000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7nYbBKeLOs3tw6XSmOrC2W
+    trackId: 7nYbBKeLOs3tw6XSmOrC2W
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSWB10503185&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/6jIH6Rf7LaYYXsxgPmO5op
+            href: https://api.spotify.com/v1/albums/6jIH6Rf7LaYYXsxgPmO5op
+            id: 6jIH6Rf7LaYYXsxgPmO5op
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27396f4eb783c69885139b83822
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0296f4eb783c69885139b83822
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485196f4eb783c69885139b83822
+            is_playable: true
+            name: Spirit of Punk
+            release_date: '2021-08-13'
+            release_date_precision: day
+            total_tracks: 26
+            type: album
+            uri: spotify:album:6jIH6Rf7LaYYXsxgPmO5op
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2x9SpqnPi8rlE9pjHBwmSC
+            href: https://api.spotify.com/v1/artists/2x9SpqnPi8rlE9pjHBwmSC
+            id: 2x9SpqnPi8rlE9pjHBwmSC
+            name: Talking Heads
+            type: artist
+            uri: spotify:artist:2x9SpqnPi8rlE9pjHBwmSC
+          disc_number: 1
+          duration_ms: 159933
+          explicit: false
+          external_ids:
+            isrc: USWB10503185
+          external_urls:
+            spotify: https://open.spotify.com/track/7nYbBKeLOs3tw6XSmOrC2W
+          href: https://api.spotify.com/v1/tracks/7nYbBKeLOs3tw6XSmOrC2W
+          id: 7nYbBKeLOs3tw6XSmOrC2W
+          is_local: false
+          is_playable: true
+          name: Stay Hungry - 2005 Remastered Version
+          track_number: 1
+          type: track
+          uri: spotify:track:7nYbBKeLOs3tw6XSmOrC2W
+    isrc: USWB10503185

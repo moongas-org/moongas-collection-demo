@@ -49,3 +49,72 @@ mediaFileData:
   year: 1993
   duration: 244.872
   modTime: 2025-01-09 21:34:16.508646+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0Na0X6NSX0s6Qg8BbdEVoJ
+    trackId: 0Na0X6NSX0s6Qg8BbdEVoJ
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSPO19350019&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3Mcii5XWf6E0lrY3Uky4cA
+              href: https://api.spotify.com/v1/artists/3Mcii5XWf6E0lrY3Uky4cA
+              id: 3Mcii5XWf6E0lrY3Uky4cA
+              name: Ice Cube
+              type: artist
+              uri: spotify:artist:3Mcii5XWf6E0lrY3Uky4cA
+            external_urls:
+              spotify: https://open.spotify.com/album/21JMRGrW8P50U4005RiFGy
+            href: https://api.spotify.com/v1/albums/21JMRGrW8P50U4005RiFGy
+            id: 21JMRGrW8P50U4005RiFGy
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27336e6691a0db057b9dd6f9f9a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0236e6691a0db057b9dd6f9f9a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485136e6691a0db057b9dd6f9f9a
+            is_playable: true
+            name: Lethal Injection
+            release_date: '1993-12-07'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:21JMRGrW8P50U4005RiFGy
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3Mcii5XWf6E0lrY3Uky4cA
+            href: https://api.spotify.com/v1/artists/3Mcii5XWf6E0lrY3Uky4cA
+            id: 3Mcii5XWf6E0lrY3Uky4cA
+            name: Ice Cube
+            type: artist
+            uri: spotify:artist:3Mcii5XWf6E0lrY3Uky4cA
+          disc_number: 1
+          duration_ms: 228437
+          explicit: false
+          external_ids:
+            isrc: USPO19350019
+          external_urls:
+            spotify: https://open.spotify.com/track/0Na0X6NSX0s6Qg8BbdEVoJ
+          href: https://api.spotify.com/v1/tracks/0Na0X6NSX0s6Qg8BbdEVoJ
+          id: 0Na0X6NSX0s6Qg8BbdEVoJ
+          is_local: false
+          is_playable: true
+          name: Lil Ass Gee
+          track_number: 8
+          type: track
+          uri: spotify:track:0Na0X6NSX0s6Qg8BbdEVoJ
+    isrc: USPO19350019

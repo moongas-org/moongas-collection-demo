@@ -144,3 +144,72 @@ mediaFileData:
   year: 2007
   duration: 223.608125
   modTime: 2023-09-24 10:32:24+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2OxWC0Ogum6NaTFOloQ3fM
+    trackId: 2OxWC0Ogum6NaTFOloQ3fM
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM10801600&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5ddMJ3jMnizkvQIHcq2tZS
+              href: https://api.spotify.com/v1/artists/5ddMJ3jMnizkvQIHcq2tZS
+              id: 5ddMJ3jMnizkvQIHcq2tZS
+              name: iCarly Cast
+              type: artist
+              uri: spotify:artist:5ddMJ3jMnizkvQIHcq2tZS
+            external_urls:
+              spotify: https://open.spotify.com/album/2tS4a5yrlCD880xlz7N1S9
+            href: https://api.spotify.com/v1/albums/2tS4a5yrlCD880xlz7N1S9
+            id: 2tS4a5yrlCD880xlz7N1S9
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736dfd302de3b93c4acabb0fc5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026dfd302de3b93c4acabb0fc5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516dfd302de3b93c4acabb0fc5
+            is_playable: true
+            name: iCarly - Music From and Inspired by the Hit TV Show
+            release_date: '2008-06-10'
+            release_date_precision: day
+            total_tracks: 29
+            type: album
+            uri: spotify:album:2tS4a5yrlCD880xlz7N1S9
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6S0dmVVn4udvppDhZIWxCr
+            href: https://api.spotify.com/v1/artists/6S0dmVVn4udvppDhZIWxCr
+            id: 6S0dmVVn4udvppDhZIWxCr
+            name: Sean Kingston
+            type: artist
+            uri: spotify:artist:6S0dmVVn4udvppDhZIWxCr
+          disc_number: 1
+          duration_ms: 223840
+          explicit: false
+          external_ids:
+            isrc: USSM10801600
+          external_urls:
+            spotify: https://open.spotify.com/track/2OxWC0Ogum6NaTFOloQ3fM
+          href: https://api.spotify.com/v1/tracks/2OxWC0Ogum6NaTFOloQ3fM
+          id: 2OxWC0Ogum6NaTFOloQ3fM
+          is_local: false
+          is_playable: true
+          name: Beautiful Girls - Nickelodeon Mix
+          track_number: 8
+          type: track
+          uri: spotify:track:2OxWC0Ogum6NaTFOloQ3fM
+    isrc: USSM10801600

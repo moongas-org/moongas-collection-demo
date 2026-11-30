@@ -79,3 +79,288 @@ mediaFileData:
   year: 2006
   duration: 192.18285714285713
   modTime: 2023-08-06 16:40:28+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4wzjNqjKAKDU82e8uMhzmr
+    trackId: 4wzjNqjKAKDU82e8uMhzmr
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSVI20600108&type=track
+        limit: 5
+        next: https://api.spotify.com/v1/search?offset=5&limit=5&query=isrc%3AUSVI20600108&type=track
+        offset: 0
+        previous:
+        total: 25
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1SImpQO0GbjRgvlwCcCtFo
+              href: https://api.spotify.com/v1/artists/1SImpQO0GbjRgvlwCcCtFo
+              id: 1SImpQO0GbjRgvlwCcCtFo
+              name: The Red Jumpsuit Apparatus
+              type: artist
+              uri: spotify:artist:1SImpQO0GbjRgvlwCcCtFo
+            external_urls:
+              spotify: https://open.spotify.com/album/6TyPSzd5rA2rQ9yLJJ1Gg2
+            href: https://api.spotify.com/v1/albums/6TyPSzd5rA2rQ9yLJJ1Gg2
+            id: 6TyPSzd5rA2rQ9yLJJ1Gg2
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f98edbc89407338a90437d34
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f98edbc89407338a90437d34
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f98edbc89407338a90437d34
+            is_playable: true
+            name: Don't You Fake It
+            release_date: '2006-01-01'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:6TyPSzd5rA2rQ9yLJJ1Gg2
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1SImpQO0GbjRgvlwCcCtFo
+            href: https://api.spotify.com/v1/artists/1SImpQO0GbjRgvlwCcCtFo
+            id: 1SImpQO0GbjRgvlwCcCtFo
+            name: The Red Jumpsuit Apparatus
+            type: artist
+            uri: spotify:artist:1SImpQO0GbjRgvlwCcCtFo
+          disc_number: 1
+          duration_ms: 192000
+          explicit: false
+          external_ids:
+            isrc: USVI20600108
+          external_urls:
+            spotify: https://open.spotify.com/track/4wzjNqjKAKDU82e8uMhzmr
+          href: https://api.spotify.com/v1/tracks/4wzjNqjKAKDU82e8uMhzmr
+          id: 4wzjNqjKAKDU82e8uMhzmr
+          is_local: false
+          is_playable: true
+          name: Face Down
+          track_number: 4
+          type: track
+          uri: spotify:track:4wzjNqjKAKDU82e8uMhzmr
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/5M3JyZ4RevbMaFweqzmYtt
+            href: https://api.spotify.com/v1/albums/5M3JyZ4RevbMaFweqzmYtt
+            id: 5M3JyZ4RevbMaFweqzmYtt
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27396b2c8a7fad13351ac1921c9
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0296b2c8a7fad13351ac1921c9
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485196b2c8a7fad13351ac1921c9
+            is_playable: true
+            name: Punk Rock Classics
+            release_date: '2026-07-03'
+            release_date_precision: day
+            total_tracks: 80
+            type: album
+            uri: spotify:album:5M3JyZ4RevbMaFweqzmYtt
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1SImpQO0GbjRgvlwCcCtFo
+            href: https://api.spotify.com/v1/artists/1SImpQO0GbjRgvlwCcCtFo
+            id: 1SImpQO0GbjRgvlwCcCtFo
+            name: The Red Jumpsuit Apparatus
+            type: artist
+            uri: spotify:artist:1SImpQO0GbjRgvlwCcCtFo
+          disc_number: 1
+          duration_ms: 192000
+          explicit: false
+          external_ids:
+            isrc: USVI20600108
+          external_urls:
+            spotify: https://open.spotify.com/track/71K7y77nSocARSLOPs1uuV
+          href: https://api.spotify.com/v1/tracks/71K7y77nSocARSLOPs1uuV
+          id: 71K7y77nSocARSLOPs1uuV
+          is_local: false
+          is_playable: true
+          name: Face Down
+          track_number: 7
+          type: track
+          uri: spotify:track:71K7y77nSocARSLOPs1uuV
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/0p0Eep3VnriWfmmOH7qNk2
+            href: https://api.spotify.com/v1/albums/0p0Eep3VnriWfmmOH7qNk2
+            id: 0p0Eep3VnriWfmmOH7qNk2
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27302e3a9c3b10ade4f605812a1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0202e3a9c3b10ade4f605812a1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485102e3a9c3b10ade4f605812a1
+            is_playable: true
+            name: Rock Classics For Gaming
+            release_date: '2023-09-15'
+            release_date_precision: day
+            total_tracks: 30
+            type: album
+            uri: spotify:album:0p0Eep3VnriWfmmOH7qNk2
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1SImpQO0GbjRgvlwCcCtFo
+            href: https://api.spotify.com/v1/artists/1SImpQO0GbjRgvlwCcCtFo
+            id: 1SImpQO0GbjRgvlwCcCtFo
+            name: The Red Jumpsuit Apparatus
+            type: artist
+            uri: spotify:artist:1SImpQO0GbjRgvlwCcCtFo
+          disc_number: 1
+          duration_ms: 192000
+          explicit: false
+          external_ids:
+            isrc: USVI20600108
+          external_urls:
+            spotify: https://open.spotify.com/track/0kvTXeEMoOmu6IOmXHxd02
+          href: https://api.spotify.com/v1/tracks/0kvTXeEMoOmu6IOmXHxd02
+          id: 0kvTXeEMoOmu6IOmXHxd02
+          is_local: false
+          is_playable: true
+          name: Face Down
+          track_number: 20
+          type: track
+          uri: spotify:track:0kvTXeEMoOmu6IOmXHxd02
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/1UTN29UdASaSUhghCrIMLA
+            href: https://api.spotify.com/v1/albums/1UTN29UdASaSUhghCrIMLA
+            id: 1UTN29UdASaSUhghCrIMLA
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ef3a500ea8541619a8f2217d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ef3a500ea8541619a8f2217d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ef3a500ea8541619a8f2217d
+            is_playable: true
+            name: Emo Songs Everybody Knows
+            release_date: '2025-10-31'
+            release_date_precision: day
+            total_tracks: 50
+            type: album
+            uri: spotify:album:1UTN29UdASaSUhghCrIMLA
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1SImpQO0GbjRgvlwCcCtFo
+            href: https://api.spotify.com/v1/artists/1SImpQO0GbjRgvlwCcCtFo
+            id: 1SImpQO0GbjRgvlwCcCtFo
+            name: The Red Jumpsuit Apparatus
+            type: artist
+            uri: spotify:artist:1SImpQO0GbjRgvlwCcCtFo
+          disc_number: 1
+          duration_ms: 192000
+          explicit: false
+          external_ids:
+            isrc: USVI20600108
+          external_urls:
+            spotify: https://open.spotify.com/track/4qll168derK4dq1Sj2JvqW
+          href: https://api.spotify.com/v1/tracks/4qll168derK4dq1Sj2JvqW
+          id: 4qll168derK4dq1Sj2JvqW
+          is_local: false
+          is_playable: true
+          name: Face Down
+          track_number: 14
+          type: track
+          uri: spotify:track:4qll168derK4dq1Sj2JvqW
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/0FcYNNgUZNxDMzKghpBSPj
+            href: https://api.spotify.com/v1/albums/0FcYNNgUZNxDMzKghpBSPj
+            id: 0FcYNNgUZNxDMzKghpBSPj
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273beecfe5283d395b9e67bb718
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02beecfe5283d395b9e67bb718
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851beecfe5283d395b9e67bb718
+            is_playable: true
+            name: 2000s emo scene girl
+            release_date: '2025-08-29'
+            release_date_precision: day
+            total_tracks: 66
+            type: album
+            uri: spotify:album:0FcYNNgUZNxDMzKghpBSPj
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1SImpQO0GbjRgvlwCcCtFo
+            href: https://api.spotify.com/v1/artists/1SImpQO0GbjRgvlwCcCtFo
+            id: 1SImpQO0GbjRgvlwCcCtFo
+            name: The Red Jumpsuit Apparatus
+            type: artist
+            uri: spotify:artist:1SImpQO0GbjRgvlwCcCtFo
+          disc_number: 1
+          duration_ms: 192000
+          explicit: false
+          external_ids:
+            isrc: USVI20600108
+          external_urls:
+            spotify: https://open.spotify.com/track/0MV7vCqeGYIbbwpPYk2bXz
+          href: https://api.spotify.com/v1/tracks/0MV7vCqeGYIbbwpPYk2bXz
+          id: 0MV7vCqeGYIbbwpPYk2bXz
+          is_local: false
+          is_playable: true
+          name: Face Down
+          track_number: 11
+          type: track
+          uri: spotify:track:0MV7vCqeGYIbbwpPYk2bXz
+    isrc: USVI20600108

@@ -74,3 +74,72 @@ mediaFileData:
   year: 1981
   duration: 293.496
   modTime: 2025-03-10 00:19:12.438755+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/29Q6koWCzAUCgZ9hdtmoYI
+    trackId: 29Q6koWCzAUCgZ9hdtmoYI
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSAT21902778&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4lxfqrEsLX6N1N4OCSkILp
+              href: https://api.spotify.com/v1/artists/4lxfqrEsLX6N1N4OCSkILp
+              id: 4lxfqrEsLX6N1N4OCSkILp
+              name: Phil Collins
+              type: artist
+              uri: spotify:artist:4lxfqrEsLX6N1N4OCSkILp
+            external_urls:
+              spotify: https://open.spotify.com/album/0NyaIDMlen4ZYjS2xqUX1g
+            href: https://api.spotify.com/v1/albums/0NyaIDMlen4ZYjS2xqUX1g
+            id: 0NyaIDMlen4ZYjS2xqUX1g
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733272d97e51236d543f6ec529
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023272d97e51236d543f6ec529
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513272d97e51236d543f6ec529
+            is_playable: true
+            name: Other Sides
+            release_date: '2019-05-31'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:0NyaIDMlen4ZYjS2xqUX1g
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4lxfqrEsLX6N1N4OCSkILp
+            href: https://api.spotify.com/v1/artists/4lxfqrEsLX6N1N4OCSkILp
+            id: 4lxfqrEsLX6N1N4OCSkILp
+            name: Phil Collins
+            type: artist
+            uri: spotify:artist:4lxfqrEsLX6N1N4OCSkILp
+          disc_number: 1
+          duration_ms: 298711
+          explicit: false
+          external_ids:
+            isrc: USAT21902778
+          external_urls:
+            spotify: https://open.spotify.com/track/29Q6koWCzAUCgZ9hdtmoYI
+          href: https://api.spotify.com/v1/tracks/29Q6koWCzAUCgZ9hdtmoYI
+          id: 29Q6koWCzAUCgZ9hdtmoYI
+          is_local: false
+          is_playable: true
+          name: In the Air Tonight - Demo
+          track_number: 1
+          type: track
+          uri: spotify:track:29Q6koWCzAUCgZ9hdtmoYI
+    isrc: USAT21902778

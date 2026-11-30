@@ -34,3 +34,126 @@ mediaFileData:
   year: 1997
   duration: 137.0121875
   modTime: 2024-10-24 01:21:51.058697+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4E38cSbjKghT7qndskfC5L
+    trackId: 4E38cSbjKghT7qndskfC5L
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSEE10001202&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3HCpwNmFp2rvjkdjTs4uxs
+              href: https://api.spotify.com/v1/artists/3HCpwNmFp2rvjkdjTs4uxs
+              id: 3HCpwNmFp2rvjkdjTs4uxs
+              name: Kyuss
+              type: artist
+              uri: spotify:artist:3HCpwNmFp2rvjkdjTs4uxs
+            external_urls:
+              spotify: https://open.spotify.com/album/3WnjEBtJCOmR08RYhQGOc3
+            href: https://api.spotify.com/v1/albums/3WnjEBtJCOmR08RYhQGOc3
+            id: 3WnjEBtJCOmR08RYhQGOc3
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739c8d768c9a6565b559e21eb6
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029c8d768c9a6565b559e21eb6
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519c8d768c9a6565b559e21eb6
+            is_playable: true
+            name: Green Machine
+            release_date: '2018-04-27'
+            release_date_precision: day
+            total_tracks: 25
+            type: album
+            uri: spotify:album:3WnjEBtJCOmR08RYhQGOc3
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3HCpwNmFp2rvjkdjTs4uxs
+            href: https://api.spotify.com/v1/artists/3HCpwNmFp2rvjkdjTs4uxs
+            id: 3HCpwNmFp2rvjkdjTs4uxs
+            name: Kyuss
+            type: artist
+            uri: spotify:artist:3HCpwNmFp2rvjkdjTs4uxs
+          disc_number: 1
+          duration_ms: 136160
+          explicit: false
+          external_ids:
+            isrc: USEE10001202
+          external_urls:
+            spotify: https://open.spotify.com/track/4E38cSbjKghT7qndskfC5L
+          href: https://api.spotify.com/v1/tracks/4E38cSbjKghT7qndskfC5L
+          id: 4E38cSbjKghT7qndskfC5L
+          is_local: false
+          is_playable: true
+          name: Flip the Phase
+          track_number: 18
+          type: track
+          uri: spotify:track:4E38cSbjKghT7qndskfC5L
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3HCpwNmFp2rvjkdjTs4uxs
+              href: https://api.spotify.com/v1/artists/3HCpwNmFp2rvjkdjTs4uxs
+              id: 3HCpwNmFp2rvjkdjTs4uxs
+              name: Kyuss
+              type: artist
+              uri: spotify:artist:3HCpwNmFp2rvjkdjTs4uxs
+            external_urls:
+              spotify: https://open.spotify.com/album/4DCUTChxmh7AHPWXAKTZUZ
+            href: https://api.spotify.com/v1/albums/4DCUTChxmh7AHPWXAKTZUZ
+            id: 4DCUTChxmh7AHPWXAKTZUZ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27325c4b638d6355efa5752c736
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0225c4b638d6355efa5752c736
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485125c4b638d6355efa5752c736
+            is_playable: true
+            name: 'Muchas Gracias: The Best of Kyuss'
+            release_date: '2000-09-28'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:4DCUTChxmh7AHPWXAKTZUZ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3HCpwNmFp2rvjkdjTs4uxs
+            href: https://api.spotify.com/v1/artists/3HCpwNmFp2rvjkdjTs4uxs
+            id: 3HCpwNmFp2rvjkdjTs4uxs
+            name: Kyuss
+            type: artist
+            uri: spotify:artist:3HCpwNmFp2rvjkdjTs4uxs
+          disc_number: 1
+          duration_ms: 136160
+          explicit: false
+          external_ids:
+            isrc: USEE10001202
+          external_urls:
+            spotify: https://open.spotify.com/track/2G4wk0wIWI2R1g0k6NPOCk
+          href: https://api.spotify.com/v1/tracks/2G4wk0wIWI2R1g0k6NPOCk
+          id: 2G4wk0wIWI2R1g0k6NPOCk
+          is_local: false
+          is_playable: true
+          name: Flip the Phase
+          track_number: 9
+          type: track
+          uri: spotify:track:2G4wk0wIWI2R1g0k6NPOCk
+    isrc: USEE10001202

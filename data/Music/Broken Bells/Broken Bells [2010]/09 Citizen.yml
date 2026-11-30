@@ -34,3 +34,93 @@ mediaFileData:
   year: 2010
   duration: 168.3853
   modTime: 2023-10-01 17:47:10+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0Em7kYMP9LGyRNc7KroJTZ
+    trackId: 0Em7kYMP9LGyRNc7KroJTZ
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM11001548&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6dgwEwnK0YtDfS9XhRwBTG
+              href: https://api.spotify.com/v1/artists/6dgwEwnK0YtDfS9XhRwBTG
+              id: 6dgwEwnK0YtDfS9XhRwBTG
+              name: Broken Bells
+              type: artist
+              uri: spotify:artist:6dgwEwnK0YtDfS9XhRwBTG
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2dBj3prW7gP9bCCOIQeDUf
+              href: https://api.spotify.com/v1/artists/2dBj3prW7gP9bCCOIQeDUf
+              id: 2dBj3prW7gP9bCCOIQeDUf
+              name: Danger Mouse
+              type: artist
+              uri: spotify:artist:2dBj3prW7gP9bCCOIQeDUf
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1og8fy01lbguVA5plZZRtd
+              href: https://api.spotify.com/v1/artists/1og8fy01lbguVA5plZZRtd
+              id: 1og8fy01lbguVA5plZZRtd
+              name: James Mercer
+              type: artist
+              uri: spotify:artist:1og8fy01lbguVA5plZZRtd
+            external_urls:
+              spotify: https://open.spotify.com/album/74Duvq6GksnldghnjwYRdB
+            href: https://api.spotify.com/v1/albums/74Duvq6GksnldghnjwYRdB
+            id: 74Duvq6GksnldghnjwYRdB
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273358757f19da76da158eded3c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02358757f19da76da158eded3c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851358757f19da76da158eded3c
+            is_playable: true
+            name: Meyrin Fields EP
+            release_date: '2011-03-29'
+            release_date_precision: day
+            total_tracks: 4
+            type: album
+            uri: spotify:album:74Duvq6GksnldghnjwYRdB
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6dgwEwnK0YtDfS9XhRwBTG
+            href: https://api.spotify.com/v1/artists/6dgwEwnK0YtDfS9XhRwBTG
+            id: 6dgwEwnK0YtDfS9XhRwBTG
+            name: Broken Bells
+            type: artist
+            uri: spotify:artist:6dgwEwnK0YtDfS9XhRwBTG
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2dBj3prW7gP9bCCOIQeDUf
+            href: https://api.spotify.com/v1/artists/2dBj3prW7gP9bCCOIQeDUf
+            id: 2dBj3prW7gP9bCCOIQeDUf
+            name: Danger Mouse
+            type: artist
+            uri: spotify:artist:2dBj3prW7gP9bCCOIQeDUf
+          disc_number: 1
+          duration_ms: 166906
+          explicit: false
+          external_ids:
+            isrc: USSM11001548
+          external_urls:
+            spotify: https://open.spotify.com/track/0Em7kYMP9LGyRNc7KroJTZ
+          href: https://api.spotify.com/v1/tracks/0Em7kYMP9LGyRNc7KroJTZ
+          id: 0Em7kYMP9LGyRNc7KroJTZ
+          is_local: false
+          is_playable: true
+          name: Meyrin Fields
+          track_number: 1
+          type: track
+          uri: spotify:track:0Em7kYMP9LGyRNc7KroJTZ
+    isrc: USSM11001548

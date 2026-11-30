@@ -34,3 +34,79 @@ mediaFileData:
   year: 1958
   duration: 160.32
   modTime: 2025-03-09 15:38:58.690069+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1eTDy4YrFHNqAbi0udvucO
+    trackId: 1eTDy4YrFHNqAbi0udvucO
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSCA25800447&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5KhxNyOhS1yQ6afBu4qbjs
+              href: https://api.spotify.com/v1/artists/5KhxNyOhS1yQ6afBu4qbjs
+              id: 5KhxNyOhS1yQ6afBu4qbjs
+              name: Jeff Alexander
+              type: artist
+              uri: spotify:artist:5KhxNyOhS1yQ6afBu4qbjs
+            external_urls:
+              spotify: https://open.spotify.com/album/26hjfQqnwHO4UZmO04XBXF
+            href: https://api.spotify.com/v1/albums/26hjfQqnwHO4UZmO04XBXF
+            id: 26hjfQqnwHO4UZmO04XBXF
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273238d60c9a7da17528d59268d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02238d60c9a7da17528d59268d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851238d60c9a7da17528d59268d
+            is_playable: true
+            name: Alfred Hitchcock Presents Music To Be Murdered By
+            release_date: '1958-01-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:26hjfQqnwHO4UZmO04XBXF
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5KhxNyOhS1yQ6afBu4qbjs
+            href: https://api.spotify.com/v1/artists/5KhxNyOhS1yQ6afBu4qbjs
+            id: 5KhxNyOhS1yQ6afBu4qbjs
+            name: Jeff Alexander
+            type: artist
+            uri: spotify:artist:5KhxNyOhS1yQ6afBu4qbjs
+          - external_urls:
+              spotify: https://open.spotify.com/artist/55RmZVCCLA4iZXgWibmh0i
+            href: https://api.spotify.com/v1/artists/55RmZVCCLA4iZXgWibmh0i
+            id: 55RmZVCCLA4iZXgWibmh0i
+            name: Alfred Hitchcock
+            type: artist
+            uri: spotify:artist:55RmZVCCLA4iZXgWibmh0i
+          disc_number: 1
+          duration_ms: 160293
+          explicit: false
+          external_ids:
+            isrc: USCA25800447
+          external_urls:
+            spotify: https://open.spotify.com/track/1eTDy4YrFHNqAbi0udvucO
+          href: https://api.spotify.com/v1/tracks/1eTDy4YrFHNqAbi0udvucO
+          id: 1eTDy4YrFHNqAbi0udvucO
+          is_local: false
+          is_playable: true
+          name: Body And Soul
+          track_number: 7
+          type: track
+          uri: spotify:track:1eTDy4YrFHNqAbi0udvucO
+    isrc: USCA25800447

@@ -80,3 +80,126 @@ mediaFileData:
   year: 1991
   duration: 353.41061224489795
   modTime: 2023-05-06 14:07:43.890000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/546xcbl500sNGeAS424c6U
+    trackId: 546xcbl500sNGeAS424c6U
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSVI29100019&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/40Yq4vzPs9VNUrIBG5Jr2i
+              href: https://api.spotify.com/v1/artists/40Yq4vzPs9VNUrIBG5Jr2i
+              id: 40Yq4vzPs9VNUrIBG5Jr2i
+              name: The Smashing Pumpkins
+              type: artist
+              uri: spotify:artist:40Yq4vzPs9VNUrIBG5Jr2i
+            external_urls:
+              spotify: https://open.spotify.com/album/2sgeDXHGtbpg28Y6RsLQhh
+            href: https://api.spotify.com/v1/albums/2sgeDXHGtbpg28Y6RsLQhh
+            id: 2sgeDXHGtbpg28Y6RsLQhh
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737b9a35d4d0ee892615a6ca0d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027b9a35d4d0ee892615a6ca0d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517b9a35d4d0ee892615a6ca0d
+            is_playable: true
+            name: Lull
+            release_date: '1991-11-05'
+            release_date_precision: day
+            total_tracks: 4
+            type: album
+            uri: spotify:album:2sgeDXHGtbpg28Y6RsLQhh
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/40Yq4vzPs9VNUrIBG5Jr2i
+            href: https://api.spotify.com/v1/artists/40Yq4vzPs9VNUrIBG5Jr2i
+            id: 40Yq4vzPs9VNUrIBG5Jr2i
+            name: The Smashing Pumpkins
+            type: artist
+            uri: spotify:artist:40Yq4vzPs9VNUrIBG5Jr2i
+          disc_number: 1
+          duration_ms: 357160
+          explicit: false
+          external_ids:
+            isrc: USVI29100019
+          external_urls:
+            spotify: https://open.spotify.com/track/546xcbl500sNGeAS424c6U
+          href: https://api.spotify.com/v1/tracks/546xcbl500sNGeAS424c6U
+          id: 546xcbl500sNGeAS424c6U
+          is_local: false
+          is_playable: true
+          name: Rhinoceros
+          track_number: 1
+          type: track
+          uri: spotify:track:546xcbl500sNGeAS424c6U
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/40Yq4vzPs9VNUrIBG5Jr2i
+              href: https://api.spotify.com/v1/artists/40Yq4vzPs9VNUrIBG5Jr2i
+              id: 40Yq4vzPs9VNUrIBG5Jr2i
+              name: The Smashing Pumpkins
+              type: artist
+              uri: spotify:artist:40Yq4vzPs9VNUrIBG5Jr2i
+            external_urls:
+              spotify: https://open.spotify.com/album/1cUnNrx2TxvrpwPRtvpGwn
+            href: https://api.spotify.com/v1/albums/1cUnNrx2TxvrpwPRtvpGwn
+            id: 1cUnNrx2TxvrpwPRtvpGwn
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c48f42fdafcffcedbdbce025
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c48f42fdafcffcedbdbce025
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c48f42fdafcffcedbdbce025
+            is_playable: true
+            name: (Rotten Apples) The Smashing Pumpkins Greatest Hits
+            release_date: '2001-01-01'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:1cUnNrx2TxvrpwPRtvpGwn
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/40Yq4vzPs9VNUrIBG5Jr2i
+            href: https://api.spotify.com/v1/artists/40Yq4vzPs9VNUrIBG5Jr2i
+            id: 40Yq4vzPs9VNUrIBG5Jr2i
+            name: The Smashing Pumpkins
+            type: artist
+            uri: spotify:artist:40Yq4vzPs9VNUrIBG5Jr2i
+          disc_number: 1
+          duration_ms: 353373
+          explicit: false
+          external_ids:
+            isrc: USVI29100019
+          external_urls:
+            spotify: https://open.spotify.com/track/46pituyffrewhSufrHzEOh
+          href: https://api.spotify.com/v1/tracks/46pituyffrewhSufrHzEOh
+          id: 46pituyffrewhSufrHzEOh
+          is_local: false
+          is_playable: true
+          name: Rhinoceros
+          track_number: 2
+          type: track
+          uri: spotify:track:46pituyffrewhSufrHzEOh
+    isrc: USVI29100019

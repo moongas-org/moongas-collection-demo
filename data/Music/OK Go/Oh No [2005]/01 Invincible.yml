@@ -77,3 +77,72 @@ mediaFileData:
   year: 2005
   duration: 210.64
   modTime: 2023-09-27 21:34:38+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0xlJmB1IX1D0HbE8k4PVOB
+    trackId: 0xlJmB1IX1D0HbE8k4PVOB
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSCA20600374&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3hozsZ9hqNq7CoBGYNlFTz
+              href: https://api.spotify.com/v1/artists/3hozsZ9hqNq7CoBGYNlFTz
+              id: 3hozsZ9hqNq7CoBGYNlFTz
+              name: OK Go
+              type: artist
+              uri: spotify:artist:3hozsZ9hqNq7CoBGYNlFTz
+            external_urls:
+              spotify: https://open.spotify.com/album/1RT5Mv82uKdN2rCNuo77J7
+            href: https://api.spotify.com/v1/albums/1RT5Mv82uKdN2rCNuo77J7
+            id: 1RT5Mv82uKdN2rCNuo77J7
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b368ef11779fddc19cd667f3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b368ef11779fddc19cd667f3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b368ef11779fddc19cd667f3
+            is_playable: true
+            name: Do What You Want
+            release_date: '2006-01-01'
+            release_date_precision: day
+            total_tracks: 3
+            type: album
+            uri: spotify:album:1RT5Mv82uKdN2rCNuo77J7
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3hozsZ9hqNq7CoBGYNlFTz
+            href: https://api.spotify.com/v1/artists/3hozsZ9hqNq7CoBGYNlFTz
+            id: 3hozsZ9hqNq7CoBGYNlFTz
+            name: OK Go
+            type: artist
+            uri: spotify:artist:3hozsZ9hqNq7CoBGYNlFTz
+          disc_number: 1
+          duration_ms: 223760
+          explicit: false
+          external_ids:
+            isrc: USCA20600374
+          external_urls:
+            spotify: https://open.spotify.com/track/0xlJmB1IX1D0HbE8k4PVOB
+          href: https://api.spotify.com/v1/tracks/0xlJmB1IX1D0HbE8k4PVOB
+          id: 0xlJmB1IX1D0HbE8k4PVOB
+          is_local: false
+          is_playable: true
+          name: Invincible - Live
+          track_number: 3
+          type: track
+          uri: spotify:track:0xlJmB1IX1D0HbE8k4PVOB
+    isrc: USCA20600374

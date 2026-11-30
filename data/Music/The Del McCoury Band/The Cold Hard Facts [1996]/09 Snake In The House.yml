@@ -34,3 +34,72 @@ mediaFileData:
   year: 1996
   duration: 144.7445
   modTime: 2023-09-22 17:45:38+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5BCWqahQyHgl5EHvwNFMcH
+    trackId: 5BCWqahQyHgl5EHvwNFMcH
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSRO29636309&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2fj5pzLyOKDpUOPZs9q3wt
+              href: https://api.spotify.com/v1/artists/2fj5pzLyOKDpUOPZs9q3wt
+              id: 2fj5pzLyOKDpUOPZs9q3wt
+              name: The Del McCoury Band
+              type: artist
+              uri: spotify:artist:2fj5pzLyOKDpUOPZs9q3wt
+            external_urls:
+              spotify: https://open.spotify.com/album/0Rwgw63MsaoCoyAIE3J6Ao
+            href: https://api.spotify.com/v1/albums/0Rwgw63MsaoCoyAIE3J6Ao
+            id: 0Rwgw63MsaoCoyAIE3J6Ao
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a424cef443fe7b202fe80cb2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a424cef443fe7b202fe80cb2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a424cef443fe7b202fe80cb2
+            is_playable: true
+            name: The Cold Hard Facts
+            release_date: '1996-09-17'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:0Rwgw63MsaoCoyAIE3J6Ao
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2fj5pzLyOKDpUOPZs9q3wt
+            href: https://api.spotify.com/v1/artists/2fj5pzLyOKDpUOPZs9q3wt
+            id: 2fj5pzLyOKDpUOPZs9q3wt
+            name: The Del McCoury Band
+            type: artist
+            uri: spotify:artist:2fj5pzLyOKDpUOPZs9q3wt
+          disc_number: 1
+          duration_ms: 144666
+          explicit: false
+          external_ids:
+            isrc: USRO29636309
+          external_urls:
+            spotify: https://open.spotify.com/track/5BCWqahQyHgl5EHvwNFMcH
+          href: https://api.spotify.com/v1/tracks/5BCWqahQyHgl5EHvwNFMcH
+          id: 5BCWqahQyHgl5EHvwNFMcH
+          is_local: false
+          is_playable: true
+          name: Snake In The House
+          track_number: 9
+          type: track
+          uri: spotify:track:5BCWqahQyHgl5EHvwNFMcH
+    isrc: USRO29636309

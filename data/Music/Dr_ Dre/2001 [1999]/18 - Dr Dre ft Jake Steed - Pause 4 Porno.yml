@@ -93,3 +93,79 @@ mediaFileData:
   year: 1999
   duration: 92.73333333333333
   modTime: 2026-10-24 13:46:45.517199+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0h415k7rfKxBEY3XeL0RGc
+    trackId: 0h415k7rfKxBEY3XeL0RGc
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSIR19915131&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6DPYiyq5kWVQS4RGwxzPC7
+              href: https://api.spotify.com/v1/artists/6DPYiyq5kWVQS4RGwxzPC7
+              id: 6DPYiyq5kWVQS4RGwxzPC7
+              name: Dr. Dre
+              type: artist
+              uri: spotify:artist:6DPYiyq5kWVQS4RGwxzPC7
+            external_urls:
+              spotify: https://open.spotify.com/album/4zAy084VKE74mjySXPMlaW
+            href: https://api.spotify.com/v1/albums/4zAy084VKE74mjySXPMlaW
+            id: 4zAy084VKE74mjySXPMlaW
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cbbcf07e91f38775bfd09da5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cbbcf07e91f38775bfd09da5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cbbcf07e91f38775bfd09da5
+            is_playable: true
+            name: '2001'
+            release_date: '1999-11-16'
+            release_date_precision: day
+            total_tracks: 23
+            type: album
+            uri: spotify:album:4zAy084VKE74mjySXPMlaW
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6DPYiyq5kWVQS4RGwxzPC7
+            href: https://api.spotify.com/v1/artists/6DPYiyq5kWVQS4RGwxzPC7
+            id: 6DPYiyq5kWVQS4RGwxzPC7
+            name: Dr. Dre
+            type: artist
+            uri: spotify:artist:6DPYiyq5kWVQS4RGwxzPC7
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7k9nnnyyJm4CORBhWGoGNl
+            href: https://api.spotify.com/v1/artists/7k9nnnyyJm4CORBhWGoGNl
+            id: 7k9nnnyyJm4CORBhWGoGNl
+            name: Jake Steed
+            type: artist
+            uri: spotify:artist:7k9nnnyyJm4CORBhWGoGNl
+          disc_number: 1
+          duration_ms: 83453
+          explicit: false
+          external_ids:
+            isrc: USIR19915131
+          external_urls:
+            spotify: https://open.spotify.com/track/0h415k7rfKxBEY3XeL0RGc
+          href: https://api.spotify.com/v1/tracks/0h415k7rfKxBEY3XeL0RGc
+          id: 0h415k7rfKxBEY3XeL0RGc
+          is_local: false
+          is_playable: true
+          name: Pause 4 Porno - Album Version (Edited)
+          track_number: 18
+          type: track
+          uri: spotify:track:0h415k7rfKxBEY3XeL0RGc
+    isrc: USIR19915131

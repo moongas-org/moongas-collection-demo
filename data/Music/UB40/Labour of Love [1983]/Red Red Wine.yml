@@ -110,3 +110,72 @@ mediaFileData:
   year: 1983
   duration: 182.592
   modTime: 2025-01-11 01:36:41.159817+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/46V02usZRG4361BHrlo4J4
+    trackId: 46V02usZRG4361BHrlo4J4
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBUM71306053&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/68ADhV8kWYYPWYu9RtQpKQ
+            href: https://api.spotify.com/v1/albums/68ADhV8kWYYPWYu9RtQpKQ
+            id: 68ADhV8kWYYPWYu9RtQpKQ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27336f2a4a962fec8ed27868386
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0236f2a4a962fec8ed27868386
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485136f2a4a962fec8ed27868386
+            is_playable: true
+            name: "C'était mieux avant 🔙 : Les hits de l'été ☀️"
+            release_date: '2023-08-03'
+            release_date_precision: day
+            total_tracks: 34
+            type: album
+            uri: spotify:album:68ADhV8kWYYPWYu9RtQpKQ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/69MEO1AADKg1IZrq2XLzo5
+            href: https://api.spotify.com/v1/artists/69MEO1AADKg1IZrq2XLzo5
+            id: 69MEO1AADKg1IZrq2XLzo5
+            name: UB40
+            type: artist
+            uri: spotify:artist:69MEO1AADKg1IZrq2XLzo5
+          disc_number: 1
+          duration_ms: 184160
+          explicit: false
+          external_ids:
+            isrc: GBUM71306053
+          external_urls:
+            spotify: https://open.spotify.com/track/46V02usZRG4361BHrlo4J4
+          href: https://api.spotify.com/v1/tracks/46V02usZRG4361BHrlo4J4
+          id: 46V02usZRG4361BHrlo4J4
+          is_local: false
+          is_playable: true
+          name: Red Red Wine - Remastered
+          track_number: 3
+          type: track
+          uri: spotify:track:46V02usZRG4361BHrlo4J4
+    isrc: GBUM71306053

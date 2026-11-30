@@ -45,3 +45,86 @@ mediaFileData:
   year: 2021
   duration: 242.328
   modTime: 2023-12-02 17:01:26.803414+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2W22aJd7pusxFsA0pmZLGU
+    trackId: 2W22aJd7pusxFsA0pmZLGU
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSRC11900985&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6qgnBH6iDM91ipVXv28OMu
+              href: https://api.spotify.com/v1/artists/6qgnBH6iDM91ipVXv28OMu
+              id: 6qgnBH6iDM91ipVXv28OMu
+              name: KAYTRANADA
+              type: artist
+              uri: spotify:artist:6qgnBH6iDM91ipVXv28OMu
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0Ek89uaJyo6NfWK22awFvI
+              href: https://api.spotify.com/v1/artists/0Ek89uaJyo6NfWK22awFvI
+              id: 0Ek89uaJyo6NfWK22awFvI
+              name: VanJess
+              type: artist
+              uri: spotify:artist:0Ek89uaJyo6NfWK22awFvI
+            external_urls:
+              spotify: https://open.spotify.com/album/2io9FL9DbX7AtefnQXFTOH
+            href: https://api.spotify.com/v1/albums/2io9FL9DbX7AtefnQXFTOH
+            id: 2io9FL9DbX7AtefnQXFTOH
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730f5628653fd7115e4e37a258
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020f5628653fd7115e4e37a258
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510f5628653fd7115e4e37a258
+            is_playable: true
+            name: DYSFUNCTIONAL
+            release_date: '2019-04-10'
+            release_date_precision: day
+            total_tracks: 2
+            type: album
+            uri: spotify:album:2io9FL9DbX7AtefnQXFTOH
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6qgnBH6iDM91ipVXv28OMu
+            href: https://api.spotify.com/v1/artists/6qgnBH6iDM91ipVXv28OMu
+            id: 6qgnBH6iDM91ipVXv28OMu
+            name: KAYTRANADA
+            type: artist
+            uri: spotify:artist:6qgnBH6iDM91ipVXv28OMu
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0Ek89uaJyo6NfWK22awFvI
+            href: https://api.spotify.com/v1/artists/0Ek89uaJyo6NfWK22awFvI
+            id: 0Ek89uaJyo6NfWK22awFvI
+            name: VanJess
+            type: artist
+            uri: spotify:artist:0Ek89uaJyo6NfWK22awFvI
+          disc_number: 1
+          duration_ms: 240757
+          explicit: false
+          external_ids:
+            isrc: USRC11900985
+          external_urls:
+            spotify: https://open.spotify.com/track/2W22aJd7pusxFsA0pmZLGU
+          href: https://api.spotify.com/v1/tracks/2W22aJd7pusxFsA0pmZLGU
+          id: 2W22aJd7pusxFsA0pmZLGU
+          is_local: false
+          is_playable: true
+          name: DYSFUNCTIONAL (INSTRUMENTAL)
+          track_number: 2
+          type: track
+          uri: spotify:track:2W22aJd7pusxFsA0pmZLGU
+    isrc: USRC11900985

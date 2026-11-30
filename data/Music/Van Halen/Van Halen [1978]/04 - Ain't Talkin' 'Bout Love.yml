@@ -75,3 +75,72 @@ mediaFileData:
   year: 1978
   duration: 227.832
   modTime: 2024-11-02 20:51:35.325857+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/30IBbNzTzqPyYU2VxFtHRs
+    trackId: 30IBbNzTzqPyYU2VxFtHRs
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSWB19000045&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K
+              href: https://api.spotify.com/v1/artists/2cnMpRsOVqtPMfq7YiFE6K
+              id: 2cnMpRsOVqtPMfq7YiFE6K
+              name: Van Halen
+              type: artist
+              uri: spotify:artist:2cnMpRsOVqtPMfq7YiFE6K
+            external_urls:
+              spotify: https://open.spotify.com/album/7lWC6ElWsMOxPqhHzte3Ag
+            href: https://api.spotify.com/v1/albums/7lWC6ElWsMOxPqhHzte3Ag
+            id: 7lWC6ElWsMOxPqhHzte3Ag
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730cf80603958de433040e4fa2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020cf80603958de433040e4fa2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510cf80603958de433040e4fa2
+            is_playable: true
+            name: For Unlawful Carnal Knowledge
+            release_date: '1991-06-18'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:7lWC6ElWsMOxPqhHzte3Ag
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K
+            href: https://api.spotify.com/v1/artists/2cnMpRsOVqtPMfq7YiFE6K
+            id: 2cnMpRsOVqtPMfq7YiFE6K
+            name: Van Halen
+            type: artist
+            uri: spotify:artist:2cnMpRsOVqtPMfq7YiFE6K
+          disc_number: 1
+          duration_ms: 232866
+          explicit: false
+          external_ids:
+            isrc: USWB19000045
+          external_urls:
+            spotify: https://open.spotify.com/track/30IBbNzTzqPyYU2VxFtHRs
+          href: https://api.spotify.com/v1/tracks/30IBbNzTzqPyYU2VxFtHRs
+          id: 30IBbNzTzqPyYU2VxFtHRs
+          is_local: false
+          is_playable: true
+          name: Top of the World
+          track_number: 11
+          type: track
+          uri: spotify:track:30IBbNzTzqPyYU2VxFtHRs
+    isrc: USWB19000045

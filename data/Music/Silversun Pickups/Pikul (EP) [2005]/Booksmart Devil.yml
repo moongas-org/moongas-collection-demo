@@ -34,3 +34,72 @@ mediaFileData:
   year: 2005
   duration: 266.1355
   modTime: 2023-09-24 10:16:24+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0nqbHJI7j1BnpemH8l7F1v
+    trackId: 0nqbHJI7j1BnpemH8l7F1v
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUS3R20563103&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6qyi8X6MdP1lu6B1K6yh3h
+              href: https://api.spotify.com/v1/artists/6qyi8X6MdP1lu6B1K6yh3h
+              id: 6qyi8X6MdP1lu6B1K6yh3h
+              name: Silversun Pickups
+              type: artist
+              uri: spotify:artist:6qyi8X6MdP1lu6B1K6yh3h
+            external_urls:
+              spotify: https://open.spotify.com/album/1ZiBMaXY7w0Y0WMGheBVr5
+            href: https://api.spotify.com/v1/albums/1ZiBMaXY7w0Y0WMGheBVr5
+            id: 1ZiBMaXY7w0Y0WMGheBVr5
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27382b82b5f9d64532bf0975b66
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0282b82b5f9d64532bf0975b66
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485182b82b5f9d64532bf0975b66
+            is_playable: true
+            name: Pikul
+            release_date: '2005-07-26'
+            release_date_precision: day
+            total_tracks: 7
+            type: album
+            uri: spotify:album:1ZiBMaXY7w0Y0WMGheBVr5
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6qyi8X6MdP1lu6B1K6yh3h
+            href: https://api.spotify.com/v1/artists/6qyi8X6MdP1lu6B1K6yh3h
+            id: 6qyi8X6MdP1lu6B1K6yh3h
+            name: Silversun Pickups
+            type: artist
+            uri: spotify:artist:6qyi8X6MdP1lu6B1K6yh3h
+          disc_number: 1
+          duration_ms: 266066
+          explicit: false
+          external_ids:
+            isrc: US3R20563103
+          external_urls:
+            spotify: https://open.spotify.com/track/0nqbHJI7j1BnpemH8l7F1v
+          href: https://api.spotify.com/v1/tracks/0nqbHJI7j1BnpemH8l7F1v
+          id: 0nqbHJI7j1BnpemH8l7F1v
+          is_local: false
+          is_playable: true
+          name: Booksmart Devil
+          track_number: 3
+          type: track
+          uri: spotify:track:0nqbHJI7j1BnpemH8l7F1v
+    isrc: US3R20563103

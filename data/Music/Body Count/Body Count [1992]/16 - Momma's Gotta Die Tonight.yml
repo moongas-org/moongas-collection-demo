@@ -41,3 +41,126 @@ mediaFileData:
   year: 1992
   duration: 371.3828571428571
   modTime: 2026-08-02 17:06:04.821838+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2XZagLKbIalEKlif2ToE5x
+    trackId: 2XZagLKbIalEKlif2ToE5x
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSWB10102393&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5KCph1z3jaSwhtwPzoYp6i
+              href: https://api.spotify.com/v1/artists/5KCph1z3jaSwhtwPzoYp6i
+              id: 5KCph1z3jaSwhtwPzoYp6i
+              name: Body Count
+              type: artist
+              uri: spotify:artist:5KCph1z3jaSwhtwPzoYp6i
+            external_urls:
+              spotify: https://open.spotify.com/album/2J5Lf1s0Q42e31xjSwVd8J
+            href: https://api.spotify.com/v1/albums/2J5Lf1s0Q42e31xjSwVd8J
+            id: 2J5Lf1s0Q42e31xjSwVd8J
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f1483a1e7961f3ad472a099a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f1483a1e7961f3ad472a099a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f1483a1e7961f3ad472a099a
+            is_playable: true
+            name: Body Count
+            release_date: '1992-03-10'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:2J5Lf1s0Q42e31xjSwVd8J
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5KCph1z3jaSwhtwPzoYp6i
+            href: https://api.spotify.com/v1/artists/5KCph1z3jaSwhtwPzoYp6i
+            id: 5KCph1z3jaSwhtwPzoYp6i
+            name: Body Count
+            type: artist
+            uri: spotify:artist:5KCph1z3jaSwhtwPzoYp6i
+          disc_number: 1
+          duration_ms: 371333
+          explicit: true
+          external_ids:
+            isrc: USWB10102393
+          external_urls:
+            spotify: https://open.spotify.com/track/2XZagLKbIalEKlif2ToE5x
+          href: https://api.spotify.com/v1/tracks/2XZagLKbIalEKlif2ToE5x
+          id: 2XZagLKbIalEKlif2ToE5x
+          is_local: false
+          is_playable: true
+          name: Momma's Gotta Die Tonight
+          track_number: 16
+          type: track
+          uri: spotify:track:2XZagLKbIalEKlif2ToE5x
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/4U4MtTKDrmKrXDm1kQRj1P
+            href: https://api.spotify.com/v1/albums/4U4MtTKDrmKrXDm1kQRj1P
+            id: 4U4MtTKDrmKrXDm1kQRj1P
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273af94af0756e9c42d4db1c766
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02af94af0756e9c42d4db1c766
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851af94af0756e9c42d4db1c766
+            is_playable: true
+            name: So Heavy 90s
+            release_date: '2021-09-10'
+            release_date_precision: day
+            total_tracks: 41
+            type: album
+            uri: spotify:album:4U4MtTKDrmKrXDm1kQRj1P
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5KCph1z3jaSwhtwPzoYp6i
+            href: https://api.spotify.com/v1/artists/5KCph1z3jaSwhtwPzoYp6i
+            id: 5KCph1z3jaSwhtwPzoYp6i
+            name: Body Count
+            type: artist
+            uri: spotify:artist:5KCph1z3jaSwhtwPzoYp6i
+          disc_number: 1
+          duration_ms: 371333
+          explicit: true
+          external_ids:
+            isrc: USWB10102393
+          external_urls:
+            spotify: https://open.spotify.com/track/21MOmi19JFERsEICyqWVIv
+          href: https://api.spotify.com/v1/tracks/21MOmi19JFERsEICyqWVIv
+          id: 21MOmi19JFERsEICyqWVIv
+          is_local: false
+          is_playable: true
+          name: Momma's Gotta Die Tonight
+          track_number: 13
+          type: track
+          uri: spotify:track:21MOmi19JFERsEICyqWVIv
+    isrc: USWB10102393

@@ -59,3 +59,72 @@ mediaFileData:
   year: 1980
   duration: 204.576
   modTime: 2025-01-08 21:06:55.481589+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/58uyNQ2aC329uLMZpU9Ptz
+    trackId: 58uyNQ2aC329uLMZpU9Ptz
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSWB10502871&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2x9SpqnPi8rlE9pjHBwmSC
+              href: https://api.spotify.com/v1/artists/2x9SpqnPi8rlE9pjHBwmSC
+              id: 2x9SpqnPi8rlE9pjHBwmSC
+              name: Talking Heads
+              type: artist
+              uri: spotify:artist:2x9SpqnPi8rlE9pjHBwmSC
+            external_urls:
+              spotify: https://open.spotify.com/album/3AQgdwMNCiN7awXch5fAaG
+            href: https://api.spotify.com/v1/albums/3AQgdwMNCiN7awXch5fAaG
+            id: 3AQgdwMNCiN7awXch5fAaG
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e56fa8c916dc6ce419dcf557
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e56fa8c916dc6ce419dcf557
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e56fa8c916dc6ce419dcf557
+            is_playable: true
+            name: Remain in Light (Deluxe Version)
+            release_date: '1980-10-08'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:3AQgdwMNCiN7awXch5fAaG
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2x9SpqnPi8rlE9pjHBwmSC
+            href: https://api.spotify.com/v1/artists/2x9SpqnPi8rlE9pjHBwmSC
+            id: 2x9SpqnPi8rlE9pjHBwmSC
+            name: Talking Heads
+            type: artist
+            uri: spotify:artist:2x9SpqnPi8rlE9pjHBwmSC
+          disc_number: 1
+          duration_ms: 204520
+          explicit: false
+          external_ids:
+            isrc: USWB10502871
+          external_urls:
+            spotify: https://open.spotify.com/track/58uyNQ2aC329uLMZpU9Ptz
+          href: https://api.spotify.com/v1/tracks/58uyNQ2aC329uLMZpU9Ptz
+          id: 58uyNQ2aC329uLMZpU9Ptz
+          is_local: false
+          is_playable: true
+          name: Seen and Not Seen - 2005 Remaster
+          track_number: 6
+          type: track
+          uri: spotify:track:58uyNQ2aC329uLMZpU9Ptz
+    isrc: USWB10502871

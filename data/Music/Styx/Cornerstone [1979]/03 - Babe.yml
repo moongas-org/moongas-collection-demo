@@ -117,3 +117,126 @@ mediaFileData:
   year: 1979
   duration: 265.104
   modTime: 2023-12-19 00:41:26.153587+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0r9vDgNrCw6jVvfAmebHTt
+    trackId: 0r9vDgNrCw6jVvfAmebHTt
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSWWW0129100&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4salDzkGmfycRqNUbyBphh
+              href: https://api.spotify.com/v1/artists/4salDzkGmfycRqNUbyBphh
+              id: 4salDzkGmfycRqNUbyBphh
+              name: Styx
+              type: artist
+              uri: spotify:artist:4salDzkGmfycRqNUbyBphh
+            external_urls:
+              spotify: https://open.spotify.com/album/294yFGYq9SBXWR4g6dK63D
+            href: https://api.spotify.com/v1/albums/294yFGYq9SBXWR4g6dK63D
+            id: 294yFGYq9SBXWR4g6dK63D
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f106d873a30a31efa73f4e74
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f106d873a30a31efa73f4e74
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f106d873a30a31efa73f4e74
+            is_playable: true
+            name: Pieces Of Eight
+            release_date: '1978-01-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:294yFGYq9SBXWR4g6dK63D
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4salDzkGmfycRqNUbyBphh
+            href: https://api.spotify.com/v1/artists/4salDzkGmfycRqNUbyBphh
+            id: 4salDzkGmfycRqNUbyBphh
+            name: Styx
+            type: artist
+            uri: spotify:artist:4salDzkGmfycRqNUbyBphh
+          disc_number: 1
+          duration_ms: 344400
+          explicit: false
+          external_ids:
+            isrc: USWWW0129100
+          external_urls:
+            spotify: https://open.spotify.com/track/0r9vDgNrCw6jVvfAmebHTt
+          href: https://api.spotify.com/v1/tracks/0r9vDgNrCw6jVvfAmebHTt
+          id: 0r9vDgNrCw6jVvfAmebHTt
+          is_local: false
+          is_playable: true
+          name: I'm O.K.
+          track_number: 2
+          type: track
+          uri: spotify:track:0r9vDgNrCw6jVvfAmebHTt
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/3pKx3PalSZpNhWw5nreqkW
+            href: https://api.spotify.com/v1/albums/3pKx3PalSZpNhWw5nreqkW
+            id: 3pKx3PalSZpNhWw5nreqkW
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27384d58e6ee966706210bf2a1b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0284d58e6ee966706210bf2a1b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485184d58e6ee966706210bf2a1b
+            is_playable: true
+            name: Niños Fiesta Hits
+            release_date: '2026-04-10'
+            release_date_precision: day
+            total_tracks: 37
+            type: album
+            uri: spotify:album:3pKx3PalSZpNhWw5nreqkW
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4salDzkGmfycRqNUbyBphh
+            href: https://api.spotify.com/v1/artists/4salDzkGmfycRqNUbyBphh
+            id: 4salDzkGmfycRqNUbyBphh
+            name: Styx
+            type: artist
+            uri: spotify:artist:4salDzkGmfycRqNUbyBphh
+          disc_number: 1
+          duration_ms: 344400
+          explicit: false
+          external_ids:
+            isrc: USWWW0129100
+          external_urls:
+            spotify: https://open.spotify.com/track/5svBrpYsZYzfv9PEXqNQGg
+          href: https://api.spotify.com/v1/tracks/5svBrpYsZYzfv9PEXqNQGg
+          id: 5svBrpYsZYzfv9PEXqNQGg
+          is_local: false
+          is_playable: true
+          name: I'm O.K.
+          track_number: 35
+          type: track
+          uri: spotify:track:5svBrpYsZYzfv9PEXqNQGg
+    isrc: USWWW0129100

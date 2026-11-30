@@ -45,3 +45,72 @@ mediaFileData:
   year: 2010
   duration: 226.97795918367348
   modTime: 2024-03-03 13:36:49.273978+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0j0majKoNlF7GkwA8xNQHG
+    trackId: 0j0majKoNlF7GkwA8xNQHG
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AAUUM71000142&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb
+              href: https://api.spotify.com/v1/artists/5INjqkS1o8h1imAzPqGZBb
+              id: 5INjqkS1o8h1imAzPqGZBb
+              name: Tame Impala
+              type: artist
+              uri: spotify:artist:5INjqkS1o8h1imAzPqGZBb
+            external_urls:
+              spotify: https://open.spotify.com/album/1DNSmmRLfv97Yjq7MTFWng
+            href: https://api.spotify.com/v1/albums/1DNSmmRLfv97Yjq7MTFWng
+            id: 1DNSmmRLfv97Yjq7MTFWng
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273176e82d09ac75d62810f0056
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02176e82d09ac75d62810f0056
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851176e82d09ac75d62810f0056
+            is_playable: true
+            name: InnerSpeaker
+            release_date: '2010-05-21'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:1DNSmmRLfv97Yjq7MTFWng
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb
+            href: https://api.spotify.com/v1/artists/5INjqkS1o8h1imAzPqGZBb
+            id: 5INjqkS1o8h1imAzPqGZBb
+            name: Tame Impala
+            type: artist
+            uri: spotify:artist:5INjqkS1o8h1imAzPqGZBb
+          disc_number: 1
+          duration_ms: 227546
+          explicit: false
+          external_ids:
+            isrc: AUUM71000142
+          external_urls:
+            spotify: https://open.spotify.com/track/0j0majKoNlF7GkwA8xNQHG
+          href: https://api.spotify.com/v1/tracks/0j0majKoNlF7GkwA8xNQHG
+          id: 0j0majKoNlF7GkwA8xNQHG
+          is_local: false
+          is_playable: true
+          name: I Don't Really Mind
+          track_number: 11
+          type: track
+          uri: spotify:track:0j0majKoNlF7GkwA8xNQHG
+    isrc: AUUM71000142

@@ -96,3 +96,126 @@ mediaFileData:
   year: 1989
   duration: 255.97333333333333
   modTime: 2024-05-23 18:24:29.994330+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2jPNLyQDqq7ynpobi9uAL6
+    trackId: 2jPNLyQDqq7ynpobi9uAL6
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBAHJ9500032&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1lYT0A0LV5DUfxr6doRP3d
+              href: https://api.spotify.com/v1/artists/1lYT0A0LV5DUfxr6doRP3d
+              id: 1lYT0A0LV5DUfxr6doRP3d
+              name: The Stone Roses
+              type: artist
+              uri: spotify:artist:1lYT0A0LV5DUfxr6doRP3d
+            external_urls:
+              spotify: https://open.spotify.com/album/1RB1lMsMcQQmcqUyP23T5f
+            href: https://api.spotify.com/v1/albums/1RB1lMsMcQQmcqUyP23T5f
+            id: 1RB1lMsMcQQmcqUyP23T5f
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e622a0939f5ff3315743303d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e622a0939f5ff3315743303d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e622a0939f5ff3315743303d
+            is_playable: true
+            name: The Very Best Of The Stone Roses
+            release_date: '2002-11-04'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:1RB1lMsMcQQmcqUyP23T5f
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1lYT0A0LV5DUfxr6doRP3d
+            href: https://api.spotify.com/v1/artists/1lYT0A0LV5DUfxr6doRP3d
+            id: 1lYT0A0LV5DUfxr6doRP3d
+            name: The Stone Roses
+            type: artist
+            uri: spotify:artist:1lYT0A0LV5DUfxr6doRP3d
+          disc_number: 1
+          duration_ms: 253040
+          explicit: false
+          external_ids:
+            isrc: GBAHJ9500032
+          external_urls:
+            spotify: https://open.spotify.com/track/2jPNLyQDqq7ynpobi9uAL6
+          href: https://api.spotify.com/v1/tracks/2jPNLyQDqq7ynpobi9uAL6
+          id: 2jPNLyQDqq7ynpobi9uAL6
+          is_local: false
+          is_playable: true
+          name: Made of Stone
+          track_number: 5
+          type: track
+          uri: spotify:track:2jPNLyQDqq7ynpobi9uAL6
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1lYT0A0LV5DUfxr6doRP3d
+              href: https://api.spotify.com/v1/artists/1lYT0A0LV5DUfxr6doRP3d
+              id: 1lYT0A0LV5DUfxr6doRP3d
+              name: The Stone Roses
+              type: artist
+              uri: spotify:artist:1lYT0A0LV5DUfxr6doRP3d
+            external_urls:
+              spotify: https://open.spotify.com/album/7ljTESEAQzxf1Wk8tj4qvz
+            href: https://api.spotify.com/v1/albums/7ljTESEAQzxf1Wk8tj4qvz
+            id: 7ljTESEAQzxf1Wk8tj4qvz
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737dde677b8fde092fd504a963
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027dde677b8fde092fd504a963
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517dde677b8fde092fd504a963
+            is_playable: true
+            name: Discover The Stone Roses
+            release_date: '2008-07-25'
+            release_date_precision: day
+            total_tracks: 5
+            type: album
+            uri: spotify:album:7ljTESEAQzxf1Wk8tj4qvz
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1lYT0A0LV5DUfxr6doRP3d
+            href: https://api.spotify.com/v1/artists/1lYT0A0LV5DUfxr6doRP3d
+            id: 1lYT0A0LV5DUfxr6doRP3d
+            name: The Stone Roses
+            type: artist
+            uri: spotify:artist:1lYT0A0LV5DUfxr6doRP3d
+          disc_number: 1
+          duration_ms: 254493
+          explicit: false
+          external_ids:
+            isrc: GBAHJ9500032
+          external_urls:
+            spotify: https://open.spotify.com/track/7APC4gnfZ07GpwWQDFphHD
+          href: https://api.spotify.com/v1/tracks/7APC4gnfZ07GpwWQDFphHD
+          id: 7APC4gnfZ07GpwWQDFphHD
+          is_local: false
+          is_playable: true
+          name: Made of Stone
+          track_number: 5
+          type: track
+          uri: spotify:track:7APC4gnfZ07GpwWQDFphHD
+    isrc: GBAHJ9500032

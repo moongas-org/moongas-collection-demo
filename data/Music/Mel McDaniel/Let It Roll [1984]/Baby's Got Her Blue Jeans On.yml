@@ -251,3 +251,126 @@ mediaFileData:
   year: 1984
   duration: 185.04
   modTime: 2024-09-16 00:33:32.015874+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7kZFdWoNQaX9a4w0KVGR5G
+    trackId: 7kZFdWoNQaX9a4w0KVGR5G
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSWB19700121&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1co4F2pPNH8JjTutZkmgSm
+              href: https://api.spotify.com/v1/artists/1co4F2pPNH8JjTutZkmgSm
+              id: 1co4F2pPNH8JjTutZkmgSm
+              name: Ramones
+              type: artist
+              uri: spotify:artist:1co4F2pPNH8JjTutZkmgSm
+            external_urls:
+              spotify: https://open.spotify.com/album/7aD7AvJkaQkaoEc8mGLUKp
+            href: https://api.spotify.com/v1/albums/7aD7AvJkaQkaoEc8mGLUKp
+            id: 7aD7AvJkaQkaoEc8mGLUKp
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273381fcc9a5d6226051329269e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02381fcc9a5d6226051329269e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851381fcc9a5d6226051329269e
+            is_playable: true
+            name: Mania
+            release_date: '1988-05-31'
+            release_date_precision: day
+            total_tracks: 30
+            type: album
+            uri: spotify:album:7aD7AvJkaQkaoEc8mGLUKp
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1co4F2pPNH8JjTutZkmgSm
+            href: https://api.spotify.com/v1/artists/1co4F2pPNH8JjTutZkmgSm
+            id: 1co4F2pPNH8JjTutZkmgSm
+            name: Ramones
+            type: artist
+            uri: spotify:artist:1co4F2pPNH8JjTutZkmgSm
+          disc_number: 1
+          duration_ms: 162400
+          explicit: false
+          external_ids:
+            isrc: USWB19700121
+          external_urls:
+            spotify: https://open.spotify.com/track/7kZFdWoNQaX9a4w0KVGR5G
+          href: https://api.spotify.com/v1/tracks/7kZFdWoNQaX9a4w0KVGR5G
+          id: 7kZFdWoNQaX9a4w0KVGR5G
+          is_local: false
+          is_playable: true
+          name: Pinhead
+          track_number: 8
+          type: track
+          uri: spotify:track:7kZFdWoNQaX9a4w0KVGR5G
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/66mAZAAcVKgX9NEn99BgUN
+            href: https://api.spotify.com/v1/albums/66mAZAAcVKgX9NEn99BgUN
+            id: 66mAZAAcVKgX9NEn99BgUN
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27322b1c1d832ccb101969ed45d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0222b1c1d832ccb101969ed45d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485122b1c1d832ccb101969ed45d
+            is_playable: true
+            name: 'Howard Stern: Private Parts (The Album) [Music from and Inspired By the Motion Picture]'
+            release_date: '1997-02-25'
+            release_date_precision: day
+            total_tracks: 29
+            type: album
+            uri: spotify:album:66mAZAAcVKgX9NEn99BgUN
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1co4F2pPNH8JjTutZkmgSm
+            href: https://api.spotify.com/v1/artists/1co4F2pPNH8JjTutZkmgSm
+            id: 1co4F2pPNH8JjTutZkmgSm
+            name: Ramones
+            type: artist
+            uri: spotify:artist:1co4F2pPNH8JjTutZkmgSm
+          disc_number: 1
+          duration_ms: 162400
+          explicit: false
+          external_ids:
+            isrc: USWB19700121
+          external_urls:
+            spotify: https://open.spotify.com/track/3hm9dZ5RTHHvpKOThdFmv9
+          href: https://api.spotify.com/v1/tracks/3hm9dZ5RTHHvpKOThdFmv9
+          id: 3hm9dZ5RTHHvpKOThdFmv9
+          is_local: false
+          is_playable: true
+          name: Pinhead
+          track_number: 14
+          type: track
+          uri: spotify:track:3hm9dZ5RTHHvpKOThdFmv9
+    isrc: USWB19700121

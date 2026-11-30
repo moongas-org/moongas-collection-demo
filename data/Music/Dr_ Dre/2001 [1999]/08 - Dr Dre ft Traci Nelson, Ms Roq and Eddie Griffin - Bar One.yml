@@ -146,3 +146,79 @@ mediaFileData:
   year: 1999
   duration: 50.693333333333335
   modTime: 2026-10-24 13:47:44.050668+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2xWxtaJNEpueSYBbjGjtUa
+    trackId: 2xWxtaJNEpueSYBbjGjtUa
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSIR19915111&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6DPYiyq5kWVQS4RGwxzPC7
+              href: https://api.spotify.com/v1/artists/6DPYiyq5kWVQS4RGwxzPC7
+              id: 6DPYiyq5kWVQS4RGwxzPC7
+              name: Dr. Dre
+              type: artist
+              uri: spotify:artist:6DPYiyq5kWVQS4RGwxzPC7
+            external_urls:
+              spotify: https://open.spotify.com/album/4zAy084VKE74mjySXPMlaW
+            href: https://api.spotify.com/v1/albums/4zAy084VKE74mjySXPMlaW
+            id: 4zAy084VKE74mjySXPMlaW
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cbbcf07e91f38775bfd09da5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cbbcf07e91f38775bfd09da5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cbbcf07e91f38775bfd09da5
+            is_playable: true
+            name: '2001'
+            release_date: '1999-11-16'
+            release_date_precision: day
+            total_tracks: 23
+            type: album
+            uri: spotify:album:4zAy084VKE74mjySXPMlaW
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6DPYiyq5kWVQS4RGwxzPC7
+            href: https://api.spotify.com/v1/artists/6DPYiyq5kWVQS4RGwxzPC7
+            id: 6DPYiyq5kWVQS4RGwxzPC7
+            name: Dr. Dre
+            type: artist
+            uri: spotify:artist:6DPYiyq5kWVQS4RGwxzPC7
+          - external_urls:
+              spotify: https://open.spotify.com/artist/22dVNDCNICqvTgh40KPjfk
+            href: https://api.spotify.com/v1/artists/22dVNDCNICqvTgh40KPjfk
+            id: 22dVNDCNICqvTgh40KPjfk
+            name: Traci Nelson/Ms. Roq & Eddie Griffin
+            type: artist
+            uri: spotify:artist:22dVNDCNICqvTgh40KPjfk
+          disc_number: 1
+          duration_ms: 50520
+          explicit: false
+          external_ids:
+            isrc: USIR19915111
+          external_urls:
+            spotify: https://open.spotify.com/track/2xWxtaJNEpueSYBbjGjtUa
+          href: https://api.spotify.com/v1/tracks/2xWxtaJNEpueSYBbjGjtUa
+          id: 2xWxtaJNEpueSYBbjGjtUa
+          is_local: false
+          is_playable: true
+          name: Bar One - Album Version (Edited)
+          track_number: 8
+          type: track
+          uri: spotify:track:2xWxtaJNEpueSYBbjGjtUa
+    isrc: USIR19915111

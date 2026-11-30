@@ -70,3 +70,126 @@ mediaFileData:
   year: 2005
   duration: 294.97469387755103
   modTime: 2026-04-18 03:03:32.083509+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0ypg59NyOVCpWVzd0SUsT5
+    trackId: 0ypg59NyOVCpWVzd0SUsT5
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSIR10500485&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0X380XXQSNBYuleKzav5UO
+              href: https://api.spotify.com/v1/artists/0X380XXQSNBYuleKzav5UO
+              id: 0X380XXQSNBYuleKzav5UO
+              name: Nine Inch Nails
+              type: artist
+              uri: spotify:artist:0X380XXQSNBYuleKzav5UO
+            external_urls:
+              spotify: https://open.spotify.com/album/56Us3Q6UIM4jKJZlWhqddL
+            href: https://api.spotify.com/v1/albums/56Us3Q6UIM4jKJZlWhqddL
+            id: 56Us3Q6UIM4jKJZlWhqddL
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f489b4582e496de8f71e88da
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f489b4582e496de8f71e88da
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f489b4582e496de8f71e88da
+            is_playable: true
+            name: With Teeth
+            release_date: '2005-05-03'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:56Us3Q6UIM4jKJZlWhqddL
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0X380XXQSNBYuleKzav5UO
+            href: https://api.spotify.com/v1/artists/0X380XXQSNBYuleKzav5UO
+            id: 0X380XXQSNBYuleKzav5UO
+            name: Nine Inch Nails
+            type: artist
+            uri: spotify:artist:0X380XXQSNBYuleKzav5UO
+          disc_number: 1
+          duration_ms: 294893
+          explicit: false
+          external_ids:
+            isrc: USIR10500485
+          external_urls:
+            spotify: https://open.spotify.com/track/0ypg59NyOVCpWVzd0SUsT5
+          href: https://api.spotify.com/v1/tracks/0ypg59NyOVCpWVzd0SUsT5
+          id: 0ypg59NyOVCpWVzd0SUsT5
+          is_local: false
+          is_playable: true
+          name: Every Day Is Exactly The Same
+          track_number: 6
+          type: track
+          uri: spotify:track:0ypg59NyOVCpWVzd0SUsT5
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0X380XXQSNBYuleKzav5UO
+              href: https://api.spotify.com/v1/artists/0X380XXQSNBYuleKzav5UO
+              id: 0X380XXQSNBYuleKzav5UO
+              name: Nine Inch Nails
+              type: artist
+              uri: spotify:artist:0X380XXQSNBYuleKzav5UO
+            external_urls:
+              spotify: https://open.spotify.com/album/0yKcMnruZxs3oYVpuKUGH6
+            href: https://api.spotify.com/v1/albums/0yKcMnruZxs3oYVpuKUGH6
+            id: 0yKcMnruZxs3oYVpuKUGH6
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27348f23f3e967d5db5c6f0beb2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0248f23f3e967d5db5c6f0beb2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485148f23f3e967d5db5c6f0beb2
+            is_playable: true
+            name: Every Day Is Exactly The Same (Remixes)
+            release_date: '2006-04-04'
+            release_date_precision: day
+            total_tracks: 6
+            type: album
+            uri: spotify:album:0yKcMnruZxs3oYVpuKUGH6
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0X380XXQSNBYuleKzav5UO
+            href: https://api.spotify.com/v1/artists/0X380XXQSNBYuleKzav5UO
+            id: 0X380XXQSNBYuleKzav5UO
+            name: Nine Inch Nails
+            type: artist
+            uri: spotify:artist:0X380XXQSNBYuleKzav5UO
+          disc_number: 1
+          duration_ms: 295080
+          explicit: false
+          external_ids:
+            isrc: USIR10500485
+          external_urls:
+            spotify: https://open.spotify.com/track/7fDkNHNcFgDly75RlhHOi2
+          href: https://api.spotify.com/v1/tracks/7fDkNHNcFgDly75RlhHOi2
+          id: 7fDkNHNcFgDly75RlhHOi2
+          is_local: false
+          is_playable: true
+          name: Every Day Is Exactly The Same
+          track_number: 1
+          type: track
+          uri: spotify:track:7fDkNHNcFgDly75RlhHOi2
+    isrc: USIR10500485

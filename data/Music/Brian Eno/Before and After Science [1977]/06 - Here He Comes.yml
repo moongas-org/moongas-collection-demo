@@ -47,3 +47,72 @@ mediaFileData:
   year: 1977
   duration: 338.904
   modTime: 2024-02-12 00:31:41.465010+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7rKXSYqmJEPiGVWIdz79KL
+    trackId: 7rKXSYqmJEPiGVWIdz79KL
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBAAA7700118&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7MSUfLeTdDEoZiJPDSBXgi
+              href: https://api.spotify.com/v1/artists/7MSUfLeTdDEoZiJPDSBXgi
+              id: 7MSUfLeTdDEoZiJPDSBXgi
+              name: Brian Eno
+              type: artist
+              uri: spotify:artist:7MSUfLeTdDEoZiJPDSBXgi
+            external_urls:
+              spotify: https://open.spotify.com/album/2GQoVezmjpe7EBnxJZMOXG
+            href: https://api.spotify.com/v1/albums/2GQoVezmjpe7EBnxJZMOXG
+            id: 2GQoVezmjpe7EBnxJZMOXG
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f9b598f5a35fb8b92c545b88
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f9b598f5a35fb8b92c545b88
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f9b598f5a35fb8b92c545b88
+            is_playable: true
+            name: Desert Island Selection
+            release_date: '1986-01-01'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:2GQoVezmjpe7EBnxJZMOXG
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7MSUfLeTdDEoZiJPDSBXgi
+            href: https://api.spotify.com/v1/artists/7MSUfLeTdDEoZiJPDSBXgi
+            id: 7MSUfLeTdDEoZiJPDSBXgi
+            name: Brian Eno
+            type: artist
+            uri: spotify:artist:7MSUfLeTdDEoZiJPDSBXgi
+          disc_number: 1
+          duration_ms: 337626
+          explicit: false
+          external_ids:
+            isrc: GBAAA7700118
+          external_urls:
+            spotify: https://open.spotify.com/track/7rKXSYqmJEPiGVWIdz79KL
+          href: https://api.spotify.com/v1/tracks/7rKXSYqmJEPiGVWIdz79KL
+          id: 7rKXSYqmJEPiGVWIdz79KL
+          is_local: false
+          is_playable: true
+          name: Here He Comes
+          track_number: 1
+          type: track
+          uri: spotify:track:7rKXSYqmJEPiGVWIdz79KL
+    isrc: GBAAA7700118

@@ -81,3 +81,126 @@ mediaFileData:
   year: 1993
   duration: 227.5265306122449
   modTime: 2024-06-05 14:27:23.762244+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7Htb2GqRgWZjIkDmWpRrbD
+    trackId: 7Htb2GqRgWZjIkDmWpRrbD
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM19303753&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/64tNsm6TnZe2zpcMVMOoHL
+              href: https://api.spotify.com/v1/artists/64tNsm6TnZe2zpcMVMOoHL
+              id: 64tNsm6TnZe2zpcMVMOoHL
+              name: Alice In Chains
+              type: artist
+              uri: spotify:artist:64tNsm6TnZe2zpcMVMOoHL
+            external_urls:
+              spotify: https://open.spotify.com/album/55t6oH9P2Rf92NQtAm1euu
+            href: https://api.spotify.com/v1/albums/55t6oH9P2Rf92NQtAm1euu
+            id: 55t6oH9P2Rf92NQtAm1euu
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273170102a3f453e107df4d86df
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02170102a3f453e107df4d86df
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851170102a3f453e107df4d86df
+            is_playable: true
+            name: The Essential Alice In Chains
+            release_date: '2006-07-24'
+            release_date_precision: day
+            total_tracks: 28
+            type: album
+            uri: spotify:album:55t6oH9P2Rf92NQtAm1euu
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/64tNsm6TnZe2zpcMVMOoHL
+            href: https://api.spotify.com/v1/artists/64tNsm6TnZe2zpcMVMOoHL
+            id: 64tNsm6TnZe2zpcMVMOoHL
+            name: Alice In Chains
+            type: artist
+            uri: spotify:artist:64tNsm6TnZe2zpcMVMOoHL
+          disc_number: 2
+          duration_ms: 228333
+          explicit: false
+          external_ids:
+            isrc: USSM19303753
+          external_urls:
+            spotify: https://open.spotify.com/track/7Htb2GqRgWZjIkDmWpRrbD
+          href: https://api.spotify.com/v1/tracks/7Htb2GqRgWZjIkDmWpRrbD
+          id: 7Htb2GqRgWZjIkDmWpRrbD
+          is_local: false
+          is_playable: true
+          name: A Little Bitter - Remix
+          track_number: 4
+          type: track
+          uri: spotify:track:7Htb2GqRgWZjIkDmWpRrbD
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/64tNsm6TnZe2zpcMVMOoHL
+              href: https://api.spotify.com/v1/artists/64tNsm6TnZe2zpcMVMOoHL
+              id: 64tNsm6TnZe2zpcMVMOoHL
+              name: Alice In Chains
+              type: artist
+              uri: spotify:artist:64tNsm6TnZe2zpcMVMOoHL
+            external_urls:
+              spotify: https://open.spotify.com/album/1xbCFz18Eq2MJ6PrwKfvNl
+            href: https://api.spotify.com/v1/albums/1xbCFz18Eq2MJ6PrwKfvNl
+            id: 1xbCFz18Eq2MJ6PrwKfvNl
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739d0d468a06610793d3fc5578
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029d0d468a06610793d3fc5578
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519d0d468a06610793d3fc5578
+            is_playable: true
+            name: Music Bank
+            release_date: '1999'
+            release_date_precision: year
+            total_tracks: 48
+            type: album
+            uri: spotify:album:1xbCFz18Eq2MJ6PrwKfvNl
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/64tNsm6TnZe2zpcMVMOoHL
+            href: https://api.spotify.com/v1/artists/64tNsm6TnZe2zpcMVMOoHL
+            id: 64tNsm6TnZe2zpcMVMOoHL
+            name: Alice In Chains
+            type: artist
+            uri: spotify:artist:64tNsm6TnZe2zpcMVMOoHL
+          disc_number: 3
+          duration_ms: 228200
+          explicit: false
+          external_ids:
+            isrc: USSM19303753
+          external_urls:
+            spotify: https://open.spotify.com/track/0oF14enoj7f6JvqyiAr9q0
+          href: https://api.spotify.com/v1/tracks/0oF14enoj7f6JvqyiAr9q0
+          id: 0oF14enoj7f6JvqyiAr9q0
+          is_local: false
+          is_playable: true
+          name: A Little Bitter - Remix
+          track_number: 4
+          type: track
+          uri: spotify:track:0oF14enoj7f6JvqyiAr9q0
+    isrc: USSM19303753

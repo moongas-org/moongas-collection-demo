@@ -172,3 +172,72 @@ mediaFileData:
   year: 1983
   duration: 300.9566875
   modTime: 2023-07-17 00:28:38+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3EfjHFrCEMuZLSFxI16rcV
+    trackId: 3EfjHFrCEMuZLSFxI16rcV
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSMC19034129&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1Ha0Fz4i0d4gu5fZbhBCtH
+              href: https://api.spotify.com/v1/artists/1Ha0Fz4i0d4gu5fZbhBCtH
+              id: 1Ha0Fz4i0d4gu5fZbhBCtH
+              name: Night Ranger
+              type: artist
+              uri: spotify:artist:1Ha0Fz4i0d4gu5fZbhBCtH
+            external_urls:
+              spotify: https://open.spotify.com/album/2yCdfxN7Po5nAEJpyCiB52
+            href: https://api.spotify.com/v1/albums/2yCdfxN7Po5nAEJpyCiB52
+            id: 2yCdfxN7Po5nAEJpyCiB52
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b4033defc8c87f38b49f689b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b4033defc8c87f38b49f689b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b4033defc8c87f38b49f689b
+            is_playable: true
+            name: Live In Japan (Live in Japan, 1988)
+            release_date: '1990-01-01'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:2yCdfxN7Po5nAEJpyCiB52
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1Ha0Fz4i0d4gu5fZbhBCtH
+            href: https://api.spotify.com/v1/artists/1Ha0Fz4i0d4gu5fZbhBCtH
+            id: 1Ha0Fz4i0d4gu5fZbhBCtH
+            name: Night Ranger
+            type: artist
+            uri: spotify:artist:1Ha0Fz4i0d4gu5fZbhBCtH
+          disc_number: 1
+          duration_ms: 317000
+          explicit: false
+          external_ids:
+            isrc: USMC19034129
+          external_urls:
+            spotify: https://open.spotify.com/track/3EfjHFrCEMuZLSFxI16rcV
+          href: https://api.spotify.com/v1/tracks/3EfjHFrCEMuZLSFxI16rcV
+          id: 3EfjHFrCEMuZLSFxI16rcV
+          is_local: false
+          is_playable: true
+          name: Sister Christian - Live in Japan/ 1988
+          track_number: 9
+          type: track
+          uri: spotify:track:3EfjHFrCEMuZLSFxI16rcV
+    isrc: USMC19034129

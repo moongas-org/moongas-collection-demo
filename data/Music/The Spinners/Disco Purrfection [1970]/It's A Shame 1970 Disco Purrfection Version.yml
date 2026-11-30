@@ -37,3 +37,72 @@ mediaFileData:
   year: 1970
   duration: 427.1804081632653
   modTime: 2023-07-16 22:17:44+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5LuVBkfELaydohNZahwvNN
+    trackId: 5LuVBkfELaydohNZahwvNN
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSRHD0610757&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5fbhwqYYh4YwUoEs582mq5
+              href: https://api.spotify.com/v1/artists/5fbhwqYYh4YwUoEs582mq5
+              id: 5fbhwqYYh4YwUoEs582mq5
+              name: The Spinners
+              type: artist
+              uri: spotify:artist:5fbhwqYYh4YwUoEs582mq5
+            external_urls:
+              spotify: https://open.spotify.com/album/4Njh8ZQ1VG46bOo8YBF2L9
+            href: https://api.spotify.com/v1/albums/4Njh8ZQ1VG46bOo8YBF2L9
+            id: 4Njh8ZQ1VG46bOo8YBF2L9
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27364ad0588998c7bb16749f6e8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0264ad0588998c7bb16749f6e8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485164ad0588998c7bb16749f6e8
+            is_playable: true
+            name: 'Definitive Soul: Spinners'
+            release_date: '2007-04-02'
+            release_date_precision: day
+            total_tracks: 30
+            type: album
+            uri: spotify:album:4Njh8ZQ1VG46bOo8YBF2L9
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5fbhwqYYh4YwUoEs582mq5
+            href: https://api.spotify.com/v1/artists/5fbhwqYYh4YwUoEs582mq5
+            id: 5fbhwqYYh4YwUoEs582mq5
+            name: The Spinners
+            type: artist
+            uri: spotify:artist:5fbhwqYYh4YwUoEs582mq5
+          disc_number: 1
+          duration_ms: 192760
+          explicit: false
+          external_ids:
+            isrc: USRHD0610757
+          external_urls:
+            spotify: https://open.spotify.com/track/5LuVBkfELaydohNZahwvNN
+          href: https://api.spotify.com/v1/tracks/5LuVBkfELaydohNZahwvNN
+          id: 5LuVBkfELaydohNZahwvNN
+          is_local: false
+          is_playable: true
+          name: It's A Shame - Remastered
+          track_number: 1
+          type: track
+          uri: spotify:track:5LuVBkfELaydohNZahwvNN
+    isrc: USRHD0610757

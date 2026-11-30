@@ -37,3 +37,126 @@ mediaFileData:
   year: 1981
   duration: 212.184
   modTime: 2025-04-07 23:54:27.776545+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4FKvX77CY4m1zmnXfWwim4
+    trackId: 4FKvX77CY4m1zmnXfWwim4
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSCA28901723&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4lYtGx5NZQJHsMyhHc5iz3
+              href: https://api.spotify.com/v1/artists/4lYtGx5NZQJHsMyhHc5iz3
+              id: 4lYtGx5NZQJHsMyhHc5iz3
+              name: The Cramps
+              type: artist
+              uri: spotify:artist:4lYtGx5NZQJHsMyhHc5iz3
+            external_urls:
+              spotify: https://open.spotify.com/album/111E8uRgwGQo9YJJBvpALn
+            href: https://api.spotify.com/v1/albums/111E8uRgwGQo9YJJBvpALn
+            id: 111E8uRgwGQo9YJJBvpALn
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273133d663963bdaa99891a5cee
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02133d663963bdaa99891a5cee
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851133d663963bdaa99891a5cee
+            is_playable: true
+            name: Psychedelic Jungle
+            release_date: '1981-05-01'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:111E8uRgwGQo9YJJBvpALn
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4lYtGx5NZQJHsMyhHc5iz3
+            href: https://api.spotify.com/v1/artists/4lYtGx5NZQJHsMyhHc5iz3
+            id: 4lYtGx5NZQJHsMyhHc5iz3
+            name: The Cramps
+            type: artist
+            uri: spotify:artist:4lYtGx5NZQJHsMyhHc5iz3
+          disc_number: 1
+          duration_ms: 212160
+          explicit: false
+          external_ids:
+            isrc: USCA28901723
+          external_urls:
+            spotify: https://open.spotify.com/track/4FKvX77CY4m1zmnXfWwim4
+          href: https://api.spotify.com/v1/tracks/4FKvX77CY4m1zmnXfWwim4
+          id: 4FKvX77CY4m1zmnXfWwim4
+          is_local: false
+          is_playable: true
+          name: Primitive
+          track_number: 5
+          type: track
+          uri: spotify:track:4FKvX77CY4m1zmnXfWwim4
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/4AJBPa2YHfZuj8omZRC6hH
+            href: https://api.spotify.com/v1/albums/4AJBPa2YHfZuj8omZRC6hH
+            id: 4AJBPa2YHfZuj8omZRC6hH
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ce023d26f43973a12e5fcafc
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ce023d26f43973a12e5fcafc
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ce023d26f43973a12e5fcafc
+            is_playable: true
+            name: Aguante El Punk Rock
+            release_date: '2024-11-08'
+            release_date_precision: day
+            total_tracks: 33
+            type: album
+            uri: spotify:album:4AJBPa2YHfZuj8omZRC6hH
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4lYtGx5NZQJHsMyhHc5iz3
+            href: https://api.spotify.com/v1/artists/4lYtGx5NZQJHsMyhHc5iz3
+            id: 4lYtGx5NZQJHsMyhHc5iz3
+            name: The Cramps
+            type: artist
+            uri: spotify:artist:4lYtGx5NZQJHsMyhHc5iz3
+          disc_number: 1
+          duration_ms: 212160
+          explicit: false
+          external_ids:
+            isrc: USCA28901723
+          external_urls:
+            spotify: https://open.spotify.com/track/1MekeW2mZnYaQKpeGAYFin
+          href: https://api.spotify.com/v1/tracks/1MekeW2mZnYaQKpeGAYFin
+          id: 1MekeW2mZnYaQKpeGAYFin
+          is_local: false
+          is_playable: true
+          name: Primitive
+          track_number: 28
+          type: track
+          uri: spotify:track:1MekeW2mZnYaQKpeGAYFin
+    isrc: USCA28901723

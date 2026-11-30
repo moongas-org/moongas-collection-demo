@@ -34,3 +34,79 @@ mediaFileData:
   year: 2018
   duration: 217.01333333333332
   modTime: 2023-06-02 02:48:44+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6gtFpBTeBiPAVQIoI4u3az
+    trackId: 6gtFpBTeBiPAVQIoI4u3az
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AFRU701800043&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3oKRxpszQKUjjaHz388fVA
+              href: https://api.spotify.com/v1/artists/3oKRxpszQKUjjaHz388fVA
+              id: 3oKRxpszQKUjjaHz388fVA
+              name: Parcels
+              type: artist
+              uri: spotify:artist:3oKRxpszQKUjjaHz388fVA
+            external_urls:
+              spotify: https://open.spotify.com/album/6tNAnVG8xrmMbINuWutrNy
+            href: https://api.spotify.com/v1/albums/6tNAnVG8xrmMbINuWutrNy
+            id: 6tNAnVG8xrmMbINuWutrNy
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d26bc8655d6132c9e243f82e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d26bc8655d6132c9e243f82e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d26bc8655d6132c9e243f82e
+            is_playable: true
+            name: Parcels
+            release_date: '2018-10-12'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:6tNAnVG8xrmMbINuWutrNy
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3oKRxpszQKUjjaHz388fVA
+            href: https://api.spotify.com/v1/artists/3oKRxpszQKUjjaHz388fVA
+            id: 3oKRxpszQKUjjaHz388fVA
+            name: Parcels
+            type: artist
+            uri: spotify:artist:3oKRxpszQKUjjaHz388fVA
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6TG8GdJMr46hijgFo2EiNz
+            href: https://api.spotify.com/v1/artists/6TG8GdJMr46hijgFo2EiNz
+            id: 6TG8GdJMr46hijgFo2EiNz
+            name: Dean Dawson
+            type: artist
+            uri: spotify:artist:6TG8GdJMr46hijgFo2EiNz
+          disc_number: 1
+          duration_ms: 216214
+          explicit: false
+          external_ids:
+            isrc: FRU701800043
+          external_urls:
+            spotify: https://open.spotify.com/track/6gtFpBTeBiPAVQIoI4u3az
+          href: https://api.spotify.com/v1/tracks/6gtFpBTeBiPAVQIoI4u3az
+          id: 6gtFpBTeBiPAVQIoI4u3az
+          is_local: false
+          is_playable: true
+          name: Credits (feat. Dean Dawson)
+          track_number: 12
+          type: track
+          uri: spotify:track:6gtFpBTeBiPAVQIoI4u3az
+    isrc: FRU701800043

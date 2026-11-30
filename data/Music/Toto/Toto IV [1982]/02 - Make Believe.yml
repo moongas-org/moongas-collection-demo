@@ -84,3 +84,126 @@ mediaFileData:
   year: 1982
   duration: 223.176
   modTime: 2025-01-04 15:58:55.405923+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/15taea6JZLAfG5OX0pzfG6
+    trackId: 15taea6JZLAfG5OX0pzfG6
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM19801933&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0PFtn5NtBbbUNbU9EAmIWF
+              href: https://api.spotify.com/v1/artists/0PFtn5NtBbbUNbU9EAmIWF
+              id: 0PFtn5NtBbbUNbU9EAmIWF
+              name: TOTO
+              type: artist
+              uri: spotify:artist:0PFtn5NtBbbUNbU9EAmIWF
+            external_urls:
+              spotify: https://open.spotify.com/album/62U7xIHcID94o20Of5ea4D
+            href: https://api.spotify.com/v1/albums/62U7xIHcID94o20Of5ea4D
+            id: 62U7xIHcID94o20Of5ea4D
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ebd6d20c0082524244ef83df
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ebd6d20c0082524244ef83df
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ebd6d20c0082524244ef83df
+            is_playable: true
+            name: Toto IV
+            release_date: '1982-04-08'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:62U7xIHcID94o20Of5ea4D
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0PFtn5NtBbbUNbU9EAmIWF
+            href: https://api.spotify.com/v1/artists/0PFtn5NtBbbUNbU9EAmIWF
+            id: 0PFtn5NtBbbUNbU9EAmIWF
+            name: TOTO
+            type: artist
+            uri: spotify:artist:0PFtn5NtBbbUNbU9EAmIWF
+          disc_number: 1
+          duration_ms: 223811
+          explicit: false
+          external_ids:
+            isrc: USSM19801933
+          external_urls:
+            spotify: https://open.spotify.com/track/15taea6JZLAfG5OX0pzfG6
+          href: https://api.spotify.com/v1/tracks/15taea6JZLAfG5OX0pzfG6
+          id: 15taea6JZLAfG5OX0pzfG6
+          is_local: false
+          is_playable: true
+          name: Make Believe
+          track_number: 2
+          type: track
+          uri: spotify:track:15taea6JZLAfG5OX0pzfG6
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0PFtn5NtBbbUNbU9EAmIWF
+              href: https://api.spotify.com/v1/artists/0PFtn5NtBbbUNbU9EAmIWF
+              id: 0PFtn5NtBbbUNbU9EAmIWF
+              name: TOTO
+              type: artist
+              uri: spotify:artist:0PFtn5NtBbbUNbU9EAmIWF
+            external_urls:
+              spotify: https://open.spotify.com/album/5QB4Ykf95muHSKHmc4oOL3
+            href: https://api.spotify.com/v1/albums/5QB4Ykf95muHSKHmc4oOL3
+            id: 5QB4Ykf95muHSKHmc4oOL3
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27352cc0969572e48332f0bf982
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0252cc0969572e48332f0bf982
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485152cc0969572e48332f0bf982
+            is_playable: true
+            name: The Essential Toto
+            release_date: '2014-06-23'
+            release_date_precision: day
+            total_tracks: 33
+            type: album
+            uri: spotify:album:5QB4Ykf95muHSKHmc4oOL3
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0PFtn5NtBbbUNbU9EAmIWF
+            href: https://api.spotify.com/v1/artists/0PFtn5NtBbbUNbU9EAmIWF
+            id: 0PFtn5NtBbbUNbU9EAmIWF
+            name: TOTO
+            type: artist
+            uri: spotify:artist:0PFtn5NtBbbUNbU9EAmIWF
+          disc_number: 1
+          duration_ms: 223440
+          explicit: false
+          external_ids:
+            isrc: USSM19801933
+          external_urls:
+            spotify: https://open.spotify.com/track/1Fo7tK8PgwIExgwH8V9kB0
+          href: https://api.spotify.com/v1/tracks/1Fo7tK8PgwIExgwH8V9kB0
+          id: 1Fo7tK8PgwIExgwH8V9kB0
+          is_local: false
+          is_playable: true
+          name: Make Believe
+          track_number: 11
+          type: track
+          uri: spotify:track:1Fo7tK8PgwIExgwH8V9kB0
+    isrc: USSM19801933

@@ -41,3 +41,72 @@ mediaFileData:
   year: 1997
   duration: 172.669375
   modTime: 2023-05-14 00:26:21.890000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5F1tb9czKhHn8IMnKW3bOo
+    trackId: 5F1tb9czKhHn8IMnKW3bOo
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSMTD0880521&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3inCNiUr4R6XQ3W43s9Aqi
+              href: https://api.spotify.com/v1/artists/3inCNiUr4R6XQ3W43s9Aqi
+              id: 3inCNiUr4R6XQ3W43s9Aqi
+              name: Pavement
+              type: artist
+              uri: spotify:artist:3inCNiUr4R6XQ3W43s9Aqi
+            external_urls:
+              spotify: https://open.spotify.com/album/2z8iibF0hCuBb9h9gYkuO7
+            href: https://api.spotify.com/v1/albums/2z8iibF0hCuBb9h9gYkuO7
+            id: 2z8iibF0hCuBb9h9gYkuO7
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c462f40b1b7bfb7c27b9dd41
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c462f40b1b7bfb7c27b9dd41
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c462f40b1b7bfb7c27b9dd41
+            is_playable: true
+            name: 'Brighten the Corners: Nicene Creedence Ed.'
+            release_date: '2008-12-09'
+            release_date_precision: day
+            total_tracks: 44
+            type: album
+            uri: spotify:album:2z8iibF0hCuBb9h9gYkuO7
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3inCNiUr4R6XQ3W43s9Aqi
+            href: https://api.spotify.com/v1/artists/3inCNiUr4R6XQ3W43s9Aqi
+            id: 3inCNiUr4R6XQ3W43s9Aqi
+            name: Pavement
+            type: artist
+            uri: spotify:artist:3inCNiUr4R6XQ3W43s9Aqi
+          disc_number: 2
+          duration_ms: 172613
+          explicit: false
+          external_ids:
+            isrc: USMTD0880521
+          external_urls:
+            spotify: https://open.spotify.com/track/5F1tb9czKhHn8IMnKW3bOo
+          href: https://api.spotify.com/v1/tracks/5F1tb9czKhHn8IMnKW3bOo
+          id: 5F1tb9czKhHn8IMnKW3bOo
+          is_local: false
+          is_playable: true
+          name: Slowly Typed - B-side
+          track_number: 1
+          type: track
+          uri: spotify:track:5F1tb9czKhHn8IMnKW3bOo
+    isrc: USMTD0880521

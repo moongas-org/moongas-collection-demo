@@ -34,3 +34,72 @@ mediaFileData:
   year: 2015
   duration: 182.808
   modTime: 2025-09-20 19:06:34.024685+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4II9qDoFbU8HsJouZqo6sT
+    trackId: 4II9qDoFbU8HsJouZqo6sT
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSYFZ1558906&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2JFljHPanIjYy2QqfNYvC0
+              href: https://api.spotify.com/v1/artists/2JFljHPanIjYy2QqfNYvC0
+              id: 2JFljHPanIjYy2QqfNYvC0
+              name: Chon
+              type: artist
+              uri: spotify:artist:2JFljHPanIjYy2QqfNYvC0
+            external_urls:
+              spotify: https://open.spotify.com/album/5bI9DiiwHF4Knuwq4eqnSl
+            href: https://api.spotify.com/v1/albums/5bI9DiiwHF4Knuwq4eqnSl
+            id: 5bI9DiiwHF4Knuwq4eqnSl
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730439f4421f81e97f2ae89249
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020439f4421f81e97f2ae89249
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510439f4421f81e97f2ae89249
+            is_playable: true
+            name: Grow
+            release_date: '2015-01-01'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:5bI9DiiwHF4Knuwq4eqnSl
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2JFljHPanIjYy2QqfNYvC0
+            href: https://api.spotify.com/v1/artists/2JFljHPanIjYy2QqfNYvC0
+            id: 2JFljHPanIjYy2QqfNYvC0
+            name: Chon
+            type: artist
+            uri: spotify:artist:2JFljHPanIjYy2QqfNYvC0
+          disc_number: 1
+          duration_ms: 182762
+          explicit: false
+          external_ids:
+            isrc: USYFZ1558906
+          external_urls:
+            spotify: https://open.spotify.com/track/4II9qDoFbU8HsJouZqo6sT
+          href: https://api.spotify.com/v1/tracks/4II9qDoFbU8HsJouZqo6sT
+          id: 4II9qDoFbU8HsJouZqo6sT
+          is_local: false
+          is_playable: true
+          name: Suda
+          track_number: 6
+          type: track
+          uri: spotify:track:4II9qDoFbU8HsJouZqo6sT
+    isrc: USYFZ1558906

@@ -48,3 +48,72 @@ mediaFileData:
   year: 1998
   duration: 136.01958333333334
   modTime: 2023-04-23 21:27:30.910000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4QqVaqIPd59g3JXHfBiaIl
+    trackId: 4QqVaqIPd59g3JXHfBiaIl
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSWB11200717&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/2DKXYxXlATCLvg6SVcJsxB
+            href: https://api.spotify.com/v1/albums/2DKXYxXlATCLvg6SVcJsxB
+            id: 2DKXYxXlATCLvg6SVcJsxB
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e764bedf255dfc854f341e0c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e764bedf255dfc854f341e0c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e764bedf255dfc854f341e0c
+            is_playable: true
+            name: Rock & Roll Hall of Fame Covers - EP
+            release_date: '2012-05-01'
+            release_date_precision: day
+            total_tracks: 6
+            type: album
+            uri: spotify:album:2DKXYxXlATCLvg6SVcJsxB
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 139386
+          explicit: false
+          external_ids:
+            isrc: USWB11200717
+          external_urls:
+            spotify: https://open.spotify.com/track/4QqVaqIPd59g3JXHfBiaIl
+          href: https://api.spotify.com/v1/tracks/4QqVaqIPd59g3JXHfBiaIl
+          id: 4QqVaqIPd59g3JXHfBiaIl
+          is_local: false
+          is_playable: true
+          name: Havana Affair - 2012 Remaster
+          track_number: 2
+          type: track
+          uri: spotify:track:4QqVaqIPd59g3JXHfBiaIl
+    isrc: USWB11200717

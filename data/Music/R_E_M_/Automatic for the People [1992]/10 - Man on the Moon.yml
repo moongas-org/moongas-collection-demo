@@ -59,3 +59,288 @@ mediaFileData:
   year: 1992
   duration: 314.0
   modTime: 2024-08-18 22:08:50.009823+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4jLv3tDBu8ww2R07DvL12s
+    trackId: 4jLv3tDBu8ww2R07DvL12s
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSWB19901554&type=track
+        limit: 5
+        next: https://api.spotify.com/v1/search?offset=5&limit=5&query=isrc%3AUSWB19901554&type=track
+        offset: 0
+        previous:
+        total: 9
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4KWTAlx2RvbpseOGMEmROg
+              href: https://api.spotify.com/v1/artists/4KWTAlx2RvbpseOGMEmROg
+              id: 4KWTAlx2RvbpseOGMEmROg
+              name: R.E.M.
+              type: artist
+              uri: spotify:artist:4KWTAlx2RvbpseOGMEmROg
+            external_urls:
+              spotify: https://open.spotify.com/album/0BiNb8HYR4JvuxUa31Z58Q
+            href: https://api.spotify.com/v1/albums/0BiNb8HYR4JvuxUa31Z58Q
+            id: 0BiNb8HYR4JvuxUa31Z58Q
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ace3e7aae0b7c78bbe1c4f35
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ace3e7aae0b7c78bbe1c4f35
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ace3e7aae0b7c78bbe1c4f35
+            is_playable: true
+            name: Automatic For The People
+            release_date: '1992-10-05'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:0BiNb8HYR4JvuxUa31Z58Q
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4KWTAlx2RvbpseOGMEmROg
+            href: https://api.spotify.com/v1/artists/4KWTAlx2RvbpseOGMEmROg
+            id: 4KWTAlx2RvbpseOGMEmROg
+            name: R.E.M.
+            type: artist
+            uri: spotify:artist:4KWTAlx2RvbpseOGMEmROg
+          disc_number: 1
+          duration_ms: 314173
+          explicit: false
+          external_ids:
+            isrc: USWB19901554
+          external_urls:
+            spotify: https://open.spotify.com/track/4jLv3tDBu8ww2R07DvL12s
+          href: https://api.spotify.com/v1/tracks/4jLv3tDBu8ww2R07DvL12s
+          id: 4jLv3tDBu8ww2R07DvL12s
+          is_local: false
+          is_playable: true
+          name: Man On The Moon
+          track_number: 10
+          type: track
+          uri: spotify:track:4jLv3tDBu8ww2R07DvL12s
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/210aBWXQ1oPjM8XsGt3paO
+            href: https://api.spotify.com/v1/albums/210aBWXQ1oPjM8XsGt3paO
+            id: 210aBWXQ1oPjM8XsGt3paO
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27318bede5ddfc83d05189019ce
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0218bede5ddfc83d05189019ce
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485118bede5ddfc83d05189019ce
+            is_playable: true
+            name: 90s Alternative
+            release_date: '2019-05-31'
+            release_date_precision: day
+            total_tracks: 31
+            type: album
+            uri: spotify:album:210aBWXQ1oPjM8XsGt3paO
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4KWTAlx2RvbpseOGMEmROg
+            href: https://api.spotify.com/v1/artists/4KWTAlx2RvbpseOGMEmROg
+            id: 4KWTAlx2RvbpseOGMEmROg
+            name: R.E.M.
+            type: artist
+            uri: spotify:artist:4KWTAlx2RvbpseOGMEmROg
+          disc_number: 1
+          duration_ms: 314426
+          explicit: false
+          external_ids:
+            isrc: USWB19901554
+          external_urls:
+            spotify: https://open.spotify.com/track/0tWe3qOjWdV2J32j16Vlpc
+          href: https://api.spotify.com/v1/tracks/0tWe3qOjWdV2J32j16Vlpc
+          id: 0tWe3qOjWdV2J32j16Vlpc
+          is_local: false
+          is_playable: true
+          name: Man On The Moon
+          track_number: 5
+          type: track
+          uri: spotify:track:0tWe3qOjWdV2J32j16Vlpc
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4KWTAlx2RvbpseOGMEmROg
+              href: https://api.spotify.com/v1/artists/4KWTAlx2RvbpseOGMEmROg
+              id: 4KWTAlx2RvbpseOGMEmROg
+              name: R.E.M.
+              type: artist
+              uri: spotify:artist:4KWTAlx2RvbpseOGMEmROg
+            external_urls:
+              spotify: https://open.spotify.com/album/3UvVHQ31PhSMtI2GIS91Lz
+            href: https://api.spotify.com/v1/albums/3UvVHQ31PhSMtI2GIS91Lz
+            id: 3UvVHQ31PhSMtI2GIS91Lz
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273519038856cb5329dc27f5916
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02519038856cb5329dc27f5916
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851519038856cb5329dc27f5916
+            is_playable: true
+            name: 'In Time: The Best Of R.E.M. 1988-2003'
+            release_date: '2003-08-27'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:3UvVHQ31PhSMtI2GIS91Lz
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4KWTAlx2RvbpseOGMEmROg
+            href: https://api.spotify.com/v1/artists/4KWTAlx2RvbpseOGMEmROg
+            id: 4KWTAlx2RvbpseOGMEmROg
+            name: R.E.M.
+            type: artist
+            uri: spotify:artist:4KWTAlx2RvbpseOGMEmROg
+          disc_number: 1
+          duration_ms: 314426
+          explicit: false
+          external_ids:
+            isrc: USWB19901554
+          external_urls:
+            spotify: https://open.spotify.com/track/4qaCKhzRIep1VYllRXAbF5
+          href: https://api.spotify.com/v1/tracks/4qaCKhzRIep1VYllRXAbF5
+          id: 4qaCKhzRIep1VYllRXAbF5
+          is_local: false
+          is_playable: true
+          name: Man On The Moon
+          track_number: 1
+          type: track
+          uri: spotify:track:4qaCKhzRIep1VYllRXAbF5
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/5qLAR6GFTdQSFDouxyYc2m
+            href: https://api.spotify.com/v1/albums/5qLAR6GFTdQSFDouxyYc2m
+            id: 5qLAR6GFTdQSFDouxyYc2m
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27396c0615b0a1978ef3e9f2e98
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0296c0615b0a1978ef3e9f2e98
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485196c0615b0a1978ef3e9f2e98
+            is_playable: true
+            name: Best Rock Ever
+            release_date: '2019-07-19'
+            release_date_precision: day
+            total_tracks: 40
+            type: album
+            uri: spotify:album:5qLAR6GFTdQSFDouxyYc2m
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4KWTAlx2RvbpseOGMEmROg
+            href: https://api.spotify.com/v1/artists/4KWTAlx2RvbpseOGMEmROg
+            id: 4KWTAlx2RvbpseOGMEmROg
+            name: R.E.M.
+            type: artist
+            uri: spotify:artist:4KWTAlx2RvbpseOGMEmROg
+          disc_number: 1
+          duration_ms: 314426
+          explicit: false
+          external_ids:
+            isrc: USWB19901554
+          external_urls:
+            spotify: https://open.spotify.com/track/2avX2tumsO5fkgjK47LoFf
+          href: https://api.spotify.com/v1/tracks/2avX2tumsO5fkgjK47LoFf
+          id: 2avX2tumsO5fkgjK47LoFf
+          is_local: false
+          is_playable: true
+          name: Man On The Moon
+          track_number: 21
+          type: track
+          uri: spotify:track:2avX2tumsO5fkgjK47LoFf
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/1aceSSMfoRkdfSfCSkbF2I
+            href: https://api.spotify.com/v1/albums/1aceSSMfoRkdfSfCSkbF2I
+            id: 1aceSSMfoRkdfSfCSkbF2I
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ba142776410c4c7051259efc
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ba142776410c4c7051259efc
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ba142776410c4c7051259efc
+            is_playable: true
+            name: witchy songs by The Circle Sessions
+            release_date: '2024-10-31'
+            release_date_precision: day
+            total_tracks: 81
+            type: album
+            uri: spotify:album:1aceSSMfoRkdfSfCSkbF2I
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4KWTAlx2RvbpseOGMEmROg
+            href: https://api.spotify.com/v1/artists/4KWTAlx2RvbpseOGMEmROg
+            id: 4KWTAlx2RvbpseOGMEmROg
+            name: R.E.M.
+            type: artist
+            uri: spotify:artist:4KWTAlx2RvbpseOGMEmROg
+          disc_number: 1
+          duration_ms: 314426
+          explicit: false
+          external_ids:
+            isrc: USWB19901554
+          external_urls:
+            spotify: https://open.spotify.com/track/0xhKAju6PH0QbcdYimEFYO
+          href: https://api.spotify.com/v1/tracks/0xhKAju6PH0QbcdYimEFYO
+          id: 0xhKAju6PH0QbcdYimEFYO
+          is_local: false
+          is_playable: true
+          name: Man On The Moon
+          track_number: 27
+          type: track
+          uri: spotify:track:0xhKAju6PH0QbcdYimEFYO
+    isrc: USWB19901554

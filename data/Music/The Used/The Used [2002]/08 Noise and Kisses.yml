@@ -45,3 +45,126 @@ mediaFileData:
   year: 2002
   duration: 171.20072562358277
   modTime: 2025-01-11 01:16:58.099844+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3J0cTSuhrsoG9lY2AonjmH
+    trackId: 3J0cTSuhrsoG9lY2AonjmH
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSRE10200748&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/55VydwMyCuGcavwPuhutPL
+              href: https://api.spotify.com/v1/artists/55VydwMyCuGcavwPuhutPL
+              id: 55VydwMyCuGcavwPuhutPL
+              name: The Used
+              type: artist
+              uri: spotify:artist:55VydwMyCuGcavwPuhutPL
+            external_urls:
+              spotify: https://open.spotify.com/album/57d5dFo7oN2yUyGfSKPrRv
+            href: https://api.spotify.com/v1/albums/57d5dFo7oN2yUyGfSKPrRv
+            id: 57d5dFo7oN2yUyGfSKPrRv
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273850d8da4ce418aba90f156d0
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02850d8da4ce418aba90f156d0
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851850d8da4ce418aba90f156d0
+            is_playable: true
+            name: The Used
+            release_date: '2002-06-25'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:57d5dFo7oN2yUyGfSKPrRv
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/55VydwMyCuGcavwPuhutPL
+            href: https://api.spotify.com/v1/artists/55VydwMyCuGcavwPuhutPL
+            id: 55VydwMyCuGcavwPuhutPL
+            name: The Used
+            type: artist
+            uri: spotify:artist:55VydwMyCuGcavwPuhutPL
+          disc_number: 1
+          duration_ms: 169160
+          explicit: false
+          external_ids:
+            isrc: USRE10200748
+          external_urls:
+            spotify: https://open.spotify.com/track/3J0cTSuhrsoG9lY2AonjmH
+          href: https://api.spotify.com/v1/tracks/3J0cTSuhrsoG9lY2AonjmH
+          id: 3J0cTSuhrsoG9lY2AonjmH
+          is_local: false
+          is_playable: true
+          name: Noise and Kisses
+          track_number: 10
+          type: track
+          uri: spotify:track:3J0cTSuhrsoG9lY2AonjmH
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/6lhQHzhqZI5ZoX92symfFK
+            href: https://api.spotify.com/v1/albums/6lhQHzhqZI5ZoX92symfFK
+            id: 6lhQHzhqZI5ZoX92symfFK
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737b616203690557011c903050
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027b616203690557011c903050
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517b616203690557011c903050
+            is_playable: true
+            name: Real Emo
+            release_date: '2020-06-12'
+            release_date_precision: day
+            total_tracks: 28
+            type: album
+            uri: spotify:album:6lhQHzhqZI5ZoX92symfFK
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/55VydwMyCuGcavwPuhutPL
+            href: https://api.spotify.com/v1/artists/55VydwMyCuGcavwPuhutPL
+            id: 55VydwMyCuGcavwPuhutPL
+            name: The Used
+            type: artist
+            uri: spotify:artist:55VydwMyCuGcavwPuhutPL
+          disc_number: 1
+          duration_ms: 169160
+          explicit: false
+          external_ids:
+            isrc: USRE10200748
+          external_urls:
+            spotify: https://open.spotify.com/track/5Tu1HngD1Tod693wOEPDRQ
+          href: https://api.spotify.com/v1/tracks/5Tu1HngD1Tod693wOEPDRQ
+          id: 5Tu1HngD1Tod693wOEPDRQ
+          is_local: false
+          is_playable: true
+          name: Noise and Kisses
+          track_number: 1
+          type: track
+          uri: spotify:track:5Tu1HngD1Tod693wOEPDRQ
+    isrc: USRE10200748

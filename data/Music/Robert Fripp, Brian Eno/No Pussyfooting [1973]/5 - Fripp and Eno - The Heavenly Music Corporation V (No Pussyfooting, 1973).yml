@@ -41,3 +41,86 @@ mediaFileData:
   year: 1973
   duration: 255.24
   modTime: 2025-01-31 21:25:50.443584+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2yMIwutTdiKJt4n6uuRIeT
+    trackId: 2yMIwutTdiKJt4n6uuRIeT
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBCTX1801073&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5HKpBHDxIDNdtmEAGXGntl
+              href: https://api.spotify.com/v1/artists/5HKpBHDxIDNdtmEAGXGntl
+              id: 5HKpBHDxIDNdtmEAGXGntl
+              name: Robert Fripp
+              type: artist
+              uri: spotify:artist:5HKpBHDxIDNdtmEAGXGntl
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7MSUfLeTdDEoZiJPDSBXgi
+              href: https://api.spotify.com/v1/artists/7MSUfLeTdDEoZiJPDSBXgi
+              id: 7MSUfLeTdDEoZiJPDSBXgi
+              name: Brian Eno
+              type: artist
+              uri: spotify:artist:7MSUfLeTdDEoZiJPDSBXgi
+            external_urls:
+              spotify: https://open.spotify.com/album/7090pUnNlv1lklI2lI2X6J
+            href: https://api.spotify.com/v1/albums/7090pUnNlv1lklI2lI2X6J
+            id: 7090pUnNlv1lklI2lI2X6J
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27368e33726e53c01d42a6d1f3c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0268e33726e53c01d42a6d1f3c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485168e33726e53c01d42a6d1f3c
+            is_playable: true
+            name: No Pussyfooting
+            release_date: '1973-11-09'
+            release_date_precision: day
+            total_tracks: 7
+            type: album
+            uri: spotify:album:7090pUnNlv1lklI2lI2X6J
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5HKpBHDxIDNdtmEAGXGntl
+            href: https://api.spotify.com/v1/artists/5HKpBHDxIDNdtmEAGXGntl
+            id: 5HKpBHDxIDNdtmEAGXGntl
+            name: Robert Fripp
+            type: artist
+            uri: spotify:artist:5HKpBHDxIDNdtmEAGXGntl
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7MSUfLeTdDEoZiJPDSBXgi
+            href: https://api.spotify.com/v1/artists/7MSUfLeTdDEoZiJPDSBXgi
+            id: 7MSUfLeTdDEoZiJPDSBXgi
+            name: Brian Eno
+            type: artist
+            uri: spotify:artist:7MSUfLeTdDEoZiJPDSBXgi
+          disc_number: 1
+          duration_ms: 255213
+          explicit: false
+          external_ids:
+            isrc: GBCTX1801073
+          external_urls:
+            spotify: https://open.spotify.com/track/2yMIwutTdiKJt4n6uuRIeT
+          href: https://api.spotify.com/v1/tracks/2yMIwutTdiKJt4n6uuRIeT
+          id: 2yMIwutTdiKJt4n6uuRIeT
+          is_local: false
+          is_playable: true
+          name: The Heavenly Music Corporation V
+          track_number: 5
+          type: track
+          uri: spotify:track:2yMIwutTdiKJt4n6uuRIeT
+    isrc: GBCTX1801073

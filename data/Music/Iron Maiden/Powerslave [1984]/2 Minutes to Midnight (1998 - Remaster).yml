@@ -47,3 +47,72 @@ mediaFileData:
   year: 1984
   duration: 359.88897959183674
   modTime: 2023-02-16 03:03:18.960000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0mgwfP6fcg3t0PPVoKXrF8
+    trackId: 0mgwfP6fcg3t0PPVoKXrF8
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBCHB1800038&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6mdiAmATAx73kdxrNrnlao
+              href: https://api.spotify.com/v1/artists/6mdiAmATAx73kdxrNrnlao
+              id: 6mdiAmATAx73kdxrNrnlao
+              name: Iron Maiden
+              type: artist
+              uri: spotify:artist:6mdiAmATAx73kdxrNrnlao
+            external_urls:
+              spotify: https://open.spotify.com/album/0BAxqxhmEwrman5qLSB7An
+            href: https://api.spotify.com/v1/albums/0BAxqxhmEwrman5qLSB7An
+            id: 0BAxqxhmEwrman5qLSB7An
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733ded3536cb48366d6da06a2f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023ded3536cb48366d6da06a2f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513ded3536cb48366d6da06a2f
+            is_playable: true
+            name: Powerslave (2015 Remaster)
+            release_date: '1984-09-03'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:0BAxqxhmEwrman5qLSB7An
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6mdiAmATAx73kdxrNrnlao
+            href: https://api.spotify.com/v1/artists/6mdiAmATAx73kdxrNrnlao
+            id: 6mdiAmATAx73kdxrNrnlao
+            name: Iron Maiden
+            type: artist
+            uri: spotify:artist:6mdiAmATAx73kdxrNrnlao
+          disc_number: 1
+          duration_ms: 363586
+          explicit: false
+          external_ids:
+            isrc: GBCHB1800038
+          external_urls:
+            spotify: https://open.spotify.com/track/0mgwfP6fcg3t0PPVoKXrF8
+          href: https://api.spotify.com/v1/tracks/0mgwfP6fcg3t0PPVoKXrF8
+          id: 0mgwfP6fcg3t0PPVoKXrF8
+          is_local: false
+          is_playable: true
+          name: 2 Minutes to Midnight (2015 Remaster)
+          track_number: 2
+          type: track
+          uri: spotify:track:0mgwfP6fcg3t0PPVoKXrF8
+    isrc: GBCHB1800038

@@ -82,3 +82,72 @@ mediaFileData:
   year: 1969
   duration: 303.552
   modTime: 2023-05-12 17:35:59.430000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/48pcOyITpFPFo8HvfBhywa
+    trackId: 48pcOyITpFPFo8HvfBhywa
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM10015566&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4wQ3PyMz3WwJGI5uEqHUVR
+              href: https://api.spotify.com/v1/artists/4wQ3PyMz3WwJGI5uEqHUVR
+              id: 4wQ3PyMz3WwJGI5uEqHUVR
+              name: Allman Brothers Band
+              type: artist
+              uri: spotify:artist:4wQ3PyMz3WwJGI5uEqHUVR
+            external_urls:
+              spotify: https://open.spotify.com/album/7gtYLyn2jFOCvUTBE3K3RU
+            href: https://api.spotify.com/v1/albums/7gtYLyn2jFOCvUTBE3K3RU
+            id: 7gtYLyn2jFOCvUTBE3K3RU
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27300daff6d549a26e8ba08f1bb
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0200daff6d549a26e8ba08f1bb
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485100daff6d549a26e8ba08f1bb
+            is_playable: true
+            name: Peakin' at the Beacon
+            release_date: '2000-11-14'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:7gtYLyn2jFOCvUTBE3K3RU
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4wQ3PyMz3WwJGI5uEqHUVR
+            href: https://api.spotify.com/v1/artists/4wQ3PyMz3WwJGI5uEqHUVR
+            id: 4wQ3PyMz3WwJGI5uEqHUVR
+            name: Allman Brothers Band
+            type: artist
+            uri: spotify:artist:4wQ3PyMz3WwJGI5uEqHUVR
+          disc_number: 1
+          duration_ms: 312973
+          explicit: false
+          external_ids:
+            isrc: USSM10015566
+          external_urls:
+            spotify: https://open.spotify.com/track/48pcOyITpFPFo8HvfBhywa
+          href: https://api.spotify.com/v1/tracks/48pcOyITpFPFo8HvfBhywa
+          id: 48pcOyITpFPFo8HvfBhywa
+          is_local: false
+          is_playable: true
+          name: It's Not My Cross To Bear - Live at the Beacon Theatre, New York, NY - March 2000
+          track_number: 2
+          type: track
+          uri: spotify:track:48pcOyITpFPFo8HvfBhywa
+    isrc: USSM10015566

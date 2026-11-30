@@ -65,3 +65,72 @@ mediaFileData:
   year: 1988
   duration: 231.68
   modTime: 2023-11-13 00:58:42.962160+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1IaRzQWu9or5U9G1DTukF7
+    trackId: 1IaRzQWu9or5U9G1DTukF7
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSWB19901537&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4KWTAlx2RvbpseOGMEmROg
+              href: https://api.spotify.com/v1/artists/4KWTAlx2RvbpseOGMEmROg
+              id: 4KWTAlx2RvbpseOGMEmROg
+              name: R.E.M.
+              type: artist
+              uri: spotify:artist:4KWTAlx2RvbpseOGMEmROg
+            external_urls:
+              spotify: https://open.spotify.com/album/3UvVHQ31PhSMtI2GIS91Lz
+            href: https://api.spotify.com/v1/albums/3UvVHQ31PhSMtI2GIS91Lz
+            id: 3UvVHQ31PhSMtI2GIS91Lz
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273519038856cb5329dc27f5916
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02519038856cb5329dc27f5916
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851519038856cb5329dc27f5916
+            is_playable: true
+            name: 'In Time: The Best Of R.E.M. 1988-2003'
+            release_date: '2003-08-27'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:3UvVHQ31PhSMtI2GIS91Lz
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4KWTAlx2RvbpseOGMEmROg
+            href: https://api.spotify.com/v1/artists/4KWTAlx2RvbpseOGMEmROg
+            id: 4KWTAlx2RvbpseOGMEmROg
+            name: R.E.M.
+            type: artist
+            uri: spotify:artist:4KWTAlx2RvbpseOGMEmROg
+          disc_number: 1
+          duration_ms: 232666
+          explicit: false
+          external_ids:
+            isrc: USWB19901537
+          external_urls:
+            spotify: https://open.spotify.com/track/1IaRzQWu9or5U9G1DTukF7
+          href: https://api.spotify.com/v1/tracks/1IaRzQWu9or5U9G1DTukF7
+          id: 1IaRzQWu9or5U9G1DTukF7
+          is_local: false
+          is_playable: true
+          name: Orange Crush
+          track_number: 8
+          type: track
+          uri: spotify:track:1IaRzQWu9or5U9G1DTukF7
+    isrc: USWB19901537

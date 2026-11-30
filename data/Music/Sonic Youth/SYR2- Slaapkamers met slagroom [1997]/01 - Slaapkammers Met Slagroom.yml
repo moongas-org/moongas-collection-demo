@@ -41,3 +41,72 @@ mediaFileData:
   year: 1997
   duration: 1064.16
   modTime: 2025-02-01 00:48:43.616575+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1D8ICkLSGo5eSJ4Ppm0h70
+    trackId: 1D8ICkLSGo5eSJ4Ppm0h70
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUS6450490005&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6
+              href: https://api.spotify.com/v1/artists/5UqTO8smerMvxHYA5xsXb6
+              id: 5UqTO8smerMvxHYA5xsXb6
+              name: Sonic Youth
+              type: artist
+              uri: spotify:artist:5UqTO8smerMvxHYA5xsXb6
+            external_urls:
+              spotify: https://open.spotify.com/album/3QQI7ShlJ3Vh97D7aVpo7M
+            href: https://api.spotify.com/v1/albums/3QQI7ShlJ3Vh97D7aVpo7M
+            id: 3QQI7ShlJ3Vh97D7aVpo7M
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d7da53483cb33a11b94bcdb2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d7da53483cb33a11b94bcdb2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d7da53483cb33a11b94bcdb2
+            is_playable: true
+            name: Slaapkammers Met Slagroom (Syr 2)
+            release_date: '1997-09-02'
+            release_date_precision: day
+            total_tracks: 3
+            type: album
+            uri: spotify:album:3QQI7ShlJ3Vh97D7aVpo7M
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6
+            href: https://api.spotify.com/v1/artists/5UqTO8smerMvxHYA5xsXb6
+            id: 5UqTO8smerMvxHYA5xsXb6
+            name: Sonic Youth
+            type: artist
+            uri: spotify:artist:5UqTO8smerMvxHYA5xsXb6
+          disc_number: 1
+          duration_ms: 1064133
+          explicit: false
+          external_ids:
+            isrc: US6450490005
+          external_urls:
+            spotify: https://open.spotify.com/track/1D8ICkLSGo5eSJ4Ppm0h70
+          href: https://api.spotify.com/v1/tracks/1D8ICkLSGo5eSJ4Ppm0h70
+          id: 1D8ICkLSGo5eSJ4Ppm0h70
+          is_local: false
+          is_playable: true
+          name: Slaapkammers Met Slagroom
+          track_number: 1
+          type: track
+          uri: spotify:track:1D8ICkLSGo5eSJ4Ppm0h70
+    isrc: US6450490005

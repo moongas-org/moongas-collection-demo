@@ -34,3 +34,72 @@ mediaFileData:
   year: 2016
   duration: 123.984
   modTime: 2025-01-01 20:33:18.035681+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/13SprYHzj0lkNwd21j2c9c
+    trackId: 13SprYHzj0lkNwd21j2c9c
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBCVZ1500165&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/23NIwARd4vPbxt3wwNnJ6k
+              href: https://api.spotify.com/v1/artists/23NIwARd4vPbxt3wwNnJ6k
+              id: 23NIwARd4vPbxt3wwNnJ6k
+              name: Parquet Courts
+              type: artist
+              uri: spotify:artist:23NIwARd4vPbxt3wwNnJ6k
+            external_urls:
+              spotify: https://open.spotify.com/album/234xgzAxSozAKfXeLb2ofh
+            href: https://api.spotify.com/v1/albums/234xgzAxSozAKfXeLb2ofh
+            id: 234xgzAxSozAKfXeLb2ofh
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27396e35e48da0cdf820eabd359
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0296e35e48da0cdf820eabd359
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485196e35e48da0cdf820eabd359
+            is_playable: true
+            name: Human Performance
+            release_date: '2016-04-08'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:234xgzAxSozAKfXeLb2ofh
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/23NIwARd4vPbxt3wwNnJ6k
+            href: https://api.spotify.com/v1/artists/23NIwARd4vPbxt3wwNnJ6k
+            id: 23NIwARd4vPbxt3wwNnJ6k
+            name: Parquet Courts
+            type: artist
+            uri: spotify:artist:23NIwARd4vPbxt3wwNnJ6k
+          disc_number: 1
+          duration_ms: 123960
+          explicit: false
+          external_ids:
+            isrc: GBCVZ1500165
+          external_urls:
+            spotify: https://open.spotify.com/track/13SprYHzj0lkNwd21j2c9c
+          href: https://api.spotify.com/v1/tracks/13SprYHzj0lkNwd21j2c9c
+          id: 13SprYHzj0lkNwd21j2c9c
+          is_local: false
+          is_playable: true
+          name: Captive of the Sun
+          track_number: 7
+          type: track
+          uri: spotify:track:13SprYHzj0lkNwd21j2c9c
+    isrc: GBCVZ1500165

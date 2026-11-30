@@ -50,3 +50,126 @@ mediaFileData:
   year: 1999
   duration: 155.24861678004535
   modTime: 2023-04-23 18:12:30.050000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/12Fq0wgTiwfSPIjgMEnfPH
+    trackId: 12Fq0wgTiwfSPIjgMEnfPH
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSAT20902988&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4uN3DsfENc7dp0OLO0FEIb
+              href: https://api.spotify.com/v1/artists/4uN3DsfENc7dp0OLO0FEIb
+              id: 4uN3DsfENc7dp0OLO0FEIb
+              name: Sugar Ray
+              type: artist
+              uri: spotify:artist:4uN3DsfENc7dp0OLO0FEIb
+            external_urls:
+              spotify: https://open.spotify.com/album/43NNW7iDuAE8pIouzvwWWi
+            href: https://api.spotify.com/v1/albums/43NNW7iDuAE8pIouzvwWWi
+            id: 43NNW7iDuAE8pIouzvwWWi
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273bd4f48fb99fe34b4ae590752
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02bd4f48fb99fe34b4ae590752
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851bd4f48fb99fe34b4ae590752
+            is_playable: true
+            name: 14:59
+            release_date: '1999-01-12'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:43NNW7iDuAE8pIouzvwWWi
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4uN3DsfENc7dp0OLO0FEIb
+            href: https://api.spotify.com/v1/artists/4uN3DsfENc7dp0OLO0FEIb
+            id: 4uN3DsfENc7dp0OLO0FEIb
+            name: Sugar Ray
+            type: artist
+            uri: spotify:artist:4uN3DsfENc7dp0OLO0FEIb
+          disc_number: 1
+          duration_ms: 154773
+          explicit: false
+          external_ids:
+            isrc: USAT20902988
+          external_urls:
+            spotify: https://open.spotify.com/track/12Fq0wgTiwfSPIjgMEnfPH
+          href: https://api.spotify.com/v1/tracks/12Fq0wgTiwfSPIjgMEnfPH
+          id: 12Fq0wgTiwfSPIjgMEnfPH
+          is_local: false
+          is_playable: true
+          name: Even Though
+          track_number: 10
+          type: track
+          uri: spotify:track:12Fq0wgTiwfSPIjgMEnfPH
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4uN3DsfENc7dp0OLO0FEIb
+              href: https://api.spotify.com/v1/artists/4uN3DsfENc7dp0OLO0FEIb
+              id: 4uN3DsfENc7dp0OLO0FEIb
+              name: Sugar Ray
+              type: artist
+              uri: spotify:artist:4uN3DsfENc7dp0OLO0FEIb
+            external_urls:
+              spotify: https://open.spotify.com/album/717p2dG02D55NmbZY61135
+            href: https://api.spotify.com/v1/albums/717p2dG02D55NmbZY61135
+            id: 717p2dG02D55NmbZY61135
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27386f4f5a719c505a2d4afc637
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0286f4f5a719c505a2d4afc637
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485186f4f5a719c505a2d4afc637
+            is_playable: true
+            name: The Sugar Ray Collection
+            release_date: '2013-07-17'
+            release_date_precision: day
+            total_tracks: 63
+            type: album
+            uri: spotify:album:717p2dG02D55NmbZY61135
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4uN3DsfENc7dp0OLO0FEIb
+            href: https://api.spotify.com/v1/artists/4uN3DsfENc7dp0OLO0FEIb
+            id: 4uN3DsfENc7dp0OLO0FEIb
+            name: Sugar Ray
+            type: artist
+            uri: spotify:artist:4uN3DsfENc7dp0OLO0FEIb
+          disc_number: 3
+          duration_ms: 154773
+          explicit: false
+          external_ids:
+            isrc: USAT20902988
+          external_urls:
+            spotify: https://open.spotify.com/track/60ZxGNQ3ccWuw8zUSAeXQe
+          href: https://api.spotify.com/v1/tracks/60ZxGNQ3ccWuw8zUSAeXQe
+          id: 60ZxGNQ3ccWuw8zUSAeXQe
+          is_local: false
+          is_playable: true
+          name: Even Though
+          track_number: 10
+          type: track
+          uri: spotify:track:60ZxGNQ3ccWuw8zUSAeXQe
+    isrc: USAT20902988

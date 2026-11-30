@@ -47,3 +47,72 @@ mediaFileData:
   year: 2001
   duration: 143.09333333333333
   modTime: 2023-05-14 15:28:14.150000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3MnwtWgNSY9qVPJJ2oyLhP
+    trackId: 3MnwtWgNSY9qVPJJ2oyLhP
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSUB2141509&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4LG4Bs1Gadht7TCrMytQUO
+              href: https://api.spotify.com/v1/artists/4LG4Bs1Gadht7TCrMytQUO
+              id: 4LG4Bs1Gadht7TCrMytQUO
+              name: The Shins
+              type: artist
+              uri: spotify:artist:4LG4Bs1Gadht7TCrMytQUO
+            external_urls:
+              spotify: https://open.spotify.com/album/5XmhHMj5LZLWo32aA6ntKE
+            href: https://api.spotify.com/v1/albums/5XmhHMj5LZLWo32aA6ntKE
+            id: 5XmhHMj5LZLWo32aA6ntKE
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734205b816277c7f9dba098d28
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024205b816277c7f9dba098d28
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514205b816277c7f9dba098d28
+            is_playable: true
+            name: Oh, Inverted World (20th Anniversary Remaster)
+            release_date: '2001-06-19'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:5XmhHMj5LZLWo32aA6ntKE
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4LG4Bs1Gadht7TCrMytQUO
+            href: https://api.spotify.com/v1/artists/4LG4Bs1Gadht7TCrMytQUO
+            id: 4LG4Bs1Gadht7TCrMytQUO
+            name: The Shins
+            type: artist
+            uri: spotify:artist:4LG4Bs1Gadht7TCrMytQUO
+          disc_number: 1
+          duration_ms: 143182
+          explicit: false
+          external_ids:
+            isrc: USSUB2141509
+          external_urls:
+            spotify: https://open.spotify.com/track/3MnwtWgNSY9qVPJJ2oyLhP
+          href: https://api.spotify.com/v1/tracks/3MnwtWgNSY9qVPJJ2oyLhP
+          id: 3MnwtWgNSY9qVPJJ2oyLhP
+          is_local: false
+          is_playable: true
+          name: Your Algebra - 2021 Remaster
+          track_number: 9
+          type: track
+          uri: spotify:track:3MnwtWgNSY9qVPJJ2oyLhP
+    isrc: USSUB2141509

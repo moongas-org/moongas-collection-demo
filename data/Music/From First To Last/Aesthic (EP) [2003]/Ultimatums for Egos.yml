@@ -34,3 +34,72 @@ mediaFileData:
   year: 2003
   duration: 207.2555
   modTime: 2023-04-28 01:14:09.120000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7FN4wLUggZdQ8fOVQKQSnl
+    trackId: 7FN4wLUggZdQ8fOVQKQSnl
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AQM24S2005626&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5n71fmAB8Un2IfAPn64erN
+              href: https://api.spotify.com/v1/artists/5n71fmAB8Un2IfAPn64erN
+              id: 5n71fmAB8Un2IfAPn64erN
+              name: From First To Last
+              type: artist
+              uri: spotify:artist:5n71fmAB8Un2IfAPn64erN
+            external_urls:
+              spotify: https://open.spotify.com/album/257fYOB00D3SBeR3nFngmE
+            href: https://api.spotify.com/v1/albums/257fYOB00D3SBeR3nFngmE
+            id: 257fYOB00D3SBeR3nFngmE
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b51e755f482ee88dcc05a70b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b51e755f482ee88dcc05a70b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b51e755f482ee88dcc05a70b
+            is_playable: true
+            name: Aesthetic
+            release_date: '2003-06-24'
+            release_date_precision: day
+            total_tracks: 7
+            type: album
+            uri: spotify:album:257fYOB00D3SBeR3nFngmE
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5n71fmAB8Un2IfAPn64erN
+            href: https://api.spotify.com/v1/artists/5n71fmAB8Un2IfAPn64erN
+            id: 5n71fmAB8Un2IfAPn64erN
+            name: From First To Last
+            type: artist
+            uri: spotify:artist:5n71fmAB8Un2IfAPn64erN
+          disc_number: 1
+          duration_ms: 213213
+          explicit: false
+          external_ids:
+            isrc: QM24S2005626
+          external_urls:
+            spotify: https://open.spotify.com/track/7FN4wLUggZdQ8fOVQKQSnl
+          href: https://api.spotify.com/v1/tracks/7FN4wLUggZdQ8fOVQKQSnl
+          id: 7FN4wLUggZdQ8fOVQKQSnl
+          is_local: false
+          is_playable: true
+          name: Ultimatums for Egos
+          track_number: 6
+          type: track
+          uri: spotify:track:7FN4wLUggZdQ8fOVQKQSnl
+    isrc: QM24S2005626

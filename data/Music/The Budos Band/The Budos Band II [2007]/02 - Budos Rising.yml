@@ -45,3 +45,126 @@ mediaFileData:
   year: 2007
   duration: 289.392
   modTime: 2024-03-02 01:11:38.996811+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4M0vY1vtCsFB46teuPmGbh
+    trackId: 4M0vY1vtCsFB46teuPmGbh
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUS4GZ0701102&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5q4eLKmqFVP0xII8087PHz
+              href: https://api.spotify.com/v1/artists/5q4eLKmqFVP0xII8087PHz
+              id: 5q4eLKmqFVP0xII8087PHz
+              name: The Budos Band
+              type: artist
+              uri: spotify:artist:5q4eLKmqFVP0xII8087PHz
+            external_urls:
+              spotify: https://open.spotify.com/album/5VIBZxcuGS57zwKvHMLkaN
+            href: https://api.spotify.com/v1/albums/5VIBZxcuGS57zwKvHMLkaN
+            id: 5VIBZxcuGS57zwKvHMLkaN
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27322d3841748f932b54f94dfdc
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0222d3841748f932b54f94dfdc
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485122d3841748f932b54f94dfdc
+            is_playable: true
+            name: The Budos Band II
+            release_date: '2007-07-07'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:5VIBZxcuGS57zwKvHMLkaN
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5q4eLKmqFVP0xII8087PHz
+            href: https://api.spotify.com/v1/artists/5q4eLKmqFVP0xII8087PHz
+            id: 5q4eLKmqFVP0xII8087PHz
+            name: The Budos Band
+            type: artist
+            uri: spotify:artist:5q4eLKmqFVP0xII8087PHz
+          disc_number: 1
+          duration_ms: 289360
+          explicit: false
+          external_ids:
+            isrc: US4GZ0701102
+          external_urls:
+            spotify: https://open.spotify.com/track/4M0vY1vtCsFB46teuPmGbh
+          href: https://api.spotify.com/v1/tracks/4M0vY1vtCsFB46teuPmGbh
+          id: 4M0vY1vtCsFB46teuPmGbh
+          is_local: false
+          is_playable: true
+          name: Budos Rising
+          track_number: 2
+          type: track
+          uri: spotify:track:4M0vY1vtCsFB46teuPmGbh
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/1jpNLBeqvZlSsaLieQSWsb
+            href: https://api.spotify.com/v1/albums/1jpNLBeqvZlSsaLieQSWsb
+            id: 1jpNLBeqvZlSsaLieQSWsb
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c485df75b3b59e594dc7e5e9
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c485df75b3b59e594dc7e5e9
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c485df75b3b59e594dc7e5e9
+            is_playable: true
+            name: Daptone Gold
+            release_date: '2009-11-29'
+            release_date_precision: day
+            total_tracks: 23
+            type: album
+            uri: spotify:album:1jpNLBeqvZlSsaLieQSWsb
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5q4eLKmqFVP0xII8087PHz
+            href: https://api.spotify.com/v1/artists/5q4eLKmqFVP0xII8087PHz
+            id: 5q4eLKmqFVP0xII8087PHz
+            name: The Budos Band
+            type: artist
+            uri: spotify:artist:5q4eLKmqFVP0xII8087PHz
+          disc_number: 1
+          duration_ms: 289360
+          explicit: false
+          external_ids:
+            isrc: US4GZ0701102
+          external_urls:
+            spotify: https://open.spotify.com/track/11D95NmwwrjQprROIjnVfx
+          href: https://api.spotify.com/v1/tracks/11D95NmwwrjQprROIjnVfx
+          id: 11D95NmwwrjQprROIjnVfx
+          is_local: false
+          is_playable: true
+          name: Budos Rising
+          track_number: 8
+          type: track
+          uri: spotify:track:11D95NmwwrjQprROIjnVfx
+    isrc: US4GZ0701102

@@ -62,3 +62,126 @@ mediaFileData:
   year: 1990
   duration: 397.272
   modTime: 2025-01-12 23:15:39.595514+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0bM9c5A7CterSOEssmWqAa
+    trackId: 0bM9c5A7CterSOEssmWqAa
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSCA29000003&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1Yox196W7bzVNZI7RBaPnf
+              href: https://api.spotify.com/v1/artists/1Yox196W7bzVNZI7RBaPnf
+              id: 1Yox196W7bzVNZI7RBaPnf
+              name: Megadeth
+              type: artist
+              uri: spotify:artist:1Yox196W7bzVNZI7RBaPnf
+            external_urls:
+              spotify: https://open.spotify.com/album/4e6ML9RBhDyyKTaTwbiRZv
+            href: https://api.spotify.com/v1/albums/4e6ML9RBhDyyKTaTwbiRZv
+            id: 4e6ML9RBhDyyKTaTwbiRZv
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27342be808911785ceb13140edc
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0242be808911785ceb13140edc
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485142be808911785ceb13140edc
+            is_playable: true
+            name: Rust In Peace
+            release_date: '1990-01-01'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:4e6ML9RBhDyyKTaTwbiRZv
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1Yox196W7bzVNZI7RBaPnf
+            href: https://api.spotify.com/v1/artists/1Yox196W7bzVNZI7RBaPnf
+            id: 1Yox196W7bzVNZI7RBaPnf
+            name: Megadeth
+            type: artist
+            uri: spotify:artist:1Yox196W7bzVNZI7RBaPnf
+          disc_number: 1
+          duration_ms: 396133
+          explicit: false
+          external_ids:
+            isrc: USCA29000003
+          external_urls:
+            spotify: https://open.spotify.com/track/0bM9c5A7CterSOEssmWqAa
+          href: https://api.spotify.com/v1/tracks/0bM9c5A7CterSOEssmWqAa
+          id: 0bM9c5A7CterSOEssmWqAa
+          is_local: false
+          is_playable: true
+          name: Holy Wars...The Punishment Due
+          track_number: 1
+          type: track
+          uri: spotify:track:0bM9c5A7CterSOEssmWqAa
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/5Ws2eETTVlM3ujgcDAirU9
+            href: https://api.spotify.com/v1/albums/5Ws2eETTVlM3ujgcDAirU9
+            id: 5Ws2eETTVlM3ujgcDAirU9
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735bf54138928f032c767410fa
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025bf54138928f032c767410fa
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515bf54138928f032c767410fa
+            is_playable: true
+            name: Metal Pesado Para Finalizar Octubre
+            release_date: '2024-10-25'
+            release_date_precision: day
+            total_tracks: 33
+            type: album
+            uri: spotify:album:5Ws2eETTVlM3ujgcDAirU9
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1Yox196W7bzVNZI7RBaPnf
+            href: https://api.spotify.com/v1/artists/1Yox196W7bzVNZI7RBaPnf
+            id: 1Yox196W7bzVNZI7RBaPnf
+            name: Megadeth
+            type: artist
+            uri: spotify:artist:1Yox196W7bzVNZI7RBaPnf
+          disc_number: 1
+          duration_ms: 396133
+          explicit: false
+          external_ids:
+            isrc: USCA29000003
+          external_urls:
+            spotify: https://open.spotify.com/track/4hmNcFzVCtR6hp90EQxMBT
+          href: https://api.spotify.com/v1/tracks/4hmNcFzVCtR6hp90EQxMBT
+          id: 4hmNcFzVCtR6hp90EQxMBT
+          is_local: false
+          is_playable: true
+          name: Holy Wars...The Punishment Due
+          track_number: 11
+          type: track
+          uri: spotify:track:4hmNcFzVCtR6hp90EQxMBT
+    isrc: USCA29000003

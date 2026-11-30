@@ -34,3 +34,86 @@ mediaFileData:
   year: 2004
   duration: 340.48
   modTime: 2023-10-01 13:00:34+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2IRDh9WcG1o6kBDbzMjI6p
+    trackId: 2IRDh9WcG1o6kBDbzMjI6p
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSUG10400428&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/5wo7l7l6PUIspZFPfSHqDL
+            href: https://api.spotify.com/v1/albums/5wo7l7l6PUIspZFPfSHqDL
+            id: 5wo7l7l6PUIspZFPfSHqDL
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273de39cffaf2624dd4169674a8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02de39cffaf2624dd4169674a8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851de39cffaf2624dd4169674a8
+            is_playable: true
+            name: Friday Night Lights (Original Motion Picture Soundtrack)
+            release_date: '2004-01-01'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:5wo7l7l6PUIspZFPfSHqDL
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1uQWmt1OhuHGRKmZ2ZcL6p
+            href: https://api.spotify.com/v1/artists/1uQWmt1OhuHGRKmZ2ZcL6p
+            id: 1uQWmt1OhuHGRKmZ2ZcL6p
+            name: Explosions In The Sky
+            type: artist
+            uri: spotify:artist:1uQWmt1OhuHGRKmZ2ZcL6p
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2twCnYZ6KJpcFcfyZhcx6C
+            href: https://api.spotify.com/v1/artists/2twCnYZ6KJpcFcfyZhcx6C
+            id: 2twCnYZ6KJpcFcfyZhcx6C
+            name: Brian Reitzell
+            type: artist
+            uri: spotify:artist:2twCnYZ6KJpcFcfyZhcx6C
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2hEbVGDelF6bqVwydUPyJI
+            href: https://api.spotify.com/v1/artists/2hEbVGDelF6bqVwydUPyJI
+            id: 2hEbVGDelF6bqVwydUPyJI
+            name: Justin Stanley
+            type: artist
+            uri: spotify:artist:2hEbVGDelF6bqVwydUPyJI
+          disc_number: 1
+          duration_ms: 340480
+          explicit: false
+          external_ids:
+            isrc: USUG10400428
+          external_urls:
+            spotify: https://open.spotify.com/track/2IRDh9WcG1o6kBDbzMjI6p
+          href: https://api.spotify.com/v1/tracks/2IRDh9WcG1o6kBDbzMjI6p
+          id: 2IRDh9WcG1o6kBDbzMjI6p
+          is_local: false
+          is_playable: true
+          name: The Sky Above, The Field Below - From "Friday Night Lights" Soundtrack
+          track_number: 13
+          type: track
+          uri: spotify:track:2IRDh9WcG1o6kBDbzMjI6p
+    isrc: USUG10400428

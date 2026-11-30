@@ -61,3 +61,126 @@ mediaFileData:
   year: 2010
   duration: 380.16
   modTime: 2025-01-11 00:56:48.066807+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4iKFMipwS2GvHkM8ewuPkL
+    trackId: 4iKFMipwS2GvHkM8ewuPkL
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBCPB1000738&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7C4sUpWGlTy7IANjruj02I
+              href: https://api.spotify.com/v1/artists/7C4sUpWGlTy7IANjruj02I
+              id: 7C4sUpWGlTy7IANjruj02I
+              name: Peter Gabriel
+              type: artist
+              uri: spotify:artist:7C4sUpWGlTy7IANjruj02I
+            external_urls:
+              spotify: https://open.spotify.com/album/6QqcchDfpN9hb4BO9Xdyok
+            href: https://api.spotify.com/v1/albums/6QqcchDfpN9hb4BO9Xdyok
+            id: 6QqcchDfpN9hb4BO9Xdyok
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e91b028cbb4ef37a6400af26
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e91b028cbb4ef37a6400af26
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e91b028cbb4ef37a6400af26
+            is_playable: true
+            name: And I'll Scratch Yours
+            release_date: '2013-09-24'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:6QqcchDfpN9hb4BO9Xdyok
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4LEiUm1SRbFMgfqnQTwUbQ
+            href: https://api.spotify.com/v1/artists/4LEiUm1SRbFMgfqnQTwUbQ
+            id: 4LEiUm1SRbFMgfqnQTwUbQ
+            name: Bon Iver
+            type: artist
+            uri: spotify:artist:4LEiUm1SRbFMgfqnQTwUbQ
+          disc_number: 1
+          duration_ms: 377642
+          explicit: false
+          external_ids:
+            isrc: GBCPB1000738
+          external_urls:
+            spotify: https://open.spotify.com/track/4iKFMipwS2GvHkM8ewuPkL
+          href: https://api.spotify.com/v1/tracks/4iKFMipwS2GvHkM8ewuPkL
+          id: 4iKFMipwS2GvHkM8ewuPkL
+          is_local: false
+          is_playable: true
+          name: Come Talk To Me
+          track_number: 2
+          type: track
+          uri: spotify:track:4iKFMipwS2GvHkM8ewuPkL
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7C4sUpWGlTy7IANjruj02I
+              href: https://api.spotify.com/v1/artists/7C4sUpWGlTy7IANjruj02I
+              id: 7C4sUpWGlTy7IANjruj02I
+              name: Peter Gabriel
+              type: artist
+              uri: spotify:artist:7C4sUpWGlTy7IANjruj02I
+            external_urls:
+              spotify: https://open.spotify.com/album/2yerJQqsEYV9VOuue3NeWK
+            href: https://api.spotify.com/v1/albums/2yerJQqsEYV9VOuue3NeWK
+            id: 2yerJQqsEYV9VOuue3NeWK
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c0f50c3bd6c108d4ebad827b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c0f50c3bd6c108d4ebad827b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c0f50c3bd6c108d4ebad827b
+            is_playable: true
+            name: Scratch My Back And I'll Scratch Yours (Limited Edition)
+            release_date: '2010-02-12'
+            release_date_precision: day
+            total_tracks: 24
+            type: album
+            uri: spotify:album:2yerJQqsEYV9VOuue3NeWK
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4LEiUm1SRbFMgfqnQTwUbQ
+            href: https://api.spotify.com/v1/artists/4LEiUm1SRbFMgfqnQTwUbQ
+            id: 4LEiUm1SRbFMgfqnQTwUbQ
+            name: Bon Iver
+            type: artist
+            uri: spotify:artist:4LEiUm1SRbFMgfqnQTwUbQ
+          disc_number: 1
+          duration_ms: 377642
+          explicit: false
+          external_ids:
+            isrc: GBCPB1000738
+          external_urls:
+            spotify: https://open.spotify.com/track/6CbwKRlJZMMquedWwtV2AK
+          href: https://api.spotify.com/v1/tracks/6CbwKRlJZMMquedWwtV2AK
+          id: 6CbwKRlJZMMquedWwtV2AK
+          is_local: false
+          is_playable: true
+          name: Come Talk To Me
+          track_number: 14
+          type: track
+          uri: spotify:track:6CbwKRlJZMMquedWwtV2AK
+    isrc: GBCPB1000738

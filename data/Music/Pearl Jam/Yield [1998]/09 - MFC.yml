@@ -63,3 +63,72 @@ mediaFileData:
   year: 1998
   duration: 149.448
   modTime: 2025-07-26 01:17:42.431467+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6hbY7cpHGR32AwAjfHlqwV
+    trackId: 6hbY7cpHGR32AwAjfHlqwV
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM19804836&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1w5Kfo2jwwIPruYS2UWh56
+              href: https://api.spotify.com/v1/artists/1w5Kfo2jwwIPruYS2UWh56
+              id: 1w5Kfo2jwwIPruYS2UWh56
+              name: Pearl Jam
+              type: artist
+              uri: spotify:artist:1w5Kfo2jwwIPruYS2UWh56
+            external_urls:
+              spotify: https://open.spotify.com/album/5UlOy7UXUGwiX2HskHBQDm
+            href: https://api.spotify.com/v1/albums/5UlOy7UXUGwiX2HskHBQDm
+            id: 5UlOy7UXUGwiX2HskHBQDm
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27359c4252d242c5c495f566e41
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0259c4252d242c5c495f566e41
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485159c4252d242c5c495f566e41
+            is_playable: true
+            name: Live On Two Legs
+            release_date: '1998-11-20'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:5UlOy7UXUGwiX2HskHBQDm
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1w5Kfo2jwwIPruYS2UWh56
+            href: https://api.spotify.com/v1/artists/1w5Kfo2jwwIPruYS2UWh56
+            id: 1w5Kfo2jwwIPruYS2UWh56
+            name: Pearl Jam
+            type: artist
+            uri: spotify:artist:1w5Kfo2jwwIPruYS2UWh56
+          disc_number: 1
+          duration_ms: 148066
+          explicit: true
+          external_ids:
+            isrc: USSM19804836
+          external_urls:
+            spotify: https://open.spotify.com/track/6hbY7cpHGR32AwAjfHlqwV
+          href: https://api.spotify.com/v1/tracks/6hbY7cpHGR32AwAjfHlqwV
+          id: 6hbY7cpHGR32AwAjfHlqwV
+          is_local: false
+          is_playable: true
+          name: MFC - Live at Alpine Valley Music Theatre, East Troy, WI - June 1998
+          track_number: 7
+          type: track
+          uri: spotify:track:6hbY7cpHGR32AwAjfHlqwV
+    isrc: USSM19804836

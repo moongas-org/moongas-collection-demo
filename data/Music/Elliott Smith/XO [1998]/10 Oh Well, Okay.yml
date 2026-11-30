@@ -52,3 +52,288 @@ mediaFileData:
   year: 1998
   duration: 153.53034013605443
   modTime: 2025-01-11 01:08:45.566764+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7AG284RTvcDG9uHt1NQIbu
+    trackId: 7AG284RTvcDG9uHt1NQIbu
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSDW19804809&type=track
+        limit: 5
+        next: https://api.spotify.com/v1/search?offset=5&limit=5&query=isrc%3AUSDW19804809&type=track
+        offset: 0
+        previous:
+        total: 6
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2ApaG60P4r0yhBoDCGD8YG
+              href: https://api.spotify.com/v1/artists/2ApaG60P4r0yhBoDCGD8YG
+              id: 2ApaG60P4r0yhBoDCGD8YG
+              name: Elliott Smith
+              type: artist
+              uri: spotify:artist:2ApaG60P4r0yhBoDCGD8YG
+            external_urls:
+              spotify: https://open.spotify.com/album/1zOxlHQGGV6EH7n4OIFTyh
+            href: https://api.spotify.com/v1/albums/1zOxlHQGGV6EH7n4OIFTyh
+            id: 1zOxlHQGGV6EH7n4OIFTyh
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cdf1be0ff556d169eade4368
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cdf1be0ff556d169eade4368
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cdf1be0ff556d169eade4368
+            is_playable: true
+            name: XO
+            release_date: '1998-08-25'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:1zOxlHQGGV6EH7n4OIFTyh
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2ApaG60P4r0yhBoDCGD8YG
+            href: https://api.spotify.com/v1/artists/2ApaG60P4r0yhBoDCGD8YG
+            id: 2ApaG60P4r0yhBoDCGD8YG
+            name: Elliott Smith
+            type: artist
+            uri: spotify:artist:2ApaG60P4r0yhBoDCGD8YG
+          disc_number: 1
+          duration_ms: 153466
+          explicit: false
+          external_ids:
+            isrc: USDW19804809
+          external_urls:
+            spotify: https://open.spotify.com/track/7AG284RTvcDG9uHt1NQIbu
+          href: https://api.spotify.com/v1/tracks/7AG284RTvcDG9uHt1NQIbu
+          id: 7AG284RTvcDG9uHt1NQIbu
+          is_local: false
+          is_playable: true
+          name: Oh Well, OK
+          track_number: 10
+          type: track
+          uri: spotify:track:7AG284RTvcDG9uHt1NQIbu
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2ApaG60P4r0yhBoDCGD8YG
+              href: https://api.spotify.com/v1/artists/2ApaG60P4r0yhBoDCGD8YG
+              id: 2ApaG60P4r0yhBoDCGD8YG
+              name: Elliott Smith
+              type: artist
+              uri: spotify:artist:2ApaG60P4r0yhBoDCGD8YG
+            external_urls:
+              spotify: https://open.spotify.com/album/3uLHeL4d8aILBRlfpWNPYM
+            href: https://api.spotify.com/v1/albums/3uLHeL4d8aILBRlfpWNPYM
+            id: 3uLHeL4d8aILBRlfpWNPYM
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e35493a3ac213db02b3ec36e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e35493a3ac213db02b3ec36e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e35493a3ac213db02b3ec36e
+            is_playable: true
+            name: XO (Deluxe Edition)
+            release_date: '1998-08-25'
+            release_date_precision: day
+            total_tracks: 23
+            type: album
+            uri: spotify:album:3uLHeL4d8aILBRlfpWNPYM
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2ApaG60P4r0yhBoDCGD8YG
+            href: https://api.spotify.com/v1/artists/2ApaG60P4r0yhBoDCGD8YG
+            id: 2ApaG60P4r0yhBoDCGD8YG
+            name: Elliott Smith
+            type: artist
+            uri: spotify:artist:2ApaG60P4r0yhBoDCGD8YG
+          disc_number: 1
+          duration_ms: 152266
+          explicit: false
+          external_ids:
+            isrc: USDW19804809
+          external_urls:
+            spotify: https://open.spotify.com/track/02mn5FodsG1V5XYAen7i6r
+          href: https://api.spotify.com/v1/tracks/02mn5FodsG1V5XYAen7i6r
+          id: 02mn5FodsG1V5XYAen7i6r
+          is_local: false
+          is_playable: true
+          name: Oh Well, OK
+          track_number: 10
+          type: track
+          uri: spotify:track:02mn5FodsG1V5XYAen7i6r
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/3uKrek3lZF3CFDPoSmppED
+            href: https://api.spotify.com/v1/albums/3uKrek3lZF3CFDPoSmppED
+            id: 3uKrek3lZF3CFDPoSmppED
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730208c4f7f90cc2f3cd7cb08b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020208c4f7f90cc2f3cd7cb08b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510208c4f7f90cc2f3cd7cb08b
+            is_playable: true
+            name: Autumn
+            release_date: '2026-09-05'
+            release_date_precision: day
+            total_tracks: 80
+            type: album
+            uri: spotify:album:3uKrek3lZF3CFDPoSmppED
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2ApaG60P4r0yhBoDCGD8YG
+            href: https://api.spotify.com/v1/artists/2ApaG60P4r0yhBoDCGD8YG
+            id: 2ApaG60P4r0yhBoDCGD8YG
+            name: Elliott Smith
+            type: artist
+            uri: spotify:artist:2ApaG60P4r0yhBoDCGD8YG
+          disc_number: 1
+          duration_ms: 152266
+          explicit: false
+          external_ids:
+            isrc: USDW19804809
+          external_urls:
+            spotify: https://open.spotify.com/track/0gVKSIWWAwC3ckGK8pZnqo
+          href: https://api.spotify.com/v1/tracks/0gVKSIWWAwC3ckGK8pZnqo
+          id: 0gVKSIWWAwC3ckGK8pZnqo
+          is_local: false
+          is_playable: true
+          name: Oh Well, OK
+          track_number: 63
+          type: track
+          uri: spotify:track:0gVKSIWWAwC3ckGK8pZnqo
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/1bfekukXW4Jb1Jax1crAmS
+            href: https://api.spotify.com/v1/albums/1bfekukXW4Jb1Jax1crAmS
+            id: 1bfekukXW4Jb1Jax1crAmS
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27380f944c511ffcc147be3b29f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0280f944c511ffcc147be3b29f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485180f944c511ffcc147be3b29f
+            is_playable: true
+            name: Sunday Sounds
+            release_date: '2026-10-16'
+            release_date_precision: day
+            total_tracks: 43
+            type: album
+            uri: spotify:album:1bfekukXW4Jb1Jax1crAmS
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2ApaG60P4r0yhBoDCGD8YG
+            href: https://api.spotify.com/v1/artists/2ApaG60P4r0yhBoDCGD8YG
+            id: 2ApaG60P4r0yhBoDCGD8YG
+            name: Elliott Smith
+            type: artist
+            uri: spotify:artist:2ApaG60P4r0yhBoDCGD8YG
+          disc_number: 1
+          duration_ms: 152266
+          explicit: false
+          external_ids:
+            isrc: USDW19804809
+          external_urls:
+            spotify: https://open.spotify.com/track/2KzVlISDZC6wqo2ulueuNa
+          href: https://api.spotify.com/v1/tracks/2KzVlISDZC6wqo2ulueuNa
+          id: 2KzVlISDZC6wqo2ulueuNa
+          is_local: false
+          is_playable: true
+          name: Oh Well, OK
+          track_number: 20
+          type: track
+          uri: spotify:track:2KzVlISDZC6wqo2ulueuNa
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/3A1jz9DNAm9UPXtNBXxSyV
+            href: https://api.spotify.com/v1/albums/3A1jz9DNAm9UPXtNBXxSyV
+            id: 3A1jz9DNAm9UPXtNBXxSyV
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27322b87833fb471078313bd041
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0222b87833fb471078313bd041
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485122b87833fb471078313bd041
+            is_playable: true
+            name: 'Falling Into Fall: Turn Up The Season'
+            release_date: '2026-10-01'
+            release_date_precision: day
+            total_tracks: 75
+            type: album
+            uri: spotify:album:3A1jz9DNAm9UPXtNBXxSyV
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2ApaG60P4r0yhBoDCGD8YG
+            href: https://api.spotify.com/v1/artists/2ApaG60P4r0yhBoDCGD8YG
+            id: 2ApaG60P4r0yhBoDCGD8YG
+            name: Elliott Smith
+            type: artist
+            uri: spotify:artist:2ApaG60P4r0yhBoDCGD8YG
+          disc_number: 1
+          duration_ms: 152266
+          explicit: false
+          external_ids:
+            isrc: USDW19804809
+          external_urls:
+            spotify: https://open.spotify.com/track/7xE4Sp7oCfB7zxBjKZLpM3
+          href: https://api.spotify.com/v1/tracks/7xE4Sp7oCfB7zxBjKZLpM3
+          id: 7xE4Sp7oCfB7zxBjKZLpM3
+          is_local: false
+          is_playable: true
+          name: Oh Well, OK
+          track_number: 54
+          type: track
+          uri: spotify:track:7xE4Sp7oCfB7zxBjKZLpM3
+    isrc: USDW19804809

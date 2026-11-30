@@ -56,3 +56,72 @@ mediaFileData:
   year: 1979
   duration: 132.70204081632653
   modTime: 2024-02-12 00:03:21.064868+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3JzMRR6eCFFILPAS2ChPx6
+    trackId: 3JzMRR6eCFFILPAS2ChPx6
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBAAA9900127&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3fhOTtm0LBJ3Ojn4hIljLo
+              href: https://api.spotify.com/v1/artists/3fhOTtm0LBJ3Ojn4hIljLo
+              id: 3fhOTtm0LBJ3Ojn4hIljLo
+              name: Roxy Music
+              type: artist
+              uri: spotify:artist:3fhOTtm0LBJ3Ojn4hIljLo
+            external_urls:
+              spotify: https://open.spotify.com/album/1LDD2nUQ17tm1WMchsevtp
+            href: https://api.spotify.com/v1/albums/1LDD2nUQ17tm1WMchsevtp
+            id: 1LDD2nUQ17tm1WMchsevtp
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27369340e7820b84f9374a0ff0a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0269340e7820b84f9374a0ff0a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485169340e7820b84f9374a0ff0a
+            is_playable: true
+            name: Manifesto
+            release_date: '1979-03-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:1LDD2nUQ17tm1WMchsevtp
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3fhOTtm0LBJ3Ojn4hIljLo
+            href: https://api.spotify.com/v1/artists/3fhOTtm0LBJ3Ojn4hIljLo
+            id: 3fhOTtm0LBJ3Ojn4hIljLo
+            name: Roxy Music
+            type: artist
+            uri: spotify:artist:3fhOTtm0LBJ3Ojn4hIljLo
+          disc_number: 1
+          duration_ms: 134360
+          explicit: false
+          external_ids:
+            isrc: GBAAA9900127
+          external_urls:
+            spotify: https://open.spotify.com/track/3JzMRR6eCFFILPAS2ChPx6
+          href: https://api.spotify.com/v1/tracks/3JzMRR6eCFFILPAS2ChPx6
+          id: 3JzMRR6eCFFILPAS2ChPx6
+          is_local: false
+          is_playable: true
+          name: Trash
+          track_number: 2
+          type: track
+          uri: spotify:track:3JzMRR6eCFFILPAS2ChPx6
+    isrc: GBAAA9900127

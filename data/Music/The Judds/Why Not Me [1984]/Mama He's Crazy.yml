@@ -39,3 +39,72 @@ mediaFileData:
   year: 1984
   duration: 189.24
   modTime: 2023-04-10 02:11:15.730000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/054V6vdoSw87oRwOVc97I8
+    trackId: 054V6vdoSw87oRwOVc97I8
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSMC18450217&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/1GrHgFDqlyXYtK4LUtHCsU
+            href: https://api.spotify.com/v1/albums/1GrHgFDqlyXYtK4LUtHCsU
+            id: 1GrHgFDqlyXYtK4LUtHCsU
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273539c40e6c49c1230a9bea27f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02539c40e6c49c1230a9bea27f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851539c40e6c49c1230a9bea27f
+            is_playable: true
+            name: Ultimate Country Hits, Vol. 2
+            release_date: '2003-05-20'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:1GrHgFDqlyXYtK4LUtHCsU
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7MSTO40bsb3DOJQT6xLsIc
+            href: https://api.spotify.com/v1/artists/7MSTO40bsb3DOJQT6xLsIc
+            id: 7MSTO40bsb3DOJQT6xLsIc
+            name: The Judds
+            type: artist
+            uri: spotify:artist:7MSTO40bsb3DOJQT6xLsIc
+          disc_number: 1
+          duration_ms: 193733
+          explicit: false
+          external_ids:
+            isrc: USMC18450217
+          external_urls:
+            spotify: https://open.spotify.com/track/054V6vdoSw87oRwOVc97I8
+          href: https://api.spotify.com/v1/tracks/054V6vdoSw87oRwOVc97I8
+          id: 054V6vdoSw87oRwOVc97I8
+          is_local: false
+          is_playable: true
+          name: Mama He's Crazy
+          track_number: 11
+          type: track
+          uri: spotify:track:054V6vdoSw87oRwOVc97I8
+    isrc: USMC18450217

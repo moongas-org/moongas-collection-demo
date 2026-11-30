@@ -61,3 +61,72 @@ mediaFileData:
   year: 1991
   duration: 252.02938775510205
   modTime: 2024-01-28 18:40:25.977241+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2KylN9C0wNbzLgZNTG9oiU
+    trackId: 2KylN9C0wNbzLgZNTG9oiU
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBCEL2000154&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5
+              href: https://api.spotify.com/v1/artists/3G3Gdm0ZRAOxLrbyjfhii5
+              id: 3G3Gdm0ZRAOxLrbyjfhii5
+              name: my bloody valentine
+              type: artist
+              uri: spotify:artist:3G3Gdm0ZRAOxLrbyjfhii5
+            external_urls:
+              spotify: https://open.spotify.com/album/3USQKOw0se5pBNEndu82Rb
+            href: https://api.spotify.com/v1/albums/3USQKOw0se5pBNEndu82Rb
+            id: 3USQKOw0se5pBNEndu82Rb
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c3e9c9fed4906712461a35ac
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c3e9c9fed4906712461a35ac
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c3e9c9fed4906712461a35ac
+            is_playable: true
+            name: loveless
+            release_date: '1991-11-04'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:3USQKOw0se5pBNEndu82Rb
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3G3Gdm0ZRAOxLrbyjfhii5
+            href: https://api.spotify.com/v1/artists/3G3Gdm0ZRAOxLrbyjfhii5
+            id: 3G3Gdm0ZRAOxLrbyjfhii5
+            name: my bloody valentine
+            type: artist
+            uri: spotify:artist:3G3Gdm0ZRAOxLrbyjfhii5
+          disc_number: 1
+          duration_ms: 251920
+          explicit: false
+          external_ids:
+            isrc: GBCEL2000154
+          external_urls:
+            spotify: https://open.spotify.com/track/2KylN9C0wNbzLgZNTG9oiU
+          href: https://api.spotify.com/v1/tracks/2KylN9C0wNbzLgZNTG9oiU
+          id: 2KylN9C0wNbzLgZNTG9oiU
+          is_local: false
+          is_playable: true
+          name: when you sleep
+          track_number: 5
+          type: track
+          uri: spotify:track:2KylN9C0wNbzLgZNTG9oiU
+    isrc: GBCEL2000154

@@ -61,3 +61,288 @@ mediaFileData:
   year: 1971
   duration: 230.808
   modTime: 2024-01-02 11:46:45.090724+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5eM6Rrk8rwLpUhrh7Kk5R1
+    trackId: 5eM6Rrk8rwLpUhrh7Kk5R1
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSRE19600226&type=track
+        limit: 5
+        next: https://api.spotify.com/v1/search?offset=5&limit=5&query=isrc%3AUSRE19600226&type=track
+        offset: 0
+        previous:
+        total: 21
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5hW4L92KnC6dX9t7tYM4Ve
+              href: https://api.spotify.com/v1/artists/5hW4L92KnC6dX9t7tYM4Ve
+              id: 5hW4L92KnC6dX9t7tYM4Ve
+              name: Joni Mitchell
+              type: artist
+              uri: spotify:artist:5hW4L92KnC6dX9t7tYM4Ve
+            external_urls:
+              spotify: https://open.spotify.com/album/1vz94WpXDVYIEGja8cjFNa
+            href: https://api.spotify.com/v1/albums/1vz94WpXDVYIEGja8cjFNa
+            id: 1vz94WpXDVYIEGja8cjFNa
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e79dc1438d650f426b5e99a7
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e79dc1438d650f426b5e99a7
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e79dc1438d650f426b5e99a7
+            is_playable: true
+            name: Blue
+            release_date: '1971-06-22'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:1vz94WpXDVYIEGja8cjFNa
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5hW4L92KnC6dX9t7tYM4Ve
+            href: https://api.spotify.com/v1/artists/5hW4L92KnC6dX9t7tYM4Ve
+            id: 5hW4L92KnC6dX9t7tYM4Ve
+            name: Joni Mitchell
+            type: artist
+            uri: spotify:artist:5hW4L92KnC6dX9t7tYM4Ve
+          disc_number: 1
+          duration_ms: 230226
+          explicit: false
+          external_ids:
+            isrc: USRE19600226
+          external_urls:
+            spotify: https://open.spotify.com/track/5eM6Rrk8rwLpUhrh7Kk5R1
+          href: https://api.spotify.com/v1/tracks/5eM6Rrk8rwLpUhrh7Kk5R1
+          id: 5eM6Rrk8rwLpUhrh7Kk5R1
+          is_local: false
+          is_playable: true
+          name: California
+          track_number: 6
+          type: track
+          uri: spotify:track:5eM6Rrk8rwLpUhrh7Kk5R1
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/00rcHvbkWEbAwHcVhNc6VB
+            href: https://api.spotify.com/v1/albums/00rcHvbkWEbAwHcVhNc6VB
+            id: 00rcHvbkWEbAwHcVhNc6VB
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273838e021577560c069e99754c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02838e021577560c069e99754c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851838e021577560c069e99754c
+            is_playable: true
+            name: February Vibes
+            release_date: '2025-11-26'
+            release_date_precision: day
+            total_tracks: 29
+            type: album
+            uri: spotify:album:00rcHvbkWEbAwHcVhNc6VB
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5hW4L92KnC6dX9t7tYM4Ve
+            href: https://api.spotify.com/v1/artists/5hW4L92KnC6dX9t7tYM4Ve
+            id: 5hW4L92KnC6dX9t7tYM4Ve
+            name: Joni Mitchell
+            type: artist
+            uri: spotify:artist:5hW4L92KnC6dX9t7tYM4Ve
+          disc_number: 1
+          duration_ms: 230226
+          explicit: false
+          external_ids:
+            isrc: USRE19600226
+          external_urls:
+            spotify: https://open.spotify.com/track/0BZ8IZWeb7nnBcSNnovbUX
+          href: https://api.spotify.com/v1/tracks/0BZ8IZWeb7nnBcSNnovbUX
+          id: 0BZ8IZWeb7nnBcSNnovbUX
+          is_local: false
+          is_playable: true
+          name: California
+          track_number: 5
+          type: track
+          uri: spotify:track:0BZ8IZWeb7nnBcSNnovbUX
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5hW4L92KnC6dX9t7tYM4Ve
+              href: https://api.spotify.com/v1/artists/5hW4L92KnC6dX9t7tYM4Ve
+              id: 5hW4L92KnC6dX9t7tYM4Ve
+              name: Joni Mitchell
+              type: artist
+              uri: spotify:artist:5hW4L92KnC6dX9t7tYM4Ve
+            external_urls:
+              spotify: https://open.spotify.com/album/0dFqUCRbAMalnd74c4tw25
+            href: https://api.spotify.com/v1/albums/0dFqUCRbAMalnd74c4tw25
+            id: 0dFqUCRbAMalnd74c4tw25
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d7e882b66e1b40019741a0f5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d7e882b66e1b40019741a0f5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d7e882b66e1b40019741a0f5
+            is_playable: true
+            name: Hits
+            release_date: '1996-10-29'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:0dFqUCRbAMalnd74c4tw25
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5hW4L92KnC6dX9t7tYM4Ve
+            href: https://api.spotify.com/v1/artists/5hW4L92KnC6dX9t7tYM4Ve
+            id: 5hW4L92KnC6dX9t7tYM4Ve
+            name: Joni Mitchell
+            type: artist
+            uri: spotify:artist:5hW4L92KnC6dX9t7tYM4Ve
+          disc_number: 1
+          duration_ms: 230226
+          explicit: false
+          external_ids:
+            isrc: USRE19600226
+          external_urls:
+            spotify: https://open.spotify.com/track/0G5mws9gplpAkMQdbcKue5
+          href: https://api.spotify.com/v1/tracks/0G5mws9gplpAkMQdbcKue5
+          id: 0G5mws9gplpAkMQdbcKue5
+          is_local: false
+          is_playable: true
+          name: California
+          track_number: 7
+          type: track
+          uri: spotify:track:0G5mws9gplpAkMQdbcKue5
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5hW4L92KnC6dX9t7tYM4Ve
+              href: https://api.spotify.com/v1/artists/5hW4L92KnC6dX9t7tYM4Ve
+              id: 5hW4L92KnC6dX9t7tYM4Ve
+              name: Joni Mitchell
+              type: artist
+              uri: spotify:artist:5hW4L92KnC6dX9t7tYM4Ve
+            external_urls:
+              spotify: https://open.spotify.com/album/4X0YdnPAg1DW5ymEJydXCt
+            href: https://api.spotify.com/v1/albums/4X0YdnPAg1DW5ymEJydXCt
+            id: 4X0YdnPAg1DW5ymEJydXCt
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d94731c8144ab10e3fd3e973
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d94731c8144ab10e3fd3e973
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d94731c8144ab10e3fd3e973
+            is_playable: true
+            name: The Studio Albums 1968 - 1979
+            release_date: '2012-10-29'
+            release_date_precision: day
+            total_tracks: 105
+            type: album
+            uri: spotify:album:4X0YdnPAg1DW5ymEJydXCt
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5hW4L92KnC6dX9t7tYM4Ve
+            href: https://api.spotify.com/v1/artists/5hW4L92KnC6dX9t7tYM4Ve
+            id: 5hW4L92KnC6dX9t7tYM4Ve
+            name: Joni Mitchell
+            type: artist
+            uri: spotify:artist:5hW4L92KnC6dX9t7tYM4Ve
+          disc_number: 4
+          duration_ms: 230226
+          explicit: false
+          external_ids:
+            isrc: USRE19600226
+          external_urls:
+            spotify: https://open.spotify.com/track/1X74sx4utmFLay0nRy4ZZA
+          href: https://api.spotify.com/v1/tracks/1X74sx4utmFLay0nRy4ZZA
+          id: 1X74sx4utmFLay0nRy4ZZA
+          is_local: false
+          is_playable: true
+          name: California
+          track_number: 6
+          type: track
+          uri: spotify:track:1X74sx4utmFLay0nRy4ZZA
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/4RTl3QMno3BxHJ5v2FJZj8
+            href: https://api.spotify.com/v1/albums/4RTl3QMno3BxHJ5v2FJZj8
+            id: 4RTl3QMno3BxHJ5v2FJZj8
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730dc41d24bb21a82a44009f89
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020dc41d24bb21a82a44009f89
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510dc41d24bb21a82a44009f89
+            is_playable: true
+            name: Acoustic Summer
+            release_date: '2025-04-03'
+            release_date_precision: day
+            total_tracks: 50
+            type: album
+            uri: spotify:album:4RTl3QMno3BxHJ5v2FJZj8
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5hW4L92KnC6dX9t7tYM4Ve
+            href: https://api.spotify.com/v1/artists/5hW4L92KnC6dX9t7tYM4Ve
+            id: 5hW4L92KnC6dX9t7tYM4Ve
+            name: Joni Mitchell
+            type: artist
+            uri: spotify:artist:5hW4L92KnC6dX9t7tYM4Ve
+          disc_number: 1
+          duration_ms: 230226
+          explicit: false
+          external_ids:
+            isrc: USRE19600226
+          external_urls:
+            spotify: https://open.spotify.com/track/0FMipeELZplDBGYiqCwbrB
+          href: https://api.spotify.com/v1/tracks/0FMipeELZplDBGYiqCwbrB
+          id: 0FMipeELZplDBGYiqCwbrB
+          is_local: false
+          is_playable: true
+          name: California
+          track_number: 44
+          type: track
+          uri: spotify:track:0FMipeELZplDBGYiqCwbrB
+    isrc: USRE19600226

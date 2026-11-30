@@ -41,3 +41,86 @@ mediaFileData:
   year: 2015
   duration: 315.168
   modTime: 2023-10-15 21:28:48+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/03Bh1ZfQ2upx7LHAsm1eIW
+    trackId: 03Bh1ZfQ2upx7LHAsm1eIW
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AQM6MZ1461978&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3c5J6hzTBZJVsjJ9FJoQ0V
+              href: https://api.spotify.com/v1/artists/3c5J6hzTBZJVsjJ9FJoQ0V
+              id: 3c5J6hzTBZJVsjJ9FJoQ0V
+              name: Mello Music Group
+              type: artist
+              uri: spotify:artist:3c5J6hzTBZJVsjJ9FJoQ0V
+            external_urls:
+              spotify: https://open.spotify.com/album/3rOQqsEaeToNgV7bJwe0Uy
+            href: https://api.spotify.com/v1/albums/3rOQqsEaeToNgV7bJwe0Uy
+            id: 3rOQqsEaeToNgV7bJwe0Uy
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a4681e48981d59203e64a004
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a4681e48981d59203e64a004
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a4681e48981d59203e64a004
+            is_playable: true
+            name: Persona
+            release_date: '2015-03-10'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:3rOQqsEaeToNgV7bJwe0Uy
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3c5J6hzTBZJVsjJ9FJoQ0V
+            href: https://api.spotify.com/v1/artists/3c5J6hzTBZJVsjJ9FJoQ0V
+            id: 3c5J6hzTBZJVsjJ9FJoQ0V
+            name: Mello Music Group
+            type: artist
+            uri: spotify:artist:3c5J6hzTBZJVsjJ9FJoQ0V
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4r4XYZJUeeKCcrkvi7voDP
+            href: https://api.spotify.com/v1/artists/4r4XYZJUeeKCcrkvi7voDP
+            id: 4r4XYZJUeeKCcrkvi7voDP
+            name: Exile
+            type: artist
+            uri: spotify:artist:4r4XYZJUeeKCcrkvi7voDP
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5CuU6SRJjbbZL926nSGGxX
+            href: https://api.spotify.com/v1/artists/5CuU6SRJjbbZL926nSGGxX
+            id: 5CuU6SRJjbbZL926nSGGxX
+            name: Open Mike Eagle
+            type: artist
+            uri: spotify:artist:5CuU6SRJjbbZL926nSGGxX
+          disc_number: 1
+          duration_ms: 316000
+          explicit: true
+          external_ids:
+            isrc: QM6MZ1461978
+          external_urls:
+            spotify: https://open.spotify.com/track/03Bh1ZfQ2upx7LHAsm1eIW
+          href: https://api.spotify.com/v1/tracks/03Bh1ZfQ2upx7LHAsm1eIW
+          id: 03Bh1ZfQ2upx7LHAsm1eIW
+          is_local: false
+          is_playable: true
+          name: Dark Comedy Late Show
+          track_number: 10
+          type: track
+          uri: spotify:track:03Bh1ZfQ2upx7LHAsm1eIW
+    isrc: QM6MZ1461978

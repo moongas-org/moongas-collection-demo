@@ -36,3 +36,126 @@ mediaFileData:
   year: 1995
   duration: 240.936
   modTime: 2025-10-22 02:10:45.993214+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3j49smpI1NMa7Eg6TaTICc
+    trackId: 3j49smpI1NMa7Eg6TaTICc
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBANC9500007&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6GbCJZrI318Ybm8mY36Of5
+              href: https://api.spotify.com/v1/artists/6GbCJZrI318Ybm8mY36Of5
+              id: 6GbCJZrI318Ybm8mY36Of5
+              name: Faith No More
+              type: artist
+              uri: spotify:artist:6GbCJZrI318Ybm8mY36Of5
+            external_urls:
+              spotify: https://open.spotify.com/album/198GsVgwHgoas39b8TcPYp
+            href: https://api.spotify.com/v1/albums/198GsVgwHgoas39b8TcPYp
+            id: 198GsVgwHgoas39b8TcPYp
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737201b2b127bdd451472373ee
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027201b2b127bdd451472373ee
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517201b2b127bdd451472373ee
+            is_playable: true
+            name: King for a Day, Fool for a Lifetime
+            release_date: '1995-04-25'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:198GsVgwHgoas39b8TcPYp
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6GbCJZrI318Ybm8mY36Of5
+            href: https://api.spotify.com/v1/artists/6GbCJZrI318Ybm8mY36Of5
+            id: 6GbCJZrI318Ybm8mY36Of5
+            name: Faith No More
+            type: artist
+            uri: spotify:artist:6GbCJZrI318Ybm8mY36Of5
+          disc_number: 1
+          duration_ms: 240906
+          explicit: false
+          external_ids:
+            isrc: GBANC9500007
+          external_urls:
+            spotify: https://open.spotify.com/track/3j49smpI1NMa7Eg6TaTICc
+          href: https://api.spotify.com/v1/tracks/3j49smpI1NMa7Eg6TaTICc
+          id: 3j49smpI1NMa7Eg6TaTICc
+          is_local: false
+          is_playable: true
+          name: Caralho Voador
+          track_number: 7
+          type: track
+          uri: spotify:track:3j49smpI1NMa7Eg6TaTICc
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6GbCJZrI318Ybm8mY36Of5
+              href: https://api.spotify.com/v1/artists/6GbCJZrI318Ybm8mY36Of5
+              id: 6GbCJZrI318Ybm8mY36Of5
+              name: Faith No More
+              type: artist
+              uri: spotify:artist:6GbCJZrI318Ybm8mY36Of5
+            external_urls:
+              spotify: https://open.spotify.com/album/7h532gcQtICa9KnMByG8vx
+            href: https://api.spotify.com/v1/albums/7h532gcQtICa9KnMByG8vx
+            id: 7h532gcQtICa9KnMByG8vx
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273698bf884df93298f73fe21e2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02698bf884df93298f73fe21e2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851698bf884df93298f73fe21e2
+            is_playable: true
+            name: The Faith No More Collection
+            release_date: '2000-09-04'
+            release_date_precision: day
+            total_tracks: 61
+            type: album
+            uri: spotify:album:7h532gcQtICa9KnMByG8vx
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6GbCJZrI318Ybm8mY36Of5
+            href: https://api.spotify.com/v1/artists/6GbCJZrI318Ybm8mY36Of5
+            id: 6GbCJZrI318Ybm8mY36Of5
+            name: Faith No More
+            type: artist
+            uri: spotify:artist:6GbCJZrI318Ybm8mY36Of5
+          disc_number: 4
+          duration_ms: 240906
+          explicit: false
+          external_ids:
+            isrc: GBANC9500007
+          external_urls:
+            spotify: https://open.spotify.com/track/4q51Ib5Sp6HIWMbgpcHwRp
+          href: https://api.spotify.com/v1/tracks/4q51Ib5Sp6HIWMbgpcHwRp
+          id: 4q51Ib5Sp6HIWMbgpcHwRp
+          is_local: false
+          is_playable: true
+          name: Caralho Voador
+          track_number: 7
+          type: track
+          uri: spotify:track:4q51Ib5Sp6HIWMbgpcHwRp
+    isrc: GBANC9500007

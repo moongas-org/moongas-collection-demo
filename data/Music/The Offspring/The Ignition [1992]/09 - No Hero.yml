@@ -42,3 +42,72 @@ mediaFileData:
   year: 1992
   duration: 202.44
   modTime: 2025-09-23 01:41:04.018439+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2FYTXBQKsXhl2FteWI4bqg
+    trackId: 2FYTXBQKsXhl2FteWI4bqg
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSEP40709109&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5LfGQac0EIXyAN8aUwmNAQ
+              href: https://api.spotify.com/v1/artists/5LfGQac0EIXyAN8aUwmNAQ
+              id: 5LfGQac0EIXyAN8aUwmNAQ
+              name: The Offspring
+              type: artist
+              uri: spotify:artist:5LfGQac0EIXyAN8aUwmNAQ
+            external_urls:
+              spotify: https://open.spotify.com/album/5AT58tLypuZu3nVlFQObyF
+            href: https://api.spotify.com/v1/albums/5AT58tLypuZu3nVlFQObyF
+            id: 5AT58tLypuZu3nVlFQObyF
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27364af5b8ea1d0eaedcf5aa24d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0264af5b8ea1d0eaedcf5aa24d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485164af5b8ea1d0eaedcf5aa24d
+            is_playable: true
+            name: Ignition (2008 Remaster)
+            release_date: '1992-10-16'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:5AT58tLypuZu3nVlFQObyF
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5LfGQac0EIXyAN8aUwmNAQ
+            href: https://api.spotify.com/v1/artists/5LfGQac0EIXyAN8aUwmNAQ
+            id: 5LfGQac0EIXyAN8aUwmNAQ
+            name: The Offspring
+            type: artist
+            uri: spotify:artist:5LfGQac0EIXyAN8aUwmNAQ
+          disc_number: 1
+          duration_ms: 202173
+          explicit: true
+          external_ids:
+            isrc: USEP40709109
+          external_urls:
+            spotify: https://open.spotify.com/track/2FYTXBQKsXhl2FteWI4bqg
+          href: https://api.spotify.com/v1/tracks/2FYTXBQKsXhl2FteWI4bqg
+          id: 2FYTXBQKsXhl2FteWI4bqg
+          is_local: false
+          is_playable: true
+          name: No Hero - 2008 Remaster
+          track_number: 9
+          type: track
+          uri: spotify:track:2FYTXBQKsXhl2FteWI4bqg
+    isrc: USEP40709109

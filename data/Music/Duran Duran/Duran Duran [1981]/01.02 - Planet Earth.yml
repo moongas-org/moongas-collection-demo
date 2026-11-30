@@ -164,3 +164,72 @@ mediaFileData:
   year: 1981
   duration: 237.192
   modTime: 2024-03-09 21:46:46.747697+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/66VEkC0FJCArTuCOZD3SbY
+    trackId: 66VEkC0FJCArTuCOZD3SbY
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBAYE8100035&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT
+              href: https://api.spotify.com/v1/artists/0lZoBs4Pzo7R89JM9lxwoT
+              id: 0lZoBs4Pzo7R89JM9lxwoT
+              name: Duran Duran
+              type: artist
+              uri: spotify:artist:0lZoBs4Pzo7R89JM9lxwoT
+            external_urls:
+              spotify: https://open.spotify.com/album/7rCjItVh49HVMaHqxFKPRZ
+            href: https://api.spotify.com/v1/albums/7rCjItVh49HVMaHqxFKPRZ
+            id: 7rCjItVh49HVMaHqxFKPRZ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f94d8df3eae0d0510fc0cf1b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f94d8df3eae0d0510fc0cf1b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f94d8df3eae0d0510fc0cf1b
+            is_playable: true
+            name: Duran Duran
+            release_date: '1981-06-15'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:7rCjItVh49HVMaHqxFKPRZ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0lZoBs4Pzo7R89JM9lxwoT
+            href: https://api.spotify.com/v1/artists/0lZoBs4Pzo7R89JM9lxwoT
+            id: 0lZoBs4Pzo7R89JM9lxwoT
+            name: Duran Duran
+            type: artist
+            uri: spotify:artist:0lZoBs4Pzo7R89JM9lxwoT
+          disc_number: 1
+          duration_ms: 237146
+          explicit: false
+          external_ids:
+            isrc: GBAYE8100035
+          external_urls:
+            spotify: https://open.spotify.com/track/66VEkC0FJCArTuCOZD3SbY
+          href: https://api.spotify.com/v1/tracks/66VEkC0FJCArTuCOZD3SbY
+          id: 66VEkC0FJCArTuCOZD3SbY
+          is_local: false
+          is_playable: true
+          name: Planet Earth
+          track_number: 2
+          type: track
+          uri: spotify:track:66VEkC0FJCArTuCOZD3SbY
+    isrc: GBAYE8100035

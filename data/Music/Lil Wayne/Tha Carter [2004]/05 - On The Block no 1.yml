@@ -45,3 +45,72 @@ mediaFileData:
   year: 2004
   duration: 18.964897959183673
   modTime: 2026-08-15 15:09:46.065201+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/152H927FzkjxpHljJO6RSO
+    trackId: 152H927FzkjxpHljJO6RSO
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSCM50400073&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865
+              href: https://api.spotify.com/v1/artists/55Aa2cqylxrFIXC767Z865
+              id: 55Aa2cqylxrFIXC767Z865
+              name: Lil Wayne
+              type: artist
+              uri: spotify:artist:55Aa2cqylxrFIXC767Z865
+            external_urls:
+              spotify: https://open.spotify.com/album/3G63CfLqzWvBfZboycpyx5
+            href: https://api.spotify.com/v1/albums/3G63CfLqzWvBfZboycpyx5
+            id: 3G63CfLqzWvBfZboycpyx5
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27325d0b54bd30205d4ed2d5599
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0225d0b54bd30205d4ed2d5599
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485125d0b54bd30205d4ed2d5599
+            is_playable: true
+            name: Tha Carter
+            release_date: '2004-01-01'
+            release_date_precision: day
+            total_tracks: 21
+            type: album
+            uri: spotify:album:3G63CfLqzWvBfZboycpyx5
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865
+            href: https://api.spotify.com/v1/artists/55Aa2cqylxrFIXC767Z865
+            id: 55Aa2cqylxrFIXC767Z865
+            name: Lil Wayne
+            type: artist
+            uri: spotify:artist:55Aa2cqylxrFIXC767Z865
+          disc_number: 1
+          duration_ms: 18920
+          explicit: true
+          external_ids:
+            isrc: USCM50400073
+          external_urls:
+            spotify: https://open.spotify.com/track/152H927FzkjxpHljJO6RSO
+          href: https://api.spotify.com/v1/tracks/152H927FzkjxpHljJO6RSO
+          id: 152H927FzkjxpHljJO6RSO
+          is_local: false
+          is_playable: true
+          name: 'On The Block #1'
+          track_number: 5
+          type: track
+          uri: spotify:track:152H927FzkjxpHljJO6RSO
+    isrc: USCM50400073

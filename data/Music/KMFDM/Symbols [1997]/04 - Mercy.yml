@@ -34,3 +34,72 @@ mediaFileData:
   year: 1997
   duration: 299.952
   modTime: 2025-05-30 02:15:08.209049+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2dEyOUkFMFmNRWr1PAbegw
+    trackId: 2dEyOUkFMFmNRWr1PAbegw
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUS57M0748704&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3V4IvzRQYP5mzuVtkcHgVa
+              href: https://api.spotify.com/v1/artists/3V4IvzRQYP5mzuVtkcHgVa
+              id: 3V4IvzRQYP5mzuVtkcHgVa
+              name: KMFDM
+              type: artist
+              uri: spotify:artist:3V4IvzRQYP5mzuVtkcHgVa
+            external_urls:
+              spotify: https://open.spotify.com/album/6g99frcxtUThvTjTwo9LfC
+            href: https://api.spotify.com/v1/albums/6g99frcxtUThvTjTwo9LfC
+            id: 6g99frcxtUThvTjTwo9LfC
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2732834cfa8b3f18b0d22946c29
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e022834cfa8b3f18b0d22946c29
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048512834cfa8b3f18b0d22946c29
+            is_playable: true
+            name: Symbols
+            release_date: '1997'
+            release_date_precision: year
+            total_tracks: 10
+            type: album
+            uri: spotify:album:6g99frcxtUThvTjTwo9LfC
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3V4IvzRQYP5mzuVtkcHgVa
+            href: https://api.spotify.com/v1/artists/3V4IvzRQYP5mzuVtkcHgVa
+            id: 3V4IvzRQYP5mzuVtkcHgVa
+            name: KMFDM
+            type: artist
+            uri: spotify:artist:3V4IvzRQYP5mzuVtkcHgVa
+          disc_number: 1
+          duration_ms: 299906
+          explicit: false
+          external_ids:
+            isrc: US57M0748704
+          external_urls:
+            spotify: https://open.spotify.com/track/2dEyOUkFMFmNRWr1PAbegw
+          href: https://api.spotify.com/v1/tracks/2dEyOUkFMFmNRWr1PAbegw
+          id: 2dEyOUkFMFmNRWr1PAbegw
+          is_local: false
+          is_playable: true
+          name: Mercy
+          track_number: 4
+          type: track
+          uri: spotify:track:2dEyOUkFMFmNRWr1PAbegw
+    isrc: US57M0748704

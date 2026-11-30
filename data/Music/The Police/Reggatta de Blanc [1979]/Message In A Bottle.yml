@@ -225,3 +225,72 @@ mediaFileData:
   year: 1979
   duration: 289.872
   modTime: 2023-01-28 02:16:52.090000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5pBnCUR3FexNqDEVjvOggg
+    trackId: 5pBnCUR3FexNqDEVjvOggg
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSUM72205111&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0Ty63ceoRnnJKVEYP0VQpk
+              href: https://api.spotify.com/v1/artists/0Ty63ceoRnnJKVEYP0VQpk
+              id: 0Ty63ceoRnnJKVEYP0VQpk
+              name: Sting
+              type: artist
+              uri: spotify:artist:0Ty63ceoRnnJKVEYP0VQpk
+            external_urls:
+              spotify: https://open.spotify.com/album/3ZCIcCsU3wAG2o8p8WfNjk
+            href: https://api.spotify.com/v1/albums/3ZCIcCsU3wAG2o8p8WfNjk
+            id: 3ZCIcCsU3wAG2o8p8WfNjk
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ef66b4d266c40dae04509f71
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ef66b4d266c40dae04509f71
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ef66b4d266c40dae04509f71
+            is_playable: true
+            name: The Bridge (Super Deluxe)
+            release_date: '2022-06-17'
+            release_date_precision: day
+            total_tracks: 20
+            type: album
+            uri: spotify:album:3ZCIcCsU3wAG2o8p8WfNjk
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0Ty63ceoRnnJKVEYP0VQpk
+            href: https://api.spotify.com/v1/artists/0Ty63ceoRnnJKVEYP0VQpk
+            id: 0Ty63ceoRnnJKVEYP0VQpk
+            name: Sting
+            type: artist
+            uri: spotify:artist:0Ty63ceoRnnJKVEYP0VQpk
+          disc_number: 1
+          duration_ms: 289494
+          explicit: false
+          external_ids:
+            isrc: USUM72205111
+          external_urls:
+            spotify: https://open.spotify.com/track/5pBnCUR3FexNqDEVjvOggg
+          href: https://api.spotify.com/v1/tracks/5pBnCUR3FexNqDEVjvOggg
+          id: 5pBnCUR3FexNqDEVjvOggg
+          is_local: false
+          is_playable: true
+          name: Message In A Bottle - FIP Session Live in Paris at the Pantheon
+          track_number: 16
+          type: track
+          uri: spotify:track:5pBnCUR3FexNqDEVjvOggg
+    isrc: USUM72205111

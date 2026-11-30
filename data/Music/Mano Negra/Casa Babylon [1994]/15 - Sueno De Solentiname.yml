@@ -34,3 +34,126 @@ mediaFileData:
   year: 1994
   duration: 171.048
   modTime: 2024-08-23 03:09:49.696535+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2INS43Hrepm0lrlTyTslEN
+    trackId: 2INS43Hrepm0lrlTyTslEN
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AFRZ189800144&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6jq7GptAwkoFiunDhZYqQ2
+              href: https://api.spotify.com/v1/artists/6jq7GptAwkoFiunDhZYqQ2
+              id: 6jq7GptAwkoFiunDhZYqQ2
+              name: Mano Negra
+              type: artist
+              uri: spotify:artist:6jq7GptAwkoFiunDhZYqQ2
+            external_urls:
+              spotify: https://open.spotify.com/album/0DzXs04hKcMYg7D2JSLptk
+            href: https://api.spotify.com/v1/albums/0DzXs04hKcMYg7D2JSLptk
+            id: 0DzXs04hKcMYg7D2JSLptk
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730d462e4c9109ed9b6c625893
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020d462e4c9109ed9b6c625893
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510d462e4c9109ed9b6c625893
+            is_playable: true
+            name: Casa Babylon
+            release_date: '1994-05-10'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:0DzXs04hKcMYg7D2JSLptk
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6jq7GptAwkoFiunDhZYqQ2
+            href: https://api.spotify.com/v1/artists/6jq7GptAwkoFiunDhZYqQ2
+            id: 6jq7GptAwkoFiunDhZYqQ2
+            name: Mano Negra
+            type: artist
+            uri: spotify:artist:6jq7GptAwkoFiunDhZYqQ2
+          disc_number: 1
+          duration_ms: 170186
+          explicit: false
+          external_ids:
+            isrc: FRZ189800144
+          external_urls:
+            spotify: https://open.spotify.com/track/2INS43Hrepm0lrlTyTslEN
+          href: https://api.spotify.com/v1/tracks/2INS43Hrepm0lrlTyTslEN
+          id: 2INS43Hrepm0lrlTyTslEN
+          is_local: false
+          is_playable: true
+          name: Sueno De Solentiname
+          track_number: 15
+          type: track
+          uri: spotify:track:2INS43Hrepm0lrlTyTslEN
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6jq7GptAwkoFiunDhZYqQ2
+              href: https://api.spotify.com/v1/artists/6jq7GptAwkoFiunDhZYqQ2
+              id: 6jq7GptAwkoFiunDhZYqQ2
+              name: Mano Negra
+              type: artist
+              uri: spotify:artist:6jq7GptAwkoFiunDhZYqQ2
+            external_urls:
+              spotify: https://open.spotify.com/album/4kmwiqJINI4h7lNsdGqfEz
+            href: https://api.spotify.com/v1/albums/4kmwiqJINI4h7lNsdGqfEz
+            id: 4kmwiqJINI4h7lNsdGqfEz
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273df34970b3cb8a4cff4d29f8c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02df34970b3cb8a4cff4d29f8c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851df34970b3cb8a4cff4d29f8c
+            is_playable: true
+            name: Lo Mejor De La Mano Negra (Best Of 2005)
+            release_date: '2005-12-26'
+            release_date_precision: day
+            total_tracks: 41
+            type: album
+            uri: spotify:album:4kmwiqJINI4h7lNsdGqfEz
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6jq7GptAwkoFiunDhZYqQ2
+            href: https://api.spotify.com/v1/artists/6jq7GptAwkoFiunDhZYqQ2
+            id: 6jq7GptAwkoFiunDhZYqQ2
+            name: Mano Negra
+            type: artist
+            uri: spotify:artist:6jq7GptAwkoFiunDhZYqQ2
+          disc_number: 1
+          duration_ms: 170186
+          explicit: false
+          external_ids:
+            isrc: FRZ189800144
+          external_urls:
+            spotify: https://open.spotify.com/track/01ifv7qVOiwbFUXO2TBuqP
+          href: https://api.spotify.com/v1/tracks/01ifv7qVOiwbFUXO2TBuqP
+          id: 01ifv7qVOiwbFUXO2TBuqP
+          is_local: false
+          is_playable: true
+          name: Sueno De Solentiname
+          track_number: 10
+          type: track
+          uri: spotify:track:01ifv7qVOiwbFUXO2TBuqP
+    isrc: FRZ189800144

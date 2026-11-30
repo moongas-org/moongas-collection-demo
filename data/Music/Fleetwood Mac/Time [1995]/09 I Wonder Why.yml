@@ -63,3 +63,72 @@ mediaFileData:
   year: 1995
   duration: 269.792625
   modTime: 2022-01-29 18:51:08.960000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5Nhte45vlkrbl5HkFpoqM6
+    trackId: 5Nhte45vlkrbl5HkFpoqM6
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSWB10103282&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X
+              href: https://api.spotify.com/v1/artists/08GQAI4eElDnROBrJRGE0X
+              id: 08GQAI4eElDnROBrJRGE0X
+              name: Fleetwood Mac
+              type: artist
+              uri: spotify:artist:08GQAI4eElDnROBrJRGE0X
+            external_urls:
+              spotify: https://open.spotify.com/album/2efkPPuJQ7JrTloWk4lhiV
+            href: https://api.spotify.com/v1/albums/2efkPPuJQ7JrTloWk4lhiV
+            id: 2efkPPuJQ7JrTloWk4lhiV
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b48386aa4c58f02bc8cd9333
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b48386aa4c58f02bc8cd9333
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b48386aa4c58f02bc8cd9333
+            is_playable: true
+            name: Time
+            release_date: '1995-10-10'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:2efkPPuJQ7JrTloWk4lhiV
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/08GQAI4eElDnROBrJRGE0X
+            href: https://api.spotify.com/v1/artists/08GQAI4eElDnROBrJRGE0X
+            id: 08GQAI4eElDnROBrJRGE0X
+            name: Fleetwood Mac
+            type: artist
+            uri: spotify:artist:08GQAI4eElDnROBrJRGE0X
+          disc_number: 1
+          duration_ms: 269786
+          explicit: false
+          external_ids:
+            isrc: USWB10103282
+          external_urls:
+            spotify: https://open.spotify.com/track/5Nhte45vlkrbl5HkFpoqM6
+          href: https://api.spotify.com/v1/tracks/5Nhte45vlkrbl5HkFpoqM6
+          id: 5Nhte45vlkrbl5HkFpoqM6
+          is_local: false
+          is_playable: true
+          name: I Wonder Why
+          track_number: 9
+          type: track
+          uri: spotify:track:5Nhte45vlkrbl5HkFpoqM6
+    isrc: USWB10103282

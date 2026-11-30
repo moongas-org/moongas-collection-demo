@@ -52,3 +52,126 @@ mediaFileData:
   year: 2004
   duration: 196.414675
   modTime: 2024-09-19 23:48:50.220644+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3GnafHtGYpa4N8ab1cIZGV
+    trackId: 3GnafHtGYpa4N8ab1cIZGV
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSIR10001339&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6v8FB84lnmJs434UJf2Mrm
+              href: https://api.spotify.com/v1/artists/6v8FB84lnmJs434UJf2Mrm
+              id: 6v8FB84lnmJs434UJf2Mrm
+              name: Neil Young
+              type: artist
+              uri: spotify:artist:6v8FB84lnmJs434UJf2Mrm
+            external_urls:
+              spotify: https://open.spotify.com/album/6kHeF6gWAzKji20zAe7e16
+            href: https://api.spotify.com/v1/albums/6kHeF6gWAzKji20zAe7e16
+            id: 6kHeF6gWAzKji20zAe7e16
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273474a03442c68790776955ebf
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02474a03442c68790776955ebf
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851474a03442c68790776955ebf
+            is_playable: true
+            name: Trans
+            release_date: '1982-11-09'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:6kHeF6gWAzKji20zAe7e16
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6v8FB84lnmJs434UJf2Mrm
+            href: https://api.spotify.com/v1/artists/6v8FB84lnmJs434UJf2Mrm
+            id: 6v8FB84lnmJs434UJf2Mrm
+            name: Neil Young
+            type: artist
+            uri: spotify:artist:6v8FB84lnmJs434UJf2Mrm
+          disc_number: 1
+          duration_ms: 199240
+          explicit: false
+          external_ids:
+            isrc: USIR10001339
+          external_urls:
+            spotify: https://open.spotify.com/track/3GnafHtGYpa4N8ab1cIZGV
+          href: https://api.spotify.com/v1/tracks/3GnafHtGYpa4N8ab1cIZGV
+          id: 3GnafHtGYpa4N8ab1cIZGV
+          is_local: false
+          is_playable: true
+          name: Mr. Soul
+          track_number: 8
+          type: track
+          uri: spotify:track:3GnafHtGYpa4N8ab1cIZGV
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6v8FB84lnmJs434UJf2Mrm
+              href: https://api.spotify.com/v1/artists/6v8FB84lnmJs434UJf2Mrm
+              id: 6v8FB84lnmJs434UJf2Mrm
+              name: Neil Young
+              type: artist
+              uri: spotify:artist:6v8FB84lnmJs434UJf2Mrm
+            external_urls:
+              spotify: https://open.spotify.com/album/1lPZ1QUvIYP7uly8BxoQWx
+            href: https://api.spotify.com/v1/albums/1lPZ1QUvIYP7uly8BxoQWx
+            id: 1lPZ1QUvIYP7uly8BxoQWx
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739665136395cbd8ae7a3676ef
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029665136395cbd8ae7a3676ef
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519665136395cbd8ae7a3676ef
+            is_playable: true
+            name: Neil Young Archives Vol. III (1976 - 1987)
+            release_date: '2025-10-03'
+            release_date_precision: day
+            total_tracks: 222
+            type: album
+            uri: spotify:album:1lPZ1QUvIYP7uly8BxoQWx
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6v8FB84lnmJs434UJf2Mrm
+            href: https://api.spotify.com/v1/artists/6v8FB84lnmJs434UJf2Mrm
+            id: 6v8FB84lnmJs434UJf2Mrm
+            name: Neil Young
+            type: artist
+            uri: spotify:artist:6v8FB84lnmJs434UJf2Mrm
+          disc_number: 12
+          duration_ms: 199453
+          explicit: false
+          external_ids:
+            isrc: USIR10001339
+          external_urls:
+            spotify: https://open.spotify.com/track/6tl3cpg7jRZgTPJvKtQvqy
+          href: https://api.spotify.com/v1/tracks/6tl3cpg7jRZgTPJvKtQvqy
+          id: 6tl3cpg7jRZgTPJvKtQvqy
+          is_local: false
+          is_playable: true
+          name: Mr. Soul
+          track_number: 3
+          type: track
+          uri: spotify:track:6tl3cpg7jRZgTPJvKtQvqy
+    isrc: USIR10001339

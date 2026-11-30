@@ -63,3 +63,72 @@ mediaFileData:
   year: 2014
   duration: 238.02666666666667
   modTime: 2019-03-23 01:20:55+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5U0AcKclgf0AbG11AUFLht
+    trackId: 5U0AcKclgf0AbG11AUFLht
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3ADEL211300737&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1hzfo8twXdOegF3xireCYs
+              href: https://api.spotify.com/v1/artists/1hzfo8twXdOegF3xireCYs
+              id: 1hzfo8twXdOegF3xireCYs
+              name: Milky Chance
+              type: artist
+              uri: spotify:artist:1hzfo8twXdOegF3xireCYs
+            external_urls:
+              spotify: https://open.spotify.com/album/3AWjk0oVV9YAY9r9boiffN
+            href: https://api.spotify.com/v1/albums/3AWjk0oVV9YAY9r9boiffN
+            id: 3AWjk0oVV9YAY9r9boiffN
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273266539b00fd32cbcb7579f6c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02266539b00fd32cbcb7579f6c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851266539b00fd32cbcb7579f6c
+            is_playable: true
+            name: Sadnecessary (Bonus Track Version)
+            release_date: '2014-10-14'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:3AWjk0oVV9YAY9r9boiffN
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1hzfo8twXdOegF3xireCYs
+            href: https://api.spotify.com/v1/artists/1hzfo8twXdOegF3xireCYs
+            id: 1hzfo8twXdOegF3xireCYs
+            name: Milky Chance
+            type: artist
+            uri: spotify:artist:1hzfo8twXdOegF3xireCYs
+          disc_number: 1
+          duration_ms: 240973
+          explicit: false
+          external_ids:
+            isrc: DEL211300737
+          external_urls:
+            spotify: https://open.spotify.com/track/5U0AcKclgf0AbG11AUFLht
+          href: https://api.spotify.com/v1/tracks/5U0AcKclgf0AbG11AUFLht
+          id: 5U0AcKclgf0AbG11AUFLht
+          is_local: false
+          is_playable: true
+          name: Down By The River
+          track_number: 8
+          type: track
+          uri: spotify:track:5U0AcKclgf0AbG11AUFLht
+    isrc: DEL211300737

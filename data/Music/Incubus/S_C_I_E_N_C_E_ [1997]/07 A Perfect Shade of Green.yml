@@ -49,3 +49,126 @@ mediaFileData:
   year: 1997
   duration: 191.58784580498866
   modTime: 2023-05-13 21:13:23.630000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2e3BZM6rOrUpF0SvvhV8WR
+    trackId: 2e3BZM6rOrUpF0SvvhV8WR
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM19700736&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3YcBF2ttyueytpXtEzn1Za
+              href: https://api.spotify.com/v1/artists/3YcBF2ttyueytpXtEzn1Za
+              id: 3YcBF2ttyueytpXtEzn1Za
+              name: Incubus
+              type: artist
+              uri: spotify:artist:3YcBF2ttyueytpXtEzn1Za
+            external_urls:
+              spotify: https://open.spotify.com/album/0XC5hMpEFLDSuRxc5bVtIZ
+            href: https://api.spotify.com/v1/albums/0XC5hMpEFLDSuRxc5bVtIZ
+            id: 0XC5hMpEFLDSuRxc5bVtIZ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27355e734bb400d8c827700541b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0255e734bb400d8c827700541b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485155e734bb400d8c827700541b
+            is_playable: true
+            name: S.C.I.E.N.C.E.
+            release_date: '1997-09-09'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:0XC5hMpEFLDSuRxc5bVtIZ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3YcBF2ttyueytpXtEzn1Za
+            href: https://api.spotify.com/v1/artists/3YcBF2ttyueytpXtEzn1Za
+            id: 3YcBF2ttyueytpXtEzn1Za
+            name: Incubus
+            type: artist
+            uri: spotify:artist:3YcBF2ttyueytpXtEzn1Za
+          disc_number: 1
+          duration_ms: 191360
+          explicit: false
+          external_ids:
+            isrc: USSM19700736
+          external_urls:
+            spotify: https://open.spotify.com/track/2e3BZM6rOrUpF0SvvhV8WR
+          href: https://api.spotify.com/v1/tracks/2e3BZM6rOrUpF0SvvhV8WR
+          id: 2e3BZM6rOrUpF0SvvhV8WR
+          is_local: false
+          is_playable: true
+          name: A Certain Shade of Green
+          track_number: 7
+          type: track
+          uri: spotify:track:2e3BZM6rOrUpF0SvvhV8WR
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3YcBF2ttyueytpXtEzn1Za
+              href: https://api.spotify.com/v1/artists/3YcBF2ttyueytpXtEzn1Za
+              id: 3YcBF2ttyueytpXtEzn1Za
+              name: Incubus
+              type: artist
+              uri: spotify:artist:3YcBF2ttyueytpXtEzn1Za
+            external_urls:
+              spotify: https://open.spotify.com/album/7GiQea3fTxqZ3tdxkR4deE
+            href: https://api.spotify.com/v1/albums/7GiQea3fTxqZ3tdxkR4deE
+            id: 7GiQea3fTxqZ3tdxkR4deE
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e8319498d4779ebc56e82c6b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e8319498d4779ebc56e82c6b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e8319498d4779ebc56e82c6b
+            is_playable: true
+            name: The Essential Incubus
+            release_date: '2012-10-30'
+            release_date_precision: day
+            total_tracks: 28
+            type: album
+            uri: spotify:album:7GiQea3fTxqZ3tdxkR4deE
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3YcBF2ttyueytpXtEzn1Za
+            href: https://api.spotify.com/v1/artists/3YcBF2ttyueytpXtEzn1Za
+            id: 3YcBF2ttyueytpXtEzn1Za
+            name: Incubus
+            type: artist
+            uri: spotify:artist:3YcBF2ttyueytpXtEzn1Za
+          disc_number: 1
+          duration_ms: 191533
+          explicit: false
+          external_ids:
+            isrc: USSM19700736
+          external_urls:
+            spotify: https://open.spotify.com/track/0jsewWZyADoEa4Fc5rtGpL
+          href: https://api.spotify.com/v1/tracks/0jsewWZyADoEa4Fc5rtGpL
+          id: 0jsewWZyADoEa4Fc5rtGpL
+          is_local: false
+          is_playable: true
+          name: A Certain Shade of Green
+          track_number: 2
+          type: track
+          uri: spotify:track:0jsewWZyADoEa4Fc5rtGpL
+    isrc: USSM19700736

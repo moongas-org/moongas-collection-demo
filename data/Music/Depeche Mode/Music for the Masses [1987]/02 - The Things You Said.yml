@@ -92,3 +92,72 @@ mediaFileData:
   year: 1987
   duration: 242.928
   modTime: 2025-03-24 21:12:42.328720+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3uL5ePbLAYX6BRVh2cwIM4
+    trackId: 3uL5ePbLAYX6BRVh2cwIM4
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSBT21625125&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1ZikppG9dPedbIgMfnfx8k
+              href: https://api.spotify.com/v1/artists/1ZikppG9dPedbIgMfnfx8k
+              id: 1ZikppG9dPedbIgMfnfx8k
+              name: Ike & Tina Turner
+              type: artist
+              uri: spotify:artist:1ZikppG9dPedbIgMfnfx8k
+            external_urls:
+              spotify: https://open.spotify.com/album/1vpRymMa7IVF4rEAC0qDD0
+            href: https://api.spotify.com/v1/albums/1vpRymMa7IVF4rEAC0qDD0
+            id: 1vpRymMa7IVF4rEAC0qDD0
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27371337ae6c1dd289275640c38
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0271337ae6c1dd289275640c38
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485171337ae6c1dd289275640c38
+            is_playable: true
+            name: The Bolic Sound Sessions
+            release_date: '2021-07-02'
+            release_date_precision: day
+            total_tracks: 36
+            type: album
+            uri: spotify:album:1vpRymMa7IVF4rEAC0qDD0
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1ZikppG9dPedbIgMfnfx8k
+            href: https://api.spotify.com/v1/artists/1ZikppG9dPedbIgMfnfx8k
+            id: 1ZikppG9dPedbIgMfnfx8k
+            name: Ike & Tina Turner
+            type: artist
+            uri: spotify:artist:1ZikppG9dPedbIgMfnfx8k
+          disc_number: 1
+          duration_ms: 257506
+          explicit: false
+          external_ids:
+            isrc: USBT21625125
+          external_urls:
+            spotify: https://open.spotify.com/track/3uL5ePbLAYX6BRVh2cwIM4
+          href: https://api.spotify.com/v1/tracks/3uL5ePbLAYX6BRVh2cwIM4
+          id: 3uL5ePbLAYX6BRVh2cwIM4
+          is_local: false
+          is_playable: true
+          name: I Idolize You
+          track_number: 3
+          type: track
+          uri: spotify:track:3uL5ePbLAYX6BRVh2cwIM4
+    isrc: USBT21625125

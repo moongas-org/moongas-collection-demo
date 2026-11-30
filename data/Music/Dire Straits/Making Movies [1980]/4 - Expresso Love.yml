@@ -61,3 +61,72 @@ mediaFileData:
   year: 1980
   duration: 303.432
   modTime: 2025-01-31 01:08:46.047348+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/15ymDYASvnsVchUPOyCEAP
+    trackId: 15ymDYASvnsVchUPOyCEAP
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSRH12200552&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0WwSkZ7LtFUFjGjMZBMt6T
+              href: https://api.spotify.com/v1/artists/0WwSkZ7LtFUFjGjMZBMt6T
+              id: 0WwSkZ7LtFUFjGjMZBMt6T
+              name: Dire Straits
+              type: artist
+              uri: spotify:artist:0WwSkZ7LtFUFjGjMZBMt6T
+            external_urls:
+              spotify: https://open.spotify.com/album/4qtMQSCoDtgCbqAcEZr6Mx
+            href: https://api.spotify.com/v1/albums/4qtMQSCoDtgCbqAcEZr6Mx
+            id: 4qtMQSCoDtgCbqAcEZr6Mx
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27372a852f3960bd16b3a9b2de3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0272a852f3960bd16b3a9b2de3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485172a852f3960bd16b3a9b2de3
+            is_playable: true
+            name: Money For Nothing (2022 Remaster)
+            release_date: '1988'
+            release_date_precision: year
+            total_tracks: 12
+            type: album
+            uri: spotify:album:4qtMQSCoDtgCbqAcEZr6Mx
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0WwSkZ7LtFUFjGjMZBMt6T
+            href: https://api.spotify.com/v1/artists/0WwSkZ7LtFUFjGjMZBMt6T
+            id: 0WwSkZ7LtFUFjGjMZBMt6T
+            name: Dire Straits
+            type: artist
+            uri: spotify:artist:0WwSkZ7LtFUFjGjMZBMt6T
+          disc_number: 1
+          duration_ms: 492186
+          explicit: false
+          external_ids:
+            isrc: USRH12200552
+          external_urls:
+            spotify: https://open.spotify.com/track/15ymDYASvnsVchUPOyCEAP
+          href: https://api.spotify.com/v1/tracks/15ymDYASvnsVchUPOyCEAP
+          id: 15ymDYASvnsVchUPOyCEAP
+          is_local: false
+          is_playable: true
+          name: Tunnel Of Love - 2022 Remaster
+          track_number: 5
+          type: track
+          uri: spotify:track:15ymDYASvnsVchUPOyCEAP
+    isrc: USRH12200552

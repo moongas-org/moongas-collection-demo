@@ -259,3 +259,79 @@ mediaFileData:
   year: 2004
   duration: 416.47020408163263
   modTime: 2023-04-23 14:35:58.380000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7oBVbNiiS1LLWyAKNwlxuj
+    trackId: 7oBVbNiiS1LLWyAKNwlxuj
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBHJE0400017&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/73nwTQUc9kA9vqGzGPsMkA
+              href: https://api.spotify.com/v1/artists/73nwTQUc9kA9vqGzGPsMkA
+              id: 73nwTQUc9kA9vqGzGPsMkA
+              name: The Egg
+              type: artist
+              uri: spotify:artist:73nwTQUc9kA9vqGzGPsMkA
+            external_urls:
+              spotify: https://open.spotify.com/album/4xjMoLJVc4FUQ3bqQwmr2U
+            href: https://api.spotify.com/v1/albums/4xjMoLJVc4FUQ3bqQwmr2U
+            id: 4xjMoLJVc4FUQ3bqQwmr2U
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b51053e42d9644408240cb04
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b51053e42d9644408240cb04
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b51053e42d9644408240cb04
+            is_playable: true
+            name: Forwards (Special Edition)
+            release_date: '2006-09-18'
+            release_date_precision: day
+            total_tracks: 22
+            type: album
+            uri: spotify:album:4xjMoLJVc4FUQ3bqQwmr2U
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/73nwTQUc9kA9vqGzGPsMkA
+            href: https://api.spotify.com/v1/artists/73nwTQUc9kA9vqGzGPsMkA
+            id: 73nwTQUc9kA9vqGzGPsMkA
+            name: The Egg
+            type: artist
+            uri: spotify:artist:73nwTQUc9kA9vqGzGPsMkA
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1XvMKMytrrymQCygFyHHuW
+            href: https://api.spotify.com/v1/artists/1XvMKMytrrymQCygFyHHuW
+            id: 1XvMKMytrrymQCygFyHHuW
+            name: Toscadisco
+            type: artist
+            uri: spotify:artist:1XvMKMytrrymQCygFyHHuW
+          disc_number: 1
+          duration_ms: 415973
+          explicit: false
+          external_ids:
+            isrc: GBHJE0400017
+          external_urls:
+            spotify: https://open.spotify.com/track/7oBVbNiiS1LLWyAKNwlxuj
+          href: https://api.spotify.com/v1/tracks/7oBVbNiiS1LLWyAKNwlxuj
+          id: 7oBVbNiiS1LLWyAKNwlxuj
+          is_local: false
+          is_playable: true
+          name: Walking Away - Toscadisco Remix
+          track_number: 1
+          type: track
+          uri: spotify:track:7oBVbNiiS1LLWyAKNwlxuj
+    isrc: GBHJE0400017

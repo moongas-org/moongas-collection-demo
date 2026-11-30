@@ -45,3 +45,72 @@ mediaFileData:
   year: 2004
   duration: 293.1461224489796
   modTime: 2024-09-22 15:38:06.050023+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0g1Claf1rtR5t6oPDnXdIe
+    trackId: 0g1Claf1rtR5t6oPDnXdIe
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AITO0P1000206&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5dUI54FMDxPqaXbNs4kLpB
+              href: https://api.spotify.com/v1/artists/5dUI54FMDxPqaXbNs4kLpB
+              id: 5dUI54FMDxPqaXbNs4kLpB
+              name: Nicola Conte
+              type: artist
+              uri: spotify:artist:5dUI54FMDxPqaXbNs4kLpB
+            external_urls:
+              spotify: https://open.spotify.com/album/5cKcN1R8UBM5AHySPWAdCQ
+            href: https://api.spotify.com/v1/albums/5cKcN1R8UBM5AHySPWAdCQ
+            id: 5cKcN1R8UBM5AHySPWAdCQ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737467555f810235ce0f5185e9
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027467555f810235ce0f5185e9
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517467555f810235ce0f5185e9
+            is_playable: true
+            name: Other Directions (Remastered and Unreleased Tracks)
+            release_date: '2004'
+            release_date_precision: year
+            total_tracks: 22
+            type: album
+            uri: spotify:album:5cKcN1R8UBM5AHySPWAdCQ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5dUI54FMDxPqaXbNs4kLpB
+            href: https://api.spotify.com/v1/artists/5dUI54FMDxPqaXbNs4kLpB
+            id: 5dUI54FMDxPqaXbNs4kLpB
+            name: Nicola Conte
+            type: artist
+            uri: spotify:artist:5dUI54FMDxPqaXbNs4kLpB
+          disc_number: 1
+          duration_ms: 291066
+          explicit: false
+          external_ids:
+            isrc: ITO0P1000206
+          external_urls:
+            spotify: https://open.spotify.com/track/0g1Claf1rtR5t6oPDnXdIe
+          href: https://api.spotify.com/v1/tracks/0g1Claf1rtR5t6oPDnXdIe
+          id: 0g1Claf1rtR5t6oPDnXdIe
+          is_local: false
+          is_playable: true
+          name: The Dharma Bums
+          track_number: 9
+          type: track
+          uri: spotify:track:0g1Claf1rtR5t6oPDnXdIe
+    isrc: ITO0P1000206

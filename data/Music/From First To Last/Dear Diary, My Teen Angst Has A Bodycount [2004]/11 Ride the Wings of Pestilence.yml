@@ -41,3 +41,126 @@ mediaFileData:
   year: 2004
   duration: 224.5224375
   modTime: 2023-05-14 01:07:59.010000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5TljqB3tKMmYMRXUc95mjt
+    trackId: 5TljqB3tKMmYMRXUc95mjt
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSEP40406111&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5n71fmAB8Un2IfAPn64erN
+              href: https://api.spotify.com/v1/artists/5n71fmAB8Un2IfAPn64erN
+              id: 5n71fmAB8Un2IfAPn64erN
+              name: From First To Last
+              type: artist
+              uri: spotify:artist:5n71fmAB8Un2IfAPn64erN
+            external_urls:
+              spotify: https://open.spotify.com/album/0Q6C8p6g47jEOU6G7SoRrS
+            href: https://api.spotify.com/v1/albums/0Q6C8p6g47jEOU6G7SoRrS
+            id: 0Q6C8p6g47jEOU6G7SoRrS
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e4144506ed8ed561e3d518d4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e4144506ed8ed561e3d518d4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e4144506ed8ed561e3d518d4
+            is_playable: true
+            name: Dear Diary, My Teen Angst Has A Body Count
+            release_date: '2004-06-29'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:0Q6C8p6g47jEOU6G7SoRrS
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5n71fmAB8Un2IfAPn64erN
+            href: https://api.spotify.com/v1/artists/5n71fmAB8Un2IfAPn64erN
+            id: 5n71fmAB8Un2IfAPn64erN
+            name: From First To Last
+            type: artist
+            uri: spotify:artist:5n71fmAB8Un2IfAPn64erN
+          disc_number: 1
+          duration_ms: 267826
+          explicit: true
+          external_ids:
+            isrc: USEP40406111
+          external_urls:
+            spotify: https://open.spotify.com/track/5TljqB3tKMmYMRXUc95mjt
+          href: https://api.spotify.com/v1/tracks/5TljqB3tKMmYMRXUc95mjt
+          id: 5TljqB3tKMmYMRXUc95mjt
+          is_local: false
+          is_playable: true
+          name: Ride The Wings Of Pestilence
+          track_number: 11
+          type: track
+          uri: spotify:track:5TljqB3tKMmYMRXUc95mjt
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/4A3XMvxEk85KmvaKPamRDp
+            href: https://api.spotify.com/v1/albums/4A3XMvxEk85KmvaKPamRDp
+            id: 4A3XMvxEk85KmvaKPamRDp
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e59923b52e73d71e2b34be03
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e59923b52e73d71e2b34be03
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e59923b52e73d71e2b34be03
+            is_playable: true
+            name: Punk-O-Rama, Vol. 9
+            release_date: '2004-06-07'
+            release_date_precision: day
+            total_tracks: 24
+            type: album
+            uri: spotify:album:4A3XMvxEk85KmvaKPamRDp
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5n71fmAB8Un2IfAPn64erN
+            href: https://api.spotify.com/v1/artists/5n71fmAB8Un2IfAPn64erN
+            id: 5n71fmAB8Un2IfAPn64erN
+            name: From First To Last
+            type: artist
+            uri: spotify:artist:5n71fmAB8Un2IfAPn64erN
+          disc_number: 1
+          duration_ms: 260626
+          explicit: true
+          external_ids:
+            isrc: USEP40406111
+          external_urls:
+            spotify: https://open.spotify.com/track/5YC7rQxpcTODaLuvbQax2F
+          href: https://api.spotify.com/v1/tracks/5YC7rQxpcTODaLuvbQax2F
+          id: 5YC7rQxpcTODaLuvbQax2F
+          is_local: false
+          is_playable: true
+          name: Ride The Wings Of Pestilence
+          track_number: 2
+          type: track
+          uri: spotify:track:5YC7rQxpcTODaLuvbQax2F
+    isrc: USEP40406111

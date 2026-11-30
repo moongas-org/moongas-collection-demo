@@ -41,3 +41,72 @@ mediaFileData:
   year: 2014
   duration: 223.632
   modTime: 2023-09-16 12:12:22+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4cS7wYH7ztHhqkSWnA6bXV
+    trackId: 4cS7wYH7ztHhqkSWnA6bXV
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AQMPKX1783000&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0H8xVcv12C0uqH6h6qsrCW
+              href: https://api.spotify.com/v1/artists/0H8xVcv12C0uqH6h6qsrCW
+              id: 0H8xVcv12C0uqH6h6qsrCW
+              name: GEE JAY
+              type: artist
+              uri: spotify:artist:0H8xVcv12C0uqH6h6qsrCW
+            external_urls:
+              spotify: https://open.spotify.com/album/5gE8BSVHACTtzeXzNU43Th
+            href: https://api.spotify.com/v1/albums/5gE8BSVHACTtzeXzNU43Th
+            id: 5gE8BSVHACTtzeXzNU43Th
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739aab41e085abc057c2e29db2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029aab41e085abc057c2e29db2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519aab41e085abc057c2e29db2
+            is_playable: true
+            name: Grace Found Me
+            release_date: '2017-05-07'
+            release_date_precision: day
+            total_tracks: 5
+            type: album
+            uri: spotify:album:5gE8BSVHACTtzeXzNU43Th
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0H8xVcv12C0uqH6h6qsrCW
+            href: https://api.spotify.com/v1/artists/0H8xVcv12C0uqH6h6qsrCW
+            id: 0H8xVcv12C0uqH6h6qsrCW
+            name: GEE JAY
+            type: artist
+            uri: spotify:artist:0H8xVcv12C0uqH6h6qsrCW
+          disc_number: 1
+          duration_ms: 189779
+          explicit: false
+          external_ids:
+            isrc: QMPKX1783000
+          external_urls:
+            spotify: https://open.spotify.com/track/4cS7wYH7ztHhqkSWnA6bXV
+          href: https://api.spotify.com/v1/tracks/4cS7wYH7ztHhqkSWnA6bXV
+          id: 4cS7wYH7ztHhqkSWnA6bXV
+          is_local: false
+          is_playable: true
+          name: P-Square
+          track_number: 5
+          type: track
+          uri: spotify:track:4cS7wYH7ztHhqkSWnA6bXV
+    isrc: QMPKX1783000

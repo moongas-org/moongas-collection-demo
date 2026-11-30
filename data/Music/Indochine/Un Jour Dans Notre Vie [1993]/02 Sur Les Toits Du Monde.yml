@@ -34,3 +34,72 @@ mediaFileData:
   year: 1993
   duration: 307.226
   modTime: 2023-07-16 02:09:50+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3s84YFUxRBe7EijNCodKrb
+    trackId: 3s84YFUxRBe7EijNCodKrb
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AFRZ059300800&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7knmbOGe07k85GmK50vACB
+              href: https://api.spotify.com/v1/artists/7knmbOGe07k85GmK50vACB
+              id: 7knmbOGe07k85GmK50vACB
+              name: Indochine
+              type: artist
+              uri: spotify:artist:7knmbOGe07k85GmK50vACB
+            external_urls:
+              spotify: https://open.spotify.com/album/3RvsNnhTFE81eMVkhoAiWp
+            href: https://api.spotify.com/v1/albums/3RvsNnhTFE81eMVkhoAiWp
+            id: 3RvsNnhTFE81eMVkhoAiWp
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a44ff7ee4a8fc70c18d99bfb
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a44ff7ee4a8fc70c18d99bfb
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a44ff7ee4a8fc70c18d99bfb
+            is_playable: true
+            name: Un jour dans notre vie
+            release_date: '1993-03-19'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:3RvsNnhTFE81eMVkhoAiWp
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7knmbOGe07k85GmK50vACB
+            href: https://api.spotify.com/v1/artists/7knmbOGe07k85GmK50vACB
+            id: 7knmbOGe07k85GmK50vACB
+            name: Indochine
+            type: artist
+            uri: spotify:artist:7knmbOGe07k85GmK50vACB
+          disc_number: 1
+          duration_ms: 307040
+          explicit: false
+          external_ids:
+            isrc: FRZ059300800
+          external_urls:
+            spotify: https://open.spotify.com/track/3s84YFUxRBe7EijNCodKrb
+          href: https://api.spotify.com/v1/tracks/3s84YFUxRBe7EijNCodKrb
+          id: 3s84YFUxRBe7EijNCodKrb
+          is_local: false
+          is_playable: true
+          name: Sur les toits du monde
+          track_number: 2
+          type: track
+          uri: spotify:track:3s84YFUxRBe7EijNCodKrb
+    isrc: FRZ059300800

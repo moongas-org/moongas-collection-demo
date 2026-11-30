@@ -34,3 +34,72 @@ mediaFileData:
   year: 2011
   duration: 560.8102494331066
   modTime: 2025-05-04 18:40:36.700339+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3NcXSz4d3J7IfUjfNlT4CV
+    trackId: 3NcXSz4d3J7IfUjfNlT4CV
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGB4HG0900065&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2AR42Ur9PcchQDtEdwkv4L
+              href: https://api.spotify.com/v1/artists/2AR42Ur9PcchQDtEdwkv4L
+              id: 2AR42Ur9PcchQDtEdwkv4L
+              name: Floating Points
+              type: artist
+              uri: spotify:artist:2AR42Ur9PcchQDtEdwkv4L
+            external_urls:
+              spotify: https://open.spotify.com/album/6pZmk1elg3IJx4rMiGPnXl
+            href: https://api.spotify.com/v1/albums/6pZmk1elg3IJx4rMiGPnXl
+            id: 6pZmk1elg3IJx4rMiGPnXl
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27379b8d29aef430e2a00ce8b63
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0279b8d29aef430e2a00ce8b63
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485179b8d29aef430e2a00ce8b63
+            is_playable: true
+            name: Shadows
+            release_date: '2011-11-21'
+            release_date_precision: day
+            total_tracks: 5
+            type: album
+            uri: spotify:album:6pZmk1elg3IJx4rMiGPnXl
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2AR42Ur9PcchQDtEdwkv4L
+            href: https://api.spotify.com/v1/artists/2AR42Ur9PcchQDtEdwkv4L
+            id: 2AR42Ur9PcchQDtEdwkv4L
+            name: Floating Points
+            type: artist
+            uri: spotify:artist:2AR42Ur9PcchQDtEdwkv4L
+          disc_number: 1
+          duration_ms: 560810
+          explicit: false
+          external_ids:
+            isrc: GB4HG0900065
+          external_urls:
+            spotify: https://open.spotify.com/track/3NcXSz4d3J7IfUjfNlT4CV
+          href: https://api.spotify.com/v1/tracks/3NcXSz4d3J7IfUjfNlT4CV
+          id: 3NcXSz4d3J7IfUjfNlT4CV
+          is_local: false
+          is_playable: true
+          name: ARP3
+          track_number: 4
+          type: track
+          uri: spotify:track:3NcXSz4d3J7IfUjfNlT4CV
+    isrc: GB4HG0900065

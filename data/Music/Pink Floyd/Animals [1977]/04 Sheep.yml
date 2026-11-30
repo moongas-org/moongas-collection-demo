@@ -60,3 +60,72 @@ mediaFileData:
   year: 1977
   duration: 620.1992
   modTime: 2025-01-11 02:03:03.907104+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5Y09vbg5vzqoXFPrVvimbS
+    trackId: 5Y09vbg5vzqoXFPrVvimbS
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBN9Y1800015&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0k17h0D3J5VfsdmQ1iZtE9
+              href: https://api.spotify.com/v1/artists/0k17h0D3J5VfsdmQ1iZtE9
+              id: 0k17h0D3J5VfsdmQ1iZtE9
+              name: Pink Floyd
+              type: artist
+              uri: spotify:artist:0k17h0D3J5VfsdmQ1iZtE9
+            external_urls:
+              spotify: https://open.spotify.com/album/0Unhg884FzoZhVWyrMvtAG
+            href: https://api.spotify.com/v1/albums/0Unhg884FzoZhVWyrMvtAG
+            id: 0Unhg884FzoZhVWyrMvtAG
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27321adf1164e2d7ffdfd41a062
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0221adf1164e2d7ffdfd41a062
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485121adf1164e2d7ffdfd41a062
+            is_playable: true
+            name: Animals (2018 Remix)
+            release_date: '1977-01-21'
+            release_date_precision: day
+            total_tracks: 5
+            type: album
+            uri: spotify:album:0Unhg884FzoZhVWyrMvtAG
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0k17h0D3J5VfsdmQ1iZtE9
+            href: https://api.spotify.com/v1/artists/0k17h0D3J5VfsdmQ1iZtE9
+            id: 0k17h0D3J5VfsdmQ1iZtE9
+            name: Pink Floyd
+            type: artist
+            uri: spotify:artist:0k17h0D3J5VfsdmQ1iZtE9
+          disc_number: 1
+          duration_ms: 617493
+          explicit: false
+          external_ids:
+            isrc: GBN9Y1800015
+          external_urls:
+            spotify: https://open.spotify.com/track/5Y09vbg5vzqoXFPrVvimbS
+          href: https://api.spotify.com/v1/tracks/5Y09vbg5vzqoXFPrVvimbS
+          id: 5Y09vbg5vzqoXFPrVvimbS
+          is_local: false
+          is_playable: true
+          name: Sheep - 2018 Remix
+          track_number: 4
+          type: track
+          uri: spotify:track:5Y09vbg5vzqoXFPrVvimbS
+    isrc: GBN9Y1800015

@@ -45,3 +45,72 @@ mediaFileData:
   year: 2004
   duration: 62.0146875
   modTime: 2023-05-14 01:07:58.950000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0usJNX3ool2M5Yyp06f4De
+    trackId: 0usJNX3ool2M5Yyp06f4De
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSEP40406110&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5n71fmAB8Un2IfAPn64erN
+              href: https://api.spotify.com/v1/artists/5n71fmAB8Un2IfAPn64erN
+              id: 5n71fmAB8Un2IfAPn64erN
+              name: From First To Last
+              type: artist
+              uri: spotify:artist:5n71fmAB8Un2IfAPn64erN
+            external_urls:
+              spotify: https://open.spotify.com/album/0Q6C8p6g47jEOU6G7SoRrS
+            href: https://api.spotify.com/v1/albums/0Q6C8p6g47jEOU6G7SoRrS
+            id: 0Q6C8p6g47jEOU6G7SoRrS
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e4144506ed8ed561e3d518d4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e4144506ed8ed561e3d518d4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e4144506ed8ed561e3d518d4
+            is_playable: true
+            name: Dear Diary, My Teen Angst Has A Body Count
+            release_date: '2004-06-29'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:0Q6C8p6g47jEOU6G7SoRrS
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5n71fmAB8Un2IfAPn64erN
+            href: https://api.spotify.com/v1/artists/5n71fmAB8Un2IfAPn64erN
+            id: 5n71fmAB8Un2IfAPn64erN
+            name: From First To Last
+            type: artist
+            uri: spotify:artist:5n71fmAB8Un2IfAPn64erN
+          disc_number: 1
+          duration_ms: 62000
+          explicit: false
+          external_ids:
+            isrc: USEP40406110
+          external_urls:
+            spotify: https://open.spotify.com/track/0usJNX3ool2M5Yyp06f4De
+          href: https://api.spotify.com/v1/tracks/0usJNX3ool2M5Yyp06f4De
+          id: 0usJNX3ool2M5Yyp06f4De
+          is_local: false
+          is_playable: true
+          name: Minuet
+          track_number: 10
+          type: track
+          uri: spotify:track:0usJNX3ool2M5Yyp06f4De
+    isrc: USEP40406110

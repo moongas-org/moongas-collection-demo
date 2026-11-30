@@ -45,3 +45,72 @@ mediaFileData:
   year: 2005
   duration: 145.11020408163265
   modTime: 2026-08-15 15:19:19.299914+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5ATnvCywlaEEpGKKqfeutX
+    trackId: 5ATnvCywlaEEpGKKqfeutX
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSCM50500184&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865
+              href: https://api.spotify.com/v1/artists/55Aa2cqylxrFIXC767Z865
+              id: 55Aa2cqylxrFIXC767Z865
+              name: Lil Wayne
+              type: artist
+              uri: spotify:artist:55Aa2cqylxrFIXC767Z865
+            external_urls:
+              spotify: https://open.spotify.com/album/5qyUw6x9fjZPoQHUwuDu39
+            href: https://api.spotify.com/v1/albums/5qyUw6x9fjZPoQHUwuDu39
+            id: 5qyUw6x9fjZPoQHUwuDu39
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2732d1dcd542a31bb7c751cff28
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e022d1dcd542a31bb7c751cff28
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048512d1dcd542a31bb7c751cff28
+            is_playable: true
+            name: Tha Carter II
+            release_date: '2005-12-06'
+            release_date_precision: day
+            total_tracks: 22
+            type: album
+            uri: spotify:album:5qyUw6x9fjZPoQHUwuDu39
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865
+            href: https://api.spotify.com/v1/artists/55Aa2cqylxrFIXC767Z865
+            id: 55Aa2cqylxrFIXC767Z865
+            name: Lil Wayne
+            type: artist
+            uri: spotify:artist:55Aa2cqylxrFIXC767Z865
+          disc_number: 1
+          duration_ms: 145053
+          explicit: true
+          external_ids:
+            isrc: USCM50500184
+          external_urls:
+            spotify: https://open.spotify.com/track/5ATnvCywlaEEpGKKqfeutX
+          href: https://api.spotify.com/v1/tracks/5ATnvCywlaEEpGKKqfeutX
+          id: 5ATnvCywlaEEpGKKqfeutX
+          is_local: false
+          is_playable: true
+          name: Fly Out
+          track_number: 22
+          type: track
+          uri: spotify:track:5ATnvCywlaEEpGKKqfeutX
+    isrc: USCM50500184
