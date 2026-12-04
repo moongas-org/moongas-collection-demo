@@ -24,8 +24,7 @@ mediaFileData:
         firstReleaseDate: '2006-03-14'
       score: 0.96024525
     status: ok
-  path: /data/Music/Sonic Youth/Sonic Youth (EP) [1982]/06 - Hard Work 
-    (Live).mp3
+  path: /data/Music/Sonic Youth/Sonic Youth (EP) [1982]/06 - Hard Work (Live).mp3
   size: 7344128
   format: mp3
   title: Hard Work (Live)
@@ -43,8 +42,7 @@ trackIdData:
     trackId: 3KDjdxAXme4ANkbCuAAJuD
     apiData:
       tracks:
-        href: 
-          https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSUM70600817&type=track
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSUM70600817&type=track
         limit: 5
         next:
         offset: 0
@@ -68,16 +66,13 @@ trackIdData:
             images:
             - height: 640
               width: 640
-              url: 
-                https://i.scdn.co/image/ab67616d0000b27326983d97e1e27a35a4abe98a
+              url: https://i.scdn.co/image/ab67616d0000b27326983d97e1e27a35a4abe98a
             - height: 300
               width: 300
-              url: 
-                https://i.scdn.co/image/ab67616d00001e0226983d97e1e27a35a4abe98a
+              url: https://i.scdn.co/image/ab67616d00001e0226983d97e1e27a35a4abe98a
             - height: 64
               width: 64
-              url: 
-                https://i.scdn.co/image/ab67616d0000485126983d97e1e27a35a4abe98a
+              url: https://i.scdn.co/image/ab67616d0000485126983d97e1e27a35a4abe98a
             is_playable: true
             name: Sonic Youth
             release_date: '1981-03-14'
@@ -109,3 +104,13 @@ trackIdData:
           type: track
           uri: spotify:track:3KDjdxAXme4ANkbCuAAJuD
     isrc: USUM70600817
+  musicBrainzData:
+    recordings:
+    - id: e1897290-ff56-4aae-a308-fc4899a6c3c5
+      isrcs:
+      - USUM70600817
+      title: Hard Work
+      length: 199160
+      video: false
+      disambiguation: live
+      firstReleaseDate: '2006-03-14'
