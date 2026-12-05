@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 3500a093-7bbf-4ddf-963e-8ded2686bf7b
       recordings:
-      - "a3878c39-afb4-40ef-9934-236c3f667775"
-      - "a6025888-5ae1-4cd8-8a0b-4c23af1e66a6"
+      - a3878c39-afb4-40ef-9934-236c3f667775
+      - a6025888-5ae1-4cd8-8a0b-4c23af1e66a6
       score: 0.97504616
     status: ok
   path: /data/Music/Quilapayún/El pueblo unido jamás será vencido [1974]/01 - El Pueblo Unido Jamás Será Vencido.mp3
@@ -45,3 +45,125 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1975'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7fSZa5OqnRnhJBdeRZlbjh
+    trackId: 7fSZa5OqnRnhJBdeRZlbjh
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22El%20Pueblo%20Unido%20Jam%C3%A1s%20Ser%C3%A1%20Vencido%22%20artist%3A%22Quilapay%C3%BAn%22%20album%3A%22El%20Pueblo%20Unido%20Jam%C3%A1s%20Ser%C3%A1%20Vencido%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/76sZcEL2ZXBTqNeFJAhlup
+              href: https://api.spotify.com/v1/artists/76sZcEL2ZXBTqNeFJAhlup
+              id: 76sZcEL2ZXBTqNeFJAhlup
+              name: Quilapayún
+              type: artist
+              uri: spotify:artist:76sZcEL2ZXBTqNeFJAhlup
+            external_urls:
+              spotify: https://open.spotify.com/album/0WdtE1ZqaKlx3lpzM0OApA
+            href: https://api.spotify.com/v1/albums/0WdtE1ZqaKlx3lpzM0OApA
+            id: 0WdtE1ZqaKlx3lpzM0OApA
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273892d166eaa02dfdd7c944e93
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02892d166eaa02dfdd7c944e93
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851892d166eaa02dfdd7c944e93
+            is_playable: true
+            name: El pueblo unido jamás será vencido (1973-1983) [Collection "L'art de..."]
+            release_date: '1990-01-01'
+            release_date_precision: day
+            total_tracks: 26
+            type: album
+            uri: spotify:album:0WdtE1ZqaKlx3lpzM0OApA
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/76sZcEL2ZXBTqNeFJAhlup
+            href: https://api.spotify.com/v1/artists/76sZcEL2ZXBTqNeFJAhlup
+            id: 76sZcEL2ZXBTqNeFJAhlup
+            name: Quilapayún
+            type: artist
+            uri: spotify:artist:76sZcEL2ZXBTqNeFJAhlup
+          disc_number: 1
+          duration_ms: 208733
+          explicit: false
+          external_ids:
+            isrc: FR43D1552745
+          external_urls:
+            spotify: https://open.spotify.com/track/7fSZa5OqnRnhJBdeRZlbjh
+          href: https://api.spotify.com/v1/tracks/7fSZa5OqnRnhJBdeRZlbjh
+          id: 7fSZa5OqnRnhJBdeRZlbjh
+          is_local: false
+          is_playable: true
+          name: El pueblo unido jamás será vencido
+          track_number: 1
+          type: track
+          uri: spotify:track:7fSZa5OqnRnhJBdeRZlbjh
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/76sZcEL2ZXBTqNeFJAhlup
+              href: https://api.spotify.com/v1/artists/76sZcEL2ZXBTqNeFJAhlup
+              id: 76sZcEL2ZXBTqNeFJAhlup
+              name: Quilapayún
+              type: artist
+              uri: spotify:artist:76sZcEL2ZXBTqNeFJAhlup
+            external_urls:
+              spotify: https://open.spotify.com/album/6gDsIAbuYitioWdZqfMoto
+            href: https://api.spotify.com/v1/albums/6gDsIAbuYitioWdZqfMoto
+            id: 6gDsIAbuYitioWdZqfMoto
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273bd823b0020592348fcf58641
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02bd823b0020592348fcf58641
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851bd823b0020592348fcf58641
+            is_playable: true
+            name: El Pueblo Unido Jamás Será Vencido
+            release_date: '1974-11-20'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:6gDsIAbuYitioWdZqfMoto
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/76sZcEL2ZXBTqNeFJAhlup
+            href: https://api.spotify.com/v1/artists/76sZcEL2ZXBTqNeFJAhlup
+            id: 76sZcEL2ZXBTqNeFJAhlup
+            name: Quilapayún
+            type: artist
+            uri: spotify:artist:76sZcEL2ZXBTqNeFJAhlup
+          disc_number: 1
+          duration_ms: 208133
+          explicit: false
+          external_ids:
+            isrc: CLAA22100186
+          external_urls:
+            spotify: https://open.spotify.com/track/5kik7uR98cr41Fovx8FUM1
+          href: https://api.spotify.com/v1/tracks/5kik7uR98cr41Fovx8FUM1
+          id: 5kik7uR98cr41Fovx8FUM1
+          is_local: false
+          is_playable: true
+          name: El Pueblo Unido Jamás Será Vencido
+          track_number: 10
+          type: track
+          uri: spotify:track:5kik7uR98cr41Fovx8FUM1
+    isrc:

@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 616889c8-71e0-449f-8def-970f9276442b
       recordings:
-      - "3054ecfb-f010-4e4e-911f-31e0d28b284f"
-      - "aeaf49c5-4239-45da-8ba8-e92e58b858b7"
+      - 3054ecfb-f010-4e4e-911f-31e0d28b284f
+      - aeaf49c5-4239-45da-8ba8-e92e58b858b7
       score: 0.96146494
     status: ok
   path: /data/Music/Landscape/Norman Bates (Single) [1983]/Norman Bates.mp3
@@ -45,3 +45,503 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: 1981-02
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6tamwcYQ9iCaG2YAb5DxI2
+    trackId: 6tamwcYQ9iCaG2YAb5DxI2
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Norman%20Bates%22%20artist%3A%22Landscape%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 9
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2Fe5Hr8nVwtu1lG5Z7Tbz6
+              href: https://api.spotify.com/v1/artists/2Fe5Hr8nVwtu1lG5Z7Tbz6
+              id: 2Fe5Hr8nVwtu1lG5Z7Tbz6
+              name: Landscape
+              type: artist
+              uri: spotify:artist:2Fe5Hr8nVwtu1lG5Z7Tbz6
+            external_urls:
+              spotify: https://open.spotify.com/album/0Mst0IQdIHqJ03mpun5aX6
+            href: https://api.spotify.com/v1/albums/0Mst0IQdIHqJ03mpun5aX6
+            id: 0Mst0IQdIHqJ03mpun5aX6
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273aa44cb654840402cb4ca2a67
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02aa44cb654840402cb4ca2a67
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851aa44cb654840402cb4ca2a67
+            is_playable: true
+            name: From the Tea Rooms of Mars...To the Hell Holes of Uranus
+            release_date: '1981-03-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:0Mst0IQdIHqJ03mpun5aX6
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2Fe5Hr8nVwtu1lG5Z7Tbz6
+            href: https://api.spotify.com/v1/artists/2Fe5Hr8nVwtu1lG5Z7Tbz6
+            id: 2Fe5Hr8nVwtu1lG5Z7Tbz6
+            name: Landscape
+            type: artist
+            uri: spotify:artist:2Fe5Hr8nVwtu1lG5Z7Tbz6
+          disc_number: 1
+          duration_ms: 308360
+          explicit: false
+          external_ids:
+            isrc: GBARL1400571
+          external_urls:
+            spotify: https://open.spotify.com/track/6tamwcYQ9iCaG2YAb5DxI2
+          href: https://api.spotify.com/v1/tracks/6tamwcYQ9iCaG2YAb5DxI2
+          id: 6tamwcYQ9iCaG2YAb5DxI2
+          is_local: false
+          is_playable: true
+          name: Norman Bates
+          track_number: 8
+          type: track
+          uri: spotify:track:6tamwcYQ9iCaG2YAb5DxI2
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2Fe5Hr8nVwtu1lG5Z7Tbz6
+              href: https://api.spotify.com/v1/artists/2Fe5Hr8nVwtu1lG5Z7Tbz6
+              id: 2Fe5Hr8nVwtu1lG5Z7Tbz6
+              name: Landscape
+              type: artist
+              uri: spotify:artist:2Fe5Hr8nVwtu1lG5Z7Tbz6
+            external_urls:
+              spotify: https://open.spotify.com/album/5Omy4PpDzKdGwwXUoAZMiA
+            href: https://api.spotify.com/v1/albums/5Omy4PpDzKdGwwXUoAZMiA
+            id: 5Omy4PpDzKdGwwXUoAZMiA
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f912603a2517352641a09114
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f912603a2517352641a09114
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f912603a2517352641a09114
+            is_playable: true
+            name: From the Tea Rooms of Mars...To the Hell Holes of Uranus (Expanded Edition)
+            release_date: '1981-03-01'
+            release_date_precision: day
+            total_tracks: 20
+            type: album
+            uri: spotify:album:5Omy4PpDzKdGwwXUoAZMiA
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2Fe5Hr8nVwtu1lG5Z7Tbz6
+            href: https://api.spotify.com/v1/artists/2Fe5Hr8nVwtu1lG5Z7Tbz6
+            id: 2Fe5Hr8nVwtu1lG5Z7Tbz6
+            name: Landscape
+            type: artist
+            uri: spotify:artist:2Fe5Hr8nVwtu1lG5Z7Tbz6
+          disc_number: 1
+          duration_ms: 335506
+          explicit: false
+          external_ids:
+            isrc: GBCEJ2200413
+          external_urls:
+            spotify: https://open.spotify.com/track/4R1ypQkxPJivneJ1bDYH65
+          href: https://api.spotify.com/v1/tracks/4R1ypQkxPJivneJ1bDYH65
+          id: 4R1ypQkxPJivneJ1bDYH65
+          is_local: false
+          is_playable: true
+          name: Norman Bates - 2023 Remaster
+          track_number: 9
+          type: track
+          uri: spotify:track:4R1ypQkxPJivneJ1bDYH65
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2Fe5Hr8nVwtu1lG5Z7Tbz6
+              href: https://api.spotify.com/v1/artists/2Fe5Hr8nVwtu1lG5Z7Tbz6
+              id: 2Fe5Hr8nVwtu1lG5Z7Tbz6
+              name: Landscape
+              type: artist
+              uri: spotify:artist:2Fe5Hr8nVwtu1lG5Z7Tbz6
+            external_urls:
+              spotify: https://open.spotify.com/album/6Hipy7w2jn99QmedxjMrL0
+            href: https://api.spotify.com/v1/albums/6Hipy7w2jn99QmedxjMrL0
+            id: 6Hipy7w2jn99QmedxjMrL0
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735f46895b61d020d11c48d6ff
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025f46895b61d020d11c48d6ff
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515f46895b61d020d11c48d6ff
+            is_playable: true
+            name: Landscape a Go-Go (The Story of Landscape 1977-83)
+            release_date: '2023-07-21'
+            release_date_precision: day
+            total_tracks: 84
+            type: album
+            uri: spotify:album:6Hipy7w2jn99QmedxjMrL0
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2Fe5Hr8nVwtu1lG5Z7Tbz6
+            href: https://api.spotify.com/v1/artists/2Fe5Hr8nVwtu1lG5Z7Tbz6
+            id: 2Fe5Hr8nVwtu1lG5Z7Tbz6
+            name: Landscape
+            type: artist
+            uri: spotify:artist:2Fe5Hr8nVwtu1lG5Z7Tbz6
+          disc_number: 2
+          duration_ms: 227893
+          explicit: false
+          external_ids:
+            isrc: GBCEJ2200421
+          external_urls:
+            spotify: https://open.spotify.com/track/4QN5o87wx5x7SEpEG1Sx49
+          href: https://api.spotify.com/v1/tracks/4QN5o87wx5x7SEpEG1Sx49
+          id: 4QN5o87wx5x7SEpEG1Sx49
+          is_local: false
+          is_playable: true
+          name: Norman Bates - 7-Inch Version with Narration
+          track_number: 16
+          type: track
+          uri: spotify:track:4QN5o87wx5x7SEpEG1Sx49
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2Fe5Hr8nVwtu1lG5Z7Tbz6
+              href: https://api.spotify.com/v1/artists/2Fe5Hr8nVwtu1lG5Z7Tbz6
+              id: 2Fe5Hr8nVwtu1lG5Z7Tbz6
+              name: Landscape
+              type: artist
+              uri: spotify:artist:2Fe5Hr8nVwtu1lG5Z7Tbz6
+            external_urls:
+              spotify: https://open.spotify.com/album/5Omy4PpDzKdGwwXUoAZMiA
+            href: https://api.spotify.com/v1/albums/5Omy4PpDzKdGwwXUoAZMiA
+            id: 5Omy4PpDzKdGwwXUoAZMiA
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f912603a2517352641a09114
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f912603a2517352641a09114
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f912603a2517352641a09114
+            is_playable: true
+            name: From the Tea Rooms of Mars...To the Hell Holes of Uranus (Expanded Edition)
+            release_date: '1981-03-01'
+            release_date_precision: day
+            total_tracks: 20
+            type: album
+            uri: spotify:album:5Omy4PpDzKdGwwXUoAZMiA
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2Fe5Hr8nVwtu1lG5Z7Tbz6
+            href: https://api.spotify.com/v1/artists/2Fe5Hr8nVwtu1lG5Z7Tbz6
+            id: 2Fe5Hr8nVwtu1lG5Z7Tbz6
+            name: Landscape
+            type: artist
+            uri: spotify:artist:2Fe5Hr8nVwtu1lG5Z7Tbz6
+          disc_number: 1
+          duration_ms: 227893
+          explicit: false
+          external_ids:
+            isrc: GBCEJ2200421
+          external_urls:
+            spotify: https://open.spotify.com/track/5RtMiSCh5s0DRIh1eZwwsG
+          href: https://api.spotify.com/v1/tracks/5RtMiSCh5s0DRIh1eZwwsG
+          id: 5RtMiSCh5s0DRIh1eZwwsG
+          is_local: false
+          is_playable: true
+          name: Norman Bates - 7-Inch Version with Narration
+          track_number: 16
+          type: track
+          uri: spotify:track:5RtMiSCh5s0DRIh1eZwwsG
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2Fe5Hr8nVwtu1lG5Z7Tbz6
+              href: https://api.spotify.com/v1/artists/2Fe5Hr8nVwtu1lG5Z7Tbz6
+              id: 2Fe5Hr8nVwtu1lG5Z7Tbz6
+              name: Landscape
+              type: artist
+              uri: spotify:artist:2Fe5Hr8nVwtu1lG5Z7Tbz6
+            external_urls:
+              spotify: https://open.spotify.com/album/6Hipy7w2jn99QmedxjMrL0
+            href: https://api.spotify.com/v1/albums/6Hipy7w2jn99QmedxjMrL0
+            id: 6Hipy7w2jn99QmedxjMrL0
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735f46895b61d020d11c48d6ff
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025f46895b61d020d11c48d6ff
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515f46895b61d020d11c48d6ff
+            is_playable: true
+            name: Landscape a Go-Go (The Story of Landscape 1977-83)
+            release_date: '2023-07-21'
+            release_date_precision: day
+            total_tracks: 84
+            type: album
+            uri: spotify:album:6Hipy7w2jn99QmedxjMrL0
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2Fe5Hr8nVwtu1lG5Z7Tbz6
+            href: https://api.spotify.com/v1/artists/2Fe5Hr8nVwtu1lG5Z7Tbz6
+            id: 2Fe5Hr8nVwtu1lG5Z7Tbz6
+            name: Landscape
+            type: artist
+            uri: spotify:artist:2Fe5Hr8nVwtu1lG5Z7Tbz6
+          disc_number: 2
+          duration_ms: 335506
+          explicit: false
+          external_ids:
+            isrc: GBCEJ2200413
+          external_urls:
+            spotify: https://open.spotify.com/track/4gQk1k7gSReyceybongrVk
+          href: https://api.spotify.com/v1/tracks/4gQk1k7gSReyceybongrVk
+          id: 4gQk1k7gSReyceybongrVk
+          is_local: false
+          is_playable: true
+          name: Norman Bates - 2023 Remaster
+          track_number: 9
+          type: track
+          uri: spotify:track:4gQk1k7gSReyceybongrVk
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2Fe5Hr8nVwtu1lG5Z7Tbz6
+              href: https://api.spotify.com/v1/artists/2Fe5Hr8nVwtu1lG5Z7Tbz6
+              id: 2Fe5Hr8nVwtu1lG5Z7Tbz6
+              name: Landscape
+              type: artist
+              uri: spotify:artist:2Fe5Hr8nVwtu1lG5Z7Tbz6
+            external_urls:
+              spotify: https://open.spotify.com/album/5Omy4PpDzKdGwwXUoAZMiA
+            href: https://api.spotify.com/v1/albums/5Omy4PpDzKdGwwXUoAZMiA
+            id: 5Omy4PpDzKdGwwXUoAZMiA
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f912603a2517352641a09114
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f912603a2517352641a09114
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f912603a2517352641a09114
+            is_playable: true
+            name: From the Tea Rooms of Mars...To the Hell Holes of Uranus (Expanded Edition)
+            release_date: '1981-03-01'
+            release_date_precision: day
+            total_tracks: 20
+            type: album
+            uri: spotify:album:5Omy4PpDzKdGwwXUoAZMiA
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2Fe5Hr8nVwtu1lG5Z7Tbz6
+            href: https://api.spotify.com/v1/artists/2Fe5Hr8nVwtu1lG5Z7Tbz6
+            id: 2Fe5Hr8nVwtu1lG5Z7Tbz6
+            name: Landscape
+            type: artist
+            uri: spotify:artist:2Fe5Hr8nVwtu1lG5Z7Tbz6
+          disc_number: 1
+          duration_ms: 287586
+          explicit: false
+          external_ids:
+            isrc: GBCEJ2200425
+          external_urls:
+            spotify: https://open.spotify.com/track/6R88diz79oCj4TozC9dA8b
+          href: https://api.spotify.com/v1/tracks/6R88diz79oCj4TozC9dA8b
+          id: 6R88diz79oCj4TozC9dA8b
+          is_local: false
+          is_playable: true
+          name: Norman Bates - 12-Inch Version Without Narration
+          track_number: 20
+          type: track
+          uri: spotify:track:6R88diz79oCj4TozC9dA8b
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2Fe5Hr8nVwtu1lG5Z7Tbz6
+              href: https://api.spotify.com/v1/artists/2Fe5Hr8nVwtu1lG5Z7Tbz6
+              id: 2Fe5Hr8nVwtu1lG5Z7Tbz6
+              name: Landscape
+              type: artist
+              uri: spotify:artist:2Fe5Hr8nVwtu1lG5Z7Tbz6
+            external_urls:
+              spotify: https://open.spotify.com/album/6Hipy7w2jn99QmedxjMrL0
+            href: https://api.spotify.com/v1/albums/6Hipy7w2jn99QmedxjMrL0
+            id: 6Hipy7w2jn99QmedxjMrL0
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735f46895b61d020d11c48d6ff
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025f46895b61d020d11c48d6ff
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515f46895b61d020d11c48d6ff
+            is_playable: true
+            name: Landscape a Go-Go (The Story of Landscape 1977-83)
+            release_date: '2023-07-21'
+            release_date_precision: day
+            total_tracks: 84
+            type: album
+            uri: spotify:album:6Hipy7w2jn99QmedxjMrL0
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2Fe5Hr8nVwtu1lG5Z7Tbz6
+            href: https://api.spotify.com/v1/artists/2Fe5Hr8nVwtu1lG5Z7Tbz6
+            id: 2Fe5Hr8nVwtu1lG5Z7Tbz6
+            name: Landscape
+            type: artist
+            uri: spotify:artist:2Fe5Hr8nVwtu1lG5Z7Tbz6
+          disc_number: 2
+          duration_ms: 287586
+          explicit: false
+          external_ids:
+            isrc: GBCEJ2200425
+          external_urls:
+            spotify: https://open.spotify.com/track/1qCx0EHB7U046KOLytHp4N
+          href: https://api.spotify.com/v1/tracks/1qCx0EHB7U046KOLytHp4N
+          id: 1qCx0EHB7U046KOLytHp4N
+          is_local: false
+          is_playable: true
+          name: Norman Bates - 12-Inch Version Without Narration
+          track_number: 20
+          type: track
+          uri: spotify:track:1qCx0EHB7U046KOLytHp4N
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2Fe5Hr8nVwtu1lG5Z7Tbz6
+              href: https://api.spotify.com/v1/artists/2Fe5Hr8nVwtu1lG5Z7Tbz6
+              id: 2Fe5Hr8nVwtu1lG5Z7Tbz6
+              name: Landscape
+              type: artist
+              uri: spotify:artist:2Fe5Hr8nVwtu1lG5Z7Tbz6
+            external_urls:
+              spotify: https://open.spotify.com/album/7hOut5tbc4kn87JcZ0Xrt8
+            href: https://api.spotify.com/v1/albums/7hOut5tbc4kn87JcZ0Xrt8
+            id: 7hOut5tbc4kn87JcZ0Xrt8
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27372a7543505678493778a0588
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0272a7543505678493778a0588
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485172a7543505678493778a0588
+            is_playable: true
+            name: Xcursions 2 Other Versions
+            release_date: '2023-07-20'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:7hOut5tbc4kn87JcZ0Xrt8
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2Fe5Hr8nVwtu1lG5Z7Tbz6
+            href: https://api.spotify.com/v1/artists/2Fe5Hr8nVwtu1lG5Z7Tbz6
+            id: 2Fe5Hr8nVwtu1lG5Z7Tbz6
+            name: Landscape
+            type: artist
+            uri: spotify:artist:2Fe5Hr8nVwtu1lG5Z7Tbz6
+          disc_number: 1
+          duration_ms: 232666
+          explicit: false
+          external_ids:
+            isrc: GBCEJ2200468
+          external_urls:
+            spotify: https://open.spotify.com/track/3PjZbXpEdRyxDfjwMYa0vm
+          href: https://api.spotify.com/v1/tracks/3PjZbXpEdRyxDfjwMYa0vm
+          id: 3PjZbXpEdRyxDfjwMYa0vm
+          is_local: false
+          is_playable: true
+          name: Norman Bates - 12-Inch Without Narration Version
+          track_number: 14
+          type: track
+          uri: spotify:track:3PjZbXpEdRyxDfjwMYa0vm
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2Fe5Hr8nVwtu1lG5Z7Tbz6
+              href: https://api.spotify.com/v1/artists/2Fe5Hr8nVwtu1lG5Z7Tbz6
+              id: 2Fe5Hr8nVwtu1lG5Z7Tbz6
+              name: Landscape
+              type: artist
+              uri: spotify:artist:2Fe5Hr8nVwtu1lG5Z7Tbz6
+            external_urls:
+              spotify: https://open.spotify.com/album/6Hipy7w2jn99QmedxjMrL0
+            href: https://api.spotify.com/v1/albums/6Hipy7w2jn99QmedxjMrL0
+            id: 6Hipy7w2jn99QmedxjMrL0
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735f46895b61d020d11c48d6ff
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025f46895b61d020d11c48d6ff
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515f46895b61d020d11c48d6ff
+            is_playable: true
+            name: Landscape a Go-Go (The Story of Landscape 1977-83)
+            release_date: '2023-07-21'
+            release_date_precision: day
+            total_tracks: 84
+            type: album
+            uri: spotify:album:6Hipy7w2jn99QmedxjMrL0
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2Fe5Hr8nVwtu1lG5Z7Tbz6
+            href: https://api.spotify.com/v1/artists/2Fe5Hr8nVwtu1lG5Z7Tbz6
+            id: 2Fe5Hr8nVwtu1lG5Z7Tbz6
+            name: Landscape
+            type: artist
+            uri: spotify:artist:2Fe5Hr8nVwtu1lG5Z7Tbz6
+          disc_number: 5
+          duration_ms: 232666
+          explicit: false
+          external_ids:
+            isrc: GBCEJ2200468
+          external_urls:
+            spotify: https://open.spotify.com/track/6v3EyAzPW2IdejKCk1EMav
+          href: https://api.spotify.com/v1/tracks/6v3EyAzPW2IdejKCk1EMav
+          id: 6v3EyAzPW2IdejKCk1EMav
+          is_local: false
+          is_playable: true
+          name: Norman Bates - 12-Inch Without Narration Version
+          track_number: 14
+          type: track
+          uri: spotify:track:6v3EyAzPW2IdejKCk1EMav
+    isrc:

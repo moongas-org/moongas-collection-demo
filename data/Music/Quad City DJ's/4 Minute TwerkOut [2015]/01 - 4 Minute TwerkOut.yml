@@ -23,3 +23,86 @@ mediaFileData:
   year: 2015
   duration: 240.624
   modTime: 2026-08-30 15:56:07.980545+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7pPkBjvWH7JQUAZ5WNpLzt
+    trackId: 7pPkBjvWH7JQUAZ5WNpLzt
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%224%20Minute%20TwerkOut%22%20artist%3A%22Quad%20City%20DJ%27s%2C%20Jay%20Ski%22%20album%3A%224%20Minute%20TwerkOut%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0vFuQF96FWszEbSRgBpKvF
+              href: https://api.spotify.com/v1/artists/0vFuQF96FWszEbSRgBpKvF
+              id: 0vFuQF96FWszEbSRgBpKvF
+              name: Jay Ski
+              type: artist
+              uri: spotify:artist:0vFuQF96FWszEbSRgBpKvF
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4mar1GMMEhvGyJdWagu6KS
+              href: https://api.spotify.com/v1/artists/4mar1GMMEhvGyJdWagu6KS
+              id: 4mar1GMMEhvGyJdWagu6KS
+              name: Quad City DJ's
+              type: artist
+              uri: spotify:artist:4mar1GMMEhvGyJdWagu6KS
+            external_urls:
+              spotify: https://open.spotify.com/album/54gv9dSxjmUz7XtVJVJKu9
+            href: https://api.spotify.com/v1/albums/54gv9dSxjmUz7XtVJVJKu9
+            id: 54gv9dSxjmUz7XtVJVJKu9
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27360a3fd21ab44347d27dab1ab
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0260a3fd21ab44347d27dab1ab
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485160a3fd21ab44347d27dab1ab
+            is_playable: true
+            name: 4 Minute TwerkOut
+            release_date: '2015-08-14'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:54gv9dSxjmUz7XtVJVJKu9
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0vFuQF96FWszEbSRgBpKvF
+            href: https://api.spotify.com/v1/artists/0vFuQF96FWszEbSRgBpKvF
+            id: 0vFuQF96FWszEbSRgBpKvF
+            name: Jay Ski
+            type: artist
+            uri: spotify:artist:0vFuQF96FWszEbSRgBpKvF
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4mar1GMMEhvGyJdWagu6KS
+            href: https://api.spotify.com/v1/artists/4mar1GMMEhvGyJdWagu6KS
+            id: 4mar1GMMEhvGyJdWagu6KS
+            name: Quad City DJ's
+            type: artist
+            uri: spotify:artist:4mar1GMMEhvGyJdWagu6KS
+          disc_number: 1
+          duration_ms: 240586
+          explicit: false
+          external_ids:
+            isrc: TCACH1586003
+          external_urls:
+            spotify: https://open.spotify.com/track/7pPkBjvWH7JQUAZ5WNpLzt
+          href: https://api.spotify.com/v1/tracks/7pPkBjvWH7JQUAZ5WNpLzt
+          id: 7pPkBjvWH7JQUAZ5WNpLzt
+          is_local: false
+          is_playable: true
+          name: 4 Minute TwerkOut
+          track_number: 1
+          type: track
+          uri: spotify:track:7pPkBjvWH7JQUAZ5WNpLzt
+    isrc:

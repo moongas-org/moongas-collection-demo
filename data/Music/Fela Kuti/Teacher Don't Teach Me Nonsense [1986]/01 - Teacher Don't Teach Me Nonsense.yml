@@ -44,3 +44,85 @@ trackIdData:
       firstReleaseDate: '2012-05-14'
       isrcs:
       - USBQU1100171
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0RQi4HDHT4VsDKHnTmA7cL
+    trackId: 0RQi4HDHT4VsDKHnTmA7cL
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSBQU1100171&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5CG9X521RDFWCuAhlo6QoR
+              href: https://api.spotify.com/v1/artists/5CG9X521RDFWCuAhlo6QoR
+              id: 5CG9X521RDFWCuAhlo6QoR
+              name: Fela Kuti
+              type: artist
+              uri: spotify:artist:5CG9X521RDFWCuAhlo6QoR
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6L71LxY17w8Yzh1zUphpiW
+              href: https://api.spotify.com/v1/artists/6L71LxY17w8Yzh1zUphpiW
+              id: 6L71LxY17w8Yzh1zUphpiW
+              name: Egypt 80
+              type: artist
+              uri: spotify:artist:6L71LxY17w8Yzh1zUphpiW
+            external_urls:
+              spotify: https://open.spotify.com/album/0tGF4rksLknsz2BMsQlYT9
+            href: https://api.spotify.com/v1/albums/0tGF4rksLknsz2BMsQlYT9
+            id: 0tGF4rksLknsz2BMsQlYT9
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735e4e4164df41fcf194696d68
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025e4e4164df41fcf194696d68
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515e4e4164df41fcf194696d68
+            is_playable: true
+            name: Live In Detroit 1986
+            release_date: '2012-05-08'
+            release_date_precision: day
+            total_tracks: 4
+            type: album
+            uri: spotify:album:0tGF4rksLknsz2BMsQlYT9
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5CG9X521RDFWCuAhlo6QoR
+            href: https://api.spotify.com/v1/artists/5CG9X521RDFWCuAhlo6QoR
+            id: 5CG9X521RDFWCuAhlo6QoR
+            name: Fela Kuti
+            type: artist
+            uri: spotify:artist:5CG9X521RDFWCuAhlo6QoR
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6L71LxY17w8Yzh1zUphpiW
+            href: https://api.spotify.com/v1/artists/6L71LxY17w8Yzh1zUphpiW
+            id: 6L71LxY17w8Yzh1zUphpiW
+            name: Egypt 80
+            type: artist
+            uri: spotify:artist:6L71LxY17w8Yzh1zUphpiW
+          disc_number: 1
+          duration_ms: 2049426
+          explicit: false
+          external_ids:
+            isrc: USBQU1100171
+          external_urls:
+            spotify: https://open.spotify.com/track/0RQi4HDHT4VsDKHnTmA7cL
+          href: https://api.spotify.com/v1/tracks/0RQi4HDHT4VsDKHnTmA7cL
+          id: 0RQi4HDHT4VsDKHnTmA7cL
+          is_local: false
+          is_playable: true
+          name: Teacher Don't Teach Me Nonsense (Live)
+          track_number: 3
+          type: track
+          uri: spotify:track:0RQi4HDHT4VsDKHnTmA7cL
+    isrc: USBQU1100171

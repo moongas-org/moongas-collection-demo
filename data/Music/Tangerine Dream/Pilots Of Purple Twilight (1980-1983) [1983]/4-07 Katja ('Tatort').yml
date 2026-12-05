@@ -13,11 +13,11 @@ mediaFileData:
     results:
     - id: daf4a4cc-6dec-4009-b6ae-2d6a72047492
       recordings:
-      - "7614a1dc-b0fa-42e4-84c3-a2479d677ee5"
+      - 7614a1dc-b0fa-42e4-84c3-a2479d677ee5
       score: 0.9712223
     - id: 32902491-ef19-41a4-8a88-e010188e23ab
       recordings:
-      - "7614a1dc-b0fa-42e4-84c3-a2479d677ee5"
+      - 7614a1dc-b0fa-42e4-84c3-a2479d677ee5
       score: 0.8461893
     - id: cfd773bc-a269-48a9-aa98-10f599b34764
       recordings: []
@@ -44,3 +44,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1982'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/281lMk0PVdFUrzTmYPUecv
+    trackId: 281lMk0PVdFUrzTmYPUecv
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Katja%20%28%27Tatort%27%29%22%20artist%3A%22Tangerine%20Dream%22%20album%3A%22Pilots%20of%20Purple%20Twilight%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1BGN1IdyiSR0ZYrkoKNchl
+              href: https://api.spotify.com/v1/artists/1BGN1IdyiSR0ZYrkoKNchl
+              id: 1BGN1IdyiSR0ZYrkoKNchl
+              name: Tangerine Dream
+              type: artist
+              uri: spotify:artist:1BGN1IdyiSR0ZYrkoKNchl
+            external_urls:
+              spotify: https://open.spotify.com/album/4FBgEsYbpDSiO2VytjWrye
+            href: https://api.spotify.com/v1/albums/4FBgEsYbpDSiO2VytjWrye
+            id: 4FBgEsYbpDSiO2VytjWrye
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d72ec3c7e0091c7448e164a4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d72ec3c7e0091c7448e164a4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d72ec3c7e0091c7448e164a4
+            is_playable: true
+            name: Pilots Of Purple Twilight - The Virgin Recordings 1980 - 1983
+            release_date: '2020-10-30'
+            release_date_precision: day
+            total_tracks: 59
+            type: album
+            uri: spotify:album:4FBgEsYbpDSiO2VytjWrye
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1BGN1IdyiSR0ZYrkoKNchl
+            href: https://api.spotify.com/v1/artists/1BGN1IdyiSR0ZYrkoKNchl
+            id: 1BGN1IdyiSR0ZYrkoKNchl
+            name: Tangerine Dream
+            type: artist
+            uri: spotify:artist:1BGN1IdyiSR0ZYrkoKNchl
+          disc_number: 2
+          duration_ms: 172156
+          explicit: false
+          external_ids:
+            isrc: GBUM72001414
+          external_urls:
+            spotify: https://open.spotify.com/track/281lMk0PVdFUrzTmYPUecv
+          href: https://api.spotify.com/v1/tracks/281lMk0PVdFUrzTmYPUecv
+          id: 281lMk0PVdFUrzTmYPUecv
+          is_local: false
+          is_playable: true
+          name: Katja - From 'Tatort' Original Television Soundtrack / Remastered 2020
+          track_number: 7
+          type: track
+          uri: spotify:track:281lMk0PVdFUrzTmYPUecv
+    isrc:

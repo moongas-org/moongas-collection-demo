@@ -23,3 +23,72 @@ mediaFileData:
   year: 2021
   duration: 345.864
   modTime: 2023-07-17 00:48:16+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7MMSwYHtDR8TJHF6QNypVS
+    trackId: 7MMSwYHtDR8TJHF6QNypVS
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Georgia%20Peaches%22%20artist%3A%22Soul%20Karnival%22%20album%3A%22Georgia%20Peaches%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/78SagwYJT4YWOCFcAz4fcx
+              href: https://api.spotify.com/v1/artists/78SagwYJT4YWOCFcAz4fcx
+              id: 78SagwYJT4YWOCFcAz4fcx
+              name: Soul Karnival
+              type: artist
+              uri: spotify:artist:78SagwYJT4YWOCFcAz4fcx
+            external_urls:
+              spotify: https://open.spotify.com/album/4IkTEFA3LCVYmDF1a4ZLLs
+            href: https://api.spotify.com/v1/albums/4IkTEFA3LCVYmDF1a4ZLLs
+            id: 4IkTEFA3LCVYmDF1a4ZLLs
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739a0344ab3c69538ae05f9bf6
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029a0344ab3c69538ae05f9bf6
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519a0344ab3c69538ae05f9bf6
+            is_playable: true
+            name: Georgia Peaches
+            release_date: '2021-08-04'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:4IkTEFA3LCVYmDF1a4ZLLs
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/78SagwYJT4YWOCFcAz4fcx
+            href: https://api.spotify.com/v1/artists/78SagwYJT4YWOCFcAz4fcx
+            id: 78SagwYJT4YWOCFcAz4fcx
+            name: Soul Karnival
+            type: artist
+            uri: spotify:artist:78SagwYJT4YWOCFcAz4fcx
+          disc_number: 1
+          duration_ms: 345832
+          explicit: true
+          external_ids:
+            isrc: ushm82198388
+          external_urls:
+            spotify: https://open.spotify.com/track/7MMSwYHtDR8TJHF6QNypVS
+          href: https://api.spotify.com/v1/tracks/7MMSwYHtDR8TJHF6QNypVS
+          id: 7MMSwYHtDR8TJHF6QNypVS
+          is_local: false
+          is_playable: true
+          name: Georgia Peaches
+          track_number: 1
+          type: track
+          uri: spotify:track:7MMSwYHtDR8TJHF6QNypVS
+    isrc:

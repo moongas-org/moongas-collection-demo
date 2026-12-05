@@ -106,3 +106,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2000'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4hObp5bmIJ3PP3cKA9K9GY
+    trackId: 4hObp5bmIJ3PP3cKA9K9GY
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Don%27t%20Worry%20Be%20Happy%22%20artist%3A%22Bobby%20McFerrin%22%20album%3A%22Simple%20Pleasures%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2FjkZT851ez950cyPjeYid
+              href: https://api.spotify.com/v1/artists/2FjkZT851ez950cyPjeYid
+              id: 2FjkZT851ez950cyPjeYid
+              name: Bobby McFerrin
+              type: artist
+              uri: spotify:artist:2FjkZT851ez950cyPjeYid
+            external_urls:
+              spotify: https://open.spotify.com/album/4zhRkgoZKC2xCPPys1gK4b
+            href: https://api.spotify.com/v1/albums/4zhRkgoZKC2xCPPys1gK4b
+            id: 4zhRkgoZKC2xCPPys1gK4b
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a88b9eddbf3650ea0529f2cc
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a88b9eddbf3650ea0529f2cc
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a88b9eddbf3650ea0529f2cc
+            is_playable: true
+            name: Simple Pleasures
+            release_date: '1988-01-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:4zhRkgoZKC2xCPPys1gK4b
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2FjkZT851ez950cyPjeYid
+            href: https://api.spotify.com/v1/artists/2FjkZT851ez950cyPjeYid
+            id: 2FjkZT851ez950cyPjeYid
+            name: Bobby McFerrin
+            type: artist
+            uri: spotify:artist:2FjkZT851ez950cyPjeYid
+          disc_number: 1
+          duration_ms: 294400
+          explicit: false
+          external_ids:
+            isrc: USEM38800361
+          external_urls:
+            spotify: https://open.spotify.com/track/4hObp5bmIJ3PP3cKA9K9GY
+          href: https://api.spotify.com/v1/tracks/4hObp5bmIJ3PP3cKA9K9GY
+          id: 4hObp5bmIJ3PP3cKA9K9GY
+          is_local: false
+          is_playable: true
+          name: Don't Worry Be Happy
+          track_number: 1
+          type: track
+          uri: spotify:track:4hObp5bmIJ3PP3cKA9K9GY
+    isrc:

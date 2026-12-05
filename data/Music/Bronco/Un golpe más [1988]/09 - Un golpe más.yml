@@ -43,3 +43,139 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '1988'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2nH0c41fDJ93zov0tULRdZ
+    trackId: 2nH0c41fDJ93zov0tULRdZ
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Un%20golpe%20m%C3%A1s%22%20artist%3A%22Bronco%22%20album%3A%22Un%20golpe%20m%C3%A1s%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0VKh7CQDi9MkUvaBMoK1V0
+              href: https://api.spotify.com/v1/artists/0VKh7CQDi9MkUvaBMoK1V0
+              id: 0VKh7CQDi9MkUvaBMoK1V0
+              name: Bronco
+              type: artist
+              uri: spotify:artist:0VKh7CQDi9MkUvaBMoK1V0
+            external_urls:
+              spotify: https://open.spotify.com/album/6VHrvVC3J2y4fTNojMHOfn
+            href: https://api.spotify.com/v1/albums/6VHrvVC3J2y4fTNojMHOfn
+            id: 6VHrvVC3J2y4fTNojMHOfn
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731d4cad443a160ca5866f10f9
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021d4cad443a160ca5866f10f9
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511d4cad443a160ca5866f10f9
+            is_playable: true
+            name: Un Golpe Más
+            release_date: '1989-01-02'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:6VHrvVC3J2y4fTNojMHOfn
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0VKh7CQDi9MkUvaBMoK1V0
+            href: https://api.spotify.com/v1/artists/0VKh7CQDi9MkUvaBMoK1V0
+            id: 0VKh7CQDi9MkUvaBMoK1V0
+            name: Bronco
+            type: artist
+            uri: spotify:artist:0VKh7CQDi9MkUvaBMoK1V0
+          disc_number: 1
+          duration_ms: 154306
+          explicit: false
+          external_ids:
+            isrc: MXF019100868
+          external_urls:
+            spotify: https://open.spotify.com/track/2nH0c41fDJ93zov0tULRdZ
+          href: https://api.spotify.com/v1/tracks/2nH0c41fDJ93zov0tULRdZ
+          id: 2nH0c41fDJ93zov0tULRdZ
+          is_local: false
+          is_playable: true
+          name: Un Golpe Más
+          track_number: 9
+          type: track
+          uri: spotify:track:2nH0c41fDJ93zov0tULRdZ
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0VKh7CQDi9MkUvaBMoK1V0
+              href: https://api.spotify.com/v1/artists/0VKh7CQDi9MkUvaBMoK1V0
+              id: 0VKh7CQDi9MkUvaBMoK1V0
+              name: Bronco
+              type: artist
+              uri: spotify:artist:0VKh7CQDi9MkUvaBMoK1V0
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3NAOqotjjzGdJS7yKglv8e
+              href: https://api.spotify.com/v1/artists/3NAOqotjjzGdJS7yKglv8e
+              id: 3NAOqotjjzGdJS7yKglv8e
+              name: Kiko Montalvo
+              type: artist
+              uri: spotify:artist:3NAOqotjjzGdJS7yKglv8e
+            external_urls:
+              spotify: https://open.spotify.com/album/0dnzQgXdszgk7fgWfNnfnZ
+            href: https://api.spotify.com/v1/albums/0dnzQgXdszgk7fgWfNnfnZ
+            id: 0dnzQgXdszgk7fgWfNnfnZ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733e79bf899f502771851bea29
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023e79bf899f502771851bea29
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513e79bf899f502771851bea29
+            is_playable: true
+            name: Un Golpe Más (Marraneo Time T2) [Acústico En Vivo]
+            release_date: '2023-06-30'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:0dnzQgXdszgk7fgWfNnfnZ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0VKh7CQDi9MkUvaBMoK1V0
+            href: https://api.spotify.com/v1/artists/0VKh7CQDi9MkUvaBMoK1V0
+            id: 0VKh7CQDi9MkUvaBMoK1V0
+            name: Bronco
+            type: artist
+            uri: spotify:artist:0VKh7CQDi9MkUvaBMoK1V0
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3NAOqotjjzGdJS7yKglv8e
+            href: https://api.spotify.com/v1/artists/3NAOqotjjzGdJS7yKglv8e
+            id: 3NAOqotjjzGdJS7yKglv8e
+            name: Kiko Montalvo
+            type: artist
+            uri: spotify:artist:3NAOqotjjzGdJS7yKglv8e
+          disc_number: 1
+          duration_ms: 155401
+          explicit: false
+          external_ids:
+            isrc: MXD782301364
+          external_urls:
+            spotify: https://open.spotify.com/track/4iR9XapJ3L4r7Cv91K6sGi
+          href: https://api.spotify.com/v1/tracks/4iR9XapJ3L4r7Cv91K6sGi
+          id: 4iR9XapJ3L4r7Cv91K6sGi
+          is_local: false
+          is_playable: true
+          name: Un Golpe Más (Marraneo Time T2) - Acústico En Vivo
+          track_number: 1
+          type: track
+          uri: spotify:track:4iR9XapJ3L4r7Cv91K6sGi
+    isrc:

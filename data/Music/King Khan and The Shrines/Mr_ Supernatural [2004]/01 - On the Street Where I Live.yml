@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 0b3ad9a6-54aa-45f4-b723-4b17537dbd3c
       recordings:
-      - "93e1a6f7-0789-4c2c-aa38-5eb1e8f9948d"
+      - 93e1a6f7-0789-4c2c-aa38-5eb1e8f9948d
       score: 0.96990377
     status: ok
   path: /data/Music/King Khan and The Shrines/Mr_ Supernatural [2004]/01 - On the Street Where I Live.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2004'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0A2UWuWeeRbWTyOAjqRdIx
+    trackId: 0A2UWuWeeRbWTyOAjqRdIx
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22On%20the%20Street%20Where%20I%20Live%22%20artist%3A%22King%20Khan%20%26%20The%20Shrines%22%20album%3A%22Mr.%20Supernatural%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/36cEnU1vYfohStmnt8y3T2
+              href: https://api.spotify.com/v1/artists/36cEnU1vYfohStmnt8y3T2
+              id: 36cEnU1vYfohStmnt8y3T2
+              name: King Khan and the Shrines
+              type: artist
+              uri: spotify:artist:36cEnU1vYfohStmnt8y3T2
+            external_urls:
+              spotify: https://open.spotify.com/album/491CtkMdUaqim8g7CILc0V
+            href: https://api.spotify.com/v1/albums/491CtkMdUaqim8g7CILc0V
+            id: 491CtkMdUaqim8g7CILc0V
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c38d2abd946cb346763f5ce4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c38d2abd946cb346763f5ce4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c38d2abd946cb346763f5ce4
+            is_playable: true
+            name: Mr. Supernatural
+            release_date: '2004-08-10'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:491CtkMdUaqim8g7CILc0V
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/36cEnU1vYfohStmnt8y3T2
+            href: https://api.spotify.com/v1/artists/36cEnU1vYfohStmnt8y3T2
+            id: 36cEnU1vYfohStmnt8y3T2
+            name: King Khan and the Shrines
+            type: artist
+            uri: spotify:artist:36cEnU1vYfohStmnt8y3T2
+          disc_number: 1
+          duration_ms: 217346
+          explicit: false
+          external_ids:
+            isrc: TCACD1597150
+          external_urls:
+            spotify: https://open.spotify.com/track/0A2UWuWeeRbWTyOAjqRdIx
+          href: https://api.spotify.com/v1/tracks/0A2UWuWeeRbWTyOAjqRdIx
+          id: 0A2UWuWeeRbWTyOAjqRdIx
+          is_local: false
+          is_playable: true
+          name: On the Street Where I Live
+          track_number: 1
+          type: track
+          uri: spotify:track:0A2UWuWeeRbWTyOAjqRdIx
+    isrc:

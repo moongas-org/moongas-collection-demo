@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 9154c08f-afb2-4d83-9b4f-81010e3b9f42
       recordings:
-      - "369ba65d-b609-43e7-812a-bff343d90a9e"
+      - 369ba65d-b609-43e7-812a-bff343d90a9e
       score: 0.98691326
     - id: 2d48b229-668c-48cc-bdeb-286cc7d9ac39
       recordings: []
@@ -40,3 +40,395 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: 2008-03
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1MrP14xwOQqvkKhIEgOMEJ
+    trackId: 1MrP14xwOQqvkKhIEgOMEJ
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Freeze%20and%20Explode%22%20artist%3A%22Cassettes%20Won%27t%20Listen%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 7
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2HO08wW2qAmDi0S5S3lT3D
+              href: https://api.spotify.com/v1/artists/2HO08wW2qAmDi0S5S3lT3D
+              id: 2HO08wW2qAmDi0S5S3lT3D
+              name: Cassettes Won't Listen
+              type: artist
+              uri: spotify:artist:2HO08wW2qAmDi0S5S3lT3D
+            external_urls:
+              spotify: https://open.spotify.com/album/5KFrw7rE7njvbCpLYhPmz0
+            href: https://api.spotify.com/v1/albums/5KFrw7rE7njvbCpLYhPmz0
+            id: 5KFrw7rE7njvbCpLYhPmz0
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733b648af0e7f90aaf2276d04f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023b648af0e7f90aaf2276d04f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513b648af0e7f90aaf2276d04f
+            is_playable: true
+            name: Small-Time Machine
+            release_date: '2008-03-11'
+            release_date_precision: day
+            total_tracks: 7
+            type: album
+            uri: spotify:album:5KFrw7rE7njvbCpLYhPmz0
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2HO08wW2qAmDi0S5S3lT3D
+            href: https://api.spotify.com/v1/artists/2HO08wW2qAmDi0S5S3lT3D
+            id: 2HO08wW2qAmDi0S5S3lT3D
+            name: Cassettes Won't Listen
+            type: artist
+            uri: spotify:artist:2HO08wW2qAmDi0S5S3lT3D
+          disc_number: 1
+          duration_ms: 256905
+          explicit: false
+          external_ids:
+            isrc: USA560745126
+          external_urls:
+            spotify: https://open.spotify.com/track/1MrP14xwOQqvkKhIEgOMEJ
+          href: https://api.spotify.com/v1/tracks/1MrP14xwOQqvkKhIEgOMEJ
+          id: 1MrP14xwOQqvkKhIEgOMEJ
+          is_local: false
+          is_playable: true
+          name: Freeze and Explode
+          track_number: 4
+          type: track
+          uri: spotify:track:1MrP14xwOQqvkKhIEgOMEJ
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2HO08wW2qAmDi0S5S3lT3D
+              href: https://api.spotify.com/v1/artists/2HO08wW2qAmDi0S5S3lT3D
+              id: 2HO08wW2qAmDi0S5S3lT3D
+              name: Cassettes Won't Listen
+              type: artist
+              uri: spotify:artist:2HO08wW2qAmDi0S5S3lT3D
+            external_urls:
+              spotify: https://open.spotify.com/album/5Q91YnRzFfk95bN2qR8dEk
+            href: https://api.spotify.com/v1/albums/5Q91YnRzFfk95bN2qR8dEk
+            id: 5Q91YnRzFfk95bN2qR8dEk
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273396749d3c831b47832b46312
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02396749d3c831b47832b46312
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851396749d3c831b47832b46312
+            is_playable: true
+            name: Small-Time Machine (Instrumentals)
+            release_date: '2008'
+            release_date_precision: year
+            total_tracks: 10
+            type: album
+            uri: spotify:album:5Q91YnRzFfk95bN2qR8dEk
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2HO08wW2qAmDi0S5S3lT3D
+            href: https://api.spotify.com/v1/artists/2HO08wW2qAmDi0S5S3lT3D
+            id: 2HO08wW2qAmDi0S5S3lT3D
+            name: Cassettes Won't Listen
+            type: artist
+            uri: spotify:artist:2HO08wW2qAmDi0S5S3lT3D
+          disc_number: 1
+          duration_ms: 256880
+          explicit: false
+          external_ids:
+            isrc: USA560940784
+          external_urls:
+            spotify: https://open.spotify.com/track/424G9NvrlFc1MZU6ytWKz6
+          href: https://api.spotify.com/v1/tracks/424G9NvrlFc1MZU6ytWKz6
+          id: 424G9NvrlFc1MZU6ytWKz6
+          is_local: false
+          is_playable: true
+          name: Freeze and Explode (Instrumental)
+          track_number: 4
+          type: track
+          uri: spotify:track:424G9NvrlFc1MZU6ytWKz6
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2HO08wW2qAmDi0S5S3lT3D
+              href: https://api.spotify.com/v1/artists/2HO08wW2qAmDi0S5S3lT3D
+              id: 2HO08wW2qAmDi0S5S3lT3D
+              name: Cassettes Won't Listen
+              type: artist
+              uri: spotify:artist:2HO08wW2qAmDi0S5S3lT3D
+            external_urls:
+              spotify: https://open.spotify.com/album/0pXrlixzms5IzPNHggZPzJ
+            href: https://api.spotify.com/v1/albums/0pXrlixzms5IzPNHggZPzJ
+            id: 0pXrlixzms5IzPNHggZPzJ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2732b51ae211cec24233f747239
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e022b51ae211cec24233f747239
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048512b51ae211cec24233f747239
+            is_playable: true
+            name: Freeze and Explode
+            release_date: '2008-09-09'
+            release_date_precision: day
+            total_tracks: 6
+            type: album
+            uri: spotify:album:0pXrlixzms5IzPNHggZPzJ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2HO08wW2qAmDi0S5S3lT3D
+            href: https://api.spotify.com/v1/artists/2HO08wW2qAmDi0S5S3lT3D
+            id: 2HO08wW2qAmDi0S5S3lT3D
+            name: Cassettes Won't Listen
+            type: artist
+            uri: spotify:artist:2HO08wW2qAmDi0S5S3lT3D
+          disc_number: 1
+          duration_ms: 258866
+          explicit: false
+          external_ids:
+            isrc: USA560745126
+          external_urls:
+            spotify: https://open.spotify.com/track/3kMVrAjxKKaIutAUgZOsDY
+          href: https://api.spotify.com/v1/tracks/3kMVrAjxKKaIutAUgZOsDY
+          id: 3kMVrAjxKKaIutAUgZOsDY
+          is_local: false
+          is_playable: true
+          name: Freeze and Explode
+          track_number: 1
+          type: track
+          uri: spotify:track:3kMVrAjxKKaIutAUgZOsDY
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2HO08wW2qAmDi0S5S3lT3D
+              href: https://api.spotify.com/v1/artists/2HO08wW2qAmDi0S5S3lT3D
+              id: 2HO08wW2qAmDi0S5S3lT3D
+              name: Cassettes Won't Listen
+              type: artist
+              uri: spotify:artist:2HO08wW2qAmDi0S5S3lT3D
+            external_urls:
+              spotify: https://open.spotify.com/album/0pXrlixzms5IzPNHggZPzJ
+            href: https://api.spotify.com/v1/albums/0pXrlixzms5IzPNHggZPzJ
+            id: 0pXrlixzms5IzPNHggZPzJ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2732b51ae211cec24233f747239
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e022b51ae211cec24233f747239
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048512b51ae211cec24233f747239
+            is_playable: true
+            name: Freeze and Explode
+            release_date: '2008-09-09'
+            release_date_precision: day
+            total_tracks: 6
+            type: album
+            uri: spotify:album:0pXrlixzms5IzPNHggZPzJ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2HO08wW2qAmDi0S5S3lT3D
+            href: https://api.spotify.com/v1/artists/2HO08wW2qAmDi0S5S3lT3D
+            id: 2HO08wW2qAmDi0S5S3lT3D
+            name: Cassettes Won't Listen
+            type: artist
+            uri: spotify:artist:2HO08wW2qAmDi0S5S3lT3D
+          disc_number: 1
+          duration_ms: 255093
+          explicit: false
+          external_ids:
+            isrc: USA560831588
+          external_urls:
+            spotify: https://open.spotify.com/track/0PBBynmc0IHz1ow6qpKw1e
+          href: https://api.spotify.com/v1/tracks/0PBBynmc0IHz1ow6qpKw1e
+          id: 0PBBynmc0IHz1ow6qpKw1e
+          is_local: false
+          is_playable: true
+          name: Freeze and Explode (Maker Remix)
+          track_number: 5
+          type: track
+          uri: spotify:track:0PBBynmc0IHz1ow6qpKw1e
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2HO08wW2qAmDi0S5S3lT3D
+              href: https://api.spotify.com/v1/artists/2HO08wW2qAmDi0S5S3lT3D
+              id: 2HO08wW2qAmDi0S5S3lT3D
+              name: Cassettes Won't Listen
+              type: artist
+              uri: spotify:artist:2HO08wW2qAmDi0S5S3lT3D
+            external_urls:
+              spotify: https://open.spotify.com/album/7Iwunwa2FRp8mUFDLeJkUE
+            href: https://api.spotify.com/v1/albums/7Iwunwa2FRp8mUFDLeJkUE
+            id: 7Iwunwa2FRp8mUFDLeJkUE
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734a30cbfc3411dde4ba4f44dd
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024a30cbfc3411dde4ba4f44dd
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514a30cbfc3411dde4ba4f44dd
+            is_playable: true
+            name: The Best of Cassettes Won't Listen
+            release_date: '2013-09-03'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:7Iwunwa2FRp8mUFDLeJkUE
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2HO08wW2qAmDi0S5S3lT3D
+            href: https://api.spotify.com/v1/artists/2HO08wW2qAmDi0S5S3lT3D
+            id: 2HO08wW2qAmDi0S5S3lT3D
+            name: Cassettes Won't Listen
+            type: artist
+            uri: spotify:artist:2HO08wW2qAmDi0S5S3lT3D
+          disc_number: 1
+          duration_ms: 256905
+          explicit: false
+          external_ids:
+            isrc: USA560745126
+          external_urls:
+            spotify: https://open.spotify.com/track/6pMNz3qS7zIQiuZ4Gh0Fm8
+          href: https://api.spotify.com/v1/tracks/6pMNz3qS7zIQiuZ4Gh0Fm8
+          id: 6pMNz3qS7zIQiuZ4Gh0Fm8
+          is_local: false
+          is_playable: true
+          name: Freeze and Explode
+          track_number: 10
+          type: track
+          uri: spotify:track:6pMNz3qS7zIQiuZ4Gh0Fm8
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2HO08wW2qAmDi0S5S3lT3D
+              href: https://api.spotify.com/v1/artists/2HO08wW2qAmDi0S5S3lT3D
+              id: 2HO08wW2qAmDi0S5S3lT3D
+              name: Cassettes Won't Listen
+              type: artist
+              uri: spotify:artist:2HO08wW2qAmDi0S5S3lT3D
+            external_urls:
+              spotify: https://open.spotify.com/album/0pXrlixzms5IzPNHggZPzJ
+            href: https://api.spotify.com/v1/albums/0pXrlixzms5IzPNHggZPzJ
+            id: 0pXrlixzms5IzPNHggZPzJ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2732b51ae211cec24233f747239
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e022b51ae211cec24233f747239
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048512b51ae211cec24233f747239
+            is_playable: true
+            name: Freeze and Explode
+            release_date: '2008-09-09'
+            release_date_precision: day
+            total_tracks: 6
+            type: album
+            uri: spotify:album:0pXrlixzms5IzPNHggZPzJ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2HO08wW2qAmDi0S5S3lT3D
+            href: https://api.spotify.com/v1/artists/2HO08wW2qAmDi0S5S3lT3D
+            id: 2HO08wW2qAmDi0S5S3lT3D
+            name: Cassettes Won't Listen
+            type: artist
+            uri: spotify:artist:2HO08wW2qAmDi0S5S3lT3D
+          disc_number: 1
+          duration_ms: 254853
+          explicit: false
+          external_ids:
+            isrc: USA560831589
+          external_urls:
+            spotify: https://open.spotify.com/track/1LR0jPEj7YmFjJuW2wibV0
+          href: https://api.spotify.com/v1/tracks/1LR0jPEj7YmFjJuW2wibV0
+          id: 1LR0jPEj7YmFjJuW2wibV0
+          is_local: false
+          is_playable: true
+          name: Freeze and Explode (Instrumental)
+          track_number: 6
+          type: track
+          uri: spotify:track:1LR0jPEj7YmFjJuW2wibV0
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2HO08wW2qAmDi0S5S3lT3D
+              href: https://api.spotify.com/v1/artists/2HO08wW2qAmDi0S5S3lT3D
+              id: 2HO08wW2qAmDi0S5S3lT3D
+              name: Cassettes Won't Listen
+              type: artist
+              uri: spotify:artist:2HO08wW2qAmDi0S5S3lT3D
+            external_urls:
+              spotify: https://open.spotify.com/album/0pXrlixzms5IzPNHggZPzJ
+            href: https://api.spotify.com/v1/albums/0pXrlixzms5IzPNHggZPzJ
+            id: 0pXrlixzms5IzPNHggZPzJ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2732b51ae211cec24233f747239
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e022b51ae211cec24233f747239
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048512b51ae211cec24233f747239
+            is_playable: true
+            name: Freeze and Explode
+            release_date: '2008-09-09'
+            release_date_precision: day
+            total_tracks: 6
+            type: album
+            uri: spotify:album:0pXrlixzms5IzPNHggZPzJ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2HO08wW2qAmDi0S5S3lT3D
+            href: https://api.spotify.com/v1/artists/2HO08wW2qAmDi0S5S3lT3D
+            id: 2HO08wW2qAmDi0S5S3lT3D
+            name: Cassettes Won't Listen
+            type: artist
+            uri: spotify:artist:2HO08wW2qAmDi0S5S3lT3D
+          disc_number: 1
+          duration_ms: 228973
+          explicit: false
+          external_ids:
+            isrc: USA560831587
+          external_urls:
+            spotify: https://open.spotify.com/track/2C4YNtUYtMKJOsafXdOXyU
+          href: https://api.spotify.com/v1/tracks/2C4YNtUYtMKJOsafXdOXyU
+          id: 2C4YNtUYtMKJOsafXdOXyU
+          is_local: false
+          is_playable: true
+          name: Freeze and Explode (J Vegus Remix)
+          track_number: 4
+          type: track
+          uri: spotify:track:2C4YNtUYtMKJOsafXdOXyU
+    isrc:

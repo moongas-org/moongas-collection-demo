@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: b664549c-4fa9-4d28-b03c-f2636cb9d050
       recordings:
-      - "138b0edd-b68e-4781-aec1-9543c0244968"
+      - 138b0edd-b68e-4781-aec1-9543c0244968
       score: 0.9684863
     status: ok
   path: /data/Music/Wise Blood/(plus) [2010]/Strt Srns.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2010-05-18'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0xjb6MMyg0qRjmoJcqFolh
+    trackId: 0xjb6MMyg0qRjmoJcqFolh
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Strt%20Srns%22%20artist%3A%22Wise%20Blood%22%20album%3A%22%2B%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7tuBWiixe5LwMEGlrfGSrv
+              href: https://api.spotify.com/v1/artists/7tuBWiixe5LwMEGlrfGSrv
+              id: 7tuBWiixe5LwMEGlrfGSrv
+              name: Wise Blood
+              type: artist
+              uri: spotify:artist:7tuBWiixe5LwMEGlrfGSrv
+            external_urls:
+              spotify: https://open.spotify.com/album/64VnIaRrQMKsvl83rdYlmj
+            href: https://api.spotify.com/v1/albums/64VnIaRrQMKsvl83rdYlmj
+            id: 64VnIaRrQMKsvl83rdYlmj
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730e81e78d91233079b0b9ace3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020e81e78d91233079b0b9ace3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510e81e78d91233079b0b9ace3
+            is_playable: true
+            name: +​
+            release_date: '2018-08-17'
+            release_date_precision: day
+            total_tracks: 5
+            type: album
+            uri: spotify:album:64VnIaRrQMKsvl83rdYlmj
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7tuBWiixe5LwMEGlrfGSrv
+            href: https://api.spotify.com/v1/artists/7tuBWiixe5LwMEGlrfGSrv
+            id: 7tuBWiixe5LwMEGlrfGSrv
+            name: Wise Blood
+            type: artist
+            uri: spotify:artist:7tuBWiixe5LwMEGlrfGSrv
+          disc_number: 1
+          duration_ms: 129457
+          explicit: false
+          external_ids:
+            isrc: US3DF1818519
+          external_urls:
+            spotify: https://open.spotify.com/track/0xjb6MMyg0qRjmoJcqFolh
+          href: https://api.spotify.com/v1/tracks/0xjb6MMyg0qRjmoJcqFolh
+          id: 0xjb6MMyg0qRjmoJcqFolh
+          is_local: false
+          is_playable: true
+          name: STRT SRNS
+          track_number: 3
+          type: track
+          uri: spotify:track:0xjb6MMyg0qRjmoJcqFolh
+    isrc:

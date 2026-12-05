@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 1d143bb5-e2f0-4030-8c6c-94528440a431
       recordings:
-      - "3a824757-73db-483a-a6b5-3b2ea6573ebc"
-      - "90c888c8-1683-4f5f-a7f3-416fb28a9127"
+      - 3a824757-73db-483a-a6b5-3b2ea6573ebc
+      - 90c888c8-1683-4f5f-a7f3-416fb28a9127
       score: 0.9873747
     status: ok
   path: /data/Music/Ray Price/Ray Price - The Honky Tonk Years (10CD) (1996) [1950-1966] [1966]/Disc 7 of 10 - Honky Tonk Years CD 07 - 13 - Intro - Night Life.mp3
@@ -45,3 +45,564 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1996-09-24'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/58EvnxQz4OhOCmuHtCefr5
+    trackId: 58EvnxQz4OhOCmuHtCefr5
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=Intro%20-%20Night%20Life%20Ray%20Price&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=Intro%20-%20Night%20Life%20Ray%20Price&type=track
+        offset: 0
+        previous:
+        total: 20
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/2Y0VJl24zRlX25oILvBK36
+            href: https://api.spotify.com/v1/albums/2Y0VJl24zRlX25oILvBK36
+            id: 2Y0VJl24zRlX25oILvBK36
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c2e96f98a27c825c73004c3f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c2e96f98a27c825c73004c3f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c2e96f98a27c825c73004c3f
+            is_playable: true
+            name: Night Life
+            release_date: '1963'
+            release_date_precision: year
+            total_tracks: 13
+            type: album
+            uri: spotify:album:2Y0VJl24zRlX25oILvBK36
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 288673
+          explicit: false
+          external_ids:
+            isrc: USG4X1600375
+          external_urls:
+            spotify: https://open.spotify.com/track/58EvnxQz4OhOCmuHtCefr5
+          href: https://api.spotify.com/v1/tracks/58EvnxQz4OhOCmuHtCefr5
+          id: 58EvnxQz4OhOCmuHtCefr5
+          is_local: false
+          is_playable: true
+          name: Night Life
+          track_number: 2
+          type: track
+          uri: spotify:track:58EvnxQz4OhOCmuHtCefr5
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/5ficfpIRTeXi6BRePNGQCQ
+            href: https://api.spotify.com/v1/albums/5ficfpIRTeXi6BRePNGQCQ
+            id: 5ficfpIRTeXi6BRePNGQCQ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733bc085a67c575d2b790dcea1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023bc085a67c575d2b790dcea1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513bc085a67c575d2b790dcea1
+            is_playable: true
+            name: The Essential Ray Price
+            release_date: '2007-05-29'
+            release_date_precision: day
+            total_tracks: 40
+            type: album
+            uri: spotify:album:5ficfpIRTeXi6BRePNGQCQ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 2
+          duration_ms: 284933
+          explicit: false
+          external_ids:
+            isrc: USSM16301295
+          external_urls:
+            spotify: https://open.spotify.com/track/5aoD8488HdJaqKvAntFCpd
+          href: https://api.spotify.com/v1/tracks/5aoD8488HdJaqKvAntFCpd
+          id: 5aoD8488HdJaqKvAntFCpd
+          is_local: false
+          is_playable: true
+          name: Night Life
+          track_number: 5
+          type: track
+          uri: spotify:track:5aoD8488HdJaqKvAntFCpd
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/7vvm4tsAgZ2nPlsCEUmeEg
+            href: https://api.spotify.com/v1/albums/7vvm4tsAgZ2nPlsCEUmeEg
+            id: 7vvm4tsAgZ2nPlsCEUmeEg
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733f0164110f0820c5d731ab3d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023f0164110f0820c5d731ab3d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513f0164110f0820c5d731ab3d
+            is_playable: true
+            name: Northside Jane
+            release_date: '2018-03-01'
+            release_date_precision: day
+            total_tracks: 27
+            type: album
+            uri: spotify:album:7vvm4tsAgZ2nPlsCEUmeEg
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6wyGyjn9ixZDXBwcapqapJ
+            href: https://api.spotify.com/v1/artists/6wyGyjn9ixZDXBwcapqapJ
+            id: 6wyGyjn9ixZDXBwcapqapJ
+            name: Burna Bandz
+            type: artist
+            uri: spotify:artist:6wyGyjn9ixZDXBwcapqapJ
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2Ruhhm5oH4pxgsEUVZcaHm
+            href: https://api.spotify.com/v1/artists/2Ruhhm5oH4pxgsEUVZcaHm
+            id: 2Ruhhm5oH4pxgsEUVZcaHm
+            name: Houdini
+            type: artist
+            uri: spotify:artist:2Ruhhm5oH4pxgsEUVZcaHm
+          disc_number: 1
+          duration_ms: 228388
+          explicit: true
+          external_ids:
+            isrc: TCADO1825129
+          external_urls:
+            spotify: https://open.spotify.com/track/1aJPmkxzu3IX6JKopMVH2f
+          href: https://api.spotify.com/v1/tracks/1aJPmkxzu3IX6JKopMVH2f
+          id: 1aJPmkxzu3IX6JKopMVH2f
+          is_local: false
+          is_playable: true
+          name: Late Nights
+          track_number: 10
+          type: track
+          uri: spotify:track:1aJPmkxzu3IX6JKopMVH2f
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/2Y0VJl24zRlX25oILvBK36
+            href: https://api.spotify.com/v1/albums/2Y0VJl24zRlX25oILvBK36
+            id: 2Y0VJl24zRlX25oILvBK36
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c2e96f98a27c825c73004c3f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c2e96f98a27c825c73004c3f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c2e96f98a27c825c73004c3f
+            is_playable: true
+            name: Night Life
+            release_date: '1963'
+            release_date_precision: year
+            total_tracks: 13
+            type: album
+            uri: spotify:album:2Y0VJl24zRlX25oILvBK36
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 126333
+          explicit: false
+          external_ids:
+            isrc: USG4X1600374
+          external_urls:
+            spotify: https://open.spotify.com/track/1297B4S7EYkEBLhfQiss8q
+          href: https://api.spotify.com/v1/tracks/1297B4S7EYkEBLhfQiss8q
+          id: 1297B4S7EYkEBLhfQiss8q
+          is_local: false
+          is_playable: true
+          name: Introduction and Theme
+          track_number: 1
+          type: track
+          uri: spotify:track:1297B4S7EYkEBLhfQiss8q
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1eYhYunlNJlDoQhtYBvPsi
+              href: https://api.spotify.com/v1/artists/1eYhYunlNJlDoQhtYBvPsi
+              id: 1eYhYunlNJlDoQhtYBvPsi
+              name: Ray Charles
+              type: artist
+              uri: spotify:artist:1eYhYunlNJlDoQhtYBvPsi
+            external_urls:
+              spotify: https://open.spotify.com/album/6vbwAQCAYy8Vj7bXAPq5bz
+            href: https://api.spotify.com/v1/albums/6vbwAQCAYy8Vj7bXAPq5bz
+            id: 6vbwAQCAYy8Vj7bXAPq5bz
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273251f9ed8769d5c58720a7dd1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02251f9ed8769d5c58720a7dd1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851251f9ed8769d5c58720a7dd1
+            is_playable: true
+            name: The Atlantic Hits
+            release_date: '2019-02-08'
+            release_date_precision: day
+            total_tracks: 55
+            type: album
+            uri: spotify:album:6vbwAQCAYy8Vj7bXAPq5bz
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1eYhYunlNJlDoQhtYBvPsi
+            href: https://api.spotify.com/v1/artists/1eYhYunlNJlDoQhtYBvPsi
+            id: 1eYhYunlNJlDoQhtYBvPsi
+            name: Ray Charles
+            type: artist
+            uri: spotify:artist:1eYhYunlNJlDoQhtYBvPsi
+          disc_number: 1
+          duration_ms: 204080
+          explicit: false
+          external_ids:
+            isrc: USAT20504539
+          external_urls:
+            spotify: https://open.spotify.com/track/0OKYalLV6PdwiLjBDkaAuc
+          href: https://api.spotify.com/v1/tracks/0OKYalLV6PdwiLjBDkaAuc
+          id: 0OKYalLV6PdwiLjBDkaAuc
+          is_local: false
+          is_playable: true
+          name: Night Time Is the Right Time
+          track_number: 29
+          type: track
+          uri: spotify:track:0OKYalLV6PdwiLjBDkaAuc
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2KjJFfJSkMA3d8mdHJLB80
+              href: https://api.spotify.com/v1/artists/2KjJFfJSkMA3d8mdHJLB80
+              id: 2KjJFfJSkMA3d8mdHJLB80
+              name: The Lab Rats
+              type: artist
+              uri: spotify:artist:2KjJFfJSkMA3d8mdHJLB80
+            external_urls:
+              spotify: https://open.spotify.com/album/218ORfGXEeOXHbCsSMpayH
+            href: https://api.spotify.com/v1/albums/218ORfGXEeOXHbCsSMpayH
+            id: 218ORfGXEeOXHbCsSMpayH
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273549146e0997fbda7f85459c4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02549146e0997fbda7f85459c4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851549146e0997fbda7f85459c4
+            is_playable: true
+            name: Devil's Train
+            release_date: '2006-09-26'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:218ORfGXEeOXHbCsSMpayH
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2KjJFfJSkMA3d8mdHJLB80
+            href: https://api.spotify.com/v1/artists/2KjJFfJSkMA3d8mdHJLB80
+            id: 2KjJFfJSkMA3d8mdHJLB80
+            name: The Lab Rats
+            type: artist
+            uri: spotify:artist:2KjJFfJSkMA3d8mdHJLB80
+          disc_number: 1
+          duration_ms: 357668
+          explicit: false
+          external_ids:
+            isrc: TCAIF2472447
+          external_urls:
+            spotify: https://open.spotify.com/track/2wbEurVrapOK3Nt6JZ4TQZ
+          href: https://api.spotify.com/v1/tracks/2wbEurVrapOK3Nt6JZ4TQZ
+          id: 2wbEurVrapOK3Nt6JZ4TQZ
+          is_local: false
+          is_playable: true
+          name: Devil's Train
+          track_number: 1
+          type: track
+          uri: spotify:track:2wbEurVrapOK3Nt6JZ4TQZ
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2JT7QlwjpmkwBUneI86Iov
+              href: https://api.spotify.com/v1/artists/2JT7QlwjpmkwBUneI86Iov
+              id: 2JT7QlwjpmkwBUneI86Iov
+              name: Ray Sterling
+              type: artist
+              uri: spotify:artist:2JT7QlwjpmkwBUneI86Iov
+            external_urls:
+              spotify: https://open.spotify.com/album/1pwnuXx2ndoeoiLmBAZNt0
+            href: https://api.spotify.com/v1/albums/1pwnuXx2ndoeoiLmBAZNt0
+            id: 1pwnuXx2ndoeoiLmBAZNt0
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273efbfb97e712436de695c7030
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02efbfb97e712436de695c7030
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851efbfb97e712436de695c7030
+            is_playable: true
+            name: West of Nowhere
+            release_date: '1972-11-04'
+            release_date_precision: day
+            total_tracks: 5
+            type: album
+            uri: spotify:album:1pwnuXx2ndoeoiLmBAZNt0
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2JT7QlwjpmkwBUneI86Iov
+            href: https://api.spotify.com/v1/artists/2JT7QlwjpmkwBUneI86Iov
+            id: 2JT7QlwjpmkwBUneI86Iov
+            name: Ray Sterling
+            type: artist
+            uri: spotify:artist:2JT7QlwjpmkwBUneI86Iov
+          disc_number: 1
+          duration_ms: 206320
+          explicit: false
+          external_ids:
+            isrc: QTA2V2697054
+          external_urls:
+            spotify: https://open.spotify.com/track/4ASJNZghUoNGyOYGG58yQp
+          href: https://api.spotify.com/v1/tracks/4ASJNZghUoNGyOYGG58yQp
+          id: 4ASJNZghUoNGyOYGG58yQp
+          is_local: false
+          is_playable: true
+          name: One more night with you
+          track_number: 4
+          type: track
+          uri: spotify:track:4ASJNZghUoNGyOYGG58yQp
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5pVRwX5ZQR7hfJ18w8ZYkl
+              href: https://api.spotify.com/v1/artists/5pVRwX5ZQR7hfJ18w8ZYkl
+              id: 5pVRwX5ZQR7hfJ18w8ZYkl
+              name: Ufo361
+              type: artist
+              uri: spotify:artist:5pVRwX5ZQR7hfJ18w8ZYkl
+            external_urls:
+              spotify: https://open.spotify.com/album/2K7TaTlsxwcV3YrgKPRy2O
+            href: https://api.spotify.com/v1/albums/2K7TaTlsxwcV3YrgKPRy2O
+            id: 2K7TaTlsxwcV3YrgKPRy2O
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f3a6ca947fe70a9a32e187e4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f3a6ca947fe70a9a32e187e4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f3a6ca947fe70a9a32e187e4
+            is_playable: true
+            name: WAVE
+            release_date: '2019-08-09'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:2K7TaTlsxwcV3YrgKPRy2O
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5pVRwX5ZQR7hfJ18w8ZYkl
+            href: https://api.spotify.com/v1/artists/5pVRwX5ZQR7hfJ18w8ZYkl
+            id: 5pVRwX5ZQR7hfJ18w8ZYkl
+            name: Ufo361
+            type: artist
+            uri: spotify:artist:5pVRwX5ZQR7hfJ18w8ZYkl
+          disc_number: 1
+          duration_ms: 179574
+          explicit: true
+          external_ids:
+            isrc: DEQ021905561
+          external_urls:
+            spotify: https://open.spotify.com/track/1F8OsjEvtCp2TfCi1w6IIH
+          href: https://api.spotify.com/v1/tracks/1F8OsjEvtCp2TfCi1w6IIH
+          id: 1F8OsjEvtCp2TfCi1w6IIH
+          is_local: false
+          is_playable: true
+          name: Nike Leggins
+          track_number: 15
+          type: track
+          uri: spotify:track:1F8OsjEvtCp2TfCi1w6IIH
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2KjJFfJSkMA3d8mdHJLB80
+              href: https://api.spotify.com/v1/artists/2KjJFfJSkMA3d8mdHJLB80
+              id: 2KjJFfJSkMA3d8mdHJLB80
+              name: The Lab Rats
+              type: artist
+              uri: spotify:artist:2KjJFfJSkMA3d8mdHJLB80
+            external_urls:
+              spotify: https://open.spotify.com/album/7Cx04UJXcxFhiqw8cJf0Lo
+            href: https://api.spotify.com/v1/albums/7Cx04UJXcxFhiqw8cJf0Lo
+            id: 7Cx04UJXcxFhiqw8cJf0Lo
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730fe016fd082786a5f57c1972
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020fe016fd082786a5f57c1972
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510fe016fd082786a5f57c1972
+            is_playable: true
+            name: Devil's Train
+            release_date: '2006-09-25'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:7Cx04UJXcxFhiqw8cJf0Lo
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2KjJFfJSkMA3d8mdHJLB80
+            href: https://api.spotify.com/v1/artists/2KjJFfJSkMA3d8mdHJLB80
+            id: 2KjJFfJSkMA3d8mdHJLB80
+            name: The Lab Rats
+            type: artist
+            uri: spotify:artist:2KjJFfJSkMA3d8mdHJLB80
+          disc_number: 1
+          duration_ms: 357703
+          explicit: true
+          external_ids:
+            isrc: TCAIF2472447
+          external_urls:
+            spotify: https://open.spotify.com/track/7MsWB9VQ2gPH03vhu20Wuf
+          href: https://api.spotify.com/v1/tracks/7MsWB9VQ2gPH03vhu20Wuf
+          id: 7MsWB9VQ2gPH03vhu20Wuf
+          is_local: false
+          is_playable: true
+          name: Devil's Train
+          track_number: 1
+          type: track
+          uri: spotify:track:7MsWB9VQ2gPH03vhu20Wuf
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/69zyKWGSd3gemLNgqGxaOA
+              href: https://api.spotify.com/v1/artists/69zyKWGSd3gemLNgqGxaOA
+              id: 69zyKWGSd3gemLNgqGxaOA
+              name: Payson Lewis
+              type: artist
+              uri: spotify:artist:69zyKWGSd3gemLNgqGxaOA
+            external_urls:
+              spotify: https://open.spotify.com/album/4thdLsDkCIOR5GcrJoBXww
+            href: https://api.spotify.com/v1/albums/4thdLsDkCIOR5GcrJoBXww
+            id: 4thdLsDkCIOR5GcrJoBXww
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733cd44405209851ea3db6c727
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023cd44405209851ea3db6c727
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513cd44405209851ea3db6c727
+            is_playable: true
+            name: Sorry To Keep You Up
+            release_date: '2024-06-07'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:4thdLsDkCIOR5GcrJoBXww
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/69zyKWGSd3gemLNgqGxaOA
+            href: https://api.spotify.com/v1/artists/69zyKWGSd3gemLNgqGxaOA
+            id: 69zyKWGSd3gemLNgqGxaOA
+            name: Payson Lewis
+            type: artist
+            uri: spotify:artist:69zyKWGSd3gemLNgqGxaOA
+          disc_number: 1
+          duration_ms: 191160
+          explicit: false
+          external_ids:
+            isrc: QZNWU2398170
+          external_urls:
+            spotify: https://open.spotify.com/track/3MQDQHoKq29XJQPTrExeuh
+          href: https://api.spotify.com/v1/tracks/3MQDQHoKq29XJQPTrExeuh
+          id: 3MQDQHoKq29XJQPTrExeuh
+          is_local: false
+          is_playable: true
+          name: Blurrier
+          track_number: 1
+          type: track
+          uri: spotify:track:3MQDQHoKq29XJQPTrExeuh
+    isrc:

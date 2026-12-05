@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: b1da9ded-1d36-4df6-b2b7-1733f8cc9daa
       recordings:
-      - "5132eec4-1a05-473f-91c2-7785111b8b10"
+      - 5132eec4-1a05-473f-91c2-7785111b8b10
       score: 0.9865767
     status: ok
   path: /data/Music/Cigar/Speed Is Relative [1999]/11 - Weight of the World.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1999'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0EeEmzh9BFnJCKNmP18O7x
+    trackId: 0EeEmzh9BFnJCKNmP18O7x
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Weight%20of%20the%20World%22%20artist%3A%22Cigar%22%20album%3A%22Speed%20Is%20Relative%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7oH5iMeAujna1ezppMWb7C
+              href: https://api.spotify.com/v1/artists/7oH5iMeAujna1ezppMWb7C
+              id: 7oH5iMeAujna1ezppMWb7C
+              name: Cigar
+              type: artist
+              uri: spotify:artist:7oH5iMeAujna1ezppMWb7C
+            external_urls:
+              spotify: https://open.spotify.com/album/7nx2r1KsPIcz8fRC6d30p4
+            href: https://api.spotify.com/v1/albums/7nx2r1KsPIcz8fRC6d30p4
+            id: 7nx2r1KsPIcz8fRC6d30p4
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a6cf1d47322e10d51e174927
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a6cf1d47322e10d51e174927
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a6cf1d47322e10d51e174927
+            is_playable: true
+            name: Speed Is Relative
+            release_date: '1999-04-27'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:7nx2r1KsPIcz8fRC6d30p4
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7oH5iMeAujna1ezppMWb7C
+            href: https://api.spotify.com/v1/artists/7oH5iMeAujna1ezppMWb7C
+            id: 7oH5iMeAujna1ezppMWb7C
+            name: Cigar
+            type: artist
+            uri: spotify:artist:7oH5iMeAujna1ezppMWb7C
+          disc_number: 1
+          duration_ms: 113000
+          explicit: false
+          external_ids:
+            isrc: USA3N0400069
+          external_urls:
+            spotify: https://open.spotify.com/track/0EeEmzh9BFnJCKNmP18O7x
+          href: https://api.spotify.com/v1/tracks/0EeEmzh9BFnJCKNmP18O7x
+          id: 0EeEmzh9BFnJCKNmP18O7x
+          is_local: false
+          is_playable: true
+          name: Weight of the World
+          track_number: 11
+          type: track
+          uri: spotify:track:0EeEmzh9BFnJCKNmP18O7x
+    isrc:

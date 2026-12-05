@@ -13,9 +13,9 @@ mediaFileData:
     results:
     - id: 41c9f25b-fe3e-4066-970f-1044c9b56cd2
       recordings:
-      - "23407253-0c02-4a79-a91e-b9b910f3b09e"
-      - "57271280-27d5-4281-bc50-9a18c056fd69"
-      - "a084b138-58da-44fc-ab84-42979bcaf69a"
+      - 23407253-0c02-4a79-a91e-b9b910f3b09e
+      - 57271280-27d5-4281-bc50-9a18c056fd69
+      - a084b138-58da-44fc-ab84-42979bcaf69a
       score: 0.9511801
     status: ok
   path: /data/Music/Circles Around The Sun/Interludes For The Dead (ft Neal Casal) [2015]/02 - Gilbert's Groove (ft Neal Casal).mp3
@@ -53,3 +53,78 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2cFNOtx58YL3FmIdL29tOl
+    trackId: 2cFNOtx58YL3FmIdL29tOl
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Gilbert%27s%20Groove%20%28feat.%20Neal%20Casal%29%22%20artist%3A%22Circles%20Around%20The%20Sun%22%20album%3A%22Interludes%20For%20The%20Dead%20%28feat.%20Neal%20Casal%29%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4Aixcj6XBhqbdEHDKS7QcH
+              href: https://api.spotify.com/v1/artists/4Aixcj6XBhqbdEHDKS7QcH
+              id: 4Aixcj6XBhqbdEHDKS7QcH
+              name: Circles Around The Sun
+              type: artist
+              uri: spotify:artist:4Aixcj6XBhqbdEHDKS7QcH
+            external_urls:
+              spotify: https://open.spotify.com/album/2BsLSSEQrjxOBCdNLyqzfh
+            href: https://api.spotify.com/v1/albums/2BsLSSEQrjxOBCdNLyqzfh
+            id: 2BsLSSEQrjxOBCdNLyqzfh
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736cf0a9859406187adbf0c779
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026cf0a9859406187adbf0c779
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516cf0a9859406187adbf0c779
+            is_playable: true
+            name: Interludes For The Dead (feat. Neal Casal)
+            release_date: '2015-11-27'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:2BsLSSEQrjxOBCdNLyqzfh
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4Aixcj6XBhqbdEHDKS7QcH
+            href: https://api.spotify.com/v1/artists/4Aixcj6XBhqbdEHDKS7QcH
+            id: 4Aixcj6XBhqbdEHDKS7QcH
+            name: Circles Around The Sun
+            type: artist
+            uri: spotify:artist:4Aixcj6XBhqbdEHDKS7QcH
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0rZpNCCYOe06am554MyKRu
+            href: https://api.spotify.com/v1/artists/0rZpNCCYOe06am554MyKRu
+            id: 0rZpNCCYOe06am554MyKRu
+            name: Neal Casal
+            type: artist
+            uri: spotify:artist:0rZpNCCYOe06am554MyKRu
+          disc_number: 1
+          duration_ms: 740520
+          explicit: false
+          external_ids:
+            isrc: USRH11504707
+          external_urls:
+            spotify: https://open.spotify.com/track/2cFNOtx58YL3FmIdL29tOl
+          href: https://api.spotify.com/v1/tracks/2cFNOtx58YL3FmIdL29tOl
+          id: 2cFNOtx58YL3FmIdL29tOl
+          is_local: false
+          is_playable: true
+          name: Gilbert's Groove (feat. Neal Casal)
+          track_number: 2
+          type: track
+          uri: spotify:track:2cFNOtx58YL3FmIdL29tOl
+    isrc:

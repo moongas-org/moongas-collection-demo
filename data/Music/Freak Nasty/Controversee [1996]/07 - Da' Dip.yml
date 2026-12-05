@@ -66,3 +66,71 @@ trackIdData:
       firstReleaseDate: '1996-10-29'
       isrcs:
       - US25T9920900
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/76YDsWGWezclVy9Z6sDGhf
+    trackId: 76YDsWGWezclVy9Z6sDGhf
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUS25T9920900&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LthCv77K8NqLKr8B6266a
+              href: https://api.spotify.com/v1/artists/0LthCv77K8NqLKr8B6266a
+              id: 0LthCv77K8NqLKr8B6266a
+              name: Freak Nasty
+              type: artist
+              uri: spotify:artist:0LthCv77K8NqLKr8B6266a
+            external_urls:
+              spotify: https://open.spotify.com/album/1tiBNNEW1WPa59sVZ71Ers
+            href: https://api.spotify.com/v1/albums/1tiBNNEW1WPa59sVZ71Ers
+            id: 1tiBNNEW1WPa59sVZ71Ers
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734831c1c2246ca4fd88f39f43
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024831c1c2246ca4fd88f39f43
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514831c1c2246ca4fd88f39f43
+            is_playable: true
+            name: Controversee…That's Life…and That's the Way It Is
+            release_date: '1996-10-29'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:1tiBNNEW1WPa59sVZ71Ers
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0LthCv77K8NqLKr8B6266a
+            href: https://api.spotify.com/v1/artists/0LthCv77K8NqLKr8B6266a
+            id: 0LthCv77K8NqLKr8B6266a
+            name: Freak Nasty
+            type: artist
+            uri: spotify:artist:0LthCv77K8NqLKr8B6266a
+          disc_number: 1
+          duration_ms: 237000
+          explicit: true
+          external_ids:
+            isrc: US25T9920900
+          external_urls:
+            spotify: https://open.spotify.com/track/76YDsWGWezclVy9Z6sDGhf
+          href: https://api.spotify.com/v1/tracks/76YDsWGWezclVy9Z6sDGhf
+          id: 76YDsWGWezclVy9Z6sDGhf
+          is_local: false
+          is_playable: true
+          name: Da' Dip
+          track_number: 7
+          type: track
+          uri: spotify:track:76YDsWGWezclVy9Z6sDGhf
+    isrc: US25T9920900

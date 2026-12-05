@@ -23,3 +23,72 @@ mediaFileData:
   year: 2020
   duration: 410.376
   modTime: 2023-11-27 16:43:51.722359+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4BnR951eUWjZX2A3DQNiiI
+    trackId: 4BnR951eUWjZX2A3DQNiiI
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22People%2C%20Turn%20Around%22%20artist%3A%22Billy%20Allen%20%2B%20The%20Pollies%22%20album%3A%22People%2C%20Turn%20Around%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0CggIIgutWee3JZRvbUnzd
+              href: https://api.spotify.com/v1/artists/0CggIIgutWee3JZRvbUnzd
+              id: 0CggIIgutWee3JZRvbUnzd
+              name: Billy Allen + The Pollies
+              type: artist
+              uri: spotify:artist:0CggIIgutWee3JZRvbUnzd
+            external_urls:
+              spotify: https://open.spotify.com/album/2kxEB6jtPIeZlNOZkUvSAC
+            href: https://api.spotify.com/v1/albums/2kxEB6jtPIeZlNOZkUvSAC
+            id: 2kxEB6jtPIeZlNOZkUvSAC
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730e0d75ff9f95f3115ca2feb3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020e0d75ff9f95f3115ca2feb3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510e0d75ff9f95f3115ca2feb3
+            is_playable: true
+            name: People, Turn Around
+            release_date: '2020-12-01'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:2kxEB6jtPIeZlNOZkUvSAC
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0CggIIgutWee3JZRvbUnzd
+            href: https://api.spotify.com/v1/artists/0CggIIgutWee3JZRvbUnzd
+            id: 0CggIIgutWee3JZRvbUnzd
+            name: Billy Allen + The Pollies
+            type: artist
+            uri: spotify:artist:0CggIIgutWee3JZRvbUnzd
+          disc_number: 1
+          duration_ms: 410329
+          explicit: false
+          external_ids:
+            isrc: QMHFC2000079
+          external_urls:
+            spotify: https://open.spotify.com/track/4BnR951eUWjZX2A3DQNiiI
+          href: https://api.spotify.com/v1/tracks/4BnR951eUWjZX2A3DQNiiI
+          id: 4BnR951eUWjZX2A3DQNiiI
+          is_local: false
+          is_playable: true
+          name: People, Turn Around
+          track_number: 1
+          type: track
+          uri: spotify:track:4BnR951eUWjZX2A3DQNiiI
+    isrc:

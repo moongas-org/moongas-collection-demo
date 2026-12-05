@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 4bc5f3c1-160a-4be2-89c5-071b1fccaef0
       recordings:
-      - "d701f04d-4823-4187-a5a1-d421388aac06"
+      - d701f04d-4823-4187-a5a1-d421388aac06
       score: 0.9562895
     status: ok
   path: /data/Music/Genesis/Duke [1980]/05 - Misunderstanding.mp3
@@ -37,3 +37,125 @@ trackIdData:
       video: true
       disambiguation: ''
       firstReleaseDate: '2007-04-02'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7zjSZQkMoGKylSq6s1rK9Y
+    trackId: 7zjSZQkMoGKylSq6s1rK9Y
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Misunderstanding%22%20artist%3A%22Genesis%22%20album%3A%22Duke%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3CkvROUTQ6nRi9yQOcsB50
+              href: https://api.spotify.com/v1/artists/3CkvROUTQ6nRi9yQOcsB50
+              id: 3CkvROUTQ6nRi9yQOcsB50
+              name: Genesis
+              type: artist
+              uri: spotify:artist:3CkvROUTQ6nRi9yQOcsB50
+            external_urls:
+              spotify: https://open.spotify.com/album/7ryVZ5ca6GM3FAkmlrymgv
+            href: https://api.spotify.com/v1/albums/7ryVZ5ca6GM3FAkmlrymgv
+            id: 7ryVZ5ca6GM3FAkmlrymgv
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733a939f4b33f52c893b71d9df
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023a939f4b33f52c893b71d9df
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513a939f4b33f52c893b71d9df
+            is_playable: true
+            name: Duke
+            release_date: '1980-03-28'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:7ryVZ5ca6GM3FAkmlrymgv
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3CkvROUTQ6nRi9yQOcsB50
+            href: https://api.spotify.com/v1/artists/3CkvROUTQ6nRi9yQOcsB50
+            id: 3CkvROUTQ6nRi9yQOcsB50
+            name: Genesis
+            type: artist
+            uri: spotify:artist:3CkvROUTQ6nRi9yQOcsB50
+          disc_number: 1
+          duration_ms: 191666
+          explicit: false
+          external_ids:
+            isrc: GBAAA9400438
+          external_urls:
+            spotify: https://open.spotify.com/track/7zjSZQkMoGKylSq6s1rK9Y
+          href: https://api.spotify.com/v1/tracks/7zjSZQkMoGKylSq6s1rK9Y
+          id: 7zjSZQkMoGKylSq6s1rK9Y
+          is_local: false
+          is_playable: true
+          name: Misunderstanding
+          track_number: 5
+          type: track
+          uri: spotify:track:7zjSZQkMoGKylSq6s1rK9Y
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3CkvROUTQ6nRi9yQOcsB50
+              href: https://api.spotify.com/v1/artists/3CkvROUTQ6nRi9yQOcsB50
+              id: 3CkvROUTQ6nRi9yQOcsB50
+              name: Genesis
+              type: artist
+              uri: spotify:artist:3CkvROUTQ6nRi9yQOcsB50
+            external_urls:
+              spotify: https://open.spotify.com/album/6Ppgh91vhXXy6k5rjkwC1O
+            href: https://api.spotify.com/v1/albums/6Ppgh91vhXXy6k5rjkwC1O
+            id: 6Ppgh91vhXXy6k5rjkwC1O
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f4fe0d5d8748cd457dcced27
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f4fe0d5d8748cd457dcced27
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f4fe0d5d8748cd457dcced27
+            is_playable: true
+            name: Duke (2007 Remaster)
+            release_date: '1980-03-28'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:6Ppgh91vhXXy6k5rjkwC1O
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3CkvROUTQ6nRi9yQOcsB50
+            href: https://api.spotify.com/v1/artists/3CkvROUTQ6nRi9yQOcsB50
+            id: 3CkvROUTQ6nRi9yQOcsB50
+            name: Genesis
+            type: artist
+            uri: spotify:artist:3CkvROUTQ6nRi9yQOcsB50
+          disc_number: 1
+          duration_ms: 191653
+          explicit: false
+          external_ids:
+            isrc: GBAAA0700122
+          external_urls:
+            spotify: https://open.spotify.com/track/2JPWiYKyPM9ST26TpKAeYd
+          href: https://api.spotify.com/v1/tracks/2JPWiYKyPM9ST26TpKAeYd
+          id: 2JPWiYKyPM9ST26TpKAeYd
+          is_local: false
+          is_playable: true
+          name: Misunderstanding - 2007 Remaster
+          track_number: 5
+          type: track
+          uri: spotify:track:2JPWiYKyPM9ST26TpKAeYd
+    isrc:

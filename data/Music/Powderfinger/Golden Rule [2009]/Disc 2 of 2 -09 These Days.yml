@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 868a83f8-5c55-4c94-88bc-e4af14d2d81e
       recordings:
-      - "e344602d-ebac-4c86-92a0-37466feedbc8"
+      - e344602d-ebac-4c86-92a0-37466feedbc8
       score: 0.9704641
     status: ok
   path: /data/Music/Powderfinger/Golden Rule [2009]/Disc 2 of 2 -09 These Days.mp3
@@ -37,3 +37,557 @@ trackIdData:
       video: false
       disambiguation: live
       firstReleaseDate: '2009-11-13'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/75POD9WZXaGavNVyR0LHt4
+    trackId: 75POD9WZXaGavNVyR0LHt4
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22These%20Days%22%20artist%3A%22Powderfinger%22&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=track%3A%22These%20Days%22%20artist%3A%22Powderfinger%22&type=track
+        offset: 0
+        previous:
+        total: 12
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6LBCQo20ri3tsvbsWWLmr6
+              href: https://api.spotify.com/v1/artists/6LBCQo20ri3tsvbsWWLmr6
+              id: 6LBCQo20ri3tsvbsWWLmr6
+              name: Powderfinger
+              type: artist
+              uri: spotify:artist:6LBCQo20ri3tsvbsWWLmr6
+            external_urls:
+              spotify: https://open.spotify.com/album/1fgfp2op6DHKCrtWiMFiws
+            href: https://api.spotify.com/v1/albums/1fgfp2op6DHKCrtWiMFiws
+            id: 1fgfp2op6DHKCrtWiMFiws
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ceba92eb0f296101eca62342
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ceba92eb0f296101eca62342
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ceba92eb0f296101eca62342
+            is_playable: true
+            name: Odyssey Number Five
+            release_date: '2000-01-01'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:1fgfp2op6DHKCrtWiMFiws
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6LBCQo20ri3tsvbsWWLmr6
+            href: https://api.spotify.com/v1/artists/6LBCQo20ri3tsvbsWWLmr6
+            id: 6LBCQo20ri3tsvbsWWLmr6
+            name: Powderfinger
+            type: artist
+            uri: spotify:artist:6LBCQo20ri3tsvbsWWLmr6
+          disc_number: 1
+          duration_ms: 298533
+          explicit: false
+          external_ids:
+            isrc: AUUM00010054
+          external_urls:
+            spotify: https://open.spotify.com/track/75POD9WZXaGavNVyR0LHt4
+          href: https://api.spotify.com/v1/tracks/75POD9WZXaGavNVyR0LHt4
+          id: 75POD9WZXaGavNVyR0LHt4
+          is_local: false
+          is_playable: true
+          name: These Days
+          track_number: 8
+          type: track
+          uri: spotify:track:75POD9WZXaGavNVyR0LHt4
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6LBCQo20ri3tsvbsWWLmr6
+              href: https://api.spotify.com/v1/artists/6LBCQo20ri3tsvbsWWLmr6
+              id: 6LBCQo20ri3tsvbsWWLmr6
+              name: Powderfinger
+              type: artist
+              uri: spotify:artist:6LBCQo20ri3tsvbsWWLmr6
+            external_urls:
+              spotify: https://open.spotify.com/album/27QqOCHuqkVqGPqxFU1Bhj
+            href: https://api.spotify.com/v1/albums/27QqOCHuqkVqGPqxFU1Bhj
+            id: 27QqOCHuqkVqGPqxFU1Bhj
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733ef907cdeeb222413aa8db04
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023ef907cdeeb222413aa8db04
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513ef907cdeeb222413aa8db04
+            is_playable: true
+            name: Internationalist (Deluxe)
+            release_date: '1998'
+            release_date_precision: year
+            total_tracks: 35
+            type: album
+            uri: spotify:album:27QqOCHuqkVqGPqxFU1Bhj
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6LBCQo20ri3tsvbsWWLmr6
+            href: https://api.spotify.com/v1/artists/6LBCQo20ri3tsvbsWWLmr6
+            id: 6LBCQo20ri3tsvbsWWLmr6
+            name: Powderfinger
+            type: artist
+            uri: spotify:artist:6LBCQo20ri3tsvbsWWLmr6
+          disc_number: 1
+          duration_ms: 254416
+          explicit: false
+          external_ids:
+            isrc: AUUM09910008
+          external_urls:
+            spotify: https://open.spotify.com/track/4AAWII7R5BClKfNkZ9DJXF
+          href: https://api.spotify.com/v1/tracks/4AAWII7R5BClKfNkZ9DJXF
+          id: 4AAWII7R5BClKfNkZ9DJXF
+          is_local: false
+          is_playable: true
+          name: These Days
+          track_number: 31
+          type: track
+          uri: spotify:track:4AAWII7R5BClKfNkZ9DJXF
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6LBCQo20ri3tsvbsWWLmr6
+              href: https://api.spotify.com/v1/artists/6LBCQo20ri3tsvbsWWLmr6
+              id: 6LBCQo20ri3tsvbsWWLmr6
+              name: Powderfinger
+              type: artist
+              uri: spotify:artist:6LBCQo20ri3tsvbsWWLmr6
+            external_urls:
+              spotify: https://open.spotify.com/album/3EKjZ2cltG3Zsg5e9apV2j
+            href: https://api.spotify.com/v1/albums/3EKjZ2cltG3Zsg5e9apV2j
+            id: 3EKjZ2cltG3Zsg5e9apV2j
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739db7c4cba37a6172c8f8aaf3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029db7c4cba37a6172c8f8aaf3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519db7c4cba37a6172c8f8aaf3
+            is_playable: true
+            name: Vulture Street (20th Anniversary Edition)
+            release_date: '2023-08-25'
+            release_date_precision: day
+            total_tracks: 25
+            type: album
+            uri: spotify:album:3EKjZ2cltG3Zsg5e9apV2j
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6LBCQo20ri3tsvbsWWLmr6
+            href: https://api.spotify.com/v1/artists/6LBCQo20ri3tsvbsWWLmr6
+            id: 6LBCQo20ri3tsvbsWWLmr6
+            name: Powderfinger
+            type: artist
+            uri: spotify:artist:6LBCQo20ri3tsvbsWWLmr6
+          disc_number: 1
+          duration_ms: 282000
+          explicit: false
+          external_ids:
+            isrc: AUUM00430251
+          external_urls:
+            spotify: https://open.spotify.com/track/1o1xjPVWkqxUm9jCQ0SuyQ
+          href: https://api.spotify.com/v1/tracks/1o1xjPVWkqxUm9jCQ0SuyQ
+          id: 1o1xjPVWkqxUm9jCQ0SuyQ
+          is_local: false
+          is_playable: true
+          name: These Days - Live
+          track_number: 19
+          type: track
+          uri: spotify:track:1o1xjPVWkqxUm9jCQ0SuyQ
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6LBCQo20ri3tsvbsWWLmr6
+              href: https://api.spotify.com/v1/artists/6LBCQo20ri3tsvbsWWLmr6
+              id: 6LBCQo20ri3tsvbsWWLmr6
+              name: Powderfinger
+              type: artist
+              uri: spotify:artist:6LBCQo20ri3tsvbsWWLmr6
+            external_urls:
+              spotify: https://open.spotify.com/album/0XjwpWfXQ8UXCpLDDKWQXc
+            href: https://api.spotify.com/v1/albums/0XjwpWfXQ8UXCpLDDKWQXc
+            id: 0XjwpWfXQ8UXCpLDDKWQXc
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ae6af3a682a4816e194d1f30
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ae6af3a682a4816e194d1f30
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ae6af3a682a4816e194d1f30
+            is_playable: true
+            name: 'Odyssey Number Five: 20th Anniversary Edition'
+            release_date: '2020-09-04'
+            release_date_precision: day
+            total_tracks: 21
+            type: album
+            uri: spotify:album:0XjwpWfXQ8UXCpLDDKWQXc
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6LBCQo20ri3tsvbsWWLmr6
+            href: https://api.spotify.com/v1/artists/6LBCQo20ri3tsvbsWWLmr6
+            id: 6LBCQo20ri3tsvbsWWLmr6
+            name: Powderfinger
+            type: artist
+            uri: spotify:artist:6LBCQo20ri3tsvbsWWLmr6
+          disc_number: 1
+          duration_ms: 298533
+          explicit: false
+          external_ids:
+            isrc: AUUM00010054
+          external_urls:
+            spotify: https://open.spotify.com/track/3blVMMvzdXdTqKaECt82Y7
+          href: https://api.spotify.com/v1/tracks/3blVMMvzdXdTqKaECt82Y7
+          id: 3blVMMvzdXdTqKaECt82Y7
+          is_local: false
+          is_playable: true
+          name: These Days
+          track_number: 8
+          type: track
+          uri: spotify:track:3blVMMvzdXdTqKaECt82Y7
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/5aYiN6S67uEw19YRgr2cnh
+            href: https://api.spotify.com/v1/albums/5aYiN6S67uEw19YRgr2cnh
+            id: 5aYiN6S67uEw19YRgr2cnh
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733e9331652d98b715765a5ca8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023e9331652d98b715765a5ca8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513e9331652d98b715765a5ca8
+            is_playable: true
+            name: Australian 90s
+            release_date: '2026-04-24'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:5aYiN6S67uEw19YRgr2cnh
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6LBCQo20ri3tsvbsWWLmr6
+            href: https://api.spotify.com/v1/artists/6LBCQo20ri3tsvbsWWLmr6
+            id: 6LBCQo20ri3tsvbsWWLmr6
+            name: Powderfinger
+            type: artist
+            uri: spotify:artist:6LBCQo20ri3tsvbsWWLmr6
+          disc_number: 1
+          duration_ms: 298533
+          explicit: false
+          external_ids:
+            isrc: AUUM00010054
+          external_urls:
+            spotify: https://open.spotify.com/track/2xNC7GfK7AJehENC5F4CKz
+          href: https://api.spotify.com/v1/tracks/2xNC7GfK7AJehENC5F4CKz
+          id: 2xNC7GfK7AJehENC5F4CKz
+          is_local: false
+          is_playable: true
+          name: These Days
+          track_number: 10
+          type: track
+          uri: spotify:track:2xNC7GfK7AJehENC5F4CKz
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/22nWd2xgJNi9WE4625pZYd
+            href: https://api.spotify.com/v1/albums/22nWd2xgJNi9WE4625pZYd
+            id: 22nWd2xgJNi9WE4625pZYd
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27386175cc3d8fcd0e15b5382ec
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0286175cc3d8fcd0e15b5382ec
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485186175cc3d8fcd0e15b5382ec
+            is_playable: true
+            name: Old School Classics
+            release_date: '2020-12-18'
+            release_date_precision: day
+            total_tracks: 28
+            type: album
+            uri: spotify:album:22nWd2xgJNi9WE4625pZYd
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6LBCQo20ri3tsvbsWWLmr6
+            href: https://api.spotify.com/v1/artists/6LBCQo20ri3tsvbsWWLmr6
+            id: 6LBCQo20ri3tsvbsWWLmr6
+            name: Powderfinger
+            type: artist
+            uri: spotify:artist:6LBCQo20ri3tsvbsWWLmr6
+          disc_number: 1
+          duration_ms: 298533
+          explicit: false
+          external_ids:
+            isrc: AUUM00010054
+          external_urls:
+            spotify: https://open.spotify.com/track/2fIbxsssWvFsMLofqf6ikw
+          href: https://api.spotify.com/v1/tracks/2fIbxsssWvFsMLofqf6ikw
+          id: 2fIbxsssWvFsMLofqf6ikw
+          is_local: false
+          is_playable: true
+          name: These Days
+          track_number: 12
+          type: track
+          uri: spotify:track:2fIbxsssWvFsMLofqf6ikw
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6LBCQo20ri3tsvbsWWLmr6
+              href: https://api.spotify.com/v1/artists/6LBCQo20ri3tsvbsWWLmr6
+              id: 6LBCQo20ri3tsvbsWWLmr6
+              name: Powderfinger
+              type: artist
+              uri: spotify:artist:6LBCQo20ri3tsvbsWWLmr6
+            external_urls:
+              spotify: https://open.spotify.com/album/3LclniX2XnMZVUNOfQy4sq
+            href: https://api.spotify.com/v1/albums/3LclniX2XnMZVUNOfQy4sq
+            id: 3LclniX2XnMZVUNOfQy4sq
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e394032a3851b9b648af8f5d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e394032a3851b9b648af8f5d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e394032a3851b9b648af8f5d
+            is_playable: true
+            name: One Night Lonely
+            release_date: '2020-05-25'
+            release_date_precision: day
+            total_tracks: 7
+            type: album
+            uri: spotify:album:3LclniX2XnMZVUNOfQy4sq
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6LBCQo20ri3tsvbsWWLmr6
+            href: https://api.spotify.com/v1/artists/6LBCQo20ri3tsvbsWWLmr6
+            id: 6LBCQo20ri3tsvbsWWLmr6
+            name: Powderfinger
+            type: artist
+            uri: spotify:artist:6LBCQo20ri3tsvbsWWLmr6
+          disc_number: 1
+          duration_ms: 311784
+          explicit: false
+          external_ids:
+            isrc: AUUM72000394
+          external_urls:
+            spotify: https://open.spotify.com/track/08fEkycrEbfkAUMfUgHoFx
+          href: https://api.spotify.com/v1/tracks/08fEkycrEbfkAUMfUgHoFx
+          id: 08fEkycrEbfkAUMfUgHoFx
+          is_local: false
+          is_playable: true
+          name: These Days - One Night Lonely
+          track_number: 7
+          type: track
+          uri: spotify:track:08fEkycrEbfkAUMfUgHoFx
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/3VtY19ApAUDp1OQqsG7cc9
+            href: https://api.spotify.com/v1/albums/3VtY19ApAUDp1OQqsG7cc9
+            id: 3VtY19ApAUDp1OQqsG7cc9
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c12f06fd2ad5db455fa057a7
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c12f06fd2ad5db455fa057a7
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c12f06fd2ad5db455fa057a7
+            is_playable: true
+            name: Striking Tunes Vol 2
+            release_date: '2023-05-06'
+            release_date_precision: day
+            total_tracks: 34
+            type: album
+            uri: spotify:album:3VtY19ApAUDp1OQqsG7cc9
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6LBCQo20ri3tsvbsWWLmr6
+            href: https://api.spotify.com/v1/artists/6LBCQo20ri3tsvbsWWLmr6
+            id: 6LBCQo20ri3tsvbsWWLmr6
+            name: Powderfinger
+            type: artist
+            uri: spotify:artist:6LBCQo20ri3tsvbsWWLmr6
+          disc_number: 1
+          duration_ms: 298533
+          explicit: false
+          external_ids:
+            isrc: AUUM00010054
+          external_urls:
+            spotify: https://open.spotify.com/track/3dfVE5fjzFXqRuOM7aGEXj
+          href: https://api.spotify.com/v1/tracks/3dfVE5fjzFXqRuOM7aGEXj
+          id: 3dfVE5fjzFXqRuOM7aGEXj
+          is_local: false
+          is_playable: true
+          name: These Days
+          track_number: 5
+          type: track
+          uri: spotify:track:3dfVE5fjzFXqRuOM7aGEXj
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/5TKfDTaSqamMQC3QjYG3Kg
+            href: https://api.spotify.com/v1/albums/5TKfDTaSqamMQC3QjYG3Kg
+            id: 5TKfDTaSqamMQC3QjYG3Kg
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739d0321a3872996a3c9251230
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029d0321a3872996a3c9251230
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519d0321a3872996a3c9251230
+            is_playable: true
+            name: Chill Camping Vibes
+            release_date: '2026-05-08'
+            release_date_precision: day
+            total_tracks: 62
+            type: album
+            uri: spotify:album:5TKfDTaSqamMQC3QjYG3Kg
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6LBCQo20ri3tsvbsWWLmr6
+            href: https://api.spotify.com/v1/artists/6LBCQo20ri3tsvbsWWLmr6
+            id: 6LBCQo20ri3tsvbsWWLmr6
+            name: Powderfinger
+            type: artist
+            uri: spotify:artist:6LBCQo20ri3tsvbsWWLmr6
+          disc_number: 1
+          duration_ms: 298533
+          explicit: false
+          external_ids:
+            isrc: AUUM00010054
+          external_urls:
+            spotify: https://open.spotify.com/track/1HIpP4FElurQNk6QF55IdI
+          href: https://api.spotify.com/v1/tracks/1HIpP4FElurQNk6QF55IdI
+          id: 1HIpP4FElurQNk6QF55IdI
+          is_local: false
+          is_playable: true
+          name: These Days
+          track_number: 48
+          type: track
+          uri: spotify:track:1HIpP4FElurQNk6QF55IdI
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6LBCQo20ri3tsvbsWWLmr6
+              href: https://api.spotify.com/v1/artists/6LBCQo20ri3tsvbsWWLmr6
+              id: 6LBCQo20ri3tsvbsWWLmr6
+              name: Powderfinger
+              type: artist
+              uri: spotify:artist:6LBCQo20ri3tsvbsWWLmr6
+            external_urls:
+              spotify: https://open.spotify.com/album/3btQ1talUWgSjfKYMgXs6R
+            href: https://api.spotify.com/v1/albums/3btQ1talUWgSjfKYMgXs6R
+            id: 3btQ1talUWgSjfKYMgXs6R
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273fe34bc3d32a50e2b37c8654e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02fe34bc3d32a50e2b37c8654e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851fe34bc3d32a50e2b37c8654e
+            is_playable: true
+            name: One Night Lonely
+            release_date: '2021-05-21'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:3btQ1talUWgSjfKYMgXs6R
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6LBCQo20ri3tsvbsWWLmr6
+            href: https://api.spotify.com/v1/artists/6LBCQo20ri3tsvbsWWLmr6
+            id: 6LBCQo20ri3tsvbsWWLmr6
+            name: Powderfinger
+            type: artist
+            uri: spotify:artist:6LBCQo20ri3tsvbsWWLmr6
+          disc_number: 1
+          duration_ms: 311784
+          explicit: false
+          external_ids:
+            isrc: AUUM72000394
+          external_urls:
+            spotify: https://open.spotify.com/track/6dBCebvJAzBoAbhYwiPzkH
+          href: https://api.spotify.com/v1/tracks/6dBCebvJAzBoAbhYwiPzkH
+          id: 6dBCebvJAzBoAbhYwiPzkH
+          is_local: false
+          is_playable: true
+          name: These Days - One Night Lonely
+          track_number: 7
+          type: track
+          uri: spotify:track:6dBCebvJAzBoAbhYwiPzkH
+    isrc:

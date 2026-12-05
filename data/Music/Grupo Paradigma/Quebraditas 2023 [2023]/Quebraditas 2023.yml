@@ -23,3 +23,72 @@ mediaFileData:
   year: 2023
   duration: 567.072
   modTime: 2023-09-22 17:56:20+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/45gLAqMmWRPTPsl31Q6GlQ
+    trackId: 45gLAqMmWRPTPsl31Q6GlQ
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Quebraditas%202023%22%20artist%3A%22Grupo%20Paradigma%22%20album%3A%22Quebraditas%202023%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1wAq5rxtT43e5N6Yx1AmwE
+              href: https://api.spotify.com/v1/artists/1wAq5rxtT43e5N6Yx1AmwE
+              id: 1wAq5rxtT43e5N6Yx1AmwE
+              name: Grupo Paradigma
+              type: artist
+              uri: spotify:artist:1wAq5rxtT43e5N6Yx1AmwE
+            external_urls:
+              spotify: https://open.spotify.com/album/7oCXXppPTEZoDsPooUO165
+            href: https://api.spotify.com/v1/albums/7oCXXppPTEZoDsPooUO165
+            id: 7oCXXppPTEZoDsPooUO165
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273468d6cfe44fc78574bf8035b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02468d6cfe44fc78574bf8035b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851468d6cfe44fc78574bf8035b
+            is_playable: true
+            name: Quebraditas 2023
+            release_date: '2023-01-01'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:7oCXXppPTEZoDsPooUO165
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1wAq5rxtT43e5N6Yx1AmwE
+            href: https://api.spotify.com/v1/artists/1wAq5rxtT43e5N6Yx1AmwE
+            id: 1wAq5rxtT43e5N6Yx1AmwE
+            name: Grupo Paradigma
+            type: artist
+            uri: spotify:artist:1wAq5rxtT43e5N6Yx1AmwE
+          disc_number: 1
+          duration_ms: 567036
+          explicit: false
+          external_ids:
+            isrc: TCAGS2208240
+          external_urls:
+            spotify: https://open.spotify.com/track/45gLAqMmWRPTPsl31Q6GlQ
+          href: https://api.spotify.com/v1/tracks/45gLAqMmWRPTPsl31Q6GlQ
+          id: 45gLAqMmWRPTPsl31Q6GlQ
+          is_local: false
+          is_playable: true
+          name: Quebraditas 2023
+          track_number: 1
+          type: track
+          uri: spotify:track:45gLAqMmWRPTPsl31Q6GlQ
+    isrc:

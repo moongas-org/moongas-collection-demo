@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 6190932b-6d2a-441d-954e-9cc07a5d660d
       recordings:
-      - "51063216-6bf5-4f79-8e23-9400eb3507d3"
-      - "8f9e24e6-5cb7-4497-a080-8df900beecb0"
+      - 51063216-6bf5-4f79-8e23-9400eb3507d3
+      - 8f9e24e6-5cb7-4497-a080-8df900beecb0
       score: 0.9950489
     status: ok
   path: /data/Music/Philip Glass/The Orange Mountain Music Philip Glass Sampler Vol 1 [2009]/19 Molly is a Dreamer (from Theater.mp3
@@ -45,3 +45,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2007-04-24'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0XQv3VDXLsos0IvmGlWP0s
+    trackId: 0XQv3VDXLsos0IvmGlWP0s
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Molly%20is%20a%20Dreamer%20%28from%20Theater%20Music%20Archive%2C%20Vol.I%29%22%20artist%3A%22Philip%20Glass%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/69lxxQvsfAIoQbB20bEPFC
+              href: https://api.spotify.com/v1/artists/69lxxQvsfAIoQbB20bEPFC
+              id: 69lxxQvsfAIoQbB20bEPFC
+              name: Philip Glass
+              type: artist
+              uri: spotify:artist:69lxxQvsfAIoQbB20bEPFC
+            external_urls:
+              spotify: https://open.spotify.com/album/4cefVYpE4nm1YdBPlY1vAV
+            href: https://api.spotify.com/v1/albums/4cefVYpE4nm1YdBPlY1vAV
+            id: 4cefVYpE4nm1YdBPlY1vAV
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273dc04c1b42338121e05fdb38f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02dc04c1b42338121e05fdb38f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851dc04c1b42338121e05fdb38f
+            is_playable: true
+            name: Philip Glass Sampler
+            release_date: '2010-02-02'
+            release_date_precision: day
+            total_tracks: 21
+            type: album
+            uri: spotify:album:4cefVYpE4nm1YdBPlY1vAV
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/69lxxQvsfAIoQbB20bEPFC
+            href: https://api.spotify.com/v1/artists/69lxxQvsfAIoQbB20bEPFC
+            id: 69lxxQvsfAIoQbB20bEPFC
+            name: Philip Glass
+            type: artist
+            uri: spotify:artist:69lxxQvsfAIoQbB20bEPFC
+          disc_number: 1
+          duration_ms: 62773
+          explicit: false
+          external_ids:
+            isrc: US65R0906419
+          external_urls:
+            spotify: https://open.spotify.com/track/0XQv3VDXLsos0IvmGlWP0s
+          href: https://api.spotify.com/v1/tracks/0XQv3VDXLsos0IvmGlWP0s
+          id: 0XQv3VDXLsos0IvmGlWP0s
+          is_local: false
+          is_playable: true
+          name: Molly Is A Dreamer (From Theater Music Archive, Vol. I)
+          track_number: 19
+          type: track
+          uri: spotify:track:0XQv3VDXLsos0IvmGlWP0s
+    isrc:

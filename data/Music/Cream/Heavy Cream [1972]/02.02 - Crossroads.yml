@@ -403,3 +403,125 @@ trackIdData:
       firstReleaseDate: '2005-10-04'
       isrcs:
       - USRE10501144
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3ORvuNATzDfuIo4Qml65eq
+    trackId: 3ORvuNATzDfuIo4Qml65eq
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSUPV1100059&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/2VbXEqCO2C06ABWcZ8ymHI
+            href: https://api.spotify.com/v1/albums/2VbXEqCO2C06ABWcZ8ymHI
+            id: 2VbXEqCO2C06ABWcZ8ymHI
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737092d9007846a6c900c7e5f2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027092d9007846a6c900c7e5f2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517092d9007846a6c900c7e5f2
+            is_playable: true
+            name: The Best of Rock and Roll Hall of Fame + Museum Live
+            release_date: '2011-11-01'
+            release_date_precision: day
+            total_tracks: 51
+            type: album
+            uri: spotify:album:2VbXEqCO2C06ABWcZ8ymHI
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/74oJ4qxwOZvX6oSsu1DGnw
+            href: https://api.spotify.com/v1/artists/74oJ4qxwOZvX6oSsu1DGnw
+            id: 74oJ4qxwOZvX6oSsu1DGnw
+            name: Cream
+            type: artist
+            uri: spotify:artist:74oJ4qxwOZvX6oSsu1DGnw
+          disc_number: 1
+          duration_ms: 265666
+          explicit: false
+          external_ids:
+            isrc: USUPV1100059
+          external_urls:
+            spotify: https://open.spotify.com/track/3ORvuNATzDfuIo4Qml65eq
+          href: https://api.spotify.com/v1/tracks/3ORvuNATzDfuIo4Qml65eq
+          id: 3ORvuNATzDfuIo4Qml65eq
+          is_local: false
+          is_playable: true
+          name: Crossroads
+          track_number: 29
+          type: track
+          uri: spotify:track:3ORvuNATzDfuIo4Qml65eq
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/2qPErXEZWkaSo5UresEZbB
+            href: https://api.spotify.com/v1/albums/2qPErXEZWkaSo5UresEZbB
+            id: 2qPErXEZWkaSo5UresEZbB
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27304c18c903ecd78a7820fe25e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0204c18c903ecd78a7820fe25e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485104c18c903ecd78a7820fe25e
+            is_playable: true
+            name: 'Rock and Roll Hall of Fame Volume 2: 1992-1994'
+            release_date: '2011-11-15'
+            release_date_precision: day
+            total_tracks: 25
+            type: album
+            uri: spotify:album:2qPErXEZWkaSo5UresEZbB
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/74oJ4qxwOZvX6oSsu1DGnw
+            href: https://api.spotify.com/v1/artists/74oJ4qxwOZvX6oSsu1DGnw
+            id: 74oJ4qxwOZvX6oSsu1DGnw
+            name: Cream
+            type: artist
+            uri: spotify:artist:74oJ4qxwOZvX6oSsu1DGnw
+          disc_number: 1
+          duration_ms: 265666
+          explicit: false
+          external_ids:
+            isrc: USUPV1100059
+          external_urls:
+            spotify: https://open.spotify.com/track/7f3rWwZiT35u9XJuovb01r
+          href: https://api.spotify.com/v1/tracks/7f3rWwZiT35u9XJuovb01r
+          id: 7f3rWwZiT35u9XJuovb01r
+          is_local: false
+          is_playable: true
+          name: Crossroads
+          track_number: 11
+          type: track
+          uri: spotify:track:7f3rWwZiT35u9XJuovb01r
+    isrc: USUPV1100059

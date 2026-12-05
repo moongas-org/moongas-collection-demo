@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 63bce460-f56e-4290-a4e3-4b33d8673308
       recordings:
-      - "24275423-c013-477a-912d-8b513250c12a"
-      - "7993bde4-6fa0-4c4a-aa56-528a1edce9e8"
+      - 24275423-c013-477a-912d-8b513250c12a
+      - 7993bde4-6fa0-4c4a-aa56-528a1edce9e8
       score: 0.9838805
     status: ok
   path: /data/Music/Philip Glass/The Orange Mountain Music Philip Glass Sampler Vol 1 [2009]/10 The Chase (from The Music of Unde.mp3
@@ -45,3 +45,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2009-09-22'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7tZNR2eYJrU2jwcZ1S64Jv
+    trackId: 7tZNR2eYJrU2jwcZ1S64Jv
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22The%20Chase%20%28from%20The%20Music%20of%20Undertow%29%22%20artist%3A%22Philip%20Glass%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/69lxxQvsfAIoQbB20bEPFC
+              href: https://api.spotify.com/v1/artists/69lxxQvsfAIoQbB20bEPFC
+              id: 69lxxQvsfAIoQbB20bEPFC
+              name: Philip Glass
+              type: artist
+              uri: spotify:artist:69lxxQvsfAIoQbB20bEPFC
+            external_urls:
+              spotify: https://open.spotify.com/album/4cefVYpE4nm1YdBPlY1vAV
+            href: https://api.spotify.com/v1/albums/4cefVYpE4nm1YdBPlY1vAV
+            id: 4cefVYpE4nm1YdBPlY1vAV
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273dc04c1b42338121e05fdb38f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02dc04c1b42338121e05fdb38f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851dc04c1b42338121e05fdb38f
+            is_playable: true
+            name: Philip Glass Sampler
+            release_date: '2010-02-02'
+            release_date_precision: day
+            total_tracks: 21
+            type: album
+            uri: spotify:album:4cefVYpE4nm1YdBPlY1vAV
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/69lxxQvsfAIoQbB20bEPFC
+            href: https://api.spotify.com/v1/artists/69lxxQvsfAIoQbB20bEPFC
+            id: 69lxxQvsfAIoQbB20bEPFC
+            name: Philip Glass
+            type: artist
+            uri: spotify:artist:69lxxQvsfAIoQbB20bEPFC
+          disc_number: 1
+          duration_ms: 182960
+          explicit: false
+          external_ids:
+            isrc: US65R0906410
+          external_urls:
+            spotify: https://open.spotify.com/track/7tZNR2eYJrU2jwcZ1S64Jv
+          href: https://api.spotify.com/v1/tracks/7tZNR2eYJrU2jwcZ1S64Jv
+          id: 7tZNR2eYJrU2jwcZ1S64Jv
+          is_local: false
+          is_playable: true
+          name: The Chase (From the Music of Undertow)
+          track_number: 10
+          type: track
+          uri: spotify:track:7tZNR2eYJrU2jwcZ1S64Jv
+    isrc:

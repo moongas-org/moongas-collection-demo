@@ -92,3 +92,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2015'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/54CUvZlZ5HwV4U6k3IkoAd
+    trackId: 54CUvZlZ5HwV4U6k3IkoAd
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Silly%20Love%20Songs%22%20artist%3A%22Paul%20McCartney%22%20album%3A%22Give%20My%20Regards%20to%20Broad%20Street%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB
+              href: https://api.spotify.com/v1/artists/4STHEaNw4mPZ2tzheohgXB
+              id: 4STHEaNw4mPZ2tzheohgXB
+              name: Paul McCartney
+              type: artist
+              uri: spotify:artist:4STHEaNw4mPZ2tzheohgXB
+            external_urls:
+              spotify: https://open.spotify.com/album/2AtvtW3U8dv9C61S88M2w8
+            href: https://api.spotify.com/v1/albums/2AtvtW3U8dv9C61S88M2w8
+            id: 2AtvtW3U8dv9C61S88M2w8
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27392eeb994e168a5ec582f4285
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0292eeb994e168a5ec582f4285
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485192eeb994e168a5ec582f4285
+            is_playable: true
+            name: Give My Regards To Broad Street
+            release_date: '1984-10-22'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:2AtvtW3U8dv9C61S88M2w8
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB
+            href: https://api.spotify.com/v1/artists/4STHEaNw4mPZ2tzheohgXB
+            id: 4STHEaNw4mPZ2tzheohgXB
+            name: Paul McCartney
+            type: artist
+            uri: spotify:artist:4STHEaNw4mPZ2tzheohgXB
+          disc_number: 1
+          duration_ms: 327333
+          explicit: false
+          external_ids:
+            isrc: GBCCS0700472
+          external_urls:
+            spotify: https://open.spotify.com/track/54CUvZlZ5HwV4U6k3IkoAd
+          href: https://api.spotify.com/v1/tracks/54CUvZlZ5HwV4U6k3IkoAd
+          id: 54CUvZlZ5HwV4U6k3IkoAd
+          is_local: false
+          is_playable: true
+          name: Silly Love Songs/Silly Love Songs (Reprise) - Remastered 1993
+          track_number: 7
+          type: track
+          uri: spotify:track:54CUvZlZ5HwV4U6k3IkoAd
+    isrc:

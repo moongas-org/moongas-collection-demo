@@ -16,3 +16,125 @@ trackIdData:
       firstReleaseDate: '2018-07-06'
       isrcs:
       - SGSM15100045
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0H1Clch0ItAryBSBX6qRb4
+    trackId: 0H1Clch0ItAryBSBX6qRb4
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3ASGSM15100045&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0mXXLFHmd5bUHxkzaC9ujw
+              href: https://api.spotify.com/v1/artists/0mXXLFHmd5bUHxkzaC9ujw
+              id: 0mXXLFHmd5bUHxkzaC9ujw
+              name: The Sam Willows
+              type: artist
+              uri: spotify:artist:0mXXLFHmd5bUHxkzaC9ujw
+            external_urls:
+              spotify: https://open.spotify.com/album/74LIZ0NAj4d5eXwvpdH1xg
+            href: https://api.spotify.com/v1/albums/74LIZ0NAj4d5eXwvpdH1xg
+            id: 74LIZ0NAj4d5eXwvpdH1xg
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737a7d2041e958e7d1f05f1543
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027a7d2041e958e7d1f05f1543
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517a7d2041e958e7d1f05f1543
+            is_playable: true
+            name: I Know, But Where
+            release_date: '2018-07-06'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:74LIZ0NAj4d5eXwvpdH1xg
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0mXXLFHmd5bUHxkzaC9ujw
+            href: https://api.spotify.com/v1/artists/0mXXLFHmd5bUHxkzaC9ujw
+            id: 0mXXLFHmd5bUHxkzaC9ujw
+            name: The Sam Willows
+            type: artist
+            uri: spotify:artist:0mXXLFHmd5bUHxkzaC9ujw
+          disc_number: 1
+          duration_ms: 187306
+          explicit: false
+          external_ids:
+            isrc: SGSM15100045
+          external_urls:
+            spotify: https://open.spotify.com/track/0H1Clch0ItAryBSBX6qRb4
+          href: https://api.spotify.com/v1/tracks/0H1Clch0ItAryBSBX6qRb4
+          id: 0H1Clch0ItAryBSBX6qRb4
+          is_local: false
+          is_playable: true
+          name: Keep Me Jealous
+          track_number: 2
+          type: track
+          uri: spotify:track:0H1Clch0ItAryBSBX6qRb4
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0mXXLFHmd5bUHxkzaC9ujw
+              href: https://api.spotify.com/v1/artists/0mXXLFHmd5bUHxkzaC9ujw
+              id: 0mXXLFHmd5bUHxkzaC9ujw
+              name: The Sam Willows
+              type: artist
+              uri: spotify:artist:0mXXLFHmd5bUHxkzaC9ujw
+            external_urls:
+              spotify: https://open.spotify.com/album/4r84lywaCo7BjJj3ZBRHKF
+            href: https://api.spotify.com/v1/albums/4r84lywaCo7BjJj3ZBRHKF
+            id: 4r84lywaCo7BjJj3ZBRHKF
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b4c6f6cd43e9a15981969587
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b4c6f6cd43e9a15981969587
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b4c6f6cd43e9a15981969587
+            is_playable: true
+            name: Keep Me Jealous
+            release_date: '2017-05-05'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:4r84lywaCo7BjJj3ZBRHKF
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0mXXLFHmd5bUHxkzaC9ujw
+            href: https://api.spotify.com/v1/artists/0mXXLFHmd5bUHxkzaC9ujw
+            id: 0mXXLFHmd5bUHxkzaC9ujw
+            name: The Sam Willows
+            type: artist
+            uri: spotify:artist:0mXXLFHmd5bUHxkzaC9ujw
+          disc_number: 1
+          duration_ms: 187421
+          explicit: false
+          external_ids:
+            isrc: SGSM15100045
+          external_urls:
+            spotify: https://open.spotify.com/track/3gqVjhFpPMjbZBLNJ7nhj3
+          href: https://api.spotify.com/v1/tracks/3gqVjhFpPMjbZBLNJ7nhj3
+          id: 3gqVjhFpPMjbZBLNJ7nhj3
+          is_local: false
+          is_playable: true
+          name: Keep Me Jealous
+          track_number: 1
+          type: track
+          uri: spotify:track:3gqVjhFpPMjbZBLNJ7nhj3
+    isrc: SGSM15100045

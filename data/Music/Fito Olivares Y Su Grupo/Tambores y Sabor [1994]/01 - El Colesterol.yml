@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: c843e20d-f358-45ff-a620-b4def6fe6518
       recordings:
-      - "675e1566-b7d9-4705-b9ec-1cc0a636e208"
-      - "740263ea-468d-46b2-b0b0-7f5da0f0ea85"
+      - 675e1566-b7d9-4705-b9ec-1cc0a636e208
+      - 740263ea-468d-46b2-b0b0-7f5da0f0ea85
       score: 0.9569488
     status: ok
   path: /data/Music/Fito Olivares Y Su Grupo/Tambores y Sabor [1994]/01 - El Colesterol.mp3
@@ -45,3 +45,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2005'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5pob8OaX5jErMu01v1LlRK
+    trackId: 5pob8OaX5jErMu01v1LlRK
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22El%20Colesterol%22%20artist%3A%22Fito%20Olivares%20Y%20Su%20Grupo%22%20album%3A%22Tambores%20y%20Sabor%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3qkJhpRpbTwDwga8CPMQ3o
+              href: https://api.spotify.com/v1/artists/3qkJhpRpbTwDwga8CPMQ3o
+              id: 3qkJhpRpbTwDwga8CPMQ3o
+              name: Fito Olivares Y La Pura Sabrosura
+              type: artist
+              uri: spotify:artist:3qkJhpRpbTwDwga8CPMQ3o
+            external_urls:
+              spotify: https://open.spotify.com/album/06TScsTzARTOIaRsfm71mG
+            href: https://api.spotify.com/v1/albums/06TScsTzARTOIaRsfm71mG
+            id: 06TScsTzARTOIaRsfm71mG
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e713e50dad93259b1c8fe23c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e713e50dad93259b1c8fe23c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e713e50dad93259b1c8fe23c
+            is_playable: true
+            name: Tambores Y Sabor
+            release_date: '1994-01-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:06TScsTzARTOIaRsfm71mG
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3qkJhpRpbTwDwga8CPMQ3o
+            href: https://api.spotify.com/v1/artists/3qkJhpRpbTwDwga8CPMQ3o
+            id: 3qkJhpRpbTwDwga8CPMQ3o
+            name: Fito Olivares Y La Pura Sabrosura
+            type: artist
+            uri: spotify:artist:3qkJhpRpbTwDwga8CPMQ3o
+          disc_number: 1
+          duration_ms: 199209
+          explicit: false
+          external_ids:
+            isrc: TCAHP2360691
+          external_urls:
+            spotify: https://open.spotify.com/track/5pob8OaX5jErMu01v1LlRK
+          href: https://api.spotify.com/v1/tracks/5pob8OaX5jErMu01v1LlRK
+          id: 5pob8OaX5jErMu01v1LlRK
+          is_local: false
+          is_playable: true
+          name: El Colesterol
+          track_number: 1
+          type: track
+          uri: spotify:track:5pob8OaX5jErMu01v1LlRK
+    isrc:

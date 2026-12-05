@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: f0654b98-6454-4827-9ee0-79c4e5cadf43
       recordings:
-      - "57ac5dda-a71f-459c-bb6b-053ebc1a080b"
-      - "d53370be-45e1-4735-bf5c-b0d53ca2d399"
+      - 57ac5dda-a71f-459c-bb6b-053ebc1a080b
+      - d53370be-45e1-4735-bf5c-b0d53ca2d399
       score: 0.96113527
     status: ok
   path: /data/Music/Sexion d'assaut/L'École des points vitaux [2010]/02 - Casquette a l'envers.mp3
@@ -45,3 +45,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2010-02-15'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2x1n4oRYr2Ug6XfeOeO6Fl
+    trackId: 2x1n4oRYr2Ug6XfeOeO6Fl
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Casquette%20a%20l%27envers%22%20artist%3A%22Sexion%20d%27Assaut%22%20album%3A%22L%27%C3%89cole%20des%20points%20vitaux%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4vnmifnGOeRXfNTRtgd4Tj
+              href: https://api.spotify.com/v1/artists/4vnmifnGOeRXfNTRtgd4Tj
+              id: 4vnmifnGOeRXfNTRtgd4Tj
+              name: Sexion d'Assaut
+              type: artist
+              uri: spotify:artist:4vnmifnGOeRXfNTRtgd4Tj
+            external_urls:
+              spotify: https://open.spotify.com/album/30ETe6QlIWVL2XProxM1GY
+            href: https://api.spotify.com/v1/albums/30ETe6QlIWVL2XProxM1GY
+            id: 30ETe6QlIWVL2XProxM1GY
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27399d53d8504478066f858f544
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0299d53d8504478066f858f544
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485199d53d8504478066f858f544
+            is_playable: true
+            name: L'école des points vitaux
+            release_date: '2010-03-29'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:30ETe6QlIWVL2XProxM1GY
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4vnmifnGOeRXfNTRtgd4Tj
+            href: https://api.spotify.com/v1/artists/4vnmifnGOeRXfNTRtgd4Tj
+            id: 4vnmifnGOeRXfNTRtgd4Tj
+            name: Sexion d'Assaut
+            type: artist
+            uri: spotify:artist:4vnmifnGOeRXfNTRtgd4Tj
+          disc_number: 1
+          duration_ms: 283866
+          explicit: false
+          external_ids:
+            isrc: FR7U61000011
+          external_urls:
+            spotify: https://open.spotify.com/track/2x1n4oRYr2Ug6XfeOeO6Fl
+          href: https://api.spotify.com/v1/tracks/2x1n4oRYr2Ug6XfeOeO6Fl
+          id: 2x1n4oRYr2Ug6XfeOeO6Fl
+          is_local: false
+          is_playable: true
+          name: Casquette à l'envers
+          track_number: 2
+          type: track
+          uri: spotify:track:2x1n4oRYr2Ug6XfeOeO6Fl
+    isrc:

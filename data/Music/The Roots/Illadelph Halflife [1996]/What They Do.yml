@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 0cde88ce-b54e-476d-a59e-389429582f4e
       recordings:
-      - "2e9cf37e-af70-4373-bda8-59c38bb0c026"
-      - "9812225c-f51d-4d94-b621-752835bdd0e1"
+      - 2e9cf37e-af70-4373-bda8-59c38bb0c026
+      - 9812225c-f51d-4d94-b621-752835bdd0e1
       score: 0.95315796
     status: ok
   path: /data/Music/The Roots/Illadelph Halflife [1996]/What They Do.mp3
@@ -45,3 +45,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2005-11-15'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1B53Y95tPd4ah4FExO0egE
+    trackId: 1B53Y95tPd4ah4FExO0egE
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22What%20They%20Do%22%20artist%3A%22The%20Roots%22%20album%3A%22Illadelph%20Halflife%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/78xUyw6FkVZrRAtziFdtdu
+              href: https://api.spotify.com/v1/artists/78xUyw6FkVZrRAtziFdtdu
+              id: 78xUyw6FkVZrRAtziFdtdu
+              name: The Roots
+              type: artist
+              uri: spotify:artist:78xUyw6FkVZrRAtziFdtdu
+            external_urls:
+              spotify: https://open.spotify.com/album/4hkERQVrmM9JQ9g2eie2tL
+            href: https://api.spotify.com/v1/albums/4hkERQVrmM9JQ9g2eie2tL
+            id: 4hkERQVrmM9JQ9g2eie2tL
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730d8b1d7869e62f341e528e38
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020d8b1d7869e62f341e528e38
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510d8b1d7869e62f341e528e38
+            is_playable: true
+            name: Illadelph Halflife
+            release_date: '1996-09-24'
+            release_date_precision: day
+            total_tracks: 20
+            type: album
+            uri: spotify:album:4hkERQVrmM9JQ9g2eie2tL
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/78xUyw6FkVZrRAtziFdtdu
+            href: https://api.spotify.com/v1/artists/78xUyw6FkVZrRAtziFdtdu
+            id: 78xUyw6FkVZrRAtziFdtdu
+            name: The Roots
+            type: artist
+            uri: spotify:artist:78xUyw6FkVZrRAtziFdtdu
+          disc_number: 1
+          duration_ms: 357200
+          explicit: true
+          external_ids:
+            isrc: USGF19697214
+          external_urls:
+            spotify: https://open.spotify.com/track/1B53Y95tPd4ah4FExO0egE
+          href: https://api.spotify.com/v1/tracks/1B53Y95tPd4ah4FExO0egE
+          id: 1B53Y95tPd4ah4FExO0egE
+          is_local: false
+          is_playable: true
+          name: What They Do
+          track_number: 8
+          type: track
+          uri: spotify:track:1B53Y95tPd4ah4FExO0egE
+    isrc:

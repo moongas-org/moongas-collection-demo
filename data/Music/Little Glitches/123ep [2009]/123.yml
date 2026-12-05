@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: e5326af7-77c8-47ab-8e03-746f4e1e068b
       recordings:
-      - "d27487f6-9367-4e67-ad48-e4eb55eb0c34"
+      - d27487f6-9367-4e67-ad48-e4eb55eb0c34
       score: 0.95071864
     status: ok
   path: /data/Music/Little Glitches/123ep [2009]/123.mp3
@@ -37,3 +37,606 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2mvBxK1ETGj5nguG6cDaax
+    trackId: 2mvBxK1ETGj5nguG6cDaax
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=123%20Little%20Glitches&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=123%20Little%20Glitches&type=track
+        offset: 0
+        previous:
+        total: 696
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0YrtvWJMgSdVrk3SfNjTbx
+              href: https://api.spotify.com/v1/artists/0YrtvWJMgSdVrk3SfNjTbx
+              id: 0YrtvWJMgSdVrk3SfNjTbx
+              name: Death Cab for Cutie
+              type: artist
+              uri: spotify:artist:0YrtvWJMgSdVrk3SfNjTbx
+            external_urls:
+              spotify: https://open.spotify.com/album/6BK3muExDOuk0VnyMn9NVw
+            href: https://api.spotify.com/v1/albums/6BK3muExDOuk0VnyMn9NVw
+            id: 6BK3muExDOuk0VnyMn9NVw
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27343aafb2edd88b9447f49337d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0243aafb2edd88b9447f49337d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485143aafb2edd88b9447f49337d
+            is_playable: true
+            name: Kintsugi
+            release_date: '2015-03-27'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:6BK3muExDOuk0VnyMn9NVw
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0YrtvWJMgSdVrk3SfNjTbx
+            href: https://api.spotify.com/v1/artists/0YrtvWJMgSdVrk3SfNjTbx
+            id: 0YrtvWJMgSdVrk3SfNjTbx
+            name: Death Cab for Cutie
+            type: artist
+            uri: spotify:artist:0YrtvWJMgSdVrk3SfNjTbx
+          disc_number: 1
+          duration_ms: 258226
+          explicit: false
+          external_ids:
+            isrc: USAT21500034
+          external_urls:
+            spotify: https://open.spotify.com/track/2mvBxK1ETGj5nguG6cDaax
+          href: https://api.spotify.com/v1/tracks/2mvBxK1ETGj5nguG6cDaax
+          id: 2mvBxK1ETGj5nguG6cDaax
+          is_local: false
+          is_playable: true
+          name: Little Wanderer
+          track_number: 4
+          type: track
+          uri: spotify:track:2mvBxK1ETGj5nguG6cDaax
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/15JWJu72hLPUmB0L2RMusu
+              href: https://api.spotify.com/v1/artists/15JWJu72hLPUmB0L2RMusu
+              id: 15JWJu72hLPUmB0L2RMusu
+              name: HEART OF WOMAN
+              type: artist
+              uri: spotify:artist:15JWJu72hLPUmB0L2RMusu
+            external_urls:
+              spotify: https://open.spotify.com/album/3dIBf1UINBHGMOWdnJWoEi
+            href: https://api.spotify.com/v1/albums/3dIBf1UINBHGMOWdnJWoEi
+            id: 3dIBf1UINBHGMOWdnJWoEi
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737cba2a21640f2157b900f3b4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027cba2a21640f2157b900f3b4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517cba2a21640f2157b900f3b4
+            is_playable: true
+            name: ETERNAL FADE
+            release_date: '2026-11-05'
+            release_date_precision: day
+            total_tracks: 6
+            type: album
+            uri: spotify:album:3dIBf1UINBHGMOWdnJWoEi
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/15JWJu72hLPUmB0L2RMusu
+            href: https://api.spotify.com/v1/artists/15JWJu72hLPUmB0L2RMusu
+            id: 15JWJu72hLPUmB0L2RMusu
+            name: HEART OF WOMAN
+            type: artist
+            uri: spotify:artist:15JWJu72hLPUmB0L2RMusu
+          disc_number: 1
+          duration_ms: 152000
+          explicit: false
+          external_ids:
+            isrc: KRA492601003
+          external_urls:
+            spotify: https://open.spotify.com/track/2jGDKi45v01QG0rmH4Oelr
+          href: https://api.spotify.com/v1/tracks/2jGDKi45v01QG0rmH4Oelr
+          id: 2jGDKi45v01QG0rmH4Oelr
+          is_local: false
+          is_playable: true
+          name: Find U
+          track_number: 6
+          type: track
+          uri: spotify:track:2jGDKi45v01QG0rmH4Oelr
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6Wo87ts01m0Wa1IXkK17Ze
+              href: https://api.spotify.com/v1/artists/6Wo87ts01m0Wa1IXkK17Ze
+              id: 6Wo87ts01m0Wa1IXkK17Ze
+              name: Wire Savage
+              type: artist
+              uri: spotify:artist:6Wo87ts01m0Wa1IXkK17Ze
+            external_urls:
+              spotify: https://open.spotify.com/album/1ZOYEUBUH69mGXD9rDNzn8
+            href: https://api.spotify.com/v1/albums/1ZOYEUBUH69mGXD9rDNzn8
+            id: 1ZOYEUBUH69mGXD9rDNzn8
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739a8c7ff25a53bb5da9d530e7
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029a8c7ff25a53bb5da9d530e7
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519a8c7ff25a53bb5da9d530e7
+            is_playable: true
+            name: Shark
+            release_date: '2023-03-10'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:1ZOYEUBUH69mGXD9rDNzn8
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6Wo87ts01m0Wa1IXkK17Ze
+            href: https://api.spotify.com/v1/artists/6Wo87ts01m0Wa1IXkK17Ze
+            id: 6Wo87ts01m0Wa1IXkK17Ze
+            name: Wire Savage
+            type: artist
+            uri: spotify:artist:6Wo87ts01m0Wa1IXkK17Ze
+          disc_number: 1
+          duration_ms: 96008
+          explicit: true
+          external_ids:
+            isrc: QZES62384462
+          external_urls:
+            spotify: https://open.spotify.com/track/5EoiFfmablhyLcVmBnGomL
+          href: https://api.spotify.com/v1/tracks/5EoiFfmablhyLcVmBnGomL
+          id: 5EoiFfmablhyLcVmBnGomL
+          is_local: false
+          is_playable: true
+          name: Shark
+          track_number: 1
+          type: track
+          uri: spotify:track:5EoiFfmablhyLcVmBnGomL
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2Oxc6Ri7ngvp6nxl97AMVZ
+              href: https://api.spotify.com/v1/artists/2Oxc6Ri7ngvp6nxl97AMVZ
+              id: 2Oxc6Ri7ngvp6nxl97AMVZ
+              name: Ben Dearie
+              type: artist
+              uri: spotify:artist:2Oxc6Ri7ngvp6nxl97AMVZ
+            external_urls:
+              spotify: https://open.spotify.com/album/2ElcxGao9HYMVYyIOXWTjP
+            href: https://api.spotify.com/v1/albums/2ElcxGao9HYMVYyIOXWTjP
+            id: 2ElcxGao9HYMVYyIOXWTjP
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734eec419745efbf2b6f54fa1a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024eec419745efbf2b6f54fa1a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514eec419745efbf2b6f54fa1a
+            is_playable: true
+            name: Proof It's A Machine
+            release_date: '2026-03-27'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:2ElcxGao9HYMVYyIOXWTjP
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2Oxc6Ri7ngvp6nxl97AMVZ
+            href: https://api.spotify.com/v1/artists/2Oxc6Ri7ngvp6nxl97AMVZ
+            id: 2Oxc6Ri7ngvp6nxl97AMVZ
+            name: Ben Dearie
+            type: artist
+            uri: spotify:artist:2Oxc6Ri7ngvp6nxl97AMVZ
+          disc_number: 1
+          duration_ms: 159316
+          explicit: false
+          external_ids:
+            isrc: QZMER2614692
+          external_urls:
+            spotify: https://open.spotify.com/track/0mos5RC6rMhXIyKQTXhHGm
+          href: https://api.spotify.com/v1/tracks/0mos5RC6rMhXIyKQTXhHGm
+          id: 0mos5RC6rMhXIyKQTXhHGm
+          is_local: false
+          is_playable: true
+          name: Proof It's A Machine
+          track_number: 1
+          type: track
+          uri: spotify:track:0mos5RC6rMhXIyKQTXhHGm
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6chWbUfdu6ibyaCXM1w8kQ
+              href: https://api.spotify.com/v1/artists/6chWbUfdu6ibyaCXM1w8kQ
+              id: 6chWbUfdu6ibyaCXM1w8kQ
+              name: Forrest.
+              type: artist
+              uri: spotify:artist:6chWbUfdu6ibyaCXM1w8kQ
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ
+              href: https://api.spotify.com/v1/artists/1scVfBymTr3CeZ4imMj1QJ
+              id: 1scVfBymTr3CeZ4imMj1QJ
+              name: Forrest Frank
+              type: artist
+              uri: spotify:artist:1scVfBymTr3CeZ4imMj1QJ
+            external_urls:
+              spotify: https://open.spotify.com/album/0N8aFQLSzan3WfsyEnRjQ8
+            href: https://api.spotify.com/v1/albums/0N8aFQLSzan3WfsyEnRjQ8
+            id: 0N8aFQLSzan3WfsyEnRjQ8
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ceb79756bd85c72f1eb61193
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ceb79756bd85c72f1eb61193
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ceb79756bd85c72f1eb61193
+            is_playable: true
+            name: '1234'
+            release_date: '2022-08-12'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:0N8aFQLSzan3WfsyEnRjQ8
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6chWbUfdu6ibyaCXM1w8kQ
+            href: https://api.spotify.com/v1/artists/6chWbUfdu6ibyaCXM1w8kQ
+            id: 6chWbUfdu6ibyaCXM1w8kQ
+            name: Forrest.
+            type: artist
+            uri: spotify:artist:6chWbUfdu6ibyaCXM1w8kQ
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1scVfBymTr3CeZ4imMj1QJ
+            href: https://api.spotify.com/v1/artists/1scVfBymTr3CeZ4imMj1QJ
+            id: 1scVfBymTr3CeZ4imMj1QJ
+            name: Forrest Frank
+            type: artist
+            uri: spotify:artist:1scVfBymTr3CeZ4imMj1QJ
+          disc_number: 1
+          duration_ms: 169868
+          explicit: false
+          external_ids:
+            isrc: QZMEQ2212703
+          external_urls:
+            spotify: https://open.spotify.com/track/15uR6InJEo9zyl9DgVQTz0
+          href: https://api.spotify.com/v1/tracks/15uR6InJEo9zyl9DgVQTz0
+          id: 15uR6InJEo9zyl9DgVQTz0
+          is_local: false
+          is_playable: true
+          name: '1234'
+          track_number: 1
+          type: track
+          uri: spotify:track:15uR6InJEo9zyl9DgVQTz0
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0zb6eacvSMK7zQfC6rjSae
+              href: https://api.spotify.com/v1/artists/0zb6eacvSMK7zQfC6rjSae
+              id: 0zb6eacvSMK7zQfC6rjSae
+              name: (un)familiar.
+              type: artist
+              uri: spotify:artist:0zb6eacvSMK7zQfC6rjSae
+            - external_urls:
+                spotify: https://open.spotify.com/artist/079cEjjSpv5dOLH5xsGdvN
+              href: https://api.spotify.com/v1/artists/079cEjjSpv5dOLH5xsGdvN
+              id: 079cEjjSpv5dOLH5xsGdvN
+              name: STOMACH BOOK
+              type: artist
+              uri: spotify:artist:079cEjjSpv5dOLH5xsGdvN
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6LTjT8gzwzRqatvxLu1gpJ
+              href: https://api.spotify.com/v1/artists/6LTjT8gzwzRqatvxLu1gpJ
+              id: 6LTjT8gzwzRqatvxLu1gpJ
+              name: death do us apart
+              type: artist
+              uri: spotify:artist:6LTjT8gzwzRqatvxLu1gpJ
+            external_urls:
+              spotify: https://open.spotify.com/album/4cs2qJ046HIcL9Mqd4Mdmj
+            href: https://api.spotify.com/v1/albums/4cs2qJ046HIcL9Mqd4Mdmj
+            id: 4cs2qJ046HIcL9Mqd4Mdmj
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27375cabbdc5ade4aca9a13d185
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0275cabbdc5ade4aca9a13d185
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485175cabbdc5ade4aca9a13d185
+            is_playable: true
+            name: 123 (the longest dream)
+            release_date: '2025-07-22'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:4cs2qJ046HIcL9Mqd4Mdmj
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0zb6eacvSMK7zQfC6rjSae
+            href: https://api.spotify.com/v1/artists/0zb6eacvSMK7zQfC6rjSae
+            id: 0zb6eacvSMK7zQfC6rjSae
+            name: (un)familiar.
+            type: artist
+            uri: spotify:artist:0zb6eacvSMK7zQfC6rjSae
+          - external_urls:
+              spotify: https://open.spotify.com/artist/079cEjjSpv5dOLH5xsGdvN
+            href: https://api.spotify.com/v1/artists/079cEjjSpv5dOLH5xsGdvN
+            id: 079cEjjSpv5dOLH5xsGdvN
+            name: STOMACH BOOK
+            type: artist
+            uri: spotify:artist:079cEjjSpv5dOLH5xsGdvN
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6LTjT8gzwzRqatvxLu1gpJ
+            href: https://api.spotify.com/v1/artists/6LTjT8gzwzRqatvxLu1gpJ
+            id: 6LTjT8gzwzRqatvxLu1gpJ
+            name: death do us apart
+            type: artist
+            uri: spotify:artist:6LTjT8gzwzRqatvxLu1gpJ
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6lVUWhNB7hIUznWHCNww6D
+            href: https://api.spotify.com/v1/artists/6lVUWhNB7hIUznWHCNww6D
+            id: 6lVUWhNB7hIUznWHCNww6D
+            name: zombAe
+            type: artist
+            uri: spotify:artist:6lVUWhNB7hIUznWHCNww6D
+          disc_number: 1
+          duration_ms: 213214
+          explicit: true
+          external_ids:
+            isrc: QZZ4J2502662
+          external_urls:
+            spotify: https://open.spotify.com/track/6XiU3wbMaKkL9vYYj9EgjM
+          href: https://api.spotify.com/v1/tracks/6XiU3wbMaKkL9vYYj9EgjM
+          id: 6XiU3wbMaKkL9vYYj9EgjM
+          is_local: false
+          is_playable: true
+          name: 123 (the longest dream)
+          track_number: 1
+          type: track
+          uri: spotify:track:6XiU3wbMaKkL9vYYj9EgjM
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2rLGlNI6htigNxx172qxLu
+              href: https://api.spotify.com/v1/artists/2rLGlNI6htigNxx172qxLu
+              id: 2rLGlNI6htigNxx172qxLu
+              name: Jane Remover
+              type: artist
+              uri: spotify:artist:2rLGlNI6htigNxx172qxLu
+            external_urls:
+              spotify: https://open.spotify.com/album/21b4cDNse2AMpj94ykfuON
+            href: https://api.spotify.com/v1/albums/21b4cDNse2AMpj94ykfuON
+            id: 21b4cDNse2AMpj94ykfuON
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ab0d83b752dcf9f2a7ddd51b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ab0d83b752dcf9f2a7ddd51b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ab0d83b752dcf9f2a7ddd51b
+            is_playable: true
+            name: Revengeseekerz
+            release_date: '2025-04-04'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:21b4cDNse2AMpj94ykfuON
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2rLGlNI6htigNxx172qxLu
+            href: https://api.spotify.com/v1/artists/2rLGlNI6htigNxx172qxLu
+            id: 2rLGlNI6htigNxx172qxLu
+            name: Jane Remover
+            type: artist
+            uri: spotify:artist:2rLGlNI6htigNxx172qxLu
+          disc_number: 1
+          duration_ms: 200571
+          explicit: true
+          external_ids:
+            isrc: QM24S2501671
+          external_urls:
+            spotify: https://open.spotify.com/track/5XNf2R7PzOkaBKeaBUREJS
+          href: https://api.spotify.com/v1/tracks/5XNf2R7PzOkaBKeaBUREJS
+          id: 5XNf2R7PzOkaBKeaBUREJS
+          is_local: false
+          is_playable: true
+          name: Fadeoutz
+          track_number: 9
+          type: track
+          uri: spotify:track:5XNf2R7PzOkaBKeaBUREJS
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs
+              href: https://api.spotify.com/v1/artists/6USv9qhCn6zfxlBQIYJ9qs
+              id: 6USv9qhCn6zfxlBQIYJ9qs
+              name: Dominic Fike
+              type: artist
+              uri: spotify:artist:6USv9qhCn6zfxlBQIYJ9qs
+            external_urls:
+              spotify: https://open.spotify.com/album/2qwv7hNjSGfLarHY2adeq9
+            href: https://api.spotify.com/v1/albums/2qwv7hNjSGfLarHY2adeq9
+            id: 2qwv7hNjSGfLarHY2adeq9
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730297fb98f81fc0b611fcf71d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020297fb98f81fc0b611fcf71d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510297fb98f81fc0b611fcf71d
+            is_playable: true
+            name: 14 minutes
+            release_date: '2024-05-03'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:2qwv7hNjSGfLarHY2adeq9
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6USv9qhCn6zfxlBQIYJ9qs
+            href: https://api.spotify.com/v1/artists/6USv9qhCn6zfxlBQIYJ9qs
+            id: 6USv9qhCn6zfxlBQIYJ9qs
+            name: Dominic Fike
+            type: artist
+            uri: spotify:artist:6USv9qhCn6zfxlBQIYJ9qs
+          disc_number: 1
+          duration_ms: 121630
+          explicit: false
+          external_ids:
+            isrc: USQX92401823
+          external_urls:
+            spotify: https://open.spotify.com/track/4w1esviQOM4f8uZ6RuAjyY
+          href: https://api.spotify.com/v1/tracks/4w1esviQOM4f8uZ6RuAjyY
+          id: 4w1esviQOM4f8uZ6RuAjyY
+          is_local: false
+          is_playable: true
+          name: 1.23.23
+          track_number: 3
+          type: track
+          uri: spotify:track:4w1esviQOM4f8uZ6RuAjyY
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5z7xdpbXj89aCS7YtzGfXN
+              href: https://api.spotify.com/v1/artists/5z7xdpbXj89aCS7YtzGfXN
+              id: 5z7xdpbXj89aCS7YtzGfXN
+              name: Glytch da Rip
+              type: artist
+              uri: spotify:artist:5z7xdpbXj89aCS7YtzGfXN
+            external_urls:
+              spotify: https://open.spotify.com/album/3qGUirNy61nS0yfLVFqv8F
+            href: https://api.spotify.com/v1/albums/3qGUirNy61nS0yfLVFqv8F
+            id: 3qGUirNy61nS0yfLVFqv8F
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ecd04072c0ce61ed948d74e3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ecd04072c0ce61ed948d74e3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ecd04072c0ce61ed948d74e3
+            is_playable: true
+            name: Perfect Opponent
+            release_date: '2026-02-03'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:3qGUirNy61nS0yfLVFqv8F
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5z7xdpbXj89aCS7YtzGfXN
+            href: https://api.spotify.com/v1/artists/5z7xdpbXj89aCS7YtzGfXN
+            id: 5z7xdpbXj89aCS7YtzGfXN
+            name: Glytch da Rip
+            type: artist
+            uri: spotify:artist:5z7xdpbXj89aCS7YtzGfXN
+          disc_number: 1
+          duration_ms: 204409
+          explicit: true
+          external_ids:
+            isrc: USCGJ2635554
+          external_urls:
+            spotify: https://open.spotify.com/track/71aGiGLN7rtDxb2IqE8Zam
+          href: https://api.spotify.com/v1/tracks/71aGiGLN7rtDxb2IqE8Zam
+          id: 71aGiGLN7rtDxb2IqE8Zam
+          is_local: false
+          is_playable: true
+          name: Perfect Opponent
+          track_number: 1
+          type: track
+          uri: spotify:track:71aGiGLN7rtDxb2IqE8Zam
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6zZOej9tlh1UT6oYwUB8D6
+              href: https://api.spotify.com/v1/artists/6zZOej9tlh1UT6oYwUB8D6
+              id: 6zZOej9tlh1UT6oYwUB8D6
+              name: GWSTREAMS
+              type: artist
+              uri: spotify:artist:6zZOej9tlh1UT6oYwUB8D6
+            external_urls:
+              spotify: https://open.spotify.com/album/3qDNac4mQhSItnWGJlOpZN
+            href: https://api.spotify.com/v1/albums/3qDNac4mQhSItnWGJlOpZN
+            id: 3qDNac4mQhSItnWGJlOpZN
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273838cbca195255b3b2685a4ec
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02838cbca195255b3b2685a4ec
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851838cbca195255b3b2685a4ec
+            is_playable: true
+            name: Snapshots of a Mess
+            release_date: '2026-02-04'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:3qDNac4mQhSItnWGJlOpZN
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6zZOej9tlh1UT6oYwUB8D6
+            href: https://api.spotify.com/v1/artists/6zZOej9tlh1UT6oYwUB8D6
+            id: 6zZOej9tlh1UT6oYwUB8D6
+            name: GWSTREAMS
+            type: artist
+            uri: spotify:artist:6zZOej9tlh1UT6oYwUB8D6
+          disc_number: 1
+          duration_ms: 184957
+          explicit: false
+          external_ids:
+            isrc: CH6542622735
+          external_urls:
+            spotify: https://open.spotify.com/track/3YkMZJBzac72cSZQ6MZFpD
+          href: https://api.spotify.com/v1/tracks/3YkMZJBzac72cSZQ6MZFpD
+          id: 3YkMZJBzac72cSZQ6MZFpD
+          is_local: false
+          is_playable: true
+          name: Why Is It so Beautiful?
+          track_number: 7
+          type: track
+          uri: spotify:track:3YkMZJBzac72cSZQ6MZFpD
+    isrc:

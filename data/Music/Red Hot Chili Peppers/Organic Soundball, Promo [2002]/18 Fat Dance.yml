@@ -13,9 +13,9 @@ mediaFileData:
     results:
     - id: 7547e367-08ab-4485-bf5a-71a225d3e555
       recordings:
-      - "5d0d678a-bcc1-4cf5-a855-9d36f4cfee0e"
-      - "78f78f82-eeba-4780-a49b-8271fa985652"
-      - "d6acf2b0-5d9a-4d31-a220-913c21239d70"
+      - 5d0d678a-bcc1-4cf5-a855-9d36f4cfee0e
+      - 78f78f82-eeba-4780-a49b-8271fa985652
+      - d6acf2b0-5d9a-4d31-a220-913c21239d70
       score: 1.0
     status: ok
   path: /data/Music/Red Hot Chili Peppers/Organic Soundball, Promo [2002]/18 Fat Dance.mp3
@@ -53,3 +53,71 @@ trackIdData:
       video: false
       disambiguation: unreleased studio track from the unmastered Californication demo
       firstReleaseDate: '2002'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3BW34zpQNgRUwuQ4eUyzMN
+    trackId: 3BW34zpQNgRUwuQ4eUyzMN
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Fat%20Dance%22%20artist%3A%22Red%20Hot%20Chili%20Peppers%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/2Y9IRtehByVkegoD7TcLfi
+            href: https://api.spotify.com/v1/albums/2Y9IRtehByVkegoD7TcLfi
+            id: 2Y9IRtehByVkegoD7TcLfi
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27394d08ab63e57b0cae74e8595
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0294d08ab63e57b0cae74e8595
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485194d08ab63e57b0cae74e8595
+            is_playable: true
+            name: Californication (Deluxe Edition)
+            release_date: '1999-06-08'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:2Y9IRtehByVkegoD7TcLfi
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 220499
+          explicit: false
+          external_ids:
+            isrc: USWB10601124
+          external_urls:
+            spotify: https://open.spotify.com/track/3BW34zpQNgRUwuQ4eUyzMN
+          href: https://api.spotify.com/v1/tracks/3BW34zpQNgRUwuQ4eUyzMN
+          id: 3BW34zpQNgRUwuQ4eUyzMN
+          is_local: false
+          is_playable: true
+          name: Fat Dance - 2006 Remaster
+          track_number: 16
+          type: track
+          uri: spotify:track:3BW34zpQNgRUwuQ4eUyzMN
+    isrc:

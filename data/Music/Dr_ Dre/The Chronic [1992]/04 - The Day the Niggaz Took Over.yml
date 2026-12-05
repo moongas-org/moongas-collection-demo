@@ -25,3 +25,92 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '1999'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4hk5l9HA43xFO0fFOh2hTt
+    trackId: 4hk5l9HA43xFO0fFOh2hTt
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSIR19200848&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6DPYiyq5kWVQS4RGwxzPC7
+              href: https://api.spotify.com/v1/artists/6DPYiyq5kWVQS4RGwxzPC7
+              id: 6DPYiyq5kWVQS4RGwxzPC7
+              name: Dr. Dre
+              type: artist
+              uri: spotify:artist:6DPYiyq5kWVQS4RGwxzPC7
+            external_urls:
+              spotify: https://open.spotify.com/album/2V5rhszUpCudPcb01zevOt
+            href: https://api.spotify.com/v1/albums/2V5rhszUpCudPcb01zevOt
+            id: 2V5rhszUpCudPcb01zevOt
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739710731c9d7baec635f1bab1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029710731c9d7baec635f1bab1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519710731c9d7baec635f1bab1
+            is_playable: true
+            name: The Chronic
+            release_date: '1992-12-15'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:2V5rhszUpCudPcb01zevOt
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6DPYiyq5kWVQS4RGwxzPC7
+            href: https://api.spotify.com/v1/artists/6DPYiyq5kWVQS4RGwxzPC7
+            id: 6DPYiyq5kWVQS4RGwxzPC7
+            name: Dr. Dre
+            type: artist
+            uri: spotify:artist:6DPYiyq5kWVQS4RGwxzPC7
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5MQIo1YqabUyOjWBzRqPSA
+            href: https://api.spotify.com/v1/artists/5MQIo1YqabUyOjWBzRqPSA
+            id: 5MQIo1YqabUyOjWBzRqPSA
+            name: Daz
+            type: artist
+            uri: spotify:artist:5MQIo1YqabUyOjWBzRqPSA
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7hJcb9fa4alzcOq3EaNPoG
+            href: https://api.spotify.com/v1/artists/7hJcb9fa4alzcOq3EaNPoG
+            id: 7hJcb9fa4alzcOq3EaNPoG
+            name: Snoop Dogg
+            type: artist
+            uri: spotify:artist:7hJcb9fa4alzcOq3EaNPoG
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3drEaBmm4UexsiDfz5AzXV
+            href: https://api.spotify.com/v1/artists/3drEaBmm4UexsiDfz5AzXV
+            id: 3drEaBmm4UexsiDfz5AzXV
+            name: RBX
+            type: artist
+            uri: spotify:artist:3drEaBmm4UexsiDfz5AzXV
+          disc_number: 1
+          duration_ms: 273066
+          explicit: true
+          external_ids:
+            isrc: USIR19200848
+          external_urls:
+            spotify: https://open.spotify.com/track/4hk5l9HA43xFO0fFOh2hTt
+          href: https://api.spotify.com/v1/tracks/4hk5l9HA43xFO0fFOh2hTt
+          id: 4hk5l9HA43xFO0fFOh2hTt
+          is_local: false
+          is_playable: true
+          name: The Day The Niggaz Took Over
+          track_number: 4
+          type: track
+          uri: spotify:track:4hk5l9HA43xFO0fFOh2hTt
+    isrc: USIR19200848

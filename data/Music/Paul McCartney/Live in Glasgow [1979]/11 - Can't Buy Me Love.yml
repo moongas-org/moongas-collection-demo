@@ -183,3 +183,788 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2014'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6BWGrLzrgYfM5PVZzbpLhW
+    trackId: 6BWGrLzrgYfM5PVZzbpLhW
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Can%27t%20Buy%20Me%20Love%22%20artist%3A%22Paul%20McCartney%22&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=track%3A%22Can%27t%20Buy%20Me%20Love%22%20artist%3A%22Paul%20McCartney%22&type=track
+        offset: 0
+        previous:
+        total: 15
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB
+              href: https://api.spotify.com/v1/artists/4STHEaNw4mPZ2tzheohgXB
+              id: 4STHEaNw4mPZ2tzheohgXB
+              name: Paul McCartney
+              type: artist
+              uri: spotify:artist:4STHEaNw4mPZ2tzheohgXB
+            external_urls:
+              spotify: https://open.spotify.com/album/0kaRUxrggtrnJbojB8SHLZ
+            href: https://api.spotify.com/v1/albums/0kaRUxrggtrnJbojB8SHLZ
+            id: 0kaRUxrggtrnJbojB8SHLZ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273afd23952d0915fba9b595452
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02afd23952d0915fba9b595452
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851afd23952d0915fba9b595452
+            is_playable: true
+            name: Tripping The Live Fantastic
+            release_date: '1990-11-05'
+            release_date_precision: day
+            total_tracks: 37
+            type: album
+            uri: spotify:album:0kaRUxrggtrnJbojB8SHLZ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB
+            href: https://api.spotify.com/v1/artists/4STHEaNw4mPZ2tzheohgXB
+            id: 4STHEaNw4mPZ2tzheohgXB
+            name: Paul McCartney
+            type: artist
+            uri: spotify:artist:4STHEaNw4mPZ2tzheohgXB
+          disc_number: 1
+          duration_ms: 134840
+          explicit: false
+          external_ids:
+            isrc: GBCCS0700075
+          external_urls:
+            spotify: https://open.spotify.com/track/6BWGrLzrgYfM5PVZzbpLhW
+          href: https://api.spotify.com/v1/tracks/6BWGrLzrgYfM5PVZzbpLhW
+          id: 6BWGrLzrgYfM5PVZzbpLhW
+          is_local: false
+          is_playable: true
+          name: Can't Buy Me Love - Live
+          track_number: 16
+          type: track
+          uri: spotify:track:6BWGrLzrgYfM5PVZzbpLhW
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB
+              href: https://api.spotify.com/v1/artists/4STHEaNw4mPZ2tzheohgXB
+              id: 4STHEaNw4mPZ2tzheohgXB
+              name: Paul McCartney
+              type: artist
+              uri: spotify:artist:4STHEaNw4mPZ2tzheohgXB
+            external_urls:
+              spotify: https://open.spotify.com/album/0Cq6VQQvxlCkKdu4tvHCCO
+            href: https://api.spotify.com/v1/albums/0Cq6VQQvxlCkKdu4tvHCCO
+            id: 0Cq6VQQvxlCkKdu4tvHCCO
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273317c46cf23b10acb9afb3823
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02317c46cf23b10acb9afb3823
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851317c46cf23b10acb9afb3823
+            is_playable: true
+            name: Back In The World (Live)
+            release_date: '2003-05-17'
+            release_date_precision: day
+            total_tracks: 36
+            type: album
+            uri: spotify:album:0Cq6VQQvxlCkKdu4tvHCCO
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB
+            href: https://api.spotify.com/v1/artists/4STHEaNw4mPZ2tzheohgXB
+            id: 4STHEaNw4mPZ2tzheohgXB
+            name: Paul McCartney
+            type: artist
+            uri: spotify:artist:4STHEaNw4mPZ2tzheohgXB
+          disc_number: 2
+          duration_ms: 131626
+          explicit: false
+          external_ids:
+            isrc: GBCCS0201279
+          external_urls:
+            spotify: https://open.spotify.com/track/0oOU7wImVTLw8mryrVcwVV
+          href: https://api.spotify.com/v1/tracks/0oOU7wImVTLw8mryrVcwVV
+          id: 0oOU7wImVTLw8mryrVcwVV
+          is_local: false
+          is_playable: true
+          name: Can't Buy Me Love - Live
+          track_number: 11
+          type: track
+          uri: spotify:track:0oOU7wImVTLw8mryrVcwVV
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB
+              href: https://api.spotify.com/v1/artists/4STHEaNw4mPZ2tzheohgXB
+              id: 4STHEaNw4mPZ2tzheohgXB
+              name: Paul McCartney
+              type: artist
+              uri: spotify:artist:4STHEaNw4mPZ2tzheohgXB
+            external_urls:
+              spotify: https://open.spotify.com/album/0PoRrBKXrrsRTE4tyq45Xz
+            href: https://api.spotify.com/v1/albums/0PoRrBKXrrsRTE4tyq45Xz
+            id: 0PoRrBKXrrsRTE4tyq45Xz
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f33d9f3e33d4ad4a114888e0
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f33d9f3e33d4ad4a114888e0
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f33d9f3e33d4ad4a114888e0
+            is_playable: true
+            name: Back In The U.S.
+            release_date: '2003-05-17'
+            release_date_precision: day
+            total_tracks: 35
+            type: album
+            uri: spotify:album:0PoRrBKXrrsRTE4tyq45Xz
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB
+            href: https://api.spotify.com/v1/artists/4STHEaNw4mPZ2tzheohgXB
+            id: 4STHEaNw4mPZ2tzheohgXB
+            name: Paul McCartney
+            type: artist
+            uri: spotify:artist:4STHEaNw4mPZ2tzheohgXB
+          disc_number: 2
+          duration_ms: 129199
+          explicit: false
+          external_ids:
+            isrc: GBCCS0201279
+          external_urls:
+            spotify: https://open.spotify.com/track/5N8YvFgajHjxB2HzPL3zLm
+          href: https://api.spotify.com/v1/tracks/5N8YvFgajHjxB2HzPL3zLm
+          id: 5N8YvFgajHjxB2HzPL3zLm
+          is_local: false
+          is_playable: true
+          name: Can't Buy Me Love - Live
+          track_number: 8
+          type: track
+          uri: spotify:track:5N8YvFgajHjxB2HzPL3zLm
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB
+              href: https://api.spotify.com/v1/artists/4STHEaNw4mPZ2tzheohgXB
+              id: 4STHEaNw4mPZ2tzheohgXB
+              name: Paul McCartney
+              type: artist
+              uri: spotify:artist:4STHEaNw4mPZ2tzheohgXB
+            external_urls:
+              spotify: https://open.spotify.com/album/6YOsAPHR2l2DShz38cf8lW
+            href: https://api.spotify.com/v1/albums/6YOsAPHR2l2DShz38cf8lW
+            id: 6YOsAPHR2l2DShz38cf8lW
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736ff770aca5dcf0cd1432cc58
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026ff770aca5dcf0cd1432cc58
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516ff770aca5dcf0cd1432cc58
+            is_playable: true
+            name: Tripping The Live Fantastic Highlights!
+            release_date: '1990-11-12'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:6YOsAPHR2l2DShz38cf8lW
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB
+            href: https://api.spotify.com/v1/artists/4STHEaNw4mPZ2tzheohgXB
+            id: 4STHEaNw4mPZ2tzheohgXB
+            name: Paul McCartney
+            type: artist
+            uri: spotify:artist:4STHEaNw4mPZ2tzheohgXB
+          disc_number: 1
+          duration_ms: 134866
+          explicit: false
+          external_ids:
+            isrc: GBCCS0700075
+          external_urls:
+            spotify: https://open.spotify.com/track/6sI9Z2IDQjzHQOv85dwu6x
+          href: https://api.spotify.com/v1/tracks/6sI9Z2IDQjzHQOv85dwu6x
+          id: 6sI9Z2IDQjzHQOv85dwu6x
+          is_local: false
+          is_playable: true
+          name: Can't Buy Me Love - Live
+          track_number: 6
+          type: track
+          uri: spotify:track:6sI9Z2IDQjzHQOv85dwu6x
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2dO0LqDpjOdvRK9ziPHknl
+              href: https://api.spotify.com/v1/artists/2dO0LqDpjOdvRK9ziPHknl
+              id: 2dO0LqDpjOdvRK9ziPHknl
+              name: Nick Davies
+              type: artist
+              uri: spotify:artist:2dO0LqDpjOdvRK9ziPHknl
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0MvSBMGRQJY3mRwIbJsqF1
+              href: https://api.spotify.com/v1/artists/0MvSBMGRQJY3mRwIbJsqF1
+              id: 0MvSBMGRQJY3mRwIbJsqF1
+              name: Royal Philharmonic Orchestra
+              type: artist
+              uri: spotify:artist:0MvSBMGRQJY3mRwIbJsqF1
+            external_urls:
+              spotify: https://open.spotify.com/album/64osKVvYmxx14603rMd36n
+            href: https://api.spotify.com/v1/albums/64osKVvYmxx14603rMd36n
+            id: 64osKVvYmxx14603rMd36n
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273656a137ef79dbe458a69065d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02656a137ef79dbe458a69065d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851656a137ef79dbe458a69065d
+            is_playable: true
+            name: Symphonic Sgt. Pepper
+            release_date: '2011-04-05'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:64osKVvYmxx14603rMd36n
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB
+            href: https://api.spotify.com/v1/artists/4STHEaNw4mPZ2tzheohgXB
+            id: 4STHEaNw4mPZ2tzheohgXB
+            name: Paul McCartney
+            type: artist
+            uri: spotify:artist:4STHEaNw4mPZ2tzheohgXB
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0MvSBMGRQJY3mRwIbJsqF1
+            href: https://api.spotify.com/v1/artists/0MvSBMGRQJY3mRwIbJsqF1
+            id: 0MvSBMGRQJY3mRwIbJsqF1
+            name: Royal Philharmonic Orchestra
+            type: artist
+            uri: spotify:artist:0MvSBMGRQJY3mRwIbJsqF1
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2dO0LqDpjOdvRK9ziPHknl
+            href: https://api.spotify.com/v1/artists/2dO0LqDpjOdvRK9ziPHknl
+            id: 2dO0LqDpjOdvRK9ziPHknl
+            name: Nick Davies
+            type: artist
+            uri: spotify:artist:2dO0LqDpjOdvRK9ziPHknl
+          disc_number: 1
+          duration_ms: 135613
+          explicit: false
+          external_ids:
+            isrc: GBGRH0900222
+          external_urls:
+            spotify: https://open.spotify.com/track/2oqGbnuzNDIZucODuFXNs7
+          href: https://api.spotify.com/v1/tracks/2oqGbnuzNDIZucODuFXNs7
+          id: 2oqGbnuzNDIZucODuFXNs7
+          is_local: false
+          is_playable: true
+          name: Can't Buy Me Love (Arr. M. Townend)
+          track_number: 18
+          type: track
+          uri: spotify:track:2oqGbnuzNDIZucODuFXNs7
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0219k0EVewiSrrWjZDpUxU
+              href: https://api.spotify.com/v1/artists/0219k0EVewiSrrWjZDpUxU
+              id: 0219k0EVewiSrrWjZDpUxU
+              name: 1966カルテット
+              type: artist
+              uri: spotify:artist:0219k0EVewiSrrWjZDpUxU
+            external_urls:
+              spotify: https://open.spotify.com/album/7HTRkOCHolI4nWYAUvZjRF
+            href: https://api.spotify.com/v1/albums/7HTRkOCHolI4nWYAUvZjRF
+            id: 7HTRkOCHolI4nWYAUvZjRF
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273124d2c3f39b84ea21ddb396f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02124d2c3f39b84ea21ddb396f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851124d2c3f39b84ea21ddb396f
+            is_playable: true
+            name: Best of 1966 Quartet
+            release_date: '2015-06-24'
+            release_date_precision: day
+            total_tracks: 26
+            type: album
+            uri: spotify:album:7HTRkOCHolI4nWYAUvZjRF
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4x1nvY2FN8jxqAFA0DA02H
+            href: https://api.spotify.com/v1/artists/4x1nvY2FN8jxqAFA0DA02H
+            id: 4x1nvY2FN8jxqAFA0DA02H
+            name: John Lennon
+            type: artist
+            uri: spotify:artist:4x1nvY2FN8jxqAFA0DA02H
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB
+            href: https://api.spotify.com/v1/artists/4STHEaNw4mPZ2tzheohgXB
+            id: 4STHEaNw4mPZ2tzheohgXB
+            name: Paul McCartney
+            type: artist
+            uri: spotify:artist:4STHEaNw4mPZ2tzheohgXB
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0219k0EVewiSrrWjZDpUxU
+            href: https://api.spotify.com/v1/artists/0219k0EVewiSrrWjZDpUxU
+            id: 0219k0EVewiSrrWjZDpUxU
+            name: 1966カルテット
+            type: artist
+            uri: spotify:artist:0219k0EVewiSrrWjZDpUxU
+          disc_number: 1
+          duration_ms: 102586
+          explicit: false
+          external_ids:
+            isrc: JPCO01309040
+          external_urls:
+            spotify: https://open.spotify.com/track/68f3jfYvpQOfcDhNZAr9bW
+          href: https://api.spotify.com/v1/tracks/68f3jfYvpQOfcDhNZAr9bW
+          id: 68f3jfYvpQOfcDhNZAr9bW
+          is_local: false
+          is_playable: true
+          name: Can't Buy Me Love
+          track_number: 2
+          type: track
+          uri: spotify:track:68f3jfYvpQOfcDhNZAr9bW
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3YZqGxNBOlhhAETu2LrNB7
+              href: https://api.spotify.com/v1/artists/3YZqGxNBOlhhAETu2LrNB7
+              id: 3YZqGxNBOlhhAETu2LrNB7
+              name: Die 12 Cellisten der Berliner Philharmoniker
+              type: artist
+              uri: spotify:artist:3YZqGxNBOlhhAETu2LrNB7
+            - external_urls:
+                spotify: https://open.spotify.com/artist/45hO4nAJEKDyshxWYxccy7
+              href: https://api.spotify.com/v1/artists/45hO4nAJEKDyshxWYxccy7
+              id: 45hO4nAJEKDyshxWYxccy7
+              name: Antonio Bertali
+              type: artist
+              uri: spotify:artist:45hO4nAJEKDyshxWYxccy7
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2P6ygesd9xg5DPOBnda2jg
+              href: https://api.spotify.com/v1/artists/2P6ygesd9xg5DPOBnda2jg
+              id: 2P6ygesd9xg5DPOBnda2jg
+              name: Arvo Pärt
+              type: artist
+              uri: spotify:artist:2P6ygesd9xg5DPOBnda2jg
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7dsugSamBB7enWE2IrlbFg
+              href: https://api.spotify.com/v1/artists/7dsugSamBB7enWE2IrlbFg
+              id: 7dsugSamBB7enWE2IrlbFg
+              name: Astor Piazzolla
+              type: artist
+              uri: spotify:artist:7dsugSamBB7enWE2IrlbFg
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5bUj39bg0zEbRzjUEISMG9
+              href: https://api.spotify.com/v1/artists/5bUj39bg0zEbRzjUEISMG9
+              id: 5bUj39bg0zEbRzjUEISMG9
+              name: Bernard Herrmann
+              type: artist
+              uri: spotify:artist:5bUj39bg0zEbRzjUEISMG9
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3aM9H4QBnPUo6mnNVufAtN
+              href: https://api.spotify.com/v1/artists/3aM9H4QBnPUo6mnNVufAtN
+              id: 3aM9H4QBnPUo6mnNVufAtN
+              name: Bob Brookmeyer
+              type: artist
+              uri: spotify:artist:3aM9H4QBnPUo6mnNVufAtN
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4a16JEaHldo5vZuRojtGTZ
+              href: https://api.spotify.com/v1/artists/4a16JEaHldo5vZuRojtGTZ
+              id: 4a16JEaHldo5vZuRojtGTZ
+              name: Charles Trenet
+              type: artist
+              uri: spotify:artist:4a16JEaHldo5vZuRojtGTZ
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1Uff91EOsvd99rtAupatMP
+              href: https://api.spotify.com/v1/artists/1Uff91EOsvd99rtAupatMP
+              id: 1Uff91EOsvd99rtAupatMP
+              name: Claude Debussy
+              type: artist
+              uri: spotify:artist:1Uff91EOsvd99rtAupatMP
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1nIUhcKHnK6iyumRyoV68C
+              href: https://api.spotify.com/v1/artists/1nIUhcKHnK6iyumRyoV68C
+              id: 1nIUhcKHnK6iyumRyoV68C
+              name: Ennio Morricone
+              type: artist
+              uri: spotify:artist:1nIUhcKHnK6iyumRyoV68C
+            - external_urls:
+                spotify: https://open.spotify.com/artist/459INk8vcC0ebEef82WjIK
+              href: https://api.spotify.com/v1/artists/459INk8vcC0ebEef82WjIK
+              id: 459INk8vcC0ebEef82WjIK
+              name: Erik Satie
+              type: artist
+              uri: spotify:artist:459INk8vcC0ebEef82WjIK
+            external_urls:
+              spotify: https://open.spotify.com/album/5KAavk353h6AtB9il9luBf
+            href: https://api.spotify.com/v1/albums/5KAavk353h6AtB9il9luBf
+            id: 5KAavk353h6AtB9il9luBf
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736912bd6a19d1939d8a6b155b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026912bd6a19d1939d8a6b155b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516912bd6a19d1939d8a6b155b
+            is_playable: true
+            name: Moonlight Serenade
+            release_date: '2026-11-07'
+            release_date_precision: day
+            total_tracks: 62
+            type: album
+            uri: spotify:album:5KAavk353h6AtB9il9luBf
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4x1nvY2FN8jxqAFA0DA02H
+            href: https://api.spotify.com/v1/artists/4x1nvY2FN8jxqAFA0DA02H
+            id: 4x1nvY2FN8jxqAFA0DA02H
+            name: John Lennon
+            type: artist
+            uri: spotify:artist:4x1nvY2FN8jxqAFA0DA02H
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB
+            href: https://api.spotify.com/v1/artists/4STHEaNw4mPZ2tzheohgXB
+            id: 4STHEaNw4mPZ2tzheohgXB
+            name: Paul McCartney
+            type: artist
+            uri: spotify:artist:4STHEaNw4mPZ2tzheohgXB
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3YZqGxNBOlhhAETu2LrNB7
+            href: https://api.spotify.com/v1/artists/3YZqGxNBOlhhAETu2LrNB7
+            id: 3YZqGxNBOlhhAETu2LrNB7
+            name: Die 12 Cellisten der Berliner Philharmoniker
+            type: artist
+            uri: spotify:artist:3YZqGxNBOlhhAETu2LrNB7
+          disc_number: 1
+          duration_ms: 179200
+          explicit: false
+          external_ids:
+            isrc: DEA808304600
+          external_urls:
+            spotify: https://open.spotify.com/track/6CEB39OJOjdTYS94S0hs7K
+          href: https://api.spotify.com/v1/tracks/6CEB39OJOjdTYS94S0hs7K
+          id: 6CEB39OJOjdTYS94S0hs7K
+          is_local: false
+          is_playable: true
+          name: Can't Buy Me Love
+          track_number: 29
+          type: track
+          uri: spotify:track:6CEB39OJOjdTYS94S0hs7K
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2IU1vKmYuRvgLQY88abWnF
+              href: https://api.spotify.com/v1/artists/2IU1vKmYuRvgLQY88abWnF
+              id: 2IU1vKmYuRvgLQY88abWnF
+              name: Ensemble Clarinesque
+              type: artist
+              uri: spotify:artist:2IU1vKmYuRvgLQY88abWnF
+            external_urls:
+              spotify: https://open.spotify.com/album/4FM4zAVQReEmTm5ZKJZku9
+            href: https://api.spotify.com/v1/albums/4FM4zAVQReEmTm5ZKJZku9
+            id: 4FM4zAVQReEmTm5ZKJZku9
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e2bbe79856650ee57b6006f2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e2bbe79856650ee57b6006f2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e2bbe79856650ee57b6006f2
+            is_playable: true
+            name: Somebody Loves Me
+            release_date: '2020-07-24'
+            release_date_precision: day
+            total_tracks: 23
+            type: album
+            uri: spotify:album:4FM4zAVQReEmTm5ZKJZku9
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB
+            href: https://api.spotify.com/v1/artists/4STHEaNw4mPZ2tzheohgXB
+            id: 4STHEaNw4mPZ2tzheohgXB
+            name: Paul McCartney
+            type: artist
+            uri: spotify:artist:4STHEaNw4mPZ2tzheohgXB
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4x1nvY2FN8jxqAFA0DA02H
+            href: https://api.spotify.com/v1/artists/4x1nvY2FN8jxqAFA0DA02H
+            id: 4x1nvY2FN8jxqAFA0DA02H
+            name: John Lennon
+            type: artist
+            uri: spotify:artist:4x1nvY2FN8jxqAFA0DA02H
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2IU1vKmYuRvgLQY88abWnF
+            href: https://api.spotify.com/v1/artists/2IU1vKmYuRvgLQY88abWnF
+            id: 2IU1vKmYuRvgLQY88abWnF
+            name: Ensemble Clarinesque
+            type: artist
+            uri: spotify:artist:2IU1vKmYuRvgLQY88abWnF
+          disc_number: 1
+          duration_ms: 100493
+          explicit: false
+          external_ids:
+            isrc: CH1491906315
+          external_urls:
+            spotify: https://open.spotify.com/track/25bAG7fCbhCBdNyoJrZR2b
+          href: https://api.spotify.com/v1/tracks/25bAG7fCbhCBdNyoJrZR2b
+          id: 25bAG7fCbhCBdNyoJrZR2b
+          is_local: false
+          is_playable: true
+          name: Can't Buy Me Love (Arr. Tilmann Claus for Clarinet Quartet)
+          track_number: 15
+          type: track
+          uri: spotify:track:25bAG7fCbhCBdNyoJrZR2b
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1QL7yTHrdahRMpvNtn6rI2
+              href: https://api.spotify.com/v1/artists/1QL7yTHrdahRMpvNtn6rI2
+              id: 1QL7yTHrdahRMpvNtn6rI2
+              name: George Frideric Handel
+              type: artist
+              uri: spotify:artist:1QL7yTHrdahRMpvNtn6rI2
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7y97mc3bZRFXzT2szRM4L4
+              href: https://api.spotify.com/v1/artists/7y97mc3bZRFXzT2szRM4L4
+              id: 7y97mc3bZRFXzT2szRM4L4
+              name: Frédéric Chopin
+              type: artist
+              uri: spotify:artist:7y97mc3bZRFXzT2szRM4L4
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2QOIawHpSlOwXDvSqQ9YJR
+              href: https://api.spotify.com/v1/artists/2QOIawHpSlOwXDvSqQ9YJR
+              id: 2QOIawHpSlOwXDvSqQ9YJR
+              name: Antonio Vivaldi
+              type: artist
+              uri: spotify:artist:2QOIawHpSlOwXDvSqQ9YJR
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+              href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+              id: 2wOqMjp9TyABvtHdOSOTUS
+              name: Ludwig van Beethoven
+              type: artist
+              uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5aIqB5nVVvmFsvSdExz408
+              href: https://api.spotify.com/v1/artists/5aIqB5nVVvmFsvSdExz408
+              id: 5aIqB5nVVvmFsvSdExz408
+              name: Johann Sebastian Bach
+              type: artist
+              uri: spotify:artist:5aIqB5nVVvmFsvSdExz408
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4NJhFmfw43RLBLjQvxDuRS
+              href: https://api.spotify.com/v1/artists/4NJhFmfw43RLBLjQvxDuRS
+              id: 4NJhFmfw43RLBLjQvxDuRS
+              name: Wolfgang Amadeus Mozart
+              type: artist
+              uri: spotify:artist:4NJhFmfw43RLBLjQvxDuRS
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2p0UyoPfYfI76PCStuXfOP
+              href: https://api.spotify.com/v1/artists/2p0UyoPfYfI76PCStuXfOP
+              id: 2p0UyoPfYfI76PCStuXfOP
+              name: Franz Schubert
+              type: artist
+              uri: spotify:artist:2p0UyoPfYfI76PCStuXfOP
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1Uff91EOsvd99rtAupatMP
+              href: https://api.spotify.com/v1/artists/1Uff91EOsvd99rtAupatMP
+              id: 1Uff91EOsvd99rtAupatMP
+              name: Claude Debussy
+              type: artist
+              uri: spotify:artist:1Uff91EOsvd99rtAupatMP
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3MKCzCnpzw3TjUYs2v7vDA
+              href: https://api.spotify.com/v1/artists/3MKCzCnpzw3TjUYs2v7vDA
+              id: 3MKCzCnpzw3TjUYs2v7vDA
+              name: Pyotr Ilyich Tchaikovsky
+              type: artist
+              uri: spotify:artist:3MKCzCnpzw3TjUYs2v7vDA
+            - external_urls:
+                spotify: https://open.spotify.com/artist/17hR0sYHpx7VYTMRfFUOmY
+              href: https://api.spotify.com/v1/artists/17hR0sYHpx7VYTMRfFUOmY
+              id: 17hR0sYHpx7VYTMRfFUOmY
+              name: Maurice Ravel
+              type: artist
+              uri: spotify:artist:17hR0sYHpx7VYTMRfFUOmY
+            external_urls:
+              spotify: https://open.spotify.com/album/1RSf2iSHBdc2LfdYHlqNS8
+            href: https://api.spotify.com/v1/albums/1RSf2iSHBdc2LfdYHlqNS8
+            id: 1RSf2iSHBdc2LfdYHlqNS8
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27335b8a7fe128d2a06fdf5882c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0235b8a7fe128d2a06fdf5882c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485135b8a7fe128d2a06fdf5882c
+            is_playable: true
+            name: '"A Summer Journey: Bach, Mozart & more"'
+            release_date: '2026-07-16'
+            release_date_precision: day
+            total_tracks: 78
+            type: album
+            uri: spotify:album:1RSf2iSHBdc2LfdYHlqNS8
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3MKCzCnpzw3TjUYs2v7vDA
+            href: https://api.spotify.com/v1/artists/3MKCzCnpzw3TjUYs2v7vDA
+            id: 3MKCzCnpzw3TjUYs2v7vDA
+            name: Pyotr Ilyich Tchaikovsky
+            type: artist
+            uri: spotify:artist:3MKCzCnpzw3TjUYs2v7vDA
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4x1nvY2FN8jxqAFA0DA02H
+            href: https://api.spotify.com/v1/artists/4x1nvY2FN8jxqAFA0DA02H
+            id: 4x1nvY2FN8jxqAFA0DA02H
+            name: John Lennon
+            type: artist
+            uri: spotify:artist:4x1nvY2FN8jxqAFA0DA02H
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB
+            href: https://api.spotify.com/v1/artists/4STHEaNw4mPZ2tzheohgXB
+            id: 4STHEaNw4mPZ2tzheohgXB
+            name: Paul McCartney
+            type: artist
+            uri: spotify:artist:4STHEaNw4mPZ2tzheohgXB
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3hrMT5rIVrS20YswyQ6nlj
+            href: https://api.spotify.com/v1/artists/3hrMT5rIVrS20YswyQ6nlj
+            id: 3hrMT5rIVrS20YswyQ6nlj
+            name: Gavin Sutherland
+            type: artist
+            uri: spotify:artist:3hrMT5rIVrS20YswyQ6nlj
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2oQJQUIpJFFnfKvHJA0xBu
+            href: https://api.spotify.com/v1/artists/2oQJQUIpJFFnfKvHJA0xBu
+            id: 2oQJQUIpJFFnfKvHJA0xBu
+            name: The City of Prague Philharmonic Orchestra
+            type: artist
+            uri: spotify:artist:2oQJQUIpJFFnfKvHJA0xBu
+          disc_number: 1
+          duration_ms: 67840
+          explicit: false
+          external_ids:
+            isrc: GBBJY0200502
+          external_urls:
+            spotify: https://open.spotify.com/track/4Ct6yPBcuJpaCl3MwcpFj8
+          href: https://api.spotify.com/v1/tracks/4Ct6yPBcuJpaCl3MwcpFj8
+          id: 4Ct6yPBcuJpaCl3MwcpFj8
+          is_local: false
+          is_playable: true
+          name: "Beatlecracker Suite (Arr. Wilkinson): Dance of the Sugar Plum Fairy (Can't Buy Me Love)"
+          track_number: 76
+          type: track
+          uri: spotify:track:4Ct6yPBcuJpaCl3MwcpFj8
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0T8RuYrFepdPuz5Zkpyo1a
+              href: https://api.spotify.com/v1/artists/0T8RuYrFepdPuz5Zkpyo1a
+              id: 0T8RuYrFepdPuz5Zkpyo1a
+              name: Iain Sutherland Concert Orchestra
+              type: artist
+              uri: spotify:artist:0T8RuYrFepdPuz5Zkpyo1a
+            external_urls:
+              spotify: https://open.spotify.com/album/495yaV8CS9SK9zMfUyijIb
+            href: https://api.spotify.com/v1/albums/495yaV8CS9SK9zMfUyijIb
+            id: 495yaV8CS9SK9zMfUyijIb
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27390cf37b16382903ffc158bb0
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0290cf37b16382903ffc158bb0
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485190cf37b16382903ffc158bb0
+            is_playable: true
+            name: Iain Sutherland's Christmas Cracker
+            release_date: '2024-11-22'
+            release_date_precision: day
+            total_tracks: 20
+            type: album
+            uri: spotify:album:495yaV8CS9SK9zMfUyijIb
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4x1nvY2FN8jxqAFA0DA02H
+            href: https://api.spotify.com/v1/artists/4x1nvY2FN8jxqAFA0DA02H
+            id: 4x1nvY2FN8jxqAFA0DA02H
+            name: John Lennon
+            type: artist
+            uri: spotify:artist:4x1nvY2FN8jxqAFA0DA02H
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB
+            href: https://api.spotify.com/v1/artists/4STHEaNw4mPZ2tzheohgXB
+            id: 4STHEaNw4mPZ2tzheohgXB
+            name: Paul McCartney
+            type: artist
+            uri: spotify:artist:4STHEaNw4mPZ2tzheohgXB
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0T8RuYrFepdPuz5Zkpyo1a
+            href: https://api.spotify.com/v1/artists/0T8RuYrFepdPuz5Zkpyo1a
+            id: 0T8RuYrFepdPuz5Zkpyo1a
+            name: Iain Sutherland Concert Orchestra
+            type: artist
+            uri: spotify:artist:0T8RuYrFepdPuz5Zkpyo1a
+          disc_number: 1
+          duration_ms: 75600
+          explicit: false
+          external_ids:
+            isrc: USX762402911
+          external_urls:
+            spotify: https://open.spotify.com/track/6cyLQLYyvoleKIHjz7ziN2
+          href: https://api.spotify.com/v1/tracks/6cyLQLYyvoleKIHjz7ziN2
+          id: 6cyLQLYyvoleKIHjz7ziN2
+          is_local: false
+          is_playable: true
+          name: "Beatlecracker Suite (Arr. for Orchestra by Arthur Wilkinson): III. Dance of the Sugar Plum Fairy [Can't Buy Me Love]"
+          track_number: 11
+          type: track
+          uri: spotify:track:6cyLQLYyvoleKIHjz7ziN2
+    isrc:

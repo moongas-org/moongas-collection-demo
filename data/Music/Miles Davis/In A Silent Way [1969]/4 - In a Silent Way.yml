@@ -13,9 +13,9 @@ mediaFileData:
     results:
     - id: c886ea3e-4248-41d1-b6f0-03f4809e2b58
       recordings:
-      - "2a482780-cb1a-489b-98df-e6b25f55d96e"
-      - "4193e82d-e426-4e4d-a919-ffc912c22ae3"
-      - "7b3cb53a-6aa4-4e5e-8aea-8313394f2212"
+      - 2a482780-cb1a-489b-98df-e6b25f55d96e
+      - 4193e82d-e426-4e4d-a919-ffc912c22ae3
+      - 7b3cb53a-6aa4-4e5e-8aea-8313394f2212
       score: 0.9907041
     status: ok
   path: /data/Music/Miles Davis/In A Silent Way [1969]/4 - In a Silent Way.mp3
@@ -53,3 +53,233 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2008'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/54a3lHJAwce1dOKrsDPEHv
+    trackId: 54a3lHJAwce1dOKrsDPEHv
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22In%20a%20Silent%20Way%22%20artist%3A%22Miles%20Davis%22%20album%3A%22In%20A%20Silent%20Way%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 4
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0kbYTNQb4Pb1rPbbaF0pT4
+              href: https://api.spotify.com/v1/artists/0kbYTNQb4Pb1rPbbaF0pT4
+              id: 0kbYTNQb4Pb1rPbbaF0pT4
+              name: Miles Davis
+              type: artist
+              uri: spotify:artist:0kbYTNQb4Pb1rPbbaF0pT4
+            external_urls:
+              spotify: https://open.spotify.com/album/0Hs3BomCdwIWRhgT57x22T
+            href: https://api.spotify.com/v1/albums/0Hs3BomCdwIWRhgT57x22T
+            id: 0Hs3BomCdwIWRhgT57x22T
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b49905712678a33f50da4f1b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b49905712678a33f50da4f1b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b49905712678a33f50da4f1b
+            is_playable: true
+            name: In A Silent Way
+            release_date: '1969-07-30'
+            release_date_precision: day
+            total_tracks: 2
+            type: album
+            uri: spotify:album:0Hs3BomCdwIWRhgT57x22T
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0kbYTNQb4Pb1rPbbaF0pT4
+            href: https://api.spotify.com/v1/artists/0kbYTNQb4Pb1rPbbaF0pT4
+            id: 0kbYTNQb4Pb1rPbbaF0pT4
+            name: Miles Davis
+            type: artist
+            uri: spotify:artist:0kbYTNQb4Pb1rPbbaF0pT4
+          disc_number: 1
+          duration_ms: 1192849
+          explicit: false
+          external_ids:
+            isrc: USSM10202653
+          external_urls:
+            spotify: https://open.spotify.com/track/54a3lHJAwce1dOKrsDPEHv
+          href: https://api.spotify.com/v1/tracks/54a3lHJAwce1dOKrsDPEHv
+          id: 54a3lHJAwce1dOKrsDPEHv
+          is_local: false
+          is_playable: true
+          name: In a Silent Way
+          track_number: 2
+          type: track
+          uri: spotify:track:54a3lHJAwce1dOKrsDPEHv
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0kbYTNQb4Pb1rPbbaF0pT4
+              href: https://api.spotify.com/v1/artists/0kbYTNQb4Pb1rPbbaF0pT4
+              id: 0kbYTNQb4Pb1rPbbaF0pT4
+              name: Miles Davis
+              type: artist
+              uri: spotify:artist:0kbYTNQb4Pb1rPbbaF0pT4
+            external_urls:
+              spotify: https://open.spotify.com/album/6vA7hc6ySrlmsiSRNcdsey
+            href: https://api.spotify.com/v1/albums/6vA7hc6ySrlmsiSRNcdsey
+            id: 6vA7hc6ySrlmsiSRNcdsey
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b2a8b43c80aeeb8caa71a45f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b2a8b43c80aeeb8caa71a45f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b2a8b43c80aeeb8caa71a45f
+            is_playable: true
+            name: The Complete in a Silent Way Sessions
+            release_date: '1969-07-30'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:6vA7hc6ySrlmsiSRNcdsey
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0kbYTNQb4Pb1rPbbaF0pT4
+            href: https://api.spotify.com/v1/artists/0kbYTNQb4Pb1rPbbaF0pT4
+            id: 0kbYTNQb4Pb1rPbbaF0pT4
+            name: Miles Davis
+            type: artist
+            uri: spotify:artist:0kbYTNQb4Pb1rPbbaF0pT4
+          disc_number: 2
+          duration_ms: 255400
+          explicit: false
+          external_ids:
+            isrc: USSM10304093
+          external_urls:
+            spotify: https://open.spotify.com/track/09JurmiqC3O3P7so8giscX
+          href: https://api.spotify.com/v1/tracks/09JurmiqC3O3P7so8giscX
+          id: 09JurmiqC3O3P7so8giscX
+          is_local: false
+          is_playable: true
+          name: In a Silent Way - New Mix
+          track_number: 6
+          type: track
+          uri: spotify:track:09JurmiqC3O3P7so8giscX
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0kbYTNQb4Pb1rPbbaF0pT4
+              href: https://api.spotify.com/v1/artists/0kbYTNQb4Pb1rPbbaF0pT4
+              id: 0kbYTNQb4Pb1rPbbaF0pT4
+              name: Miles Davis
+              type: artist
+              uri: spotify:artist:0kbYTNQb4Pb1rPbbaF0pT4
+            external_urls:
+              spotify: https://open.spotify.com/album/6vA7hc6ySrlmsiSRNcdsey
+            href: https://api.spotify.com/v1/albums/6vA7hc6ySrlmsiSRNcdsey
+            id: 6vA7hc6ySrlmsiSRNcdsey
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b2a8b43c80aeeb8caa71a45f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b2a8b43c80aeeb8caa71a45f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b2a8b43c80aeeb8caa71a45f
+            is_playable: true
+            name: The Complete in a Silent Way Sessions
+            release_date: '1969-07-30'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:6vA7hc6ySrlmsiSRNcdsey
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0kbYTNQb4Pb1rPbbaF0pT4
+            href: https://api.spotify.com/v1/artists/0kbYTNQb4Pb1rPbbaF0pT4
+            id: 0kbYTNQb4Pb1rPbbaF0pT4
+            name: Miles Davis
+            type: artist
+            uri: spotify:artist:0kbYTNQb4Pb1rPbbaF0pT4
+          disc_number: 2
+          duration_ms: 323800
+          explicit: false
+          external_ids:
+            isrc: USSM10304092
+          external_urls:
+            spotify: https://open.spotify.com/track/7A9xJKCA6Upb7oow02qByJ
+          href: https://api.spotify.com/v1/tracks/7A9xJKCA6Upb7oow02qByJ
+          id: 7A9xJKCA6Upb7oow02qByJ
+          is_local: false
+          is_playable: true
+          name: In a Silent Way (Rehearsal) - New Mix
+          track_number: 5
+          type: track
+          uri: spotify:track:7A9xJKCA6Upb7oow02qByJ
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0kbYTNQb4Pb1rPbbaF0pT4
+              href: https://api.spotify.com/v1/artists/0kbYTNQb4Pb1rPbbaF0pT4
+              id: 0kbYTNQb4Pb1rPbbaF0pT4
+              name: Miles Davis
+              type: artist
+              uri: spotify:artist:0kbYTNQb4Pb1rPbbaF0pT4
+            external_urls:
+              spotify: https://open.spotify.com/album/6vA7hc6ySrlmsiSRNcdsey
+            href: https://api.spotify.com/v1/albums/6vA7hc6ySrlmsiSRNcdsey
+            id: 6vA7hc6ySrlmsiSRNcdsey
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b2a8b43c80aeeb8caa71a45f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b2a8b43c80aeeb8caa71a45f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b2a8b43c80aeeb8caa71a45f
+            is_playable: true
+            name: The Complete in a Silent Way Sessions
+            release_date: '1969-07-30'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:6vA7hc6ySrlmsiSRNcdsey
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0kbYTNQb4Pb1rPbbaF0pT4
+            href: https://api.spotify.com/v1/artists/0kbYTNQb4Pb1rPbbaF0pT4
+            id: 0kbYTNQb4Pb1rPbbaF0pT4
+            name: Miles Davis
+            type: artist
+            uri: spotify:artist:0kbYTNQb4Pb1rPbbaF0pT4
+          disc_number: 3
+          duration_ms: 1192600
+          explicit: false
+          external_ids:
+            isrc: USSM10304437
+          external_urls:
+            spotify: https://open.spotify.com/track/63nutFcraCxKWuHJtuvgMs
+          href: https://api.spotify.com/v1/tracks/63nutFcraCxKWuHJtuvgMs
+          id: 63nutFcraCxKWuHJtuvgMs
+          is_local: false
+          is_playable: true
+          name: In A Silent Way / It's About That Time (LP Version) - New Mix
+          track_number: 4
+          type: track
+          uri: spotify:track:63nutFcraCxKWuHJtuvgMs
+    isrc:

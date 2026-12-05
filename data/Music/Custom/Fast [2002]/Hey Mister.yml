@@ -13,12 +13,12 @@ mediaFileData:
     results:
     - id: f20fa24c-861a-4855-beb9-2301a4256087
       recordings:
-      - "09d3113e-cb42-44fd-83de-f1a57f3ddc43"
-      - "3fc0ac5a-302b-4056-9a2f-272458f6101a"
+      - 09d3113e-cb42-44fd-83de-f1a57f3ddc43
+      - 3fc0ac5a-302b-4056-9a2f-272458f6101a
       score: 0.99996704
     - id: f73dace6-6409-4825-b323-0f667d5be032
       recordings:
-      - "09d3113e-cb42-44fd-83de-f1a57f3ddc43"
+      - 09d3113e-cb42-44fd-83de-f1a57f3ddc43
       score: 0.79120517
     status: ok
   path: /data/Music/Custom/Fast [2002]/Hey Mister.mp3
@@ -49,3 +49,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: 2001-12
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3nCTTDJDD5pbvu7ZG5VBYW
+    trackId: 3nCTTDJDD5pbvu7ZG5VBYW
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Hey%20Mister%22%20artist%3A%22Custom%22%20album%3A%22Fast%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2Uk3P5NPazoyb0SRXBhRIa
+              href: https://api.spotify.com/v1/artists/2Uk3P5NPazoyb0SRXBhRIa
+              id: 2Uk3P5NPazoyb0SRXBhRIa
+              name: Custom
+              type: artist
+              uri: spotify:artist:2Uk3P5NPazoyb0SRXBhRIa
+            external_urls:
+              spotify: https://open.spotify.com/album/2QRLCjtFgqbCaBHwx5buxe
+            href: https://api.spotify.com/v1/albums/2QRLCjtFgqbCaBHwx5buxe
+            id: 2QRLCjtFgqbCaBHwx5buxe
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b49c93bf7cb7a5f120d96a88
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b49c93bf7cb7a5f120d96a88
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b49c93bf7cb7a5f120d96a88
+            is_playable: true
+            name: Fast
+            release_date: '2002-03-19'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:2QRLCjtFgqbCaBHwx5buxe
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2Uk3P5NPazoyb0SRXBhRIa
+            href: https://api.spotify.com/v1/artists/2Uk3P5NPazoyb0SRXBhRIa
+            id: 2Uk3P5NPazoyb0SRXBhRIa
+            name: Custom
+            type: artist
+            uri: spotify:artist:2Uk3P5NPazoyb0SRXBhRIa
+          disc_number: 1
+          duration_ms: 203499
+          explicit: true
+          external_ids:
+            isrc: USAD10102102
+          external_urls:
+            spotify: https://open.spotify.com/track/3nCTTDJDD5pbvu7ZG5VBYW
+          href: https://api.spotify.com/v1/tracks/3nCTTDJDD5pbvu7ZG5VBYW
+          id: 3nCTTDJDD5pbvu7ZG5VBYW
+          is_local: false
+          is_playable: true
+          name: Hey Mister
+          track_number: 2
+          type: track
+          uri: spotify:track:3nCTTDJDD5pbvu7ZG5VBYW
+    isrc:

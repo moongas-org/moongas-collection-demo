@@ -1423,3 +1423,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2003-07-22'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5DA25wIMLBTsQxmgZAuvXF
+    trackId: 5DA25wIMLBTsQxmgZAuvXF
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSRH11400441&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4TMHGUX5WI7OOm53PqSDAT
+              href: https://api.spotify.com/v1/artists/4TMHGUX5WI7OOm53PqSDAT
+              id: 4TMHGUX5WI7OOm53PqSDAT
+              name: Grateful Dead
+              type: artist
+              uri: spotify:artist:4TMHGUX5WI7OOm53PqSDAT
+            external_urls:
+              spotify: https://open.spotify.com/album/7xWKImlu9fzB1ApqoLLMiL
+            href: https://api.spotify.com/v1/albums/7xWKImlu9fzB1ApqoLLMiL
+            id: 7xWKImlu9fzB1ApqoLLMiL
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27395d07ea75cb28f75e3d0e620
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0295d07ea75cb28f75e3d0e620
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485195d07ea75cb28f75e3d0e620
+            is_playable: true
+            name: 'Wake up to Find Out: Nassau Coliseum: Uniondale; NY 3/29/1990 (Live)'
+            release_date: '2014-09-08'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:7xWKImlu9fzB1ApqoLLMiL
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4TMHGUX5WI7OOm53PqSDAT
+            href: https://api.spotify.com/v1/artists/4TMHGUX5WI7OOm53PqSDAT
+            id: 4TMHGUX5WI7OOm53PqSDAT
+            name: Grateful Dead
+            type: artist
+            uri: spotify:artist:4TMHGUX5WI7OOm53PqSDAT
+          disc_number: 1
+          duration_ms: 375853
+          explicit: false
+          external_ids:
+            isrc: USRH11400441
+          external_urls:
+            spotify: https://open.spotify.com/track/5DA25wIMLBTsQxmgZAuvXF
+          href: https://api.spotify.com/v1/tracks/5DA25wIMLBTsQxmgZAuvXF
+          id: 5DA25wIMLBTsQxmgZAuvXF
+          is_local: false
+          is_playable: true
+          name: Jack Straw - Live at Nassau Coliseum, Uniondale, New York 3/29/90
+          track_number: 1
+          type: track
+          uri: spotify:track:5DA25wIMLBTsQxmgZAuvXF
+    isrc: USRH11400441

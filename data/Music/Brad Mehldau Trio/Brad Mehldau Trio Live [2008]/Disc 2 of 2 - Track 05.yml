@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: f2d27d88-2ff6-4cd0-88f5-76a0b2c61cce
       recordings:
-      - "97aa2bcb-05fa-4bc3-b300-b0f3fe3e7f93"
+      - 97aa2bcb-05fa-4bc3-b300-b0f3fe3e7f93
       score: 0.969673
     status: ok
   path: /data/Music/Brad Mehldau Trio/Brad Mehldau Trio Live [2008]/Disc 2 of 2 - Track 05.mp3
@@ -37,3 +37,179 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2008-03-25'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3dhwsRD2kBIjvrQqpr690D
+    trackId: 3dhwsRD2kBIjvrQqpr690D
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=Track%2005%20Brad%20Mehldau%20Trio&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 3
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/52QbafzoFv3HSZaAEi63uQ
+              href: https://api.spotify.com/v1/artists/52QbafzoFv3HSZaAEi63uQ
+              id: 52QbafzoFv3HSZaAEi63uQ
+              name: Bradely Noel
+              type: artist
+              uri: spotify:artist:52QbafzoFv3HSZaAEi63uQ
+            external_urls:
+              spotify: https://open.spotify.com/album/08NdtP0WYLCJ5NGA18B7jP
+            href: https://api.spotify.com/v1/albums/08NdtP0WYLCJ5NGA18B7jP
+            id: 08NdtP0WYLCJ5NGA18B7jP
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273fae400308a5a6932219e4cdb
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02fae400308a5a6932219e4cdb
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851fae400308a5a6932219e4cdb
+            is_playable: true
+            name: Clover Season
+            release_date: '2025-04-13'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:08NdtP0WYLCJ5NGA18B7jP
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/52QbafzoFv3HSZaAEi63uQ
+            href: https://api.spotify.com/v1/artists/52QbafzoFv3HSZaAEi63uQ
+            id: 52QbafzoFv3HSZaAEi63uQ
+            name: Bradely Noel
+            type: artist
+            uri: spotify:artist:52QbafzoFv3HSZaAEi63uQ
+          disc_number: 1
+          duration_ms: 186556
+          explicit: true
+          external_ids:
+            isrc: GBLFP2533161
+          external_urls:
+            spotify: https://open.spotify.com/track/3dhwsRD2kBIjvrQqpr690D
+          href: https://api.spotify.com/v1/tracks/3dhwsRD2kBIjvrQqpr690D
+          id: 3dhwsRD2kBIjvrQqpr690D
+          is_local: false
+          is_playable: true
+          name: This Evening
+          track_number: 11
+          type: track
+          uri: spotify:track:3dhwsRD2kBIjvrQqpr690D
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3Ysxmjrlt0lcajmYoMZznN
+              href: https://api.spotify.com/v1/artists/3Ysxmjrlt0lcajmYoMZznN
+              id: 3Ysxmjrlt0lcajmYoMZznN
+              name: Scout Willis
+              type: artist
+              uri: spotify:artist:3Ysxmjrlt0lcajmYoMZznN
+            external_urls:
+              spotify: https://open.spotify.com/album/7MIKOph01zvxLddbc8yVbB
+            href: https://api.spotify.com/v1/albums/7MIKOph01zvxLddbc8yVbB
+            id: 7MIKOph01zvxLddbc8yVbB
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27338d67dc99ae9f2946e58f5cc
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0238d67dc99ae9f2946e58f5cc
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485138d67dc99ae9f2946e58f5cc
+            is_playable: true
+            name: Take Me
+            release_date: '2024-10-04'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:7MIKOph01zvxLddbc8yVbB
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3Ysxmjrlt0lcajmYoMZznN
+            href: https://api.spotify.com/v1/artists/3Ysxmjrlt0lcajmYoMZznN
+            id: 3Ysxmjrlt0lcajmYoMZznN
+            name: Scout Willis
+            type: artist
+            uri: spotify:artist:3Ysxmjrlt0lcajmYoMZznN
+          disc_number: 1
+          duration_ms: 223375
+          explicit: false
+          external_ids:
+            isrc: QZS7J2411963
+          external_urls:
+            spotify: https://open.spotify.com/track/1vMJkB95UgXQppme7sSTml
+          href: https://api.spotify.com/v1/tracks/1vMJkB95UgXQppme7sSTml
+          id: 1vMJkB95UgXQppme7sSTml
+          is_local: false
+          is_playable: true
+          name: Take Me
+          track_number: 1
+          type: track
+          uri: spotify:track:1vMJkB95UgXQppme7sSTml
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/35wSX9gSbA6lyxky64iewE
+              href: https://api.spotify.com/v1/artists/35wSX9gSbA6lyxky64iewE
+              id: 35wSX9gSbA6lyxky64iewE
+              name: Joseph Smith
+              type: artist
+              uri: spotify:artist:35wSX9gSbA6lyxky64iewE
+            external_urls:
+              spotify: https://open.spotify.com/album/5YCwIsXA6wz5lVmIj8DaEW
+            href: https://api.spotify.com/v1/albums/5YCwIsXA6wz5lVmIj8DaEW
+            id: 5YCwIsXA6wz5lVmIj8DaEW
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739c68514a740f41fa11306a55
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029c68514a740f41fa11306a55
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519c68514a740f41fa11306a55
+            is_playable: true
+            name: Blue Haze Serenade
+            release_date: '2024-05-27'
+            release_date_precision: day
+            total_tracks: 2
+            type: album
+            uri: spotify:album:5YCwIsXA6wz5lVmIj8DaEW
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/35wSX9gSbA6lyxky64iewE
+            href: https://api.spotify.com/v1/artists/35wSX9gSbA6lyxky64iewE
+            id: 35wSX9gSbA6lyxky64iewE
+            name: Joseph Smith
+            type: artist
+            uri: spotify:artist:35wSX9gSbA6lyxky64iewE
+          disc_number: 1
+          duration_ms: 162500
+          explicit: false
+          external_ids:
+            isrc: KSA012323520
+          external_urls:
+            spotify: https://open.spotify.com/track/14JB9G9OsBnSE4PPa1oBlk
+          href: https://api.spotify.com/v1/tracks/14JB9G9OsBnSE4PPa1oBlk
+          id: 14JB9G9OsBnSE4PPa1oBlk
+          is_local: false
+          is_playable: true
+          name: Azure Embrace
+          track_number: 1
+          type: track
+          uri: spotify:track:14JB9G9OsBnSE4PPa1oBlk
+    isrc:

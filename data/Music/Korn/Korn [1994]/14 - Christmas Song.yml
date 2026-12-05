@@ -13,15 +13,15 @@ mediaFileData:
     results:
     - id: 95b970fc-b78d-424f-9390-5898fd5034f4
       recordings:
-      - "052c5e2b-1076-4bd6-8be2-f0f79e713b16"
-      - "05d0a3af-6f8a-4eef-a1c3-834872f11145"
-      - "216e796d-1c15-4b7f-9ba9-fcac9a361534"
-      - "2e2fa17e-ee84-4135-bc90-8b3d66c65ccf"
-      - "32cc0d95-ab62-45f2-acd0-4fa92858d905"
-      - "4aa59fc2-2015-4038-88e7-82a9f0f31070"
-      - "7246265a-a8cc-440a-b693-b1400f6a5432"
-      - "c640d258-78f9-47b0-9bd7-ce39ad0f777c"
-      - "df2eb3dc-e4ad-41cc-9772-73573ab26452"
+      - 052c5e2b-1076-4bd6-8be2-f0f79e713b16
+      - 05d0a3af-6f8a-4eef-a1c3-834872f11145
+      - 216e796d-1c15-4b7f-9ba9-fcac9a361534
+      - 2e2fa17e-ee84-4135-bc90-8b3d66c65ccf
+      - 32cc0d95-ab62-45f2-acd0-4fa92858d905
+      - 4aa59fc2-2015-4038-88e7-82a9f0f31070
+      - 7246265a-a8cc-440a-b693-b1400f6a5432
+      - c640d258-78f9-47b0-9bd7-ce39ad0f777c
+      - df2eb3dc-e4ad-41cc-9772-73573ab26452
       score: 0.96251976
     status: ok
   path: /data/Music/Korn/Korn [1994]/14 - Christmas Song.mp3
@@ -101,3 +101,153 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6nz3nKSmDaxy7HxuRCBtzl
+    trackId: 6nz3nKSmDaxy7HxuRCBtzl
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Christmas%20Song%22%20artist%3A%22Korn%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4xDAFsYBzGHbVhqMKyiuqV
+              href: https://api.spotify.com/v1/artists/4xDAFsYBzGHbVhqMKyiuqV
+              id: 4xDAFsYBzGHbVhqMKyiuqV
+              name: Daniel Korn
+              type: artist
+              uri: spotify:artist:4xDAFsYBzGHbVhqMKyiuqV
+            external_urls:
+              spotify: https://open.spotify.com/album/2NLSntZyWVYBRn8gl1yprc
+            href: https://api.spotify.com/v1/albums/2NLSntZyWVYBRn8gl1yprc
+            id: 2NLSntZyWVYBRn8gl1yprc
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ae6f295fc93c77cb127e94b1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ae6f295fc93c77cb127e94b1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ae6f295fc93c77cb127e94b1
+            is_playable: true
+            name: It Had to Happen
+            release_date: '2002-01-08'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:2NLSntZyWVYBRn8gl1yprc
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4xDAFsYBzGHbVhqMKyiuqV
+            href: https://api.spotify.com/v1/artists/4xDAFsYBzGHbVhqMKyiuqV
+            id: 4xDAFsYBzGHbVhqMKyiuqV
+            name: Daniel Korn
+            type: artist
+            uri: spotify:artist:4xDAFsYBzGHbVhqMKyiuqV
+          disc_number: 1
+          duration_ms: 302881
+          explicit: false
+          external_ids:
+            isrc: USJ3V1835261
+          external_urls:
+            spotify: https://open.spotify.com/track/6nz3nKSmDaxy7HxuRCBtzl
+          href: https://api.spotify.com/v1/tracks/6nz3nKSmDaxy7HxuRCBtzl
+          id: 6nz3nKSmDaxy7HxuRCBtzl
+          is_local: false
+          is_playable: true
+          name: A Christmas Song
+          track_number: 1
+          type: track
+          uri: spotify:track:6nz3nKSmDaxy7HxuRCBtzl
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4Nkcymr0bVfrs9o8FWPE30
+              href: https://api.spotify.com/v1/artists/4Nkcymr0bVfrs9o8FWPE30
+              id: 4Nkcymr0bVfrs9o8FWPE30
+              name: Fink Körner Duo
+              type: artist
+              uri: spotify:artist:4Nkcymr0bVfrs9o8FWPE30
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1rLl8FX7idpQwn9B0soWTk
+              href: https://api.spotify.com/v1/artists/1rLl8FX7idpQwn9B0soWTk
+              id: 1rLl8FX7idpQwn9B0soWTk
+              name: Hansjörg Fink
+              type: artist
+              uri: spotify:artist:1rLl8FX7idpQwn9B0soWTk
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5hev3huXrmWzkpjkbcakXi
+              href: https://api.spotify.com/v1/artists/5hev3huXrmWzkpjkbcakXi
+              id: 5hev3huXrmWzkpjkbcakXi
+              name: Gero Körner
+              type: artist
+              uri: spotify:artist:5hev3huXrmWzkpjkbcakXi
+            external_urls:
+              spotify: https://open.spotify.com/album/0cEzxiD3aiG2ksEfOqGMis
+            href: https://api.spotify.com/v1/albums/0cEzxiD3aiG2ksEfOqGMis
+            id: 0cEzxiD3aiG2ksEfOqGMis
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2732dcfe7587c99a5497836160c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e022dcfe7587c99a5497836160c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048512dcfe7587c99a5497836160c
+            is_playable: true
+            name: It's Beginning to Look Like Christmas
+            release_date: '2022-12-20'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:0cEzxiD3aiG2ksEfOqGMis
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4Nkcymr0bVfrs9o8FWPE30
+            href: https://api.spotify.com/v1/artists/4Nkcymr0bVfrs9o8FWPE30
+            id: 4Nkcymr0bVfrs9o8FWPE30
+            name: Fink Körner Duo
+            type: artist
+            uri: spotify:artist:4Nkcymr0bVfrs9o8FWPE30
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1rLl8FX7idpQwn9B0soWTk
+            href: https://api.spotify.com/v1/artists/1rLl8FX7idpQwn9B0soWTk
+            id: 1rLl8FX7idpQwn9B0soWTk
+            name: Hansjörg Fink
+            type: artist
+            uri: spotify:artist:1rLl8FX7idpQwn9B0soWTk
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5hev3huXrmWzkpjkbcakXi
+            href: https://api.spotify.com/v1/artists/5hev3huXrmWzkpjkbcakXi
+            id: 5hev3huXrmWzkpjkbcakXi
+            name: Gero Körner
+            type: artist
+            uri: spotify:artist:5hev3huXrmWzkpjkbcakXi
+          disc_number: 1
+          duration_ms: 301013
+          explicit: false
+          external_ids:
+            isrc: DEHY12203402
+          external_urls:
+            spotify: https://open.spotify.com/track/0JHNZ737un4hU30Zbp6fzP
+          href: https://api.spotify.com/v1/tracks/0JHNZ737un4hU30Zbp6fzP
+          id: 0JHNZ737un4hU30Zbp6fzP
+          is_local: false
+          is_playable: true
+          name: The Christmas Song
+          track_number: 9
+          type: track
+          uri: spotify:track:0JHNZ737un4hU30Zbp6fzP
+    isrc:

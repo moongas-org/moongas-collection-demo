@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: d5a6c88f-f138-4a80-94b0-92c94fe18727
       recordings:
-      - "8f209ca9-bb5f-4d4d-92e7-a20eb1983859"
+      - 8f209ca9-bb5f-4d4d-92e7-a20eb1983859
       score: 0.9817049
     status: ok
   path: /data/Music/Bad Brains/God of Love [1995]/09 - To the Heavens.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1995-05-09'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/48y16ZV6vBCx03hlvvRuFq
+    trackId: 48y16ZV6vBCx03hlvvRuFq
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22To%20the%20Heavens%22%20artist%3A%22Bad%20Brains%22%20album%3A%22God%20of%20Love%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1oVj9JmPUPg4SQ2uerV2xc
+              href: https://api.spotify.com/v1/artists/1oVj9JmPUPg4SQ2uerV2xc
+              id: 1oVj9JmPUPg4SQ2uerV2xc
+              name: Bad Brains
+              type: artist
+              uri: spotify:artist:1oVj9JmPUPg4SQ2uerV2xc
+            external_urls:
+              spotify: https://open.spotify.com/album/4qeyjV02AhO0BMH61DFcQT
+            href: https://api.spotify.com/v1/albums/4qeyjV02AhO0BMH61DFcQT
+            id: 4qeyjV02AhO0BMH61DFcQT
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27308fdc88c6add1ec7a012eca0
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0208fdc88c6add1ec7a012eca0
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485108fdc88c6add1ec7a012eca0
+            is_playable: true
+            name: God Of Love
+            release_date: '1995-05-05'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:4qeyjV02AhO0BMH61DFcQT
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1oVj9JmPUPg4SQ2uerV2xc
+            href: https://api.spotify.com/v1/artists/1oVj9JmPUPg4SQ2uerV2xc
+            id: 1oVj9JmPUPg4SQ2uerV2xc
+            name: Bad Brains
+            type: artist
+            uri: spotify:artist:1oVj9JmPUPg4SQ2uerV2xc
+          disc_number: 1
+          duration_ms: 265106
+          explicit: false
+          external_ids:
+            isrc: USWB10106264
+          external_urls:
+            spotify: https://open.spotify.com/track/48y16ZV6vBCx03hlvvRuFq
+          href: https://api.spotify.com/v1/tracks/48y16ZV6vBCx03hlvvRuFq
+          id: 48y16ZV6vBCx03hlvvRuFq
+          is_local: false
+          is_playable: true
+          name: To the Heavens
+          track_number: 9
+          type: track
+          uri: spotify:track:48y16ZV6vBCx03hlvvRuFq
+    isrc:

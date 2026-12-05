@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 41aa322e-c35d-4814-94ea-91f41c18f8c9
       recordings:
-      - "ca898f80-4ac8-4985-aa0e-08497d5bdf00"
+      - ca898f80-4ac8-4985-aa0e-08497d5bdf00
       score: 0.9675303
     status: ok
   path: /data/Music/Colter Wall/Original 16 Brewery Sessions [2017]/The Devil Wears a Suit and Tie (Original 16 Brewery Sessions).mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: true
       disambiguation: Original 16 Brewery Sessions
       firstReleaseDate:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/43UV5Uk0ntzH6MP8Rx1RKh
+    trackId: 43UV5Uk0ntzH6MP8Rx1RKh
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22The%20Devil%20Wears%20a%20Suit%20and%20Tie%22%20artist%3A%22Colter%20Wall%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3xYXYzm9H3RzyQgBrYwIcx
+              href: https://api.spotify.com/v1/artists/3xYXYzm9H3RzyQgBrYwIcx
+              id: 3xYXYzm9H3RzyQgBrYwIcx
+              name: Colter Wall
+              type: artist
+              uri: spotify:artist:3xYXYzm9H3RzyQgBrYwIcx
+            external_urls:
+              spotify: https://open.spotify.com/album/6kV0NSYFjIMVgkhWRDI0bS
+            href: https://api.spotify.com/v1/albums/6kV0NSYFjIMVgkhWRDI0bS
+            id: 6kV0NSYFjIMVgkhWRDI0bS
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273664369d876deb40cedc5cffa
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02664369d876deb40cedc5cffa
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851664369d876deb40cedc5cffa
+            is_playable: true
+            name: Imaginary Appalachia
+            release_date: '2015-06-02'
+            release_date_precision: day
+            total_tracks: 7
+            type: album
+            uri: spotify:album:6kV0NSYFjIMVgkhWRDI0bS
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3xYXYzm9H3RzyQgBrYwIcx
+            href: https://api.spotify.com/v1/artists/3xYXYzm9H3RzyQgBrYwIcx
+            id: 3xYXYzm9H3RzyQgBrYwIcx
+            name: Colter Wall
+            type: artist
+            uri: spotify:artist:3xYXYzm9H3RzyQgBrYwIcx
+          disc_number: 1
+          duration_ms: 236026
+          explicit: false
+          external_ids:
+            isrc: CA55J1542007
+          external_urls:
+            spotify: https://open.spotify.com/track/43UV5Uk0ntzH6MP8Rx1RKh
+          href: https://api.spotify.com/v1/tracks/43UV5Uk0ntzH6MP8Rx1RKh
+          id: 43UV5Uk0ntzH6MP8Rx1RKh
+          is_local: false
+          is_playable: true
+          name: The Devil Wears a Suit and Tie
+          track_number: 7
+          type: track
+          uri: spotify:track:43UV5Uk0ntzH6MP8Rx1RKh
+    isrc:

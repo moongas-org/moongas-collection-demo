@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: f21d9798-6f34-40ab-a5e7-dbe4d94ac429
       recordings:
-      - "f5726d31-29db-4594-934c-4c9547ab670f"
+      - f5726d31-29db-4594-934c-4c9547ab670f
       score: 0.9519053
     status: ok
   path: /data/Music/Ray Price/Ray Price - The Honky Tonk Years (10CD) (1996) [1950-1966] [1966]/Disc 5 of 10 - Honky Tonk Years CD 05 - 25 - Under Your Spell Again.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1995-11-08'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6Eibn6ygiLe8rouLygLd4Y
+    trackId: 6Eibn6ygiLe8rouLygLd4Y
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Under%20Your%20Spell%20Again%22%20artist%3A%22Ray%20Price%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/16OKDnKROBdfGtkbT7yFcu
+            href: https://api.spotify.com/v1/albums/16OKDnKROBdfGtkbT7yFcu
+            id: 16OKDnKROBdfGtkbT7yFcu
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739a1cc3bf46170cb57b95b7e5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029a1cc3bf46170cb57b95b7e5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519a1cc3bf46170cb57b95b7e5
+            is_playable: true
+            name: American Originals
+            release_date: '1989-06-13'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:16OKDnKROBdfGtkbT7yFcu
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 180400
+          explicit: false
+          external_ids:
+            isrc: USSM19913570
+          external_urls:
+            spotify: https://open.spotify.com/track/6Eibn6ygiLe8rouLygLd4Y
+          href: https://api.spotify.com/v1/tracks/6Eibn6ygiLe8rouLygLd4Y
+          id: 6Eibn6ygiLe8rouLygLd4Y
+          is_local: false
+          is_playable: true
+          name: Under Your Spell Again - Single Version
+          track_number: 1
+          type: track
+          uri: spotify:track:6Eibn6ygiLe8rouLygLd4Y
+    isrc:

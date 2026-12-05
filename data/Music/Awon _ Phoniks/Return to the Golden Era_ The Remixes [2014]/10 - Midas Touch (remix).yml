@@ -15,3 +15,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2014-07-30'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/75nPdP8XChxwkMGB1gNORC
+    trackId: 75nPdP8XChxwkMGB1gNORC
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Midas%20Touch%20%28remix%29%22%20artist%3A%22Awon%20%26%20Phoniks%22%20album%3A%22Return%20to%20the%20Golden%20Era%3A%20The%20Remixes%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3jSkQ4uidRZNcUgozU943g
+              href: https://api.spotify.com/v1/artists/3jSkQ4uidRZNcUgozU943g
+              id: 3jSkQ4uidRZNcUgozU943g
+              name: Awon & Phoniks
+              type: artist
+              uri: spotify:artist:3jSkQ4uidRZNcUgozU943g
+            external_urls:
+              spotify: https://open.spotify.com/album/6hYvrhQiLeHFL2beU09nTe
+            href: https://api.spotify.com/v1/albums/6hYvrhQiLeHFL2beU09nTe
+            id: 6hYvrhQiLeHFL2beU09nTe
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273703979986699e860af3c10c7
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02703979986699e860af3c10c7
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851703979986699e860af3c10c7
+            is_playable: true
+            name: 'Return to the Golden Era: The Remixes'
+            release_date: '2014-07-30'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:6hYvrhQiLeHFL2beU09nTe
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3jSkQ4uidRZNcUgozU943g
+            href: https://api.spotify.com/v1/artists/3jSkQ4uidRZNcUgozU943g
+            id: 3jSkQ4uidRZNcUgozU943g
+            name: Awon & Phoniks
+            type: artist
+            uri: spotify:artist:3jSkQ4uidRZNcUgozU943g
+          disc_number: 1
+          duration_ms: 208695
+          explicit: true
+          external_ids:
+            isrc: QMPKX1457991
+          external_urls:
+            spotify: https://open.spotify.com/track/75nPdP8XChxwkMGB1gNORC
+          href: https://api.spotify.com/v1/tracks/75nPdP8XChxwkMGB1gNORC
+          id: 75nPdP8XChxwkMGB1gNORC
+          is_local: false
+          is_playable: true
+          name: Midas Touch (Remix)
+          track_number: 10
+          type: track
+          uri: spotify:track:75nPdP8XChxwkMGB1gNORC
+    isrc:

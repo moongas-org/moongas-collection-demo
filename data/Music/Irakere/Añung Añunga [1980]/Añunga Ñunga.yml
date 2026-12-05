@@ -13,11 +13,11 @@ mediaFileData:
     results:
     - id: 49e6de82-9cd8-40da-a07c-c55a90f57875
       recordings:
-      - "f5af9f9d-0b33-41a3-a6fc-6ba617670ee4"
+      - f5af9f9d-0b33-41a3-a6fc-6ba617670ee4
       score: 0.9598167
     - id: f4a64857-5f0c-4215-8dfa-3137d5947c10
       recordings:
-      - "f5af9f9d-0b33-41a3-a6fc-6ba617670ee4"
+      - f5af9f9d-0b33-41a3-a6fc-6ba617670ee4
       score: 0.9563555
     status: ok
   path: /data/Music/Irakere/Añung Añunga [1980]/Añunga Ñunga.mp3
@@ -41,3 +41,125 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1980'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/19bUrSZcpOUQ0qKbECjUhL
+    trackId: 19bUrSZcpOUQ0qKbECjUhL
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22A%C3%B1unga%20%C3%91unga%22%20artist%3A%22Irakere%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2xbLfmO8N89nCiA55XsSeI
+              href: https://api.spotify.com/v1/artists/2xbLfmO8N89nCiA55XsSeI
+              id: 2xbLfmO8N89nCiA55XsSeI
+              name: Irakere
+              type: artist
+              uri: spotify:artist:2xbLfmO8N89nCiA55XsSeI
+            external_urls:
+              spotify: https://open.spotify.com/album/3AGqXHRrA1xhUM2TRHhKmV
+            href: https://api.spotify.com/v1/albums/3AGqXHRrA1xhUM2TRHhKmV
+            id: 3AGqXHRrA1xhUM2TRHhKmV
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27382945a25e36747d29ad69c49
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0282945a25e36747d29ad69c49
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485182945a25e36747d29ad69c49
+            is_playable: true
+            name: THE BEST OF IRAKERE
+            release_date: '1994-03-22'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:3AGqXHRrA1xhUM2TRHhKmV
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2xbLfmO8N89nCiA55XsSeI
+            href: https://api.spotify.com/v1/artists/2xbLfmO8N89nCiA55XsSeI
+            id: 2xbLfmO8N89nCiA55XsSeI
+            name: Irakere
+            type: artist
+            uri: spotify:artist:2xbLfmO8N89nCiA55XsSeI
+          disc_number: 1
+          duration_ms: 361600
+          explicit: false
+          external_ids:
+            isrc: USSM10111535
+          external_urls:
+            spotify: https://open.spotify.com/track/19bUrSZcpOUQ0qKbECjUhL
+          href: https://api.spotify.com/v1/tracks/19bUrSZcpOUQ0qKbECjUhL
+          id: 19bUrSZcpOUQ0qKbECjUhL
+          is_local: false
+          is_playable: true
+          name: Añunga Ñunga
+          track_number: 4
+          type: track
+          uri: spotify:track:19bUrSZcpOUQ0qKbECjUhL
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7r1GizFhHUB6AyJ2L999FL
+              href: https://api.spotify.com/v1/artists/7r1GizFhHUB6AyJ2L999FL
+              id: 7r1GizFhHUB6AyJ2L999FL
+              name: Irakere
+              type: artist
+              uri: spotify:artist:7r1GizFhHUB6AyJ2L999FL
+            external_urls:
+              spotify: https://open.spotify.com/album/7svKuBFBORGslqAhpHNrWf
+            href: https://api.spotify.com/v1/albums/7svKuBFBORGslqAhpHNrWf
+            id: 7svKuBFBORGslqAhpHNrWf
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273300760940a661f12cfe81be5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02300760940a661f12cfe81be5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851300760940a661f12cfe81be5
+            is_playable: true
+            name: The Best Of Irakere
+            release_date: '1994-07-06'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:7svKuBFBORGslqAhpHNrWf
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7r1GizFhHUB6AyJ2L999FL
+            href: https://api.spotify.com/v1/artists/7r1GizFhHUB6AyJ2L999FL
+            id: 7r1GizFhHUB6AyJ2L999FL
+            name: Irakere
+            type: artist
+            uri: spotify:artist:7r1GizFhHUB6AyJ2L999FL
+          disc_number: 1
+          duration_ms: 365650
+          explicit: false
+          external_ids:
+            isrc: USL4R2328727
+          external_urls:
+            spotify: https://open.spotify.com/track/5JPhanoy8KHXVuHPNXE7oW
+          href: https://api.spotify.com/v1/tracks/5JPhanoy8KHXVuHPNXE7oW
+          id: 5JPhanoy8KHXVuHPNXE7oW
+          is_local: false
+          is_playable: true
+          name: Añunga Ñunga
+          track_number: 4
+          type: track
+          uri: spotify:track:5JPhanoy8KHXVuHPNXE7oW
+    isrc:

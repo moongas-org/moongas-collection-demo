@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: cfd5d649-6139-4d0b-a4e1-45daae7dc367
       recordings:
-      - "675a19e4-7dc7-48c8-a3cd-4ad523ea2114"
+      - 675a19e4-7dc7-48c8-a3cd-4ad523ea2114
       score: 0.9873088
     status: ok
   path: /data/Music/Connan Mockasin/Forever Dolphin Love [2011]/11 - Megumi The Milkyway Above (Live).mp3
@@ -37,3 +37,125 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2011-03-28'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/60pR81XL0jKqJ8tJN8Gh5P
+    trackId: 60pR81XL0jKqJ8tJN8Gh5P
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Megumi%20The%20Milkyway%20Above%20%28Live%29%22%20artist%3A%22Connan%20Mockasin%22%20album%3A%22Forever%20Dolphin%20Love%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/247AfC9pLuqwgpH8Mo96oA
+              href: https://api.spotify.com/v1/artists/247AfC9pLuqwgpH8Mo96oA
+              id: 247AfC9pLuqwgpH8Mo96oA
+              name: Connan Mockasin
+              type: artist
+              uri: spotify:artist:247AfC9pLuqwgpH8Mo96oA
+            external_urls:
+              spotify: https://open.spotify.com/album/1cpJwqjgBdmwce0SkFso4T
+            href: https://api.spotify.com/v1/albums/1cpJwqjgBdmwce0SkFso4T
+            id: 1cpJwqjgBdmwce0SkFso4T
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735f02d9358ff347ff604e2a87
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025f02d9358ff347ff604e2a87
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515f02d9358ff347ff604e2a87
+            is_playable: true
+            name: Forever Dolphin Love
+            release_date: '2011-03-28'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:1cpJwqjgBdmwce0SkFso4T
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/247AfC9pLuqwgpH8Mo96oA
+            href: https://api.spotify.com/v1/artists/247AfC9pLuqwgpH8Mo96oA
+            id: 247AfC9pLuqwgpH8Mo96oA
+            name: Connan Mockasin
+            type: artist
+            uri: spotify:artist:247AfC9pLuqwgpH8Mo96oA
+          disc_number: 2
+          duration_ms: 240026
+          explicit: false
+          external_ids:
+            isrc: GBTZZ1100003
+          external_urls:
+            spotify: https://open.spotify.com/track/60pR81XL0jKqJ8tJN8Gh5P
+          href: https://api.spotify.com/v1/tracks/60pR81XL0jKqJ8tJN8Gh5P
+          id: 60pR81XL0jKqJ8tJN8Gh5P
+          is_local: false
+          is_playable: true
+          name: Megumi the Milkyway Above - Live
+          track_number: 1
+          type: track
+          uri: spotify:track:60pR81XL0jKqJ8tJN8Gh5P
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/247AfC9pLuqwgpH8Mo96oA
+              href: https://api.spotify.com/v1/artists/247AfC9pLuqwgpH8Mo96oA
+              id: 247AfC9pLuqwgpH8Mo96oA
+              name: Connan Mockasin
+              type: artist
+              uri: spotify:artist:247AfC9pLuqwgpH8Mo96oA
+            external_urls:
+              spotify: https://open.spotify.com/album/77Jj5POj4zW2d7kkFhzReh
+            href: https://api.spotify.com/v1/albums/77Jj5POj4zW2d7kkFhzReh
+            id: 77Jj5POj4zW2d7kkFhzReh
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cb6572bb57c284d2a6fda443
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cb6572bb57c284d2a6fda443
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cb6572bb57c284d2a6fda443
+            is_playable: true
+            name: Forever Dolphin Love (Live)
+            release_date: '2011-03-28'
+            release_date_precision: day
+            total_tracks: 7
+            type: album
+            uri: spotify:album:77Jj5POj4zW2d7kkFhzReh
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/247AfC9pLuqwgpH8Mo96oA
+            href: https://api.spotify.com/v1/artists/247AfC9pLuqwgpH8Mo96oA
+            id: 247AfC9pLuqwgpH8Mo96oA
+            name: Connan Mockasin
+            type: artist
+            uri: spotify:artist:247AfC9pLuqwgpH8Mo96oA
+          disc_number: 1
+          duration_ms: 240026
+          explicit: false
+          external_ids:
+            isrc: GBTZZ1100003
+          external_urls:
+            spotify: https://open.spotify.com/track/0s97T2AuWssw84gkjefTwp
+          href: https://api.spotify.com/v1/tracks/0s97T2AuWssw84gkjefTwp
+          id: 0s97T2AuWssw84gkjefTwp
+          is_local: false
+          is_playable: true
+          name: Megumi the Milkyway Above - Live
+          track_number: 1
+          type: track
+          uri: spotify:track:0s97T2AuWssw84gkjefTwp
+    isrc:

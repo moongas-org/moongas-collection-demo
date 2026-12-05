@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 0cb50100-5899-4204-8275-d3313080ab3e
       recordings:
-      - "89ba1f6f-5146-4feb-b008-9cd6f95a17a2"
+      - 89ba1f6f-5146-4feb-b008-9cd6f95a17a2
       score: 0.9874077
     status: ok
   path: /data/Music/The Sure Fire Soul Ensemble/Out on the Coast [2016]/06 - Lemon Grove Swagger.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2016-10-21'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/22cTVSbz9DU8Uh4eBxGwog
+    trackId: 22cTVSbz9DU8Uh4eBxGwog
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Lemon%20Grove%20Swagger%22%20artist%3A%22The%20Sure%20Fire%20Soul%20Ensemble%22%20album%3A%22Out%20on%20the%20Coast%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5vdTwIo9GoUu8IVLyJavsZ
+              href: https://api.spotify.com/v1/artists/5vdTwIo9GoUu8IVLyJavsZ
+              id: 5vdTwIo9GoUu8IVLyJavsZ
+              name: The Sure Fire Soul Ensemble
+              type: artist
+              uri: spotify:artist:5vdTwIo9GoUu8IVLyJavsZ
+            external_urls:
+              spotify: https://open.spotify.com/album/48Aua749MygjUzR9UKsFq7
+            href: https://api.spotify.com/v1/albums/48Aua749MygjUzR9UKsFq7
+            id: 48Aua749MygjUzR9UKsFq7
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273fac4bf7c66147b0391984922
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02fac4bf7c66147b0391984922
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851fac4bf7c66147b0391984922
+            is_playable: true
+            name: Out on the Coast
+            release_date: '2016-10-21'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:48Aua749MygjUzR9UKsFq7
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5vdTwIo9GoUu8IVLyJavsZ
+            href: https://api.spotify.com/v1/artists/5vdTwIo9GoUu8IVLyJavsZ
+            id: 5vdTwIo9GoUu8IVLyJavsZ
+            name: The Sure Fire Soul Ensemble
+            type: artist
+            uri: spotify:artist:5vdTwIo9GoUu8IVLyJavsZ
+          disc_number: 1
+          duration_ms: 219154
+          explicit: false
+          external_ids:
+            isrc: QM4TW1626112
+          external_urls:
+            spotify: https://open.spotify.com/track/22cTVSbz9DU8Uh4eBxGwog
+          href: https://api.spotify.com/v1/tracks/22cTVSbz9DU8Uh4eBxGwog
+          id: 22cTVSbz9DU8Uh4eBxGwog
+          is_local: false
+          is_playable: true
+          name: Lemon Grove Swagger
+          track_number: 6
+          type: track
+          uri: spotify:track:22cTVSbz9DU8Uh4eBxGwog
+    isrc:

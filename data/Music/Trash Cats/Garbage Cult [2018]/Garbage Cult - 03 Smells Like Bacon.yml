@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 2727b87d-1175-48c8-8184-9c42a4896a42
       recordings:
-      - "ae267d2d-807c-41e9-9a97-2b388c0b210f"
+      - ae267d2d-807c-41e9-9a97-2b388c0b210f
       score: 0.99915725
     status: ok
   path: /data/Music/Trash Cats/Garbage Cult [2018]/Garbage Cult - 03 Smells Like Bacon.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2018-06-29'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/74e7sjkmPQjQB66DL0zPNN
+    trackId: 74e7sjkmPQjQB66DL0zPNN
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Smells%20Like%20Bacon%22%20artist%3A%22Trash%20Cats%22%20album%3A%22Garbage%20Cult%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/067xrXQE7o7eQ9JnwOgNdH
+              href: https://api.spotify.com/v1/artists/067xrXQE7o7eQ9JnwOgNdH
+              id: 067xrXQE7o7eQ9JnwOgNdH
+              name: Trash Cats
+              type: artist
+              uri: spotify:artist:067xrXQE7o7eQ9JnwOgNdH
+            external_urls:
+              spotify: https://open.spotify.com/album/7ogh8dHKvMJVX01oPCDcbI
+            href: https://api.spotify.com/v1/albums/7ogh8dHKvMJVX01oPCDcbI
+            id: 7ogh8dHKvMJVX01oPCDcbI
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737107845b2eab00a0407b91a8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027107845b2eab00a0407b91a8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517107845b2eab00a0407b91a8
+            is_playable: true
+            name: Garbage Cult
+            release_date: '2018-06-29'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:7ogh8dHKvMJVX01oPCDcbI
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/067xrXQE7o7eQ9JnwOgNdH
+            href: https://api.spotify.com/v1/artists/067xrXQE7o7eQ9JnwOgNdH
+            id: 067xrXQE7o7eQ9JnwOgNdH
+            name: Trash Cats
+            type: artist
+            uri: spotify:artist:067xrXQE7o7eQ9JnwOgNdH
+          disc_number: 1
+          duration_ms: 117440
+          explicit: false
+          external_ids:
+            isrc: QZDA61811343
+          external_urls:
+            spotify: https://open.spotify.com/track/74e7sjkmPQjQB66DL0zPNN
+          href: https://api.spotify.com/v1/tracks/74e7sjkmPQjQB66DL0zPNN
+          id: 74e7sjkmPQjQB66DL0zPNN
+          is_local: false
+          is_playable: true
+          name: Smells Like Bacon
+          track_number: 3
+          type: track
+          uri: spotify:track:74e7sjkmPQjQB66DL0zPNN
+    isrc:

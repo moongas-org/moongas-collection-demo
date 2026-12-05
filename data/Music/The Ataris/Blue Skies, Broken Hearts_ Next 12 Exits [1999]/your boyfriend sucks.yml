@@ -13,9 +13,9 @@ mediaFileData:
     results:
     - id: a4b09fad-bd41-4911-b235-4a3ebbb4da6e
       recordings:
-      - "27621a6b-9bc9-4dde-a6e1-2f3046ee4da9"
-      - "3e9da890-0391-4654-820b-0ec9c3da2330"
-      - "f384be59-88e1-43f1-9cdb-100129e9e820"
+      - 27621a6b-9bc9-4dde-a6e1-2f3046ee4da9
+      - 3e9da890-0391-4654-820b-0ec9c3da2330
+      - f384be59-88e1-43f1-9cdb-100129e9e820
       score: 0.9783426
     status: ok
   path: /data/Music/The Ataris/Blue Skies, Broken Hearts_ Next 12 Exits [1999]/your boyfriend sucks.mp3
@@ -53,3 +53,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1999'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/00qg7B6HIDhIqtmJbXz25c
+    trackId: 00qg7B6HIDhIqtmJbXz25c
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Your%20Boyfriend%20Sucks%22%20artist%3A%22The%20Ataris%22%20album%3A%22Blue%20Skies%2C%20Broken%20Hearts...Next%2012%20Exits%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3LC8PXXgk7YtAIobtjSdNi
+              href: https://api.spotify.com/v1/artists/3LC8PXXgk7YtAIobtjSdNi
+              id: 3LC8PXXgk7YtAIobtjSdNi
+              name: The Ataris
+              type: artist
+              uri: spotify:artist:3LC8PXXgk7YtAIobtjSdNi
+            external_urls:
+              spotify: https://open.spotify.com/album/6C4LPpiF5AB3WDxY5T2kAg
+            href: https://api.spotify.com/v1/albums/6C4LPpiF5AB3WDxY5T2kAg
+            id: 6C4LPpiF5AB3WDxY5T2kAg
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ec43693c8b7ea7548411f557
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ec43693c8b7ea7548411f557
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ec43693c8b7ea7548411f557
+            is_playable: true
+            name: Blue Skies, Broken Hearts...Next 12 Exits
+            release_date: '1999-06-01'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:6C4LPpiF5AB3WDxY5T2kAg
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3LC8PXXgk7YtAIobtjSdNi
+            href: https://api.spotify.com/v1/artists/3LC8PXXgk7YtAIobtjSdNi
+            id: 3LC8PXXgk7YtAIobtjSdNi
+            name: The Ataris
+            type: artist
+            uri: spotify:artist:3LC8PXXgk7YtAIobtjSdNi
+          disc_number: 1
+          duration_ms: 168840
+          explicit: false
+          external_ids:
+            isrc: USKFR0410059
+          external_urls:
+            spotify: https://open.spotify.com/track/00qg7B6HIDhIqtmJbXz25c
+          href: https://api.spotify.com/v1/tracks/00qg7B6HIDhIqtmJbXz25c
+          id: 00qg7B6HIDhIqtmJbXz25c
+          is_local: false
+          is_playable: true
+          name: Your Boyfriend Sucks
+          track_number: 4
+          type: track
+          uri: spotify:track:00qg7B6HIDhIqtmJbXz25c
+    isrc:

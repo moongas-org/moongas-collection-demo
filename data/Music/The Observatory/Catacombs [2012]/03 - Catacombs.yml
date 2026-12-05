@@ -15,3 +15,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2012-04-13'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2QHNbnVEDA9MeY2kDL4N9H
+    trackId: 2QHNbnVEDA9MeY2kDL4N9H
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Catacombs%22%20artist%3A%22The%20Observatory%22%20album%3A%22Catacombs%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/26PTIeMNn1HUSqzyNLk1c0
+              href: https://api.spotify.com/v1/artists/26PTIeMNn1HUSqzyNLk1c0
+              id: 26PTIeMNn1HUSqzyNLk1c0
+              name: The Observatory
+              type: artist
+              uri: spotify:artist:26PTIeMNn1HUSqzyNLk1c0
+            external_urls:
+              spotify: https://open.spotify.com/album/4hXOzKqiG3seaI3f95C2HE
+            href: https://api.spotify.com/v1/albums/4hXOzKqiG3seaI3f95C2HE
+            id: 4hXOzKqiG3seaI3f95C2HE
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b3bb77277441af58ead31db0
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b3bb77277441af58ead31db0
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b3bb77277441af58ead31db0
+            is_playable: true
+            name: Catacombs
+            release_date: '2012-04-13'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:4hXOzKqiG3seaI3f95C2HE
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/26PTIeMNn1HUSqzyNLk1c0
+            href: https://api.spotify.com/v1/artists/26PTIeMNn1HUSqzyNLk1c0
+            id: 26PTIeMNn1HUSqzyNLk1c0
+            name: The Observatory
+            type: artist
+            uri: spotify:artist:26PTIeMNn1HUSqzyNLk1c0
+          disc_number: 1
+          duration_ms: 224975
+          explicit: false
+          external_ids:
+            isrc: uscgh1268814
+          external_urls:
+            spotify: https://open.spotify.com/track/2QHNbnVEDA9MeY2kDL4N9H
+          href: https://api.spotify.com/v1/tracks/2QHNbnVEDA9MeY2kDL4N9H
+          id: 2QHNbnVEDA9MeY2kDL4N9H
+          is_local: false
+          is_playable: true
+          name: Catacombs
+          track_number: 3
+          type: track
+          uri: spotify:track:2QHNbnVEDA9MeY2kDL4N9H
+    isrc:

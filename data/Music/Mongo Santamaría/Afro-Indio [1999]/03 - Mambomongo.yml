@@ -13,10 +13,10 @@ mediaFileData:
     results:
     - id: 8a371e7a-af37-46b4-a0a9-eafb5d5a2b70
       recordings:
-      - "0c6d4259-55b6-4fbc-983a-80e7c33d2e17"
-      - "a3327188-8ba8-4bad-8113-281062bc2ad6"
-      - "e246d441-4744-447a-a2a1-db5cea6b2d55"
-      - "f48a2d66-aeaf-460c-b8b4-bb87a7a717e5"
+      - 0c6d4259-55b6-4fbc-983a-80e7c33d2e17
+      - a3327188-8ba8-4bad-8113-281062bc2ad6
+      - e246d441-4744-447a-a2a1-db5cea6b2d55
+      - f48a2d66-aeaf-460c-b8b4-bb87a7a717e5
       score: 0.9895174
     status: ok
   path: /data/Music/Mongo Santamaría/Afro-Indio [1999]/03 - Mambomongo.mp3
@@ -61,3 +61,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1993'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4umVrrOlBzaEMASW3jOiwq
+    trackId: 4umVrrOlBzaEMASW3jOiwq
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Mambomongo%22%20artist%3A%22Mongo%20Santamar%C3%ADa%22%20album%3A%22Afro-Indio%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2oVwztjpHpJlAvlVVuqVa0
+              href: https://api.spotify.com/v1/artists/2oVwztjpHpJlAvlVVuqVa0
+              id: 2oVwztjpHpJlAvlVVuqVa0
+              name: Mongo Santamaria
+              type: artist
+              uri: spotify:artist:2oVwztjpHpJlAvlVVuqVa0
+            external_urls:
+              spotify: https://open.spotify.com/album/2jpmnEWgCZS7cFsQBMtTp3
+            href: https://api.spotify.com/v1/albums/2jpmnEWgCZS7cFsQBMtTp3
+            id: 2jpmnEWgCZS7cFsQBMtTp3
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273397cdc93fe5ec38336243cef
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02397cdc93fe5ec38336243cef
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851397cdc93fe5ec38336243cef
+            is_playable: true
+            name: Afro-Indio
+            release_date: '1975-01-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:2jpmnEWgCZS7cFsQBMtTp3
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2oVwztjpHpJlAvlVVuqVa0
+            href: https://api.spotify.com/v1/artists/2oVwztjpHpJlAvlVVuqVa0
+            id: 2oVwztjpHpJlAvlVVuqVa0
+            name: Mongo Santamaria
+            type: artist
+            uri: spotify:artist:2oVwztjpHpJlAvlVVuqVa0
+          disc_number: 1
+          duration_ms: 359853
+          explicit: false
+          external_ids:
+            isrc: USDBB0600946
+          external_urls:
+            spotify: https://open.spotify.com/track/4umVrrOlBzaEMASW3jOiwq
+          href: https://api.spotify.com/v1/tracks/4umVrrOlBzaEMASW3jOiwq
+          id: 4umVrrOlBzaEMASW3jOiwq
+          is_local: false
+          is_playable: true
+          name: Mambomongo
+          track_number: 3
+          type: track
+          uri: spotify:track:4umVrrOlBzaEMASW3jOiwq
+    isrc:

@@ -16,3 +16,78 @@ trackIdData:
       firstReleaseDate: '2021-08-06'
       isrcs:
       - USJ5G2023007
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/19l5e68UyPTkE6GbdIrGRn
+    trackId: 19l5e68UyPTkE6GbdIrGRn
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSJ5G2023007&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2mVVjNmdjXZZDvhgQWiakk
+              href: https://api.spotify.com/v1/artists/2mVVjNmdjXZZDvhgQWiakk
+              id: 2mVVjNmdjXZZDvhgQWiakk
+              name: Khruangbin
+              type: artist
+              uri: spotify:artist:2mVVjNmdjXZZDvhgQWiakk
+            external_urls:
+              spotify: https://open.spotify.com/album/2WKWg3fF8dwCXt4qPDHdYG
+            href: https://api.spotify.com/v1/albums/2WKWg3fF8dwCXt4qPDHdYG
+            id: 2WKWg3fF8dwCXt4qPDHdYG
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27357ff9ea563f7203f2c7d4141
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0257ff9ea563f7203f2c7d4141
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485157ff9ea563f7203f2c7d4141
+            is_playable: true
+            name: Mordechai Remixes
+            release_date: '2021-08-06'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:2WKWg3fF8dwCXt4qPDHdYG
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2mVVjNmdjXZZDvhgQWiakk
+            href: https://api.spotify.com/v1/artists/2mVVjNmdjXZZDvhgQWiakk
+            id: 2mVVjNmdjXZZDvhgQWiakk
+            name: Khruangbin
+            type: artist
+            uri: spotify:artist:2mVVjNmdjXZZDvhgQWiakk
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4CxFlJDif0atTK3gZebcEf
+            href: https://api.spotify.com/v1/artists/4CxFlJDif0atTK3gZebcEf
+            id: 4CxFlJDif0atTK3gZebcEf
+            name: Harvey Sutherland
+            type: artist
+            uri: spotify:artist:4CxFlJDif0atTK3gZebcEf
+          disc_number: 1
+          duration_ms: 311634
+          explicit: false
+          external_ids:
+            isrc: USJ5G2023007
+          external_urls:
+            spotify: https://open.spotify.com/track/19l5e68UyPTkE6GbdIrGRn
+          href: https://api.spotify.com/v1/tracks/19l5e68UyPTkE6GbdIrGRn
+          id: 19l5e68UyPTkE6GbdIrGRn
+          is_local: false
+          is_playable: true
+          name: One to Remember (Forget Me Nots Dub)
+          track_number: 10
+          type: track
+          uri: spotify:track:19l5e68UyPTkE6GbdIrGRn
+    isrc: USJ5G2023007

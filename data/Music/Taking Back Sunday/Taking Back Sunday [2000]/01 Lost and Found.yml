@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 5d0f8080-f155-4a88-ad37-715c0867de2b
       recordings:
-      - "5956161c-0a0c-4f97-8874-4c63bf5f3d5e"
+      - 5956161c-0a0c-4f97-8874-4c63bf5f3d5e
       score: 0.97376055
     status: ok
   path: /data/Music/Taking Back Sunday/Taking Back Sunday [2000]/01 Lost and Found.mp3
@@ -37,3 +37,557 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2001'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0SwyXxqH8MjEkfwxmgiW2G
+    trackId: 0SwyXxqH8MjEkfwxmgiW2G
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=Lost%20and%20Found%20Taking%20Back%20Sunday&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=Lost%20and%20Found%20Taking%20Back%20Sunday&type=track
+        offset: 0
+        previous:
+        total: 1000
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5kuJibJcwOC53s3OkoGMRA
+              href: https://api.spotify.com/v1/artists/5kuJibJcwOC53s3OkoGMRA
+              id: 5kuJibJcwOC53s3OkoGMRA
+              name: The Revivalists
+              type: artist
+              uri: spotify:artist:5kuJibJcwOC53s3OkoGMRA
+            external_urls:
+              spotify: https://open.spotify.com/album/0do1W5t4DnnyL8Wt6crOOL
+            href: https://api.spotify.com/v1/albums/0do1W5t4DnnyL8Wt6crOOL
+            id: 0do1W5t4DnnyL8Wt6crOOL
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27374808b1fcaa45ca4a0d46092
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0274808b1fcaa45ca4a0d46092
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485174808b1fcaa45ca4a0d46092
+            is_playable: true
+            name: Get It Honest
+            release_date: '2026-07-24'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:0do1W5t4DnnyL8Wt6crOOL
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5kuJibJcwOC53s3OkoGMRA
+            href: https://api.spotify.com/v1/artists/5kuJibJcwOC53s3OkoGMRA
+            id: 5kuJibJcwOC53s3OkoGMRA
+            name: The Revivalists
+            type: artist
+            uri: spotify:artist:5kuJibJcwOC53s3OkoGMRA
+          disc_number: 1
+          duration_ms: 204853
+          explicit: false
+          external_ids:
+            isrc: USC4R2663792
+          external_urls:
+            spotify: https://open.spotify.com/track/0SwyXxqH8MjEkfwxmgiW2G
+          href: https://api.spotify.com/v1/tracks/0SwyXxqH8MjEkfwxmgiW2G
+          id: 0SwyXxqH8MjEkfwxmgiW2G
+          is_local: false
+          is_playable: true
+          name: Lost And Found
+          track_number: 2
+          type: track
+          uri: spotify:track:0SwyXxqH8MjEkfwxmgiW2G
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0q9lPhJHW5R9J7RXIJRbTk
+              href: https://api.spotify.com/v1/artists/0q9lPhJHW5R9J7RXIJRbTk
+              id: 0q9lPhJHW5R9J7RXIJRbTk
+              name: Iration
+              type: artist
+              uri: spotify:artist:0q9lPhJHW5R9J7RXIJRbTk
+            external_urls:
+              spotify: https://open.spotify.com/album/5Y4TgE5qVSkBWb0NJl3WQ7
+            href: https://api.spotify.com/v1/albums/5Y4TgE5qVSkBWb0NJl3WQ7
+            id: 5Y4TgE5qVSkBWb0NJl3WQ7
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737070f25e7601f5245ff4f301
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027070f25e7601f5245ff4f301
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517070f25e7601f5245ff4f301
+            is_playable: true
+            name: Hotting Up
+            release_date: '2015-08-28'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:5Y4TgE5qVSkBWb0NJl3WQ7
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0q9lPhJHW5R9J7RXIJRbTk
+            href: https://api.spotify.com/v1/artists/0q9lPhJHW5R9J7RXIJRbTk
+            id: 0q9lPhJHW5R9J7RXIJRbTk
+            name: Iration
+            type: artist
+            uri: spotify:artist:0q9lPhJHW5R9J7RXIJRbTk
+          disc_number: 1
+          duration_ms: 236333
+          explicit: false
+          external_ids:
+            isrc: USQY51558900
+          external_urls:
+            spotify: https://open.spotify.com/track/1aMoqIYGFADaV3nPaSKL7X
+          href: https://api.spotify.com/v1/tracks/1aMoqIYGFADaV3nPaSKL7X
+          id: 1aMoqIYGFADaV3nPaSKL7X
+          is_local: false
+          is_playable: true
+          name: Lost And Found
+          track_number: 3
+          type: track
+          uri: spotify:track:1aMoqIYGFADaV3nPaSKL7X
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0XKOBt59crntr7HQXXO8Yz
+              href: https://api.spotify.com/v1/artists/0XKOBt59crntr7HQXXO8Yz
+              id: 0XKOBt59crntr7HQXXO8Yz
+              name: Brooks & Dunn
+              type: artist
+              uri: spotify:artist:0XKOBt59crntr7HQXXO8Yz
+            external_urls:
+              spotify: https://open.spotify.com/album/1ZXM9jY3Bsg12KXgwftBrO
+            href: https://api.spotify.com/v1/albums/1ZXM9jY3Bsg12KXgwftBrO
+            id: 1ZXM9jY3Bsg12KXgwftBrO
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273941001e5ce6bc1272466de29
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02941001e5ce6bc1272466de29
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851941001e5ce6bc1272466de29
+            is_playable: true
+            name: '#1s ... and then some'
+            release_date: '2009-09-08'
+            release_date_precision: day
+            total_tracks: 30
+            type: album
+            uri: spotify:album:1ZXM9jY3Bsg12KXgwftBrO
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0XKOBt59crntr7HQXXO8Yz
+            href: https://api.spotify.com/v1/artists/0XKOBt59crntr7HQXXO8Yz
+            id: 0XKOBt59crntr7HQXXO8Yz
+            name: Brooks & Dunn
+            type: artist
+            uri: spotify:artist:0XKOBt59crntr7HQXXO8Yz
+          disc_number: 2
+          duration_ms: 225386
+          explicit: false
+          external_ids:
+            isrc: USAN20900080
+          external_urls:
+            spotify: https://open.spotify.com/track/6617eD33ZOXYQVPiOALrfb
+          href: https://api.spotify.com/v1/tracks/6617eD33ZOXYQVPiOALrfb
+          id: 6617eD33ZOXYQVPiOALrfb
+          is_local: false
+          is_playable: true
+          name: Lost and Found
+          track_number: 5
+          type: track
+          uri: spotify:track:6617eD33ZOXYQVPiOALrfb
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6VKy6nJofAVKHOCJcshb0Q
+              href: https://api.spotify.com/v1/artists/6VKy6nJofAVKHOCJcshb0Q
+              id: 6VKy6nJofAVKHOCJcshb0Q
+              name: Chris Roberts
+              type: artist
+              uri: spotify:artist:6VKy6nJofAVKHOCJcshb0Q
+            external_urls:
+              spotify: https://open.spotify.com/album/3t8kXqYDBKBCrQhJEO4Mr8
+            href: https://api.spotify.com/v1/albums/3t8kXqYDBKBCrQhJEO4Mr8
+            id: 3t8kXqYDBKBCrQhJEO4Mr8
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f3a80103060982a49691df7c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f3a80103060982a49691df7c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f3a80103060982a49691df7c
+            is_playable: true
+            name: Lost And Found EP
+            release_date: '2021-09-24'
+            release_date_precision: day
+            total_tracks: 6
+            type: album
+            uri: spotify:album:3t8kXqYDBKBCrQhJEO4Mr8
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6VKy6nJofAVKHOCJcshb0Q
+            href: https://api.spotify.com/v1/artists/6VKy6nJofAVKHOCJcshb0Q
+            id: 6VKy6nJofAVKHOCJcshb0Q
+            name: Chris Roberts
+            type: artist
+            uri: spotify:artist:6VKy6nJofAVKHOCJcshb0Q
+          disc_number: 1
+          duration_ms: 232108
+          explicit: false
+          external_ids:
+            isrc: QZMEM2177028
+          external_urls:
+            spotify: https://open.spotify.com/track/7lOGzQQgeFlS3eM9KIJCKB
+          href: https://api.spotify.com/v1/tracks/7lOGzQQgeFlS3eM9KIJCKB
+          id: 7lOGzQQgeFlS3eM9KIJCKB
+          is_local: false
+          is_playable: true
+          name: Lost And Found
+          track_number: 2
+          type: track
+          uri: spotify:track:7lOGzQQgeFlS3eM9KIJCKB
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5zctI4wO9XSKS8XwcnqEHk
+              href: https://api.spotify.com/v1/artists/5zctI4wO9XSKS8XwcnqEHk
+              id: 5zctI4wO9XSKS8XwcnqEHk
+              name: Lil Mosey
+              type: artist
+              uri: spotify:artist:5zctI4wO9XSKS8XwcnqEHk
+            external_urls:
+              spotify: https://open.spotify.com/album/4JrirB2ZwhDkzlDfJjUXAB
+            href: https://api.spotify.com/v1/albums/4JrirB2ZwhDkzlDfJjUXAB
+            id: 4JrirB2ZwhDkzlDfJjUXAB
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730993effd3ef5bce1f4180f23
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020993effd3ef5bce1f4180f23
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510993effd3ef5bce1f4180f23
+            is_playable: true
+            name: Pick U Up on Sunday
+            release_date: '2026-11-27'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:4JrirB2ZwhDkzlDfJjUXAB
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5zctI4wO9XSKS8XwcnqEHk
+            href: https://api.spotify.com/v1/artists/5zctI4wO9XSKS8XwcnqEHk
+            id: 5zctI4wO9XSKS8XwcnqEHk
+            name: Lil Mosey
+            type: artist
+            uri: spotify:artist:5zctI4wO9XSKS8XwcnqEHk
+          disc_number: 1
+          duration_ms: 150342
+          explicit: true
+          external_ids:
+            isrc: QMFMG2658161
+          external_urls:
+            spotify: https://open.spotify.com/track/3oBqLqTpYLqH0Nv49nYQmz
+          href: https://api.spotify.com/v1/tracks/3oBqLqTpYLqH0Nv49nYQmz
+          id: 3oBqLqTpYLqH0Nv49nYQmz
+          is_local: false
+          is_playable: true
+          name: Pick U Up on Sunday
+          track_number: 1
+          type: track
+          uri: spotify:track:3oBqLqTpYLqH0Nv49nYQmz
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5qiEZz19psMDf9UPQUao4J
+              href: https://api.spotify.com/v1/artists/5qiEZz19psMDf9UPQUao4J
+              id: 5qiEZz19psMDf9UPQUao4J
+              name: Cindy Bradley
+              type: artist
+              uri: spotify:artist:5qiEZz19psMDf9UPQUao4J
+            external_urls:
+              spotify: https://open.spotify.com/album/6HSCZiP4hxorBB2gOIQlxe
+            href: https://api.spotify.com/v1/albums/6HSCZiP4hxorBB2gOIQlxe
+            id: 6HSCZiP4hxorBB2gOIQlxe
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273fafb815d40b8112a0d1b8c66
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02fafb815d40b8112a0d1b8c66
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851fafb815d40b8112a0d1b8c66
+            is_playable: true
+            name: Bliss
+            release_date: '2014-05-27'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:6HSCZiP4hxorBB2gOIQlxe
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5qiEZz19psMDf9UPQUao4J
+            href: https://api.spotify.com/v1/artists/5qiEZz19psMDf9UPQUao4J
+            id: 5qiEZz19psMDf9UPQUao4J
+            name: Cindy Bradley
+            type: artist
+            uri: spotify:artist:5qiEZz19psMDf9UPQUao4J
+          disc_number: 1
+          duration_ms: 262666
+          explicit: false
+          external_ids:
+            isrc: USME31400013
+          external_urls:
+            spotify: https://open.spotify.com/track/71cTTSVVkCmbIJ04Kl5jgg
+          href: https://api.spotify.com/v1/tracks/71cTTSVVkCmbIJ04Kl5jgg
+          id: 71cTTSVVkCmbIJ04Kl5jgg
+          is_local: false
+          is_playable: true
+          name: Lost and Found
+          track_number: 8
+          type: track
+          uri: spotify:track:71cTTSVVkCmbIJ04Kl5jgg
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5PxCTrv3Y1xVACfngpt7D2
+              href: https://api.spotify.com/v1/artists/5PxCTrv3Y1xVACfngpt7D2
+              id: 5PxCTrv3Y1xVACfngpt7D2
+              name: Christopher Blair
+              type: artist
+              uri: spotify:artist:5PxCTrv3Y1xVACfngpt7D2
+            external_urls:
+              spotify: https://open.spotify.com/album/1RYBqAoMBjelC8bI6UJX2O
+            href: https://api.spotify.com/v1/albums/1RYBqAoMBjelC8bI6UJX2O
+            id: 1RYBqAoMBjelC8bI6UJX2O
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737cedbd939b11ba5561f0e59b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027cedbd939b11ba5561f0e59b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517cedbd939b11ba5561f0e59b
+            is_playable: true
+            name: Valleyheart
+            release_date: '2021-01-29'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:1RYBqAoMBjelC8bI6UJX2O
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5PxCTrv3Y1xVACfngpt7D2
+            href: https://api.spotify.com/v1/artists/5PxCTrv3Y1xVACfngpt7D2
+            id: 5PxCTrv3Y1xVACfngpt7D2
+            name: Christopher Blair
+            type: artist
+            uri: spotify:artist:5PxCTrv3Y1xVACfngpt7D2
+          disc_number: 1
+          duration_ms: 129000
+          explicit: false
+          external_ids:
+            isrc: QM24S2007265
+          external_urls:
+            spotify: https://open.spotify.com/track/6Xve7pWqzW6CQV8mlXzpBe
+          href: https://api.spotify.com/v1/tracks/6Xve7pWqzW6CQV8mlXzpBe
+          id: 6Xve7pWqzW6CQV8mlXzpBe
+          is_local: false
+          is_playable: true
+          name: Strawberry Sunscreen
+          track_number: 3
+          type: track
+          uri: spotify:track:6Xve7pWqzW6CQV8mlXzpBe
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/102IW5khntjPJsSvbFI7eF
+              href: https://api.spotify.com/v1/artists/102IW5khntjPJsSvbFI7eF
+              id: 102IW5khntjPJsSvbFI7eF
+              name: Junkyard
+              type: artist
+              uri: spotify:artist:102IW5khntjPJsSvbFI7eF
+            external_urls:
+              spotify: https://open.spotify.com/album/2IBuH4LFykuFIL44IvC6Au
+            href: https://api.spotify.com/v1/albums/2IBuH4LFykuFIL44IvC6Au
+            id: 2IBuH4LFykuFIL44IvC6Au
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27383a4571aecdbfe808e3f855a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0283a4571aecdbfe808e3f855a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485183a4571aecdbfe808e3f855a
+            is_playable: true
+            name: Sixes, Sevens & Nines
+            release_date: '1991-01-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:2IBuH4LFykuFIL44IvC6Au
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/102IW5khntjPJsSvbFI7eF
+            href: https://api.spotify.com/v1/artists/102IW5khntjPJsSvbFI7eF
+            id: 102IW5khntjPJsSvbFI7eF
+            name: Junkyard
+            type: artist
+            uri: spotify:artist:102IW5khntjPJsSvbFI7eF
+          disc_number: 1
+          duration_ms: 227426
+          explicit: false
+          external_ids:
+            isrc: USUM71113195
+          external_urls:
+            spotify: https://open.spotify.com/track/5ibCSvOUmWVAp8iVaskEyL
+          href: https://api.spotify.com/v1/tracks/5ibCSvOUmWVAp8iVaskEyL
+          id: 5ibCSvOUmWVAp8iVaskEyL
+          is_local: false
+          is_playable: true
+          name: Back On The Streets
+          track_number: 1
+          type: track
+          uri: spotify:track:5ibCSvOUmWVAp8iVaskEyL
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5dIssYf7lu8wufkQywN9WJ
+              href: https://api.spotify.com/v1/artists/5dIssYf7lu8wufkQywN9WJ
+              id: 5dIssYf7lu8wufkQywN9WJ
+              name: KWAYE
+              type: artist
+              uri: spotify:artist:5dIssYf7lu8wufkQywN9WJ
+            external_urls:
+              spotify: https://open.spotify.com/album/5xalrDsEd63rucFxM5akJL
+            href: https://api.spotify.com/v1/albums/5xalrDsEd63rucFxM5akJL
+            id: 5xalrDsEd63rucFxM5akJL
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737a97c13913dbd666d04aaf83
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027a97c13913dbd666d04aaf83
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517a97c13913dbd666d04aaf83
+            is_playable: true
+            name: Love & Affliction
+            release_date: '2018-10-24'
+            release_date_precision: day
+            total_tracks: 6
+            type: album
+            uri: spotify:album:5xalrDsEd63rucFxM5akJL
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5dIssYf7lu8wufkQywN9WJ
+            href: https://api.spotify.com/v1/artists/5dIssYf7lu8wufkQywN9WJ
+            id: 5dIssYf7lu8wufkQywN9WJ
+            name: KWAYE
+            type: artist
+            uri: spotify:artist:5dIssYf7lu8wufkQywN9WJ
+          disc_number: 1
+          duration_ms: 239773
+          explicit: false
+          external_ids:
+            isrc: USWB11802240
+          external_urls:
+            spotify: https://open.spotify.com/track/1pLqE0QWoVyufjkCKObIHN
+          href: https://api.spotify.com/v1/tracks/1pLqE0QWoVyufjkCKObIHN
+          id: 1pLqE0QWoVyufjkCKObIHN
+          is_local: false
+          is_playable: true
+          name: Straight Lines
+          track_number: 1
+          type: track
+          uri: spotify:track:1pLqE0QWoVyufjkCKObIHN
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6CxHBo3IMtIBQHHbQdn9NO
+              href: https://api.spotify.com/v1/artists/6CxHBo3IMtIBQHHbQdn9NO
+              id: 6CxHBo3IMtIBQHHbQdn9NO
+              name: Dean Richardson
+              type: artist
+              uri: spotify:artist:6CxHBo3IMtIBQHHbQdn9NO
+            external_urls:
+              spotify: https://open.spotify.com/album/5E3YGif3S4o0rHNxMa3nXq
+            href: https://api.spotify.com/v1/albums/5E3YGif3S4o0rHNxMa3nXq
+            id: 5E3YGif3S4o0rHNxMa3nXq
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27330538edbaa523cc8142b0daa
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0230538edbaa523cc8142b0daa
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485130538edbaa523cc8142b0daa
+            is_playable: true
+            name: Onlooker
+            release_date: '1990-08-08'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:5E3YGif3S4o0rHNxMa3nXq
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6CxHBo3IMtIBQHHbQdn9NO
+            href: https://api.spotify.com/v1/artists/6CxHBo3IMtIBQHHbQdn9NO
+            id: 6CxHBo3IMtIBQHHbQdn9NO
+            name: Dean Richardson
+            type: artist
+            uri: spotify:artist:6CxHBo3IMtIBQHHbQdn9NO
+          disc_number: 1
+          duration_ms: 329952
+          explicit: false
+          external_ids:
+            isrc: QZHNC2065369
+          external_urls:
+            spotify: https://open.spotify.com/track/3AS5mNHvfGk25d0dSCe1Jw
+          href: https://api.spotify.com/v1/tracks/3AS5mNHvfGk25d0dSCe1Jw
+          id: 3AS5mNHvfGk25d0dSCe1Jw
+          is_local: false
+          is_playable: true
+          name: Agnostic Bloos
+          track_number: 3
+          type: track
+          uri: spotify:track:3AS5mNHvfGk25d0dSCe1Jw
+    isrc:

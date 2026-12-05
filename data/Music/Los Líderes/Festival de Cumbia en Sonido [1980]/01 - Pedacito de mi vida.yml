@@ -13,9 +13,9 @@ mediaFileData:
     results:
     - id: df1d915f-618a-4cd1-bd14-193e421c338b
       recordings:
-      - "25d876cf-d139-48c1-a8d1-7499e735f02e"
-      - "50f296cd-84ca-4bdb-b2ca-0671c5ce6b62"
-      - "e0e0614e-90c1-444b-970c-a9e55a2cfa98"
+      - 25d876cf-d139-48c1-a8d1-7499e735f02e
+      - 50f296cd-84ca-4bdb-b2ca-0671c5ce6b62
+      - e0e0614e-90c1-444b-970c-a9e55a2cfa98
       score: 0.95058674
     status: ok
   path: /data/Music/Los Líderes/Festival de Cumbia en Sonido [1980]/01 - Pedacito de mi vida.mp3
@@ -53,3 +53,200 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2008'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4sCP5KRUAM03QrgCXF5cCo
+    trackId: 4sCP5KRUAM03QrgCXF5cCo
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Pedacito%20de%20mi%20vida%22%20artist%3A%22Los%20L%C3%ADderes%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 3
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/52k7leNvJSZROJgEZhHuku
+            href: https://api.spotify.com/v1/albums/52k7leNvJSZROJgEZhHuku
+            id: 52k7leNvJSZROJgEZhHuku
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273785c5e47e76ee9e9ca55261f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02785c5e47e76ee9e9ca55261f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851785c5e47e76ee9e9ca55261f
+            is_playable: true
+            name: Tequendama de Oro, Vol. 4
+            release_date: '1984-06-10'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:52k7leNvJSZROJgEZhHuku
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/42FkXaqeCMzkbTCZC52TFn
+            href: https://api.spotify.com/v1/artists/42FkXaqeCMzkbTCZC52TFn
+            id: 42FkXaqeCMzkbTCZC52TFn
+            name: Los Lideres
+            type: artist
+            uri: spotify:artist:42FkXaqeCMzkbTCZC52TFn
+          disc_number: 1
+          duration_ms: 180671
+          explicit: false
+          external_ids:
+            isrc: uscgj2387486
+          external_urls:
+            spotify: https://open.spotify.com/track/4sCP5KRUAM03QrgCXF5cCo
+          href: https://api.spotify.com/v1/tracks/4sCP5KRUAM03QrgCXF5cCo
+          id: 4sCP5KRUAM03QrgCXF5cCo
+          is_local: false
+          is_playable: true
+          name: Pedacito de Mi Vida
+          track_number: 4
+          type: track
+          uri: spotify:track:4sCP5KRUAM03QrgCXF5cCo
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7BdsOpsQas5r7tr9DkqqUF
+              href: https://api.spotify.com/v1/artists/7BdsOpsQas5r7tr9DkqqUF
+              id: 7BdsOpsQas5r7tr9DkqqUF
+              name: Los Lideres
+              type: artist
+              uri: spotify:artist:7BdsOpsQas5r7tr9DkqqUF
+            external_urls:
+              spotify: https://open.spotify.com/album/3b6AjxybiM8HQD2b9t9V8b
+            href: https://api.spotify.com/v1/albums/3b6AjxybiM8HQD2b9t9V8b
+            id: 3b6AjxybiM8HQD2b9t9V8b
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273519e196dbd09e32f3846c56f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02519e196dbd09e32f3846c56f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851519e196dbd09e32f3846c56f
+            is_playable: true
+            name: Arriba Los Lideres
+            release_date: '1979-03-09'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:3b6AjxybiM8HQD2b9t9V8b
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7BdsOpsQas5r7tr9DkqqUF
+            href: https://api.spotify.com/v1/artists/7BdsOpsQas5r7tr9DkqqUF
+            id: 7BdsOpsQas5r7tr9DkqqUF
+            name: Los Lideres
+            type: artist
+            uri: spotify:artist:7BdsOpsQas5r7tr9DkqqUF
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4npHgjShlg9wDtlzSdfq7g
+            href: https://api.spotify.com/v1/artists/4npHgjShlg9wDtlzSdfq7g
+            id: 4npHgjShlg9wDtlzSdfq7g
+            name: Moab Valencia
+            type: artist
+            uri: spotify:artist:4npHgjShlg9wDtlzSdfq7g
+          disc_number: 1
+          duration_ms: 176510
+          explicit: false
+          external_ids:
+            isrc: COF019900118
+          external_urls:
+            spotify: https://open.spotify.com/track/1HsFjXL1dE5pHHeDP2z4ic
+          href: https://api.spotify.com/v1/tracks/1HsFjXL1dE5pHHeDP2z4ic
+          id: 1HsFjXL1dE5pHHeDP2z4ic
+          is_local: false
+          is_playable: true
+          name: Pedacito de Mi Vida
+          track_number: 6
+          type: track
+          uri: spotify:track:1HsFjXL1dE5pHHeDP2z4ic
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4HDkF003SrfJO3kHvZ1RwP
+              href: https://api.spotify.com/v1/artists/4HDkF003SrfJO3kHvZ1RwP
+              id: 4HDkF003SrfJO3kHvZ1RwP
+              name: Rise
+              type: artist
+              uri: spotify:artist:4HDkF003SrfJO3kHvZ1RwP
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7BdsOpsQas5r7tr9DkqqUF
+              href: https://api.spotify.com/v1/artists/7BdsOpsQas5r7tr9DkqqUF
+              id: 7BdsOpsQas5r7tr9DkqqUF
+              name: Los Lideres
+              type: artist
+              uri: spotify:artist:7BdsOpsQas5r7tr9DkqqUF
+            external_urls:
+              spotify: https://open.spotify.com/album/0mkkHwdP25SqThu2XNAaki
+            href: https://api.spotify.com/v1/albums/0mkkHwdP25SqThu2XNAaki
+            id: 0mkkHwdP25SqThu2XNAaki
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273afa1e9119a8599b343f01766
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02afa1e9119a8599b343f01766
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851afa1e9119a8599b343f01766
+            is_playable: true
+            name: Pedacito de Mi Vida
+            release_date: '2017'
+            release_date_precision: year
+            total_tracks: 1
+            type: album
+            uri: spotify:album:0mkkHwdP25SqThu2XNAaki
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4HDkF003SrfJO3kHvZ1RwP
+            href: https://api.spotify.com/v1/artists/4HDkF003SrfJO3kHvZ1RwP
+            id: 4HDkF003SrfJO3kHvZ1RwP
+            name: Rise
+            type: artist
+            uri: spotify:artist:4HDkF003SrfJO3kHvZ1RwP
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7BdsOpsQas5r7tr9DkqqUF
+            href: https://api.spotify.com/v1/artists/7BdsOpsQas5r7tr9DkqqUF
+            id: 7BdsOpsQas5r7tr9DkqqUF
+            name: Los Lideres
+            type: artist
+            uri: spotify:artist:7BdsOpsQas5r7tr9DkqqUF
+          disc_number: 1
+          duration_ms: 71038
+          explicit: false
+          external_ids:
+            isrc: COF019900118
+          external_urls:
+            spotify: https://open.spotify.com/track/0sqFTbhHRRRvKlIsvZPIyc
+          href: https://api.spotify.com/v1/tracks/0sqFTbhHRRRvKlIsvZPIyc
+          id: 0sqFTbhHRRRvKlIsvZPIyc
+          is_local: false
+          is_playable: true
+          name: Pedacito de Mi Vida
+          track_number: 1
+          type: track
+          uri: spotify:track:0sqFTbhHRRRvKlIsvZPIyc
+    isrc:

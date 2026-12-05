@@ -337,3 +337,71 @@ trackIdData:
       disambiguation: 'live, 2009-03-14: Melbourne Cricket Ground, Melbourne, Australia'
       firstReleaseDate: '2009-10-09'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0XHGKdViVybbZKqEZ2tXqV
+    trackId: 0XHGKdViVybbZKqEZ2tXqV
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AAUSM09800190&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/72KyoXzp0NOQij6OcmZUxk
+              href: https://api.spotify.com/v1/artists/72KyoXzp0NOQij6OcmZUxk
+              id: 72KyoXzp0NOQij6OcmZUxk
+              name: Midnight Oil
+              type: artist
+              uri: spotify:artist:72KyoXzp0NOQij6OcmZUxk
+            external_urls:
+              spotify: https://open.spotify.com/album/50uAGUoLjDf15dcmP8xsqK
+            href: https://api.spotify.com/v1/albums/50uAGUoLjDf15dcmP8xsqK
+            id: 50uAGUoLjDf15dcmP8xsqK
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c2a6dcb455fafd6a26066610
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c2a6dcb455fafd6a26066610
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c2a6dcb455fafd6a26066610
+            is_playable: true
+            name: Diesel And Dust
+            release_date: '1986'
+            release_date_precision: year
+            total_tracks: 10
+            type: album
+            uri: spotify:album:50uAGUoLjDf15dcmP8xsqK
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/72KyoXzp0NOQij6OcmZUxk
+            href: https://api.spotify.com/v1/artists/72KyoXzp0NOQij6OcmZUxk
+            id: 72KyoXzp0NOQij6OcmZUxk
+            name: Midnight Oil
+            type: artist
+            uri: spotify:artist:72KyoXzp0NOQij6OcmZUxk
+          disc_number: 1
+          duration_ms: 254626
+          explicit: false
+          external_ids:
+            isrc: AUSM09800190
+          external_urls:
+            spotify: https://open.spotify.com/track/0XHGKdViVybbZKqEZ2tXqV
+          href: https://api.spotify.com/v1/tracks/0XHGKdViVybbZKqEZ2tXqV
+          id: 0XHGKdViVybbZKqEZ2tXqV
+          is_local: false
+          is_playable: true
+          name: Beds Are Burning
+          track_number: 1
+          type: track
+          uri: spotify:track:0XHGKdViVybbZKqEZ2tXqV
+    isrc: AUSM09800190

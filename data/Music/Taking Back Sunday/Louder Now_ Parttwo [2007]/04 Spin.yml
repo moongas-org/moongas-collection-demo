@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 0f3a1a72-3be4-44ee-b77b-dc74d29a2ac2
       recordings:
-      - "39af025a-9797-4a9c-a03e-2bb7da10f5dd"
+      - 39af025a-9797-4a9c-a03e-2bb7da10f5dd
       score: 0.97263974
     status: ok
   path: /data/Music/Taking Back Sunday/Louder Now_ Parttwo [2007]/04 Spin.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: 'live, 2006-07-19: Long Beach Arena, Long Beach, CA, USA'
       firstReleaseDate: '2007-11-20'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6hiKm8aB8ZIk0fWIpPlGGJ
+    trackId: 6hiKm8aB8ZIk0fWIpPlGGJ
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Spin%22%20artist%3A%22Taking%20Back%20Sunday%22%20album%3A%22Louder%20Now%3A%20Parttwo%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1
+              href: https://api.spotify.com/v1/artists/24XtlMhEMNdi822vi0MhY1
+              id: 24XtlMhEMNdi822vi0MhY1
+              name: Taking Back Sunday
+              type: artist
+              uri: spotify:artist:24XtlMhEMNdi822vi0MhY1
+            external_urls:
+              spotify: https://open.spotify.com/album/0cV3dYkX8H1m7o6BAsw0sG
+            href: https://api.spotify.com/v1/albums/0cV3dYkX8H1m7o6BAsw0sG
+            id: 0cV3dYkX8H1m7o6BAsw0sG
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ba459099d90effb71a95e69f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ba459099d90effb71a95e69f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ba459099d90effb71a95e69f
+            is_playable: true
+            name: 'Louder Now: PartTwo'
+            release_date: '2007-11-20'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:0cV3dYkX8H1m7o6BAsw0sG
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1
+            href: https://api.spotify.com/v1/artists/24XtlMhEMNdi822vi0MhY1
+            id: 24XtlMhEMNdi822vi0MhY1
+            name: Taking Back Sunday
+            type: artist
+            uri: spotify:artist:24XtlMhEMNdi822vi0MhY1
+          disc_number: 1
+          duration_ms: 234786
+          explicit: false
+          external_ids:
+            isrc: USWB10704660
+          external_urls:
+            spotify: https://open.spotify.com/track/6hiKm8aB8ZIk0fWIpPlGGJ
+          href: https://api.spotify.com/v1/tracks/6hiKm8aB8ZIk0fWIpPlGGJ
+          id: 6hiKm8aB8ZIk0fWIpPlGGJ
+          is_local: false
+          is_playable: true
+          name: Spin - Live At Long Beach Arena, Long Beach, CA / 2007
+          track_number: 4
+          type: track
+          uri: spotify:track:6hiKm8aB8ZIk0fWIpPlGGJ
+    isrc:

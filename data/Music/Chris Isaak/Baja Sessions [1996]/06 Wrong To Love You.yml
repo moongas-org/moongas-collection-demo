@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 1c8e3dc5-3c66-4341-8680-f04a598d396b
       recordings:
-      - "c7285d0f-041e-41cf-87ab-61a33c2775c8"
+      - c7285d0f-041e-41cf-87ab-61a33c2775c8
       score: 0.9969673
     status: ok
   path: /data/Music/Chris Isaak/Baja Sessions [1996]/06 Wrong To Love You.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: Baja Sessions version
       firstReleaseDate: '1996-10-08'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7h408MFNzz7xkiEt9NuYJs
+    trackId: 7h408MFNzz7xkiEt9NuYJs
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Wrong%20To%20Love%20You%22%20artist%3A%22Chris%20Isaak%22%20album%3A%22Baja%20Sessions%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7290H8m1Dwt8G7jm1y9CQx
+              href: https://api.spotify.com/v1/artists/7290H8m1Dwt8G7jm1y9CQx
+              id: 7290H8m1Dwt8G7jm1y9CQx
+              name: Chris Isaak
+              type: artist
+              uri: spotify:artist:7290H8m1Dwt8G7jm1y9CQx
+            external_urls:
+              spotify: https://open.spotify.com/album/0mktZr9qAb9Jh4LTKpXa9w
+            href: https://api.spotify.com/v1/albums/0mktZr9qAb9Jh4LTKpXa9w
+            id: 0mktZr9qAb9Jh4LTKpXa9w
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731cf52044ca5c4d2f9f6d9336
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021cf52044ca5c4d2f9f6d9336
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511cf52044ca5c4d2f9f6d9336
+            is_playable: true
+            name: Baja Sessions
+            release_date: '1996-10-08'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:0mktZr9qAb9Jh4LTKpXa9w
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7290H8m1Dwt8G7jm1y9CQx
+            href: https://api.spotify.com/v1/artists/7290H8m1Dwt8G7jm1y9CQx
+            id: 7290H8m1Dwt8G7jm1y9CQx
+            name: Chris Isaak
+            type: artist
+            uri: spotify:artist:7290H8m1Dwt8G7jm1y9CQx
+          disc_number: 1
+          duration_ms: 235026
+          explicit: false
+          external_ids:
+            isrc: USRE19600090
+          external_urls:
+            spotify: https://open.spotify.com/track/7h408MFNzz7xkiEt9NuYJs
+          href: https://api.spotify.com/v1/tracks/7h408MFNzz7xkiEt9NuYJs
+          id: 7h408MFNzz7xkiEt9NuYJs
+          is_local: false
+          is_playable: true
+          name: Wrong To Love You
+          track_number: 6
+          type: track
+          uri: spotify:track:7h408MFNzz7xkiEt9NuYJs
+    isrc:

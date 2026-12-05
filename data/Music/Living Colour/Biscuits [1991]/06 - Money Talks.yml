@@ -37,3 +37,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2023-07-09'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1KvQ7ocvzd0j9SH7dlczJV
+    trackId: 1KvQ7ocvzd0j9SH7dlczJV
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM10410269&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6Uhp7WA6sjm5ZL6Xz561de
+              href: https://api.spotify.com/v1/artists/6Uhp7WA6sjm5ZL6Xz561de
+              id: 6Uhp7WA6sjm5ZL6Xz561de
+              name: Living Colour
+              type: artist
+              uri: spotify:artist:6Uhp7WA6sjm5ZL6Xz561de
+            external_urls:
+              spotify: https://open.spotify.com/album/1hy7JYAMhhuhpSwTEwCYKR
+            href: https://api.spotify.com/v1/albums/1hy7JYAMhhuhpSwTEwCYKR
+            id: 1hy7JYAMhhuhpSwTEwCYKR
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273129e985572a5251b80dd638f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02129e985572a5251b80dd638f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851129e985572a5251b80dd638f
+            is_playable: true
+            name: Biscuits
+            release_date: '1991-09-01'
+            release_date_precision: day
+            total_tracks: 6
+            type: album
+            uri: spotify:album:1hy7JYAMhhuhpSwTEwCYKR
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6Uhp7WA6sjm5ZL6Xz561de
+            href: https://api.spotify.com/v1/artists/6Uhp7WA6sjm5ZL6Xz561de
+            id: 6Uhp7WA6sjm5ZL6Xz561de
+            name: Living Colour
+            type: artist
+            uri: spotify:artist:6Uhp7WA6sjm5ZL6Xz561de
+          disc_number: 1
+          duration_ms: 301866
+          explicit: false
+          external_ids:
+            isrc: USSM10410269
+          external_urls:
+            spotify: https://open.spotify.com/track/1KvQ7ocvzd0j9SH7dlczJV
+          href: https://api.spotify.com/v1/tracks/1KvQ7ocvzd0j9SH7dlczJV
+          id: 1KvQ7ocvzd0j9SH7dlczJV
+          is_local: false
+          is_playable: true
+          name: Money Talks - Outtake - 1990
+          track_number: 6
+          type: track
+          uri: spotify:track:1KvQ7ocvzd0j9SH7dlczJV
+    isrc: USSM10410269

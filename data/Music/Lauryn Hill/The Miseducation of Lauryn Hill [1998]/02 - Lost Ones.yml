@@ -125,3 +125,287 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '1998'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/24iKTPwNoLLUQ0shp8r9rb
+    trackId: 24iKTPwNoLLUQ0shp8r9rb
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM19802471&type=track
+        limit: 5
+        next: https://api.spotify.com/v1/search?offset=5&limit=5&query=isrc%3AUSSM19802471&type=track
+        offset: 0
+        previous:
+        total: 7
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2Mu5NfyYm8n5iTomuKAEHl
+              href: https://api.spotify.com/v1/artists/2Mu5NfyYm8n5iTomuKAEHl
+              id: 2Mu5NfyYm8n5iTomuKAEHl
+              name: Ms. Lauryn Hill
+              type: artist
+              uri: spotify:artist:2Mu5NfyYm8n5iTomuKAEHl
+            external_urls:
+              spotify: https://open.spotify.com/album/79BhR83MiVn2sY7EYV2XlS
+            href: https://api.spotify.com/v1/albums/79BhR83MiVn2sY7EYV2XlS
+            id: 79BhR83MiVn2sY7EYV2XlS
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734a3b9645bc9cb46c40741e4b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024a3b9645bc9cb46c40741e4b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514a3b9645bc9cb46c40741e4b
+            is_playable: true
+            name: Doo Wop
+            release_date: '1998-05-13'
+            release_date_precision: day
+            total_tracks: 4
+            type: album
+            uri: spotify:album:79BhR83MiVn2sY7EYV2XlS
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2Mu5NfyYm8n5iTomuKAEHl
+            href: https://api.spotify.com/v1/artists/2Mu5NfyYm8n5iTomuKAEHl
+            id: 2Mu5NfyYm8n5iTomuKAEHl
+            name: Ms. Lauryn Hill
+            type: artist
+            uri: spotify:artist:2Mu5NfyYm8n5iTomuKAEHl
+          disc_number: 1
+          duration_ms: 334200
+          explicit: false
+          external_ids:
+            isrc: USSM19802471
+          external_urls:
+            spotify: https://open.spotify.com/track/24iKTPwNoLLUQ0shp8r9rb
+          href: https://api.spotify.com/v1/tracks/24iKTPwNoLLUQ0shp8r9rb
+          id: 24iKTPwNoLLUQ0shp8r9rb
+          is_local: false
+          is_playable: true
+          name: Lost Ones
+          track_number: 2
+          type: track
+          uri: spotify:track:24iKTPwNoLLUQ0shp8r9rb
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/1tIioq32KjWlt5vvk5rhqX
+            href: https://api.spotify.com/v1/albums/1tIioq32KjWlt5vvk5rhqX
+            id: 1tIioq32KjWlt5vvk5rhqX
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ac00421556783c6bc3b8f704
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ac00421556783c6bc3b8f704
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ac00421556783c6bc3b8f704
+            is_playable: true
+            name: Hip Hop 100 Hits - Urban rap & R n B anthems inc. Jay Z, A$ap Rocky, Wu-Tang Clan & Nas
+            release_date: '2019-04-19'
+            release_date_precision: day
+            total_tracks: 100
+            type: album
+            uri: spotify:album:1tIioq32KjWlt5vvk5rhqX
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2Mu5NfyYm8n5iTomuKAEHl
+            href: https://api.spotify.com/v1/artists/2Mu5NfyYm8n5iTomuKAEHl
+            id: 2Mu5NfyYm8n5iTomuKAEHl
+            name: Ms. Lauryn Hill
+            type: artist
+            uri: spotify:artist:2Mu5NfyYm8n5iTomuKAEHl
+          disc_number: 1
+          duration_ms: 334200
+          explicit: false
+          external_ids:
+            isrc: USSM19802471
+          external_urls:
+            spotify: https://open.spotify.com/track/3HVIm0qcAC2oGyRzDAZcBe
+          href: https://api.spotify.com/v1/tracks/3HVIm0qcAC2oGyRzDAZcBe
+          id: 3HVIm0qcAC2oGyRzDAZcBe
+          is_local: false
+          is_playable: true
+          name: Lost Ones
+          track_number: 59
+          type: track
+          uri: spotify:track:3HVIm0qcAC2oGyRzDAZcBe
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2Mu5NfyYm8n5iTomuKAEHl
+              href: https://api.spotify.com/v1/artists/2Mu5NfyYm8n5iTomuKAEHl
+              id: 2Mu5NfyYm8n5iTomuKAEHl
+              name: Ms. Lauryn Hill
+              type: artist
+              uri: spotify:artist:2Mu5NfyYm8n5iTomuKAEHl
+            external_urls:
+              spotify: https://open.spotify.com/album/1BZoqf8Zje5nGdwZhOjAtD
+            href: https://api.spotify.com/v1/albums/1BZoqf8Zje5nGdwZhOjAtD
+            id: 1BZoqf8Zje5nGdwZhOjAtD
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e08b1250db5f75643f1508c9
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e08b1250db5f75643f1508c9
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e08b1250db5f75643f1508c9
+            is_playable: true
+            name: The Miseducation of Lauryn Hill
+            release_date: '1998-08-25'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:1BZoqf8Zje5nGdwZhOjAtD
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2Mu5NfyYm8n5iTomuKAEHl
+            href: https://api.spotify.com/v1/artists/2Mu5NfyYm8n5iTomuKAEHl
+            id: 2Mu5NfyYm8n5iTomuKAEHl
+            name: Ms. Lauryn Hill
+            type: artist
+            uri: spotify:artist:2Mu5NfyYm8n5iTomuKAEHl
+          disc_number: 1
+          duration_ms: 333906
+          explicit: false
+          external_ids:
+            isrc: USSM19802471
+          external_urls:
+            spotify: https://open.spotify.com/track/71XhXay6rKPZCVAaDtFlSR
+          href: https://api.spotify.com/v1/tracks/71XhXay6rKPZCVAaDtFlSR
+          id: 71XhXay6rKPZCVAaDtFlSR
+          is_local: false
+          is_playable: true
+          name: Lost Ones
+          track_number: 2
+          type: track
+          uri: spotify:track:71XhXay6rKPZCVAaDtFlSR
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/6LZrTAeLH9m3xGyc7y7ukD
+            href: https://api.spotify.com/v1/albums/6LZrTAeLH9m3xGyc7y7ukD
+            id: 6LZrTAeLH9m3xGyc7y7ukD
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27351e13f853935148d311bacd1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0251e13f853935148d311bacd1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485151e13f853935148d311bacd1
+            is_playable: true
+            name: 2000s Hip-Hop Classics - Top Hip-Hop Tracks From 1999-2009
+            release_date: '2025-01-17'
+            release_date_precision: day
+            total_tracks: 60
+            type: album
+            uri: spotify:album:6LZrTAeLH9m3xGyc7y7ukD
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2Mu5NfyYm8n5iTomuKAEHl
+            href: https://api.spotify.com/v1/artists/2Mu5NfyYm8n5iTomuKAEHl
+            id: 2Mu5NfyYm8n5iTomuKAEHl
+            name: Ms. Lauryn Hill
+            type: artist
+            uri: spotify:artist:2Mu5NfyYm8n5iTomuKAEHl
+          disc_number: 1
+          duration_ms: 334200
+          explicit: false
+          external_ids:
+            isrc: USSM19802471
+          external_urls:
+            spotify: https://open.spotify.com/track/2MjoQ1gKuCgiWPxnkrSP1M
+          href: https://api.spotify.com/v1/tracks/2MjoQ1gKuCgiWPxnkrSP1M
+          id: 2MjoQ1gKuCgiWPxnkrSP1M
+          is_local: false
+          is_playable: true
+          name: Lost Ones
+          track_number: 10
+          type: track
+          uri: spotify:track:2MjoQ1gKuCgiWPxnkrSP1M
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/07Om1nY4IKAZKUBxgKHTkN
+            href: https://api.spotify.com/v1/albums/07Om1nY4IKAZKUBxgKHTkN
+            id: 07Om1nY4IKAZKUBxgKHTkN
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c5360aedbf0db1853a855207
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c5360aedbf0db1853a855207
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c5360aedbf0db1853a855207
+            is_playable: true
+            name: Y2K Hip Hop & Rap Hits
+            release_date: '2025-01-17'
+            release_date_precision: day
+            total_tracks: 60
+            type: album
+            uri: spotify:album:07Om1nY4IKAZKUBxgKHTkN
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2Mu5NfyYm8n5iTomuKAEHl
+            href: https://api.spotify.com/v1/artists/2Mu5NfyYm8n5iTomuKAEHl
+            id: 2Mu5NfyYm8n5iTomuKAEHl
+            name: Ms. Lauryn Hill
+            type: artist
+            uri: spotify:artist:2Mu5NfyYm8n5iTomuKAEHl
+          disc_number: 1
+          duration_ms: 334200
+          explicit: false
+          external_ids:
+            isrc: USSM19802471
+          external_urls:
+            spotify: https://open.spotify.com/track/3ru59MEgTLluIs0EWNbR1R
+          href: https://api.spotify.com/v1/tracks/3ru59MEgTLluIs0EWNbR1R
+          id: 3ru59MEgTLluIs0EWNbR1R
+          is_local: false
+          is_playable: true
+          name: Lost Ones
+          track_number: 5
+          type: track
+          uri: spotify:track:3ru59MEgTLluIs0EWNbR1R
+    isrc: USSM19802471

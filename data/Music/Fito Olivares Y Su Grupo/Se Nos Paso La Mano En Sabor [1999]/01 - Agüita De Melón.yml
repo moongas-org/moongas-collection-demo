@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 8d8fd1cd-a02d-4fad-bbfb-f721919fc136
       recordings:
-      - "4a1ff03e-7557-45f8-8ac8-20f0d356dc2e"
+      - 4a1ff03e-7557-45f8-8ac8-20f0d356dc2e
       score: 0.97082675
     status: ok
   path: /data/Music/Fito Olivares Y Su Grupo/Se Nos Paso La Mano En Sabor [1999]/01 - Agüita De Melón.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2001-12-31'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0L82KwFYpSPTomRh3PyIsU
+    trackId: 0L82KwFYpSPTomRh3PyIsU
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Ag%C3%BCita%20De%20Mel%C3%B3n%22%20artist%3A%22Fito%20Olivares%20Y%20Su%20Grupo%22%20album%3A%22Se%20Nos%20Paso%20La%20Mano%20En%20Sabor%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3qkJhpRpbTwDwga8CPMQ3o
+              href: https://api.spotify.com/v1/artists/3qkJhpRpbTwDwga8CPMQ3o
+              id: 3qkJhpRpbTwDwga8CPMQ3o
+              name: Fito Olivares Y La Pura Sabrosura
+              type: artist
+              uri: spotify:artist:3qkJhpRpbTwDwga8CPMQ3o
+            external_urls:
+              spotify: https://open.spotify.com/album/6b68DZqN8zVwHzfcXetPBN
+            href: https://api.spotify.com/v1/albums/6b68DZqN8zVwHzfcXetPBN
+            id: 6b68DZqN8zVwHzfcXetPBN
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735984b2f683ee5aa84514809f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025984b2f683ee5aa84514809f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515984b2f683ee5aa84514809f
+            is_playable: true
+            name: Se Nos Paso la Mano en Sabor
+            release_date: '1999-05-26'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:6b68DZqN8zVwHzfcXetPBN
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3qkJhpRpbTwDwga8CPMQ3o
+            href: https://api.spotify.com/v1/artists/3qkJhpRpbTwDwga8CPMQ3o
+            id: 3qkJhpRpbTwDwga8CPMQ3o
+            name: Fito Olivares Y La Pura Sabrosura
+            type: artist
+            uri: spotify:artist:3qkJhpRpbTwDwga8CPMQ3o
+          disc_number: 1
+          duration_ms: 185419
+          explicit: false
+          external_ids:
+            isrc: USJ3V2460669
+          external_urls:
+            spotify: https://open.spotify.com/track/0L82KwFYpSPTomRh3PyIsU
+          href: https://api.spotify.com/v1/tracks/0L82KwFYpSPTomRh3PyIsU
+          id: 0L82KwFYpSPTomRh3PyIsU
+          is_local: false
+          is_playable: true
+          name: Aguita de Melon
+          track_number: 1
+          type: track
+          uri: spotify:track:0L82KwFYpSPTomRh3PyIsU
+    isrc:

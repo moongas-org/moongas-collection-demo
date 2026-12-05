@@ -13,11 +13,11 @@ mediaFileData:
     results:
     - id: 99f6bc2e-892f-4083-9212-61f03fe9eb2c
       recordings:
-      - "837a5f6e-192f-4a95-b2f7-2a7946b3800b"
+      - 837a5f6e-192f-4a95-b2f7-2a7946b3800b
       score: 0.9796367
     - id: e7513591-30c9-4ab5-9f65-82338c622035
       recordings:
-      - "837a5f6e-192f-4a95-b2f7-2a7946b3800b"
+      - 837a5f6e-192f-4a95-b2f7-2a7946b3800b
       score: 0.8361349
     status: ok
   path: /data/Music/Widespread Panic/Space Wranger [1988]/11 - Gomero Blanco.mp3
@@ -41,3 +41,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: 1988-11
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/44eSV9EjtJdPkl3fJABWVM
+    trackId: 44eSV9EjtJdPkl3fJABWVM
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Gomero%20Blanco%22%20artist%3A%22Widespread%20Panic%22%20album%3A%22Space%20Wrangler%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/54SHZF2YS3W87xuJKSvOVf
+              href: https://api.spotify.com/v1/artists/54SHZF2YS3W87xuJKSvOVf
+              id: 54SHZF2YS3W87xuJKSvOVf
+              name: Widespread Panic
+              type: artist
+              uri: spotify:artist:54SHZF2YS3W87xuJKSvOVf
+            external_urls:
+              spotify: https://open.spotify.com/album/5J44eT4AJ527QfHZbxHFAY
+            href: https://api.spotify.com/v1/albums/5J44eT4AJ527QfHZbxHFAY
+            id: 5J44eT4AJ527QfHZbxHFAY
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c7549cb4cddaa59e3ea891a7
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c7549cb4cddaa59e3ea891a7
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c7549cb4cddaa59e3ea891a7
+            is_playable: true
+            name: Space Wrangler
+            release_date: '1998'
+            release_date_precision: year
+            total_tracks: 12
+            type: album
+            uri: spotify:album:5J44eT4AJ527QfHZbxHFAY
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/54SHZF2YS3W87xuJKSvOVf
+            href: https://api.spotify.com/v1/artists/54SHZF2YS3W87xuJKSvOVf
+            id: 54SHZF2YS3W87xuJKSvOVf
+            name: Widespread Panic
+            type: artist
+            uri: spotify:artist:54SHZF2YS3W87xuJKSvOVf
+          disc_number: 1
+          duration_ms: 71160
+          explicit: false
+          external_ids:
+            isrc: USVR10400742
+          external_urls:
+            spotify: https://open.spotify.com/track/44eSV9EjtJdPkl3fJABWVM
+          href: https://api.spotify.com/v1/tracks/44eSV9EjtJdPkl3fJABWVM
+          id: 44eSV9EjtJdPkl3fJABWVM
+          is_local: false
+          is_playable: true
+          name: Gomero Blanco
+          track_number: 11
+          type: track
+          uri: spotify:track:44eSV9EjtJdPkl3fJABWVM
+    isrc:

@@ -13,12 +13,12 @@ mediaFileData:
     results:
     - id: 51875116-8764-4b2d-a477-e6af67c245f2
       recordings:
-      - "a191e2fa-13dc-40cb-b573-67802323fa72"
-      - "d044fab1-8dba-4821-a394-c0ed9af902b0"
+      - a191e2fa-13dc-40cb-b573-67802323fa72
+      - d044fab1-8dba-4821-a394-c0ed9af902b0
       score: 0.988067
     - id: a982daeb-5e6e-4153-889c-109e0334fa13
       recordings:
-      - "d044fab1-8dba-4821-a394-c0ed9af902b0"
+      - d044fab1-8dba-4821-a394-c0ed9af902b0
       score: 0.89969015
     status: ok
   path: /data/Music/Midnight Star/Headlines [1986]/02 Midas Touch.mp3
@@ -49,3 +49,179 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1986'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3EbZ5BPfyt1txbgIOsJNcS
+    trackId: 3EbZ5BPfyt1txbgIOsJNcS
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Midas%20Touch%22%20artist%3A%22Midnight%20Star%22%20album%3A%22Headlines%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 3
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0KMLfCXYb3Dhf1hLpu8cVd
+              href: https://api.spotify.com/v1/artists/0KMLfCXYb3Dhf1hLpu8cVd
+              id: 0KMLfCXYb3Dhf1hLpu8cVd
+              name: Midnight Star
+              type: artist
+              uri: spotify:artist:0KMLfCXYb3Dhf1hLpu8cVd
+            external_urls:
+              spotify: https://open.spotify.com/album/3YBLuifNptyWajbiU80WhM
+            href: https://api.spotify.com/v1/albums/3YBLuifNptyWajbiU80WhM
+            id: 3YBLuifNptyWajbiU80WhM
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27377d59af92dc052916128edaf
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0277d59af92dc052916128edaf
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485177d59af92dc052916128edaf
+            is_playable: true
+            name: Headlines
+            release_date: '1986'
+            release_date_precision: year
+            total_tracks: 12
+            type: album
+            uri: spotify:album:3YBLuifNptyWajbiU80WhM
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0KMLfCXYb3Dhf1hLpu8cVd
+            href: https://api.spotify.com/v1/artists/0KMLfCXYb3Dhf1hLpu8cVd
+            id: 0KMLfCXYb3Dhf1hLpu8cVd
+            name: Midnight Star
+            type: artist
+            uri: spotify:artist:0KMLfCXYb3Dhf1hLpu8cVd
+          disc_number: 1
+          duration_ms: 296893
+          explicit: false
+          external_ids:
+            isrc: CAU119305279
+          external_urls:
+            spotify: https://open.spotify.com/track/3EbZ5BPfyt1txbgIOsJNcS
+          href: https://api.spotify.com/v1/tracks/3EbZ5BPfyt1txbgIOsJNcS
+          id: 3EbZ5BPfyt1txbgIOsJNcS
+          is_local: false
+          is_playable: true
+          name: Midas Touch
+          track_number: 2
+          type: track
+          uri: spotify:track:3EbZ5BPfyt1txbgIOsJNcS
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0KMLfCXYb3Dhf1hLpu8cVd
+              href: https://api.spotify.com/v1/artists/0KMLfCXYb3Dhf1hLpu8cVd
+              id: 0KMLfCXYb3Dhf1hLpu8cVd
+              name: Midnight Star
+              type: artist
+              uri: spotify:artist:0KMLfCXYb3Dhf1hLpu8cVd
+            external_urls:
+              spotify: https://open.spotify.com/album/3YBLuifNptyWajbiU80WhM
+            href: https://api.spotify.com/v1/albums/3YBLuifNptyWajbiU80WhM
+            id: 3YBLuifNptyWajbiU80WhM
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27377d59af92dc052916128edaf
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0277d59af92dc052916128edaf
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485177d59af92dc052916128edaf
+            is_playable: true
+            name: Headlines
+            release_date: '1986'
+            release_date_precision: year
+            total_tracks: 12
+            type: album
+            uri: spotify:album:3YBLuifNptyWajbiU80WhM
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0KMLfCXYb3Dhf1hLpu8cVd
+            href: https://api.spotify.com/v1/artists/0KMLfCXYb3Dhf1hLpu8cVd
+            id: 0KMLfCXYb3Dhf1hLpu8cVd
+            name: Midnight Star
+            type: artist
+            uri: spotify:artist:0KMLfCXYb3Dhf1hLpu8cVd
+          disc_number: 1
+          duration_ms: 390426
+          explicit: false
+          external_ids:
+            isrc: CAU119305287
+          external_urls:
+            spotify: https://open.spotify.com/track/1EKWqXQ79tfn1ksKICv0Aa
+          href: https://api.spotify.com/v1/tracks/1EKWqXQ79tfn1ksKICv0Aa
+          id: 1EKWqXQ79tfn1ksKICv0Aa
+          is_local: false
+          is_playable: true
+          name: Midas Touch - 12 Inch
+          track_number: 11
+          type: track
+          uri: spotify:track:1EKWqXQ79tfn1ksKICv0Aa
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0KMLfCXYb3Dhf1hLpu8cVd
+              href: https://api.spotify.com/v1/artists/0KMLfCXYb3Dhf1hLpu8cVd
+              id: 0KMLfCXYb3Dhf1hLpu8cVd
+              name: Midnight Star
+              type: artist
+              uri: spotify:artist:0KMLfCXYb3Dhf1hLpu8cVd
+            external_urls:
+              spotify: https://open.spotify.com/album/5HPRkLMyLQdsU21EnplUIL
+            href: https://api.spotify.com/v1/albums/5HPRkLMyLQdsU21EnplUIL
+            id: 5HPRkLMyLQdsU21EnplUIL
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f1a132561a204caffcb5c083
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f1a132561a204caffcb5c083
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f1a132561a204caffcb5c083
+            is_playable: true
+            name: Headlines / Midas Touch / Engine No. 9 (12 Inch Classics)
+            release_date: '1995-01-01'
+            release_date_precision: day
+            total_tracks: 3
+            type: album
+            uri: spotify:album:5HPRkLMyLQdsU21EnplUIL
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0KMLfCXYb3Dhf1hLpu8cVd
+            href: https://api.spotify.com/v1/artists/0KMLfCXYb3Dhf1hLpu8cVd
+            id: 0KMLfCXYb3Dhf1hLpu8cVd
+            name: Midnight Star
+            type: artist
+            uri: spotify:artist:0KMLfCXYb3Dhf1hLpu8cVd
+          disc_number: 1
+          duration_ms: 393013
+          explicit: false
+          external_ids:
+            isrc: CAU118613548
+          external_urls:
+            spotify: https://open.spotify.com/track/5UKkIZpYvVIMstiKntp7va
+          href: https://api.spotify.com/v1/tracks/5UKkIZpYvVIMstiKntp7va
+          id: 5UKkIZpYvVIMstiKntp7va
+          is_local: false
+          is_playable: true
+          name: Midas Touch - 12" Mix
+          track_number: 2
+          type: track
+          uri: spotify:track:5UKkIZpYvVIMstiKntp7va
+    isrc:

@@ -13,14 +13,14 @@ mediaFileData:
     results:
     - id: f89ff158-ed2b-4585-a64e-43abc4233a4c
       recordings:
-      - "f62f0fbe-8ef9-4277-b42f-c51f66759fbb"
+      - f62f0fbe-8ef9-4277-b42f-c51f66759fbb
       score: 0.9663766
     - id: cbee06e2-8194-46cc-b510-c04ad65588aa
       recordings: []
       score: 0.93459916
     - id: dafff8e1-927f-44b4-be57-6c8409b5414f
       recordings:
-      - "f62f0fbe-8ef9-4277-b42f-c51f66759fbb"
+      - f62f0fbe-8ef9-4277-b42f-c51f66759fbb
       score: 0.8343882
     status: ok
   path: /data/Music/The Gun Club/Fire of Love [1996]/09 - Black Train.mp3
@@ -44,3 +44,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1981'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1lHtav7QzLyylvZR2qcwlX
+    trackId: 1lHtav7QzLyylvZR2qcwlX
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Black%20Train%22%20artist%3A%22The%20Gun%20Club%22%20album%3A%22Fire%20of%20Love%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3Un18X4NF1bpjgUk44lUzn
+              href: https://api.spotify.com/v1/artists/3Un18X4NF1bpjgUk44lUzn
+              id: 3Un18X4NF1bpjgUk44lUzn
+              name: The Gun Club
+              type: artist
+              uri: spotify:artist:3Un18X4NF1bpjgUk44lUzn
+            external_urls:
+              spotify: https://open.spotify.com/album/14LxwpAPXrY2RrfZoiAIZu
+            href: https://api.spotify.com/v1/albums/14LxwpAPXrY2RrfZoiAIZu
+            id: 14LxwpAPXrY2RrfZoiAIZu
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cd0ce9240696f17932c714be
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cd0ce9240696f17932c714be
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cd0ce9240696f17932c714be
+            is_playable: true
+            name: Fire of Love (Remastered 2020)
+            release_date: '1981'
+            release_date_precision: year
+            total_tracks: 16
+            type: album
+            uri: spotify:album:14LxwpAPXrY2RrfZoiAIZu
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3Un18X4NF1bpjgUk44lUzn
+            href: https://api.spotify.com/v1/artists/3Un18X4NF1bpjgUk44lUzn
+            id: 3Un18X4NF1bpjgUk44lUzn
+            name: The Gun Club
+            type: artist
+            uri: spotify:artist:3Un18X4NF1bpjgUk44lUzn
+          disc_number: 1
+          duration_ms: 133136
+          explicit: false
+          external_ids:
+            isrc: GBAAP0400031
+          external_urls:
+            spotify: https://open.spotify.com/track/1lHtav7QzLyylvZR2qcwlX
+          href: https://api.spotify.com/v1/tracks/1lHtav7QzLyylvZR2qcwlX
+          id: 1lHtav7QzLyylvZR2qcwlX
+          is_local: false
+          is_playable: true
+          name: Black Train - Remastered 2020
+          track_number: 9
+          type: track
+          uri: spotify:track:1lHtav7QzLyylvZR2qcwlX
+    isrc:

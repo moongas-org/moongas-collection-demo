@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 56fb1f9b-6495-4da6-8fcd-3f19a3e9d985
       recordings:
-      - "605ea204-ddff-4558-9fa2-2d4196a3d704"
+      - 605ea204-ddff-4558-9fa2-2d4196a3d704
       score: 0.9996134
     - id: ea834128-9303-4ce9-8250-ab0cb4173af1
       recordings: []
@@ -40,3 +40,585 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/50uAklZyG2uKlr3ragFG1J
+    trackId: 50uAklZyG2uKlr3ragFG1J
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=Le%20Bourdon%20Maitrise%20Notre-Dame%20de%20Paris&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=Le%20Bourdon%20Maitrise%20Notre-Dame%20de%20Paris&type=track
+        offset: 0
+        previous:
+        total: 18
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/74YbW6s8CZdaYLxJU9HeS7
+              href: https://api.spotify.com/v1/artists/74YbW6s8CZdaYLxJU9HeS7
+              id: 74YbW6s8CZdaYLxJU9HeS7
+              name: Mister You
+              type: artist
+              uri: spotify:artist:74YbW6s8CZdaYLxJU9HeS7
+            external_urls:
+              spotify: https://open.spotify.com/album/4NprXT5CkJPkxM0SeN2ZjW
+            href: https://api.spotify.com/v1/albums/4NprXT5CkJPkxM0SeN2ZjW
+            id: 4NprXT5CkJPkxM0SeN2ZjW
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273553be27833b3859fff085821
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02553be27833b3859fff085821
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851553be27833b3859fff085821
+            is_playable: true
+            name: Mec De Rue
+            release_date: '2010-10-25'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:4NprXT5CkJPkxM0SeN2ZjW
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/74YbW6s8CZdaYLxJU9HeS7
+            href: https://api.spotify.com/v1/artists/74YbW6s8CZdaYLxJU9HeS7
+            id: 74YbW6s8CZdaYLxJU9HeS7
+            name: Mister You
+            type: artist
+            uri: spotify:artist:74YbW6s8CZdaYLxJU9HeS7
+          disc_number: 1
+          duration_ms: 231533
+          explicit: true
+          external_ids:
+            isrc: FR9Y61000002
+          external_urls:
+            spotify: https://open.spotify.com/track/50uAklZyG2uKlr3ragFG1J
+          href: https://api.spotify.com/v1/tracks/50uAklZyG2uKlr3ragFG1J
+          id: 50uAklZyG2uKlr3ragFG1J
+          is_local: false
+          is_playable: true
+          name: Les P'tits De Chez Moi
+          track_number: 2
+          type: track
+          uri: spotify:track:50uAklZyG2uKlr3ragFG1J
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3YBJLs7RqR0aPGBgU27nDh
+              href: https://api.spotify.com/v1/artists/3YBJLs7RqR0aPGBgU27nDh
+              id: 3YBJLs7RqR0aPGBgU27nDh
+              name: Werenoi
+              type: artist
+              uri: spotify:artist:3YBJLs7RqR0aPGBgU27nDh
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0GOx72r5AAEKRGQFn3xqXK
+              href: https://api.spotify.com/v1/artists/0GOx72r5AAEKRGQFn3xqXK
+              id: 0GOx72r5AAEKRGQFn3xqXK
+              name: GIMS
+              type: artist
+              uri: spotify:artist:0GOx72r5AAEKRGQFn3xqXK
+            external_urls:
+              spotify: https://open.spotify.com/album/1BQ2YrKLtRzIuQ7Zai76jJ
+            href: https://api.spotify.com/v1/albums/1BQ2YrKLtRzIuQ7Zai76jJ
+            id: 1BQ2YrKLtRzIuQ7Zai76jJ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730671578e340d3ed8a5078869
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020671578e340d3ed8a5078869
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510671578e340d3ed8a5078869
+            is_playable: true
+            name: Piano
+            release_date: '2025-05-02'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:1BQ2YrKLtRzIuQ7Zai76jJ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3YBJLs7RqR0aPGBgU27nDh
+            href: https://api.spotify.com/v1/artists/3YBJLs7RqR0aPGBgU27nDh
+            id: 3YBJLs7RqR0aPGBgU27nDh
+            name: Werenoi
+            type: artist
+            uri: spotify:artist:3YBJLs7RqR0aPGBgU27nDh
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0GOx72r5AAEKRGQFn3xqXK
+            href: https://api.spotify.com/v1/artists/0GOx72r5AAEKRGQFn3xqXK
+            id: 0GOx72r5AAEKRGQFn3xqXK
+            name: GIMS
+            type: artist
+            uri: spotify:artist:0GOx72r5AAEKRGQFn3xqXK
+          disc_number: 1
+          duration_ms: 173538
+          explicit: false
+          external_ids:
+            isrc: FR8FB2507200
+          external_urls:
+            spotify: https://open.spotify.com/track/6xOiC7SgWCFsipcM69jIDO
+          href: https://api.spotify.com/v1/tracks/6xOiC7SgWCFsipcM69jIDO
+          id: 6xOiC7SgWCFsipcM69jIDO
+          is_local: false
+          is_playable: true
+          name: Piano
+          track_number: 1
+          type: track
+          uri: spotify:track:6xOiC7SgWCFsipcM69jIDO
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/74YbW6s8CZdaYLxJU9HeS7
+              href: https://api.spotify.com/v1/artists/74YbW6s8CZdaYLxJU9HeS7
+              id: 74YbW6s8CZdaYLxJU9HeS7
+              name: Mister You
+              type: artist
+              uri: spotify:artist:74YbW6s8CZdaYLxJU9HeS7
+            external_urls:
+              spotify: https://open.spotify.com/album/3hdxsLsRHLkPbSgfgifRuz
+            href: https://api.spotify.com/v1/albums/3hdxsLsRHLkPbSgfgifRuz
+            id: 3hdxsLsRHLkPbSgfgifRuz
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737bd914b276ef05742843b009
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027bd914b276ef05742843b009
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517bd914b276ef05742843b009
+            is_playable: true
+            name: Présumé coupable
+            release_date: '2010-03-29'
+            release_date_precision: day
+            total_tracks: 22
+            type: album
+            uri: spotify:album:3hdxsLsRHLkPbSgfgifRuz
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/74YbW6s8CZdaYLxJU9HeS7
+            href: https://api.spotify.com/v1/artists/74YbW6s8CZdaYLxJU9HeS7
+            id: 74YbW6s8CZdaYLxJU9HeS7
+            name: Mister You
+            type: artist
+            uri: spotify:artist:74YbW6s8CZdaYLxJU9HeS7
+          disc_number: 1
+          duration_ms: 279666
+          explicit: false
+          external_ids:
+            isrc: FR0U91000059
+          external_urls:
+            spotify: https://open.spotify.com/track/25QQIO3ITujlqtCnaZaw6Z
+          href: https://api.spotify.com/v1/tracks/25QQIO3ITujlqtCnaZaw6Z
+          id: 25QQIO3ITujlqtCnaZaw6Z
+          is_local: false
+          is_playable: true
+          name: J'commence tout doux
+          track_number: 3
+          type: track
+          uri: spotify:track:25QQIO3ITujlqtCnaZaw6Z
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4tpaF0slZQmt27ShgcuS2K
+              href: https://api.spotify.com/v1/artists/4tpaF0slZQmt27ShgcuS2K
+              id: 4tpaF0slZQmt27ShgcuS2K
+              name: Orion Stroud
+              type: artist
+              uri: spotify:artist:4tpaF0slZQmt27ShgcuS2K
+            external_urls:
+              spotify: https://open.spotify.com/album/1ODNqeSYM9GYX30u91B2BQ
+            href: https://api.spotify.com/v1/albums/1ODNqeSYM9GYX30u91B2BQ
+            id: 1ODNqeSYM9GYX30u91B2BQ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738420b801b7357fb5e68e8dd4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028420b801b7357fb5e68e8dd4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518420b801b7357fb5e68e8dd4
+            is_playable: true
+            name: The Trial
+            release_date: '2025-04-30'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:1ODNqeSYM9GYX30u91B2BQ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4tpaF0slZQmt27ShgcuS2K
+            href: https://api.spotify.com/v1/artists/4tpaF0slZQmt27ShgcuS2K
+            id: 4tpaF0slZQmt27ShgcuS2K
+            name: Orion Stroud
+            type: artist
+            uri: spotify:artist:4tpaF0slZQmt27ShgcuS2K
+          disc_number: 1
+          duration_ms: 175981
+          explicit: false
+          external_ids:
+            isrc: GBLFP2583433
+          external_urls:
+            spotify: https://open.spotify.com/track/6X38qGtdJRNzCczKdcYyia
+          href: https://api.spotify.com/v1/tracks/6X38qGtdJRNzCczKdcYyia
+          id: 6X38qGtdJRNzCczKdcYyia
+          is_local: false
+          is_playable: true
+          name: Note for My Kin
+          track_number: 4
+          type: track
+          uri: spotify:track:6X38qGtdJRNzCczKdcYyia
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1gE3E8rfTao6ZuZxaE3DSE
+              href: https://api.spotify.com/v1/artists/1gE3E8rfTao6ZuZxaE3DSE
+              id: 1gE3E8rfTao6ZuZxaE3DSE
+              name: Sazamyzy
+              type: artist
+              uri: spotify:artist:1gE3E8rfTao6ZuZxaE3DSE
+            external_urls:
+              spotify: https://open.spotify.com/album/3QsykzqiV1pjWwVAkNCKKp
+            href: https://api.spotify.com/v1/albums/3QsykzqiV1pjWwVAkNCKKp
+            id: 3QsykzqiV1pjWwVAkNCKKp
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273fb54b3f7f5613e70bd38d4a8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02fb54b3f7f5613e70bd38d4a8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851fb54b3f7f5613e70bd38d4a8
+            is_playable: true
+            name: Braquage à l'africaine ,Pt. 5
+            release_date: '2020-03-24'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:3QsykzqiV1pjWwVAkNCKKp
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1gE3E8rfTao6ZuZxaE3DSE
+            href: https://api.spotify.com/v1/artists/1gE3E8rfTao6ZuZxaE3DSE
+            id: 1gE3E8rfTao6ZuZxaE3DSE
+            name: Sazamyzy
+            type: artist
+            uri: spotify:artist:1gE3E8rfTao6ZuZxaE3DSE
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2z0dNzKQbhemwPZhpA7DKW
+            href: https://api.spotify.com/v1/artists/2z0dNzKQbhemwPZhpA7DKW
+            id: 2z0dNzKQbhemwPZhpA7DKW
+            name: Kalash Criminel
+            type: artist
+            uri: spotify:artist:2z0dNzKQbhemwPZhpA7DKW
+          - external_urls:
+              spotify: https://open.spotify.com/artist/76Pl0epAMXVXJspaSuz8im
+            href: https://api.spotify.com/v1/artists/76Pl0epAMXVXJspaSuz8im
+            id: 76Pl0epAMXVXJspaSuz8im
+            name: Freeze corleone
+            type: artist
+            uri: spotify:artist:76Pl0epAMXVXJspaSuz8im
+          disc_number: 1
+          duration_ms: 201039
+          explicit: true
+          external_ids:
+            isrc: QZDA52067327
+          external_urls:
+            spotify: https://open.spotify.com/track/7dDrDbs2usAJDfLg80Rpyn
+          href: https://api.spotify.com/v1/tracks/7dDrDbs2usAJDfLg80Rpyn
+          id: 7dDrDbs2usAJDfLg80Rpyn
+          is_local: false
+          is_playable: true
+          name: Braquage à l'africaine ,Pt. 5
+          track_number: 1
+          type: track
+          uri: spotify:track:7dDrDbs2usAJDfLg80Rpyn
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5mmEMfYChd6MImBagU7zCs
+              href: https://api.spotify.com/v1/artists/5mmEMfYChd6MImBagU7zCs
+              id: 5mmEMfYChd6MImBagU7zCs
+              name: Bigflo & Oli
+              type: artist
+              uri: spotify:artist:5mmEMfYChd6MImBagU7zCs
+            external_urls:
+              spotify: https://open.spotify.com/album/07WjNDav7akW13k90qeqGw
+            href: https://api.spotify.com/v1/albums/07WjNDav7akW13k90qeqGw
+            id: 07WjNDav7akW13k90qeqGw
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736e343bbbe0fdb002c69e2bcc
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026e343bbbe0fdb002c69e2bcc
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516e343bbbe0fdb002c69e2bcc
+            is_playable: true
+            name: Les autres c’est nous
+            release_date: '2022-06-23'
+            release_date_precision: day
+            total_tracks: 21
+            type: album
+            uri: spotify:album:07WjNDav7akW13k90qeqGw
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5mmEMfYChd6MImBagU7zCs
+            href: https://api.spotify.com/v1/artists/5mmEMfYChd6MImBagU7zCs
+            id: 5mmEMfYChd6MImBagU7zCs
+            name: Bigflo & Oli
+            type: artist
+            uri: spotify:artist:5mmEMfYChd6MImBagU7zCs
+          disc_number: 1
+          duration_ms: 243546
+          explicit: true
+          external_ids:
+            isrc: FR9W12216641
+          external_urls:
+            spotify: https://open.spotify.com/track/3Xr3V3BMh0OhGBUhMGN1Qa
+          href: https://api.spotify.com/v1/tracks/3Xr3V3BMh0OhGBUhMGN1Qa
+          id: 3Xr3V3BMh0OhGBUhMGN1Qa
+          is_local: false
+          is_playable: true
+          name: Ça va beaucoup trop vite
+          track_number: 12
+          type: track
+          uri: spotify:track:3Xr3V3BMh0OhGBUhMGN1Qa
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5fUlnJREz52VOT30pANll7
+              href: https://api.spotify.com/v1/artists/5fUlnJREz52VOT30pANll7
+              id: 5fUlnJREz52VOT30pANll7
+              name: DEMI SAB
+              type: artist
+              uri: spotify:artist:5fUlnJREz52VOT30pANll7
+            external_urls:
+              spotify: https://open.spotify.com/album/2iqiZi2ZeCe32VAw9vnumz
+            href: https://api.spotify.com/v1/albums/2iqiZi2ZeCe32VAw9vnumz
+            id: 2iqiZi2ZeCe32VAw9vnumz
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273077d6b2b4a50bcfc3e5b39a5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02077d6b2b4a50bcfc3e5b39a5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851077d6b2b4a50bcfc3e5b39a5
+            is_playable: true
+            name: Back Stabbers
+            release_date: '2023-10-15'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:2iqiZi2ZeCe32VAw9vnumz
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5fUlnJREz52VOT30pANll7
+            href: https://api.spotify.com/v1/artists/5fUlnJREz52VOT30pANll7
+            id: 5fUlnJREz52VOT30pANll7
+            name: DEMI SAB
+            type: artist
+            uri: spotify:artist:5fUlnJREz52VOT30pANll7
+          disc_number: 1
+          duration_ms: 91775
+          explicit: false
+          external_ids:
+            isrc: SE6XW2339922
+          external_urls:
+            spotify: https://open.spotify.com/track/15p2MW0l0NkHsqtNetcNsG
+          href: https://api.spotify.com/v1/tracks/15p2MW0l0NkHsqtNetcNsG
+          id: 15p2MW0l0NkHsqtNetcNsG
+          is_local: false
+          is_playable: true
+          name: Back Stabbers
+          track_number: 1
+          type: track
+          uri: spotify:track:15p2MW0l0NkHsqtNetcNsG
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/11T0XSkxSB5KUPTe8P8BOl
+              href: https://api.spotify.com/v1/artists/11T0XSkxSB5KUPTe8P8BOl
+              id: 11T0XSkxSB5KUPTe8P8BOl
+              name: Sylvie Kreusch
+              type: artist
+              uri: spotify:artist:11T0XSkxSB5KUPTe8P8BOl
+            external_urls:
+              spotify: https://open.spotify.com/album/4ZoaUVTqltgDW5THX0hxHY
+            href: https://api.spotify.com/v1/albums/4ZoaUVTqltgDW5THX0hxHY
+            id: 4ZoaUVTqltgDW5THX0hxHY
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273549613f9dacd0a0000046680
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02549613f9dacd0a0000046680
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851549613f9dacd0a0000046680
+            is_playable: true
+            name: Montbray
+            release_date: '2021-11-05'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:4ZoaUVTqltgDW5THX0hxHY
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/11T0XSkxSB5KUPTe8P8BOl
+            href: https://api.spotify.com/v1/artists/11T0XSkxSB5KUPTe8P8BOl
+            id: 11T0XSkxSB5KUPTe8P8BOl
+            name: Sylvie Kreusch
+            type: artist
+            uri: spotify:artist:11T0XSkxSB5KUPTe8P8BOl
+          disc_number: 1
+          duration_ms: 331720
+          explicit: false
+          external_ids:
+            isrc: BE9GL2000014
+          external_urls:
+            spotify: https://open.spotify.com/track/6PB1jUyZxAUKypwPpCHkHa
+          href: https://api.spotify.com/v1/tracks/6PB1jUyZxAUKypwPpCHkHa
+          id: 6PB1jUyZxAUKypwPpCHkHa
+          is_local: false
+          is_playable: true
+          name: Falling High
+          track_number: 1
+          type: track
+          uri: spotify:track:6PB1jUyZxAUKypwPpCHkHa
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2nV1jORHIOBQJdJzkNCyT7
+              href: https://api.spotify.com/v1/artists/2nV1jORHIOBQJdJzkNCyT7
+              id: 2nV1jORHIOBQJdJzkNCyT7
+              name: Levi Collins
+              type: artist
+              uri: spotify:artist:2nV1jORHIOBQJdJzkNCyT7
+            external_urls:
+              spotify: https://open.spotify.com/album/5QMfwEi1ftBkgz9xiOWNWl
+            href: https://api.spotify.com/v1/albums/5QMfwEi1ftBkgz9xiOWNWl
+            id: 5QMfwEi1ftBkgz9xiOWNWl
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c98f186d8a71906e3426b77b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c98f186d8a71906e3426b77b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c98f186d8a71906e3426b77b
+            is_playable: true
+            name: Florence
+            release_date: '2025-03-30'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:5QMfwEi1ftBkgz9xiOWNWl
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2nV1jORHIOBQJdJzkNCyT7
+            href: https://api.spotify.com/v1/artists/2nV1jORHIOBQJdJzkNCyT7
+            id: 2nV1jORHIOBQJdJzkNCyT7
+            name: Levi Collins
+            type: artist
+            uri: spotify:artist:2nV1jORHIOBQJdJzkNCyT7
+          disc_number: 1
+          duration_ms: 240008
+          explicit: false
+          external_ids:
+            isrc: QZK6K2577193
+          external_urls:
+            spotify: https://open.spotify.com/track/5Ec6b3uXTuSAvGiFuerVyO
+          href: https://api.spotify.com/v1/tracks/5Ec6b3uXTuSAvGiFuerVyO
+          id: 5Ec6b3uXTuSAvGiFuerVyO
+          is_local: false
+          is_playable: true
+          name: Florence
+          track_number: 1
+          type: track
+          uri: spotify:track:5Ec6b3uXTuSAvGiFuerVyO
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7nnpBe9aoaTLf5R3zgvOKx
+              href: https://api.spotify.com/v1/artists/7nnpBe9aoaTLf5R3zgvOKx
+              id: 7nnpBe9aoaTLf5R3zgvOKx
+              name: Julie Jouvenaux
+              type: artist
+              uri: spotify:artist:7nnpBe9aoaTLf5R3zgvOKx
+            external_urls:
+              spotify: https://open.spotify.com/album/1W1nzAUncBThzfg79rr1ji
+            href: https://api.spotify.com/v1/albums/1W1nzAUncBThzfg79rr1ji
+            id: 1W1nzAUncBThzfg79rr1ji
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ef875882b3010d157bccb330
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ef875882b3010d157bccb330
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ef875882b3010d157bccb330
+            is_playable: true
+            name: Adah Ann
+            release_date: '2023-02-02'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:1W1nzAUncBThzfg79rr1ji
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7nnpBe9aoaTLf5R3zgvOKx
+            href: https://api.spotify.com/v1/artists/7nnpBe9aoaTLf5R3zgvOKx
+            id: 7nnpBe9aoaTLf5R3zgvOKx
+            name: Julie Jouvenaux
+            type: artist
+            uri: spotify:artist:7nnpBe9aoaTLf5R3zgvOKx
+          disc_number: 1
+          duration_ms: 111945
+          explicit: false
+          external_ids:
+            isrc: uscgj2348064
+          external_urls:
+            spotify: https://open.spotify.com/track/2msCrdenw2xrDlaSZN3IXy
+          href: https://api.spotify.com/v1/tracks/2msCrdenw2xrDlaSZN3IXy
+          id: 2msCrdenw2xrDlaSZN3IXy
+          is_local: false
+          is_playable: true
+          name: Adah Ann
+          track_number: 1
+          type: track
+          uri: spotify:track:2msCrdenw2xrDlaSZN3IXy
+    isrc:

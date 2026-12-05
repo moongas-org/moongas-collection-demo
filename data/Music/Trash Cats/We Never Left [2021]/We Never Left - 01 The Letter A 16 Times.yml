@@ -23,3 +23,72 @@ mediaFileData:
   year: 2021
   duration: 120.88052154195012
   modTime: 2023-01-01 23:22:45.830000+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6334NpNqa3VYzMsL52E1xC
+    trackId: 6334NpNqa3VYzMsL52E1xC
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22The%20Letter%20A%2016%20Times%22%20artist%3A%22Trash%20Cats%22%20album%3A%22We%20Never%20Left%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/067xrXQE7o7eQ9JnwOgNdH
+              href: https://api.spotify.com/v1/artists/067xrXQE7o7eQ9JnwOgNdH
+              id: 067xrXQE7o7eQ9JnwOgNdH
+              name: Trash Cats
+              type: artist
+              uri: spotify:artist:067xrXQE7o7eQ9JnwOgNdH
+            external_urls:
+              spotify: https://open.spotify.com/album/4Vkyp7oDrJKnh3MM7EJQsu
+            href: https://api.spotify.com/v1/albums/4Vkyp7oDrJKnh3MM7EJQsu
+            id: 4Vkyp7oDrJKnh3MM7EJQsu
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27303d0b873bc234a5eacd1a2bc
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0203d0b873bc234a5eacd1a2bc
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485103d0b873bc234a5eacd1a2bc
+            is_playable: true
+            name: We Never Left
+            release_date: '2021-01-15'
+            release_date_precision: day
+            total_tracks: 4
+            type: album
+            uri: spotify:album:4Vkyp7oDrJKnh3MM7EJQsu
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/067xrXQE7o7eQ9JnwOgNdH
+            href: https://api.spotify.com/v1/artists/067xrXQE7o7eQ9JnwOgNdH
+            id: 067xrXQE7o7eQ9JnwOgNdH
+            name: Trash Cats
+            type: artist
+            uri: spotify:artist:067xrXQE7o7eQ9JnwOgNdH
+          disc_number: 1
+          duration_ms: 120880
+          explicit: true
+          external_ids:
+            isrc: uscgh2167225
+          external_urls:
+            spotify: https://open.spotify.com/track/6334NpNqa3VYzMsL52E1xC
+          href: https://api.spotify.com/v1/tracks/6334NpNqa3VYzMsL52E1xC
+          id: 6334NpNqa3VYzMsL52E1xC
+          is_local: false
+          is_playable: true
+          name: The Letter A. 16 Times
+          track_number: 1
+          type: track
+          uri: spotify:track:6334NpNqa3VYzMsL52E1xC
+    isrc:

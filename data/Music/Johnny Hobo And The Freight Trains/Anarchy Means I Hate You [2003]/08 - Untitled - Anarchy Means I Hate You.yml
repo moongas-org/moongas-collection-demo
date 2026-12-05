@@ -36,3 +36,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2008'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1SY9jMPBXpkcUK0WkWJfvd
+    trackId: 1SY9jMPBXpkcUK0WkWJfvd
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Untitled%22%20artist%3A%22Johnny%20Hobo%20And%20The%20Freight%20Trains%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7Mv8pqnyBgJGpNTRwbi7kl
+              href: https://api.spotify.com/v1/artists/7Mv8pqnyBgJGpNTRwbi7kl
+              id: 7Mv8pqnyBgJGpNTRwbi7kl
+              name: JOHNNY HOBO AND THE FREIGHT TRAINS
+              type: artist
+              uri: spotify:artist:7Mv8pqnyBgJGpNTRwbi7kl
+            external_urls:
+              spotify: https://open.spotify.com/album/4TU504RidXpenDK4BUeO75
+            href: https://api.spotify.com/v1/albums/4TU504RidXpenDK4BUeO75
+            id: 4TU504RidXpenDK4BUeO75
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c2cb43230a2bf7b7288fdd06
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c2cb43230a2bf7b7288fdd06
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c2cb43230a2bf7b7288fdd06
+            is_playable: true
+            name: Fight Like Hell
+            release_date: '2019-10-09'
+            release_date_precision: day
+            total_tracks: 19
+            type: album
+            uri: spotify:album:4TU504RidXpenDK4BUeO75
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7Mv8pqnyBgJGpNTRwbi7kl
+            href: https://api.spotify.com/v1/artists/7Mv8pqnyBgJGpNTRwbi7kl
+            id: 7Mv8pqnyBgJGpNTRwbi7kl
+            name: JOHNNY HOBO AND THE FREIGHT TRAINS
+            type: artist
+            uri: spotify:artist:7Mv8pqnyBgJGpNTRwbi7kl
+          disc_number: 1
+          duration_ms: 137665
+          explicit: true
+          external_ids:
+            isrc: QZTB42242469
+          external_urls:
+            spotify: https://open.spotify.com/track/1SY9jMPBXpkcUK0WkWJfvd
+          href: https://api.spotify.com/v1/tracks/1SY9jMPBXpkcUK0WkWJfvd
+          id: 1SY9jMPBXpkcUK0WkWJfvd
+          is_local: false
+          is_playable: true
+          name: Untitled
+          track_number: 8
+          type: track
+          uri: spotify:track:1SY9jMPBXpkcUK0WkWJfvd
+    isrc:

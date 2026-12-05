@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 5a7a801e-7e37-4465-8296-234d502f5493
       recordings:
-      - "c21afc17-9df7-478f-9935-87258b8f9436"
+      - c21afc17-9df7-478f-9935-87258b8f9436
       score: 0.99775845
     status: ok
   path: /data/Music/Ray Price/Ray Price - The Honky Tonk Years (10CD) (1996) [1950-1966] [1966]/Disc 1 of 10 - Honky Tonk Years CD 01 - 26 - My Old Scrapbook.mp3
@@ -37,3 +37,571 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1995-11-08'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/13VvjrXWYzG9lWViL8Y9vM
+    trackId: 13VvjrXWYzG9lWViL8Y9vM
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=My%20Old%20Scrapbook%20Ray%20Price&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=My%20Old%20Scrapbook%20Ray%20Price&type=track
+        offset: 0
+        previous:
+        total: 1000
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/45TgXXqMDdF8BkjA83OM7z
+              href: https://api.spotify.com/v1/artists/45TgXXqMDdF8BkjA83OM7z
+              id: 45TgXXqMDdF8BkjA83OM7z
+              name: Rod Wave
+              type: artist
+              uri: spotify:artist:45TgXXqMDdF8BkjA83OM7z
+            external_urls:
+              spotify: https://open.spotify.com/album/73wpA6cBZPGR7MFFLet4xz
+            href: https://api.spotify.com/v1/albums/73wpA6cBZPGR7MFFLet4xz
+            id: 73wpA6cBZPGR7MFFLet4xz
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27350987b59d891033d9355724b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0250987b59d891033d9355724b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485150987b59d891033d9355724b
+            is_playable: true
+            name: Break My Heart
+            release_date: '2022-11-10'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:73wpA6cBZPGR7MFFLet4xz
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/45TgXXqMDdF8BkjA83OM7z
+            href: https://api.spotify.com/v1/artists/45TgXXqMDdF8BkjA83OM7z
+            id: 45TgXXqMDdF8BkjA83OM7z
+            name: Rod Wave
+            type: artist
+            uri: spotify:artist:45TgXXqMDdF8BkjA83OM7z
+          disc_number: 1
+          duration_ms: 169411
+          explicit: true
+          external_ids:
+            isrc: USQX92205783
+          external_urls:
+            spotify: https://open.spotify.com/track/13VvjrXWYzG9lWViL8Y9vM
+          href: https://api.spotify.com/v1/tracks/13VvjrXWYzG9lWViL8Y9vM
+          id: 13VvjrXWYzG9lWViL8Y9vM
+          is_local: false
+          is_playable: true
+          name: Break My Heart
+          track_number: 1
+          type: track
+          uri: spotify:track:13VvjrXWYzG9lWViL8Y9vM
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/7J25g8TiR9qoez4a2oM4FA
+            href: https://api.spotify.com/v1/albums/7J25g8TiR9qoez4a2oM4FA
+            id: 7J25g8TiR9qoez4a2oM4FA
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27309b928e53b5cfe46a2734dce
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0209b928e53b5cfe46a2734dce
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485109b928e53b5cfe46a2734dce
+            is_playable: true
+            name: The Essential Ray Price 1951-1962
+            release_date: '1991-10-29'
+            release_date_precision: day
+            total_tracks: 20
+            type: album
+            uri: spotify:album:7J25g8TiR9qoez4a2oM4FA
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 153333
+          explicit: false
+          external_ids:
+            isrc: USSM15700120
+          external_urls:
+            spotify: https://open.spotify.com/track/2hfPKLcg9exWeQZttbxrYq
+          href: https://api.spotify.com/v1/tracks/2hfPKLcg9exWeQZttbxrYq
+          id: 2hfPKLcg9exWeQZttbxrYq
+          is_local: false
+          is_playable: true
+          name: My Shoes Keep Walking Back to You - Single Version
+          track_number: 13
+          type: track
+          uri: spotify:track:2hfPKLcg9exWeQZttbxrYq
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4eMIZNb3qBMQXkfwCaA31H
+              href: https://api.spotify.com/v1/artists/4eMIZNb3qBMQXkfwCaA31H
+              id: 4eMIZNb3qBMQXkfwCaA31H
+              name: Anthony Lazaro
+              type: artist
+              uri: spotify:artist:4eMIZNb3qBMQXkfwCaA31H
+            external_urls:
+              spotify: https://open.spotify.com/album/0lpVB8Llyr7UNh8JSgUDtW
+            href: https://api.spotify.com/v1/albums/0lpVB8Llyr7UNh8JSgUDtW
+            id: 0lpVB8Llyr7UNh8JSgUDtW
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b48d6267b079f77090ac3415
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b48d6267b079f77090ac3415
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b48d6267b079f77090ac3415
+            is_playable: true
+            name: Moody Wind
+            release_date: '2021-08-25'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:0lpVB8Llyr7UNh8JSgUDtW
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4eMIZNb3qBMQXkfwCaA31H
+            href: https://api.spotify.com/v1/artists/4eMIZNb3qBMQXkfwCaA31H
+            id: 4eMIZNb3qBMQXkfwCaA31H
+            name: Anthony Lazaro
+            type: artist
+            uri: spotify:artist:4eMIZNb3qBMQXkfwCaA31H
+          disc_number: 1
+          duration_ms: 192260
+          explicit: false
+          external_ids:
+            isrc: QZHNC2129408
+          external_urls:
+            spotify: https://open.spotify.com/track/7dTIsyFZ6GFDRNxilprPXg
+          href: https://api.spotify.com/v1/tracks/7dTIsyFZ6GFDRNxilprPXg
+          id: 7dTIsyFZ6GFDRNxilprPXg
+          is_local: false
+          is_playable: true
+          name: Moody Wind
+          track_number: 1
+          type: track
+          uri: spotify:track:7dTIsyFZ6GFDRNxilprPXg
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4V8LLVI7PbaPR0K2TGSxFF
+              href: https://api.spotify.com/v1/artists/4V8LLVI7PbaPR0K2TGSxFF
+              id: 4V8LLVI7PbaPR0K2TGSxFF
+              name: Tyler, The Creator
+              type: artist
+              uri: spotify:artist:4V8LLVI7PbaPR0K2TGSxFF
+            external_urls:
+              spotify: https://open.spotify.com/album/1GG6U2SSJPHO6XsFiBzxYv
+            href: https://api.spotify.com/v1/albums/1GG6U2SSJPHO6XsFiBzxYv
+            id: 1GG6U2SSJPHO6XsFiBzxYv
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273aa95a399fd30fbb4f6f59fca
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02aa95a399fd30fbb4f6f59fca
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851aa95a399fd30fbb4f6f59fca
+            is_playable: true
+            name: 'CALL ME IF YOU GET LOST: The Estate Sale'
+            release_date: '2023-03-31'
+            release_date_precision: day
+            total_tracks: 24
+            type: album
+            uri: spotify:album:1GG6U2SSJPHO6XsFiBzxYv
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4V8LLVI7PbaPR0K2TGSxFF
+            href: https://api.spotify.com/v1/artists/4V8LLVI7PbaPR0K2TGSxFF
+            id: 4V8LLVI7PbaPR0K2TGSxFF
+            name: Tyler, The Creator
+            type: artist
+            uri: spotify:artist:4V8LLVI7PbaPR0K2TGSxFF
+          disc_number: 1
+          duration_ms: 206049
+          explicit: true
+          external_ids:
+            isrc: USQX92301939
+          external_urls:
+            spotify: https://open.spotify.com/track/410ZZP746AQeiywhKvXWCo
+          href: https://api.spotify.com/v1/tracks/410ZZP746AQeiywhKvXWCo
+          id: 410ZZP746AQeiywhKvXWCo
+          is_local: false
+          is_playable: true
+          name: SORRY NOT SORRY
+          track_number: 24
+          type: track
+          uri: spotify:track:410ZZP746AQeiywhKvXWCo
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0Y4inQK6OespitzD6ijMwb
+              href: https://api.spotify.com/v1/artists/0Y4inQK6OespitzD6ijMwb
+              id: 0Y4inQK6OespitzD6ijMwb
+              name: Freddie Gibbs
+              type: artist
+              uri: spotify:artist:0Y4inQK6OespitzD6ijMwb
+            external_urls:
+              spotify: https://open.spotify.com/album/0aIwNGq5QeVPCrfvVbUoxV
+            href: https://api.spotify.com/v1/albums/0aIwNGq5QeVPCrfvVbUoxV
+            id: 0aIwNGq5QeVPCrfvVbUoxV
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739ccb2acd31f5fb52f8537891
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029ccb2acd31f5fb52f8537891
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519ccb2acd31f5fb52f8537891
+            is_playable: true
+            name: Pronto
+            release_date: '2015-03-09'
+            release_date_precision: day
+            total_tracks: 3
+            type: album
+            uri: spotify:album:0aIwNGq5QeVPCrfvVbUoxV
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0Y4inQK6OespitzD6ijMwb
+            href: https://api.spotify.com/v1/artists/0Y4inQK6OespitzD6ijMwb
+            id: 0Y4inQK6OespitzD6ijMwb
+            name: Freddie Gibbs
+            type: artist
+            uri: spotify:artist:0Y4inQK6OespitzD6ijMwb
+          disc_number: 1
+          duration_ms: 238304
+          explicit: true
+          external_ids:
+            isrc: USUYG1065307
+          external_urls:
+            spotify: https://open.spotify.com/track/0Vmo91vM1DbzpSV7TBhj6e
+          href: https://api.spotify.com/v1/tracks/0Vmo91vM1DbzpSV7TBhj6e
+          id: 0Vmo91vM1DbzpSV7TBhj6e
+          is_local: false
+          is_playable: true
+          name: White Range
+          track_number: 2
+          type: track
+          uri: spotify:track:0Vmo91vM1DbzpSV7TBhj6e
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2p1fiYHYiXz9qi0JJyxBzN
+              href: https://api.spotify.com/v1/artists/2p1fiYHYiXz9qi0JJyxBzN
+              id: 2p1fiYHYiXz9qi0JJyxBzN
+              name: Skepta
+              type: artist
+              uri: spotify:artist:2p1fiYHYiXz9qi0JJyxBzN
+            external_urls:
+              spotify: https://open.spotify.com/album/1dSvdsbgLtbSd7vUckHvKS
+            href: https://api.spotify.com/v1/albums/1dSvdsbgLtbSd7vUckHvKS
+            id: 1dSvdsbgLtbSd7vUckHvKS
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ca1de25b82cf2e1d0771c0c2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ca1de25b82cf2e1d0771c0c2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ca1de25b82cf2e1d0771c0c2
+            is_playable: true
+            name: Vicious EP
+            release_date: '2017-10-31'
+            release_date_precision: day
+            total_tracks: 6
+            type: album
+            uri: spotify:album:1dSvdsbgLtbSd7vUckHvKS
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2p1fiYHYiXz9qi0JJyxBzN
+            href: https://api.spotify.com/v1/artists/2p1fiYHYiXz9qi0JJyxBzN
+            id: 2p1fiYHYiXz9qi0JJyxBzN
+            name: Skepta
+            type: artist
+            uri: spotify:artist:2p1fiYHYiXz9qi0JJyxBzN
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1uLYUm2A6kpFYAECfAFoH1
+            href: https://api.spotify.com/v1/artists/1uLYUm2A6kpFYAECfAFoH1
+            id: 1uLYUm2A6kpFYAECfAFoH1
+            name: A$AP NAST
+            type: artist
+            uri: spotify:artist:1uLYUm2A6kpFYAECfAFoH1
+          - external_urls:
+              spotify: https://open.spotify.com/artist/13ubrt8QOOCPljQ2FL1Kca
+            href: https://api.spotify.com/v1/artists/13ubrt8QOOCPljQ2FL1Kca
+            id: 13ubrt8QOOCPljQ2FL1Kca
+            name: A$AP Rocky
+            type: artist
+            uri: spotify:artist:13ubrt8QOOCPljQ2FL1Kca
+          disc_number: 1
+          duration_ms: 207502
+          explicit: true
+          external_ids:
+            isrc: QM7281756613
+          external_urls:
+            spotify: https://open.spotify.com/track/4bdEXTweGw1O4IEMbnn5Tv
+          href: https://api.spotify.com/v1/tracks/4bdEXTweGw1O4IEMbnn5Tv
+          id: 4bdEXTweGw1O4IEMbnn5Tv
+          is_local: false
+          is_playable: true
+          name: Ghost Ride
+          track_number: 6
+          type: track
+          uri: spotify:track:4bdEXTweGw1O4IEMbnn5Tv
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/5ficfpIRTeXi6BRePNGQCQ
+            href: https://api.spotify.com/v1/albums/5ficfpIRTeXi6BRePNGQCQ
+            id: 5ficfpIRTeXi6BRePNGQCQ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733bc085a67c575d2b790dcea1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023bc085a67c575d2b790dcea1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513bc085a67c575d2b790dcea1
+            is_playable: true
+            name: The Essential Ray Price
+            release_date: '2007-05-29'
+            release_date_precision: day
+            total_tracks: 40
+            type: album
+            uri: spotify:album:5ficfpIRTeXi6BRePNGQCQ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 2
+          duration_ms: 227786
+          explicit: false
+          external_ids:
+            isrc: USSM19932245
+          external_urls:
+            spotify: https://open.spotify.com/track/4cIGNFaKpoVuJfVvixS0mU
+          href: https://api.spotify.com/v1/tracks/4cIGNFaKpoVuJfVvixS0mU
+          id: 4cIGNFaKpoVuJfVvixS0mU
+          is_local: false
+          is_playable: true
+          name: For the Good Times
+          track_number: 16
+          type: track
+          uri: spotify:track:4cIGNFaKpoVuJfVvixS0mU
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/0menjprjsUXBN3jKjGk1XD
+            href: https://api.spotify.com/v1/albums/0menjprjsUXBN3jKjGk1XD
+            id: 0menjprjsUXBN3jKjGk1XD
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738c0c3f713f5e2bc6f99ad202
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028c0c3f713f5e2bc6f99ad202
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518c0c3f713f5e2bc6f99ad202
+            is_playable: true
+            name: Burning Memories
+            release_date: '1964-12-17'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:0menjprjsUXBN3jKjGk1XD
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 149200
+          explicit: false
+          external_ids:
+            isrc: USSM16401553
+          external_urls:
+            spotify: https://open.spotify.com/track/569rWEzod8v8JX86gO2eX6
+          href: https://api.spotify.com/v1/tracks/569rWEzod8v8JX86gO2eX6
+          id: 569rWEzod8v8JX86gO2eX6
+          is_local: false
+          is_playable: true
+          name: Burning Memories - Single Version
+          track_number: 1
+          type: track
+          uri: spotify:track:569rWEzod8v8JX86gO2eX6
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/1iIdCS3AKg1XSovy1KsfXX
+            href: https://api.spotify.com/v1/albums/1iIdCS3AKg1XSovy1KsfXX
+            id: 1iIdCS3AKg1XSovy1KsfXX
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736b3ff291369cd9bd6c2258cd
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026b3ff291369cd9bd6c2258cd
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516b3ff291369cd9bd6c2258cd
+            is_playable: true
+            name: Greatest Hits
+            release_date: '1987-04-07'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:1iIdCS3AKg1XSovy1KsfXX
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 177733
+          explicit: false
+          external_ids:
+            isrc: USSM19913563
+          external_urls:
+            spotify: https://open.spotify.com/track/4imYTftUBGtMP4DKfJRYyf
+          href: https://api.spotify.com/v1/tracks/4imYTftUBGtMP4DKfJRYyf
+          id: 4imYTftUBGtMP4DKfJRYyf
+          is_local: false
+          is_playable: true
+          name: Heartaches By the Number
+          track_number: 7
+          type: track
+          uri: spotify:track:4imYTftUBGtMP4DKfJRYyf
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/6KJrpAaoqXM9FYWJEM76LV
+            href: https://api.spotify.com/v1/albums/6KJrpAaoqXM9FYWJEM76LV
+            id: 6KJrpAaoqXM9FYWJEM76LV
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273963bcd97fb60438e51718aea
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02963bcd97fb60438e51718aea
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851963bcd97fb60438e51718aea
+            is_playable: true
+            name: Super Hits
+            release_date: '1997-08-12'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:6KJrpAaoqXM9FYWJEM76LV
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 176626
+          explicit: false
+          external_ids:
+            isrc: USSM15900190
+          external_urls:
+            spotify: https://open.spotify.com/track/361wxJRa6M2sH1Epy2MAC1
+          href: https://api.spotify.com/v1/tracks/361wxJRa6M2sH1Epy2MAC1
+          id: 361wxJRa6M2sH1Epy2MAC1
+          is_local: false
+          is_playable: true
+          name: Heartaches By The Number
+          track_number: 4
+          type: track
+          uri: spotify:track:361wxJRa6M2sH1Epy2MAC1
+    isrc:

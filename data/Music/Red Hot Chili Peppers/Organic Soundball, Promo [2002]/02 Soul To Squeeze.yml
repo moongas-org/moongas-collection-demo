@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 4c8ac4ff-6408-489b-9c63-c73be7a6c437
       recordings:
-      - "a305088d-44e0-4c29-aff7-1be0933f3600"
-      - "bb73ea6d-1e8e-4b02-962e-35566520a0f7"
+      - a305088d-44e0-4c29-aff7-1be0933f3600
+      - bb73ea6d-1e8e-4b02-962e-35566520a0f7
       score: 1.0
     status: ok
   path: /data/Music/Red Hot Chili Peppers/Organic Soundball, Promo [2002]/02 Soul To Squeeze.mp3
@@ -45,3 +45,179 @@ trackIdData:
       video: false
       disambiguation: 'live, 2002-06-29: Rock Werchter 2002, Werchter, Vlaams-Brabant, Belgium'
       firstReleaseDate: '2002'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3arKRnq9OUd7yq6LRwVW8I
+    trackId: 3arKRnq9OUd7yq6LRwVW8I
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Soul%20To%20Squeeze%22%20artist%3A%22Red%20Hot%20Chili%20Peppers%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 3
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/53tvjWbVNZKd3CvpENkzOC
+            href: https://api.spotify.com/v1/albums/53tvjWbVNZKd3CvpENkzOC
+            id: 53tvjWbVNZKd3CvpENkzOC
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735590b4ee88187cb06a5b102d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025590b4ee88187cb06a5b102d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515590b4ee88187cb06a5b102d
+            is_playable: true
+            name: Greatest Hits
+            release_date: '2003-11-18'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:53tvjWbVNZKd3CvpENkzOC
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 289533
+          explicit: false
+          external_ids:
+            isrc: USWB10102659
+          external_urls:
+            spotify: https://open.spotify.com/track/3arKRnq9OUd7yq6LRwVW8I
+          href: https://api.spotify.com/v1/tracks/3arKRnq9OUd7yq6LRwVW8I
+          id: 3arKRnq9OUd7yq6LRwVW8I
+          is_local: false
+          is_playable: true
+          name: Soul to Squeeze
+          track_number: 5
+          type: track
+          uri: spotify:track:3arKRnq9OUd7yq6LRwVW8I
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/6kLm0YrEESYq7yszohzkA1
+            href: https://api.spotify.com/v1/albums/6kLm0YrEESYq7yszohzkA1
+            id: 6kLm0YrEESYq7yszohzkA1
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d7c5d13d9e92bd1704de0a6f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d7c5d13d9e92bd1704de0a6f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d7c5d13d9e92bd1704de0a6f
+            is_playable: true
+            name: Greatest Hits
+            release_date: '2003-11-18'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:6kLm0YrEESYq7yszohzkA1
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 289533
+          explicit: false
+          external_ids:
+            isrc: USWB10102659
+          external_urls:
+            spotify: https://open.spotify.com/track/7IW1SeFqY4VmvFXBOToMsS
+          href: https://api.spotify.com/v1/tracks/7IW1SeFqY4VmvFXBOToMsS
+          id: 7IW1SeFqY4VmvFXBOToMsS
+          is_local: false
+          is_playable: true
+          name: Soul to Squeeze
+          track_number: 5
+          type: track
+          uri: spotify:track:7IW1SeFqY4VmvFXBOToMsS
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/1SWZCAejTTpS4tG3uRPqo9
+            href: https://api.spotify.com/v1/albums/1SWZCAejTTpS4tG3uRPqo9
+            id: 1SWZCAejTTpS4tG3uRPqo9
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f7c30052d5e2d2302df13ca7
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f7c30052d5e2d2302df13ca7
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f7c30052d5e2d2302df13ca7
+            is_playable: true
+            name: Coneheads (Music From The Motion Picture Soundtrack)
+            release_date: '1993-07-16'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:1SWZCAejTTpS4tG3uRPqo9
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 289533
+          explicit: false
+          external_ids:
+            isrc: USWB10102659
+          external_urls:
+            spotify: https://open.spotify.com/track/6pkzrU2RKoPcQJHT7dwlbP
+          href: https://api.spotify.com/v1/tracks/6pkzrU2RKoPcQJHT7dwlbP
+          id: 6pkzrU2RKoPcQJHT7dwlbP
+          is_local: false
+          is_playable: true
+          name: Soul to Squeeze
+          track_number: 7
+          type: track
+          uri: spotify:track:6pkzrU2RKoPcQJHT7dwlbP
+    isrc:

@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 579f5ace-ecb5-45b4-801a-3c72eb4185f1
       recordings:
-      - "705fa3b0-dfe0-47b3-890f-686ea53a199f"
+      - 705fa3b0-dfe0-47b3-890f-686ea53a199f
       score: 0.9774816
     status: ok
   path: /data/Music/The Marked Men/The Marked Men [2003]/09 - I Don't Want It.mp3
@@ -37,3 +37,125 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2003-05-20'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1QgiWFR5JhNvWBFe87gkEI
+    trackId: 1QgiWFR5JhNvWBFe87gkEI
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22I%20Don%27t%20Want%20It%22%20artist%3A%22The%20Marked%20Men%22%20album%3A%22The%20Marked%20Men%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5J0D5mXrPaktE9vKqYSumr
+              href: https://api.spotify.com/v1/artists/5J0D5mXrPaktE9vKqYSumr
+              id: 5J0D5mXrPaktE9vKqYSumr
+              name: The Marked Men
+              type: artist
+              uri: spotify:artist:5J0D5mXrPaktE9vKqYSumr
+            external_urls:
+              spotify: https://open.spotify.com/album/2WnSgUqAvHsWZYRW5HC5ff
+            href: https://api.spotify.com/v1/albums/2WnSgUqAvHsWZYRW5HC5ff
+            id: 2WnSgUqAvHsWZYRW5HC5ff
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b174bd3dadc217dc809f3d4e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b174bd3dadc217dc809f3d4e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b174bd3dadc217dc809f3d4e
+            is_playable: true
+            name: The Marked Men
+            release_date: '2003-05-20'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:2WnSgUqAvHsWZYRW5HC5ff
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5J0D5mXrPaktE9vKqYSumr
+            href: https://api.spotify.com/v1/artists/5J0D5mXrPaktE9vKqYSumr
+            id: 5J0D5mXrPaktE9vKqYSumr
+            name: The Marked Men
+            type: artist
+            uri: spotify:artist:5J0D5mXrPaktE9vKqYSumr
+          disc_number: 1
+          duration_ms: 86853
+          explicit: false
+          external_ids:
+            isrc: USQY51304613
+          external_urls:
+            spotify: https://open.spotify.com/track/1QgiWFR5JhNvWBFe87gkEI
+          href: https://api.spotify.com/v1/tracks/1QgiWFR5JhNvWBFe87gkEI
+          id: 1QgiWFR5JhNvWBFe87gkEI
+          is_local: false
+          is_playable: true
+          name: I Don't Want It
+          track_number: 9
+          type: track
+          uri: spotify:track:1QgiWFR5JhNvWBFe87gkEI
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5J0D5mXrPaktE9vKqYSumr
+              href: https://api.spotify.com/v1/artists/5J0D5mXrPaktE9vKqYSumr
+              id: 5J0D5mXrPaktE9vKqYSumr
+              name: The Marked Men
+              type: artist
+              uri: spotify:artist:5J0D5mXrPaktE9vKqYSumr
+            external_urls:
+              spotify: https://open.spotify.com/album/4KmZeVg0mMupT3Y9jXi85O
+            href: https://api.spotify.com/v1/albums/4KmZeVg0mMupT3Y9jXi85O
+            id: 4KmZeVg0mMupT3Y9jXi85O
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27324fa12ceba80f1fa8a1de52b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0224fa12ceba80f1fa8a1de52b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485124fa12ceba80f1fa8a1de52b
+            is_playable: true
+            name: The Marked Men
+            release_date: '2008-08-05'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:4KmZeVg0mMupT3Y9jXi85O
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5J0D5mXrPaktE9vKqYSumr
+            href: https://api.spotify.com/v1/artists/5J0D5mXrPaktE9vKqYSumr
+            id: 5J0D5mXrPaktE9vKqYSumr
+            name: The Marked Men
+            type: artist
+            uri: spotify:artist:5J0D5mXrPaktE9vKqYSumr
+          disc_number: 1
+          duration_ms: 88853
+          explicit: false
+          external_ids:
+            isrc: USQZB0807509
+          external_urls:
+            spotify: https://open.spotify.com/track/0xGbXPgS7fwye89RirR9r8
+          href: https://api.spotify.com/v1/tracks/0xGbXPgS7fwye89RirR9r8
+          id: 0xGbXPgS7fwye89RirR9r8
+          is_local: false
+          is_playable: true
+          name: I Don't Want It
+          track_number: 9
+          type: track
+          uri: spotify:track:0xGbXPgS7fwye89RirR9r8
+    isrc:

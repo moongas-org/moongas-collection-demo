@@ -13,12 +13,12 @@ mediaFileData:
     results:
     - id: 25e28dfb-592f-4743-aa27-8548cd70a71c
       recordings:
-      - "959d2c6b-a41d-4ea6-ba4a-ba6497caaf10"
-      - "9b46a5a4-f34c-4ab2-9a7e-7cf8e2f18220"
+      - 959d2c6b-a41d-4ea6-ba4a-ba6497caaf10
+      - 9b46a5a4-f34c-4ab2-9a7e-7cf8e2f18220
       score: 0.9973958
     - id: 03737f30-5ea2-4e2d-b051-e847eeeb777e
       recordings:
-      - "9b46a5a4-f34c-4ab2-9a7e-7cf8e2f18220"
+      - 9b46a5a4-f34c-4ab2-9a7e-7cf8e2f18220
       score: 0.7855683
     status: ok
   path: /data/Music/My Morning Jacket/Evil Urges [2008]/13 Touch Me I'm Going To Scream Pt.mp3
@@ -49,3 +49,125 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2008-06-09'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5x4Tv2PICzkwkixYuSmbYX
+    trackId: 5x4Tv2PICzkwkixYuSmbYX
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Touch%20Me%20I%27m%20Going%20To%20Scream%20Pt.%202%22%20artist%3A%22My%20Morning%20Jacket%22%20album%3A%22Evil%20Urges%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/43O3c6wewpzPKwVaGEEtBM
+              href: https://api.spotify.com/v1/artists/43O3c6wewpzPKwVaGEEtBM
+              id: 43O3c6wewpzPKwVaGEEtBM
+              name: My Morning Jacket
+              type: artist
+              uri: spotify:artist:43O3c6wewpzPKwVaGEEtBM
+            external_urls:
+              spotify: https://open.spotify.com/album/4IqeW3hG9973Yd6ajqiNl1
+            href: https://api.spotify.com/v1/albums/4IqeW3hG9973Yd6ajqiNl1
+            id: 4IqeW3hG9973Yd6ajqiNl1
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733fe1695dd76417f1820373be
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023fe1695dd76417f1820373be
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513fe1695dd76417f1820373be
+            is_playable: true
+            name: Evil Urges
+            release_date: '2008-06-10'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:4IqeW3hG9973Yd6ajqiNl1
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/43O3c6wewpzPKwVaGEEtBM
+            href: https://api.spotify.com/v1/artists/43O3c6wewpzPKwVaGEEtBM
+            id: 43O3c6wewpzPKwVaGEEtBM
+            name: My Morning Jacket
+            type: artist
+            uri: spotify:artist:43O3c6wewpzPKwVaGEEtBM
+          disc_number: 1
+          duration_ms: 492266
+          explicit: false
+          external_ids:
+            isrc: USATO0800044
+          external_urls:
+            spotify: https://open.spotify.com/track/5x4Tv2PICzkwkixYuSmbYX
+          href: https://api.spotify.com/v1/tracks/5x4Tv2PICzkwkixYuSmbYX
+          id: 5x4Tv2PICzkwkixYuSmbYX
+          is_local: false
+          is_playable: true
+          name: Touch Me I'm Going To Scream, Pt. 2
+          track_number: 13
+          type: track
+          uri: spotify:track:5x4Tv2PICzkwkixYuSmbYX
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/43O3c6wewpzPKwVaGEEtBM
+              href: https://api.spotify.com/v1/artists/43O3c6wewpzPKwVaGEEtBM
+              id: 43O3c6wewpzPKwVaGEEtBM
+              name: My Morning Jacket
+              type: artist
+              uri: spotify:artist:43O3c6wewpzPKwVaGEEtBM
+            external_urls:
+              spotify: https://open.spotify.com/album/4IqeW3hG9973Yd6ajqiNl1
+            href: https://api.spotify.com/v1/albums/4IqeW3hG9973Yd6ajqiNl1
+            id: 4IqeW3hG9973Yd6ajqiNl1
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733fe1695dd76417f1820373be
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023fe1695dd76417f1820373be
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513fe1695dd76417f1820373be
+            is_playable: true
+            name: Evil Urges
+            release_date: '2008-06-10'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:4IqeW3hG9973Yd6ajqiNl1
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/43O3c6wewpzPKwVaGEEtBM
+            href: https://api.spotify.com/v1/artists/43O3c6wewpzPKwVaGEEtBM
+            id: 43O3c6wewpzPKwVaGEEtBM
+            name: My Morning Jacket
+            type: artist
+            uri: spotify:artist:43O3c6wewpzPKwVaGEEtBM
+          disc_number: 1
+          duration_ms: 229146
+          explicit: false
+          external_ids:
+            isrc: USATO0800033
+          external_urls:
+            spotify: https://open.spotify.com/track/6S6yazc6ThHZdRCXcV6CoC
+          href: https://api.spotify.com/v1/tracks/6S6yazc6ThHZdRCXcV6CoC
+          id: 6S6yazc6ThHZdRCXcV6CoC
+          is_local: false
+          is_playable: true
+          name: Touch Me I'm Going To Scream, Pt. 1
+          track_number: 2
+          type: track
+          uri: spotify:track:6S6yazc6ThHZdRCXcV6CoC
+    isrc:

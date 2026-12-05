@@ -40,3 +40,287 @@ trackIdData:
       isrcs:
       - USRH10450768
       - GBAYE7700014
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0YWUf0FuvbOvAlrOAVaH8S
+    trackId: 0YWUf0FuvbOvAlrOAVaH8S
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSRH10450768&type=track
+        limit: 5
+        next: https://api.spotify.com/v1/search?offset=5&limit=5&query=isrc%3AUSRH10450768&type=track
+        offset: 0
+        previous:
+        total: 6
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3mQBpAOMWYqAZyxtyeo4Lo
+              href: https://api.spotify.com/v1/artists/3mQBpAOMWYqAZyxtyeo4Lo
+              id: 3mQBpAOMWYqAZyxtyeo4Lo
+              name: KC & The Sunshine Band
+              type: artist
+              uri: spotify:artist:3mQBpAOMWYqAZyxtyeo4Lo
+            external_urls:
+              spotify: https://open.spotify.com/album/1nxHfb1EerQyKdT1aLSXf6
+            href: https://api.spotify.com/v1/albums/1nxHfb1EerQyKdT1aLSXf6
+            id: 1nxHfb1EerQyKdT1aLSXf6
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d7749989a3bc4d5b694e8d14
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d7749989a3bc4d5b694e8d14
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d7749989a3bc4d5b694e8d14
+            is_playable: true
+            name: KC & the Sunshine Band, Pt. 3... and More
+            release_date: '2004-11-02'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:1nxHfb1EerQyKdT1aLSXf6
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3mQBpAOMWYqAZyxtyeo4Lo
+            href: https://api.spotify.com/v1/artists/3mQBpAOMWYqAZyxtyeo4Lo
+            id: 3mQBpAOMWYqAZyxtyeo4Lo
+            name: KC & The Sunshine Band
+            type: artist
+            uri: spotify:artist:3mQBpAOMWYqAZyxtyeo4Lo
+          disc_number: 1
+          duration_ms: 271493
+          explicit: false
+          external_ids:
+            isrc: USRH10450768
+          external_urls:
+            spotify: https://open.spotify.com/track/0YWUf0FuvbOvAlrOAVaH8S
+          href: https://api.spotify.com/v1/tracks/0YWUf0FuvbOvAlrOAVaH8S
+          id: 0YWUf0FuvbOvAlrOAVaH8S
+          is_local: false
+          is_playable: true
+          name: Keep It Comin' Love
+          track_number: 8
+          type: track
+          uri: spotify:track:0YWUf0FuvbOvAlrOAVaH8S
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3mQBpAOMWYqAZyxtyeo4Lo
+              href: https://api.spotify.com/v1/artists/3mQBpAOMWYqAZyxtyeo4Lo
+              id: 3mQBpAOMWYqAZyxtyeo4Lo
+              name: KC & The Sunshine Band
+              type: artist
+              uri: spotify:artist:3mQBpAOMWYqAZyxtyeo4Lo
+            external_urls:
+              spotify: https://open.spotify.com/album/28IWdZp5N1hAlhsG2QJySw
+            href: https://api.spotify.com/v1/albums/28IWdZp5N1hAlhsG2QJySw
+            id: 28IWdZp5N1hAlhsG2QJySw
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d8adf4e56c4ac6e9dffce385
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d8adf4e56c4ac6e9dffce385
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d8adf4e56c4ac6e9dffce385
+            is_playable: true
+            name: The Complete TK Albums
+            release_date: '2019-07-05'
+            release_date_precision: day
+            total_tracks: 60
+            type: album
+            uri: spotify:album:28IWdZp5N1hAlhsG2QJySw
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3mQBpAOMWYqAZyxtyeo4Lo
+            href: https://api.spotify.com/v1/artists/3mQBpAOMWYqAZyxtyeo4Lo
+            id: 3mQBpAOMWYqAZyxtyeo4Lo
+            name: KC & The Sunshine Band
+            type: artist
+            uri: spotify:artist:3mQBpAOMWYqAZyxtyeo4Lo
+          disc_number: 1
+          duration_ms: 271493
+          explicit: false
+          external_ids:
+            isrc: USRH10450768
+          external_urls:
+            spotify: https://open.spotify.com/track/34LFM2eszfapI1ExzZmt3Y
+          href: https://api.spotify.com/v1/tracks/34LFM2eszfapI1ExzZmt3Y
+          id: 34LFM2eszfapI1ExzZmt3Y
+          is_local: false
+          is_playable: true
+          name: Keep It Comin' Love
+          track_number: 35
+          type: track
+          uri: spotify:track:34LFM2eszfapI1ExzZmt3Y
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/0HVPLwKbjb7fSwR6svOAFR
+            href: https://api.spotify.com/v1/albums/0HVPLwKbjb7fSwR6svOAFR
+            id: 0HVPLwKbjb7fSwR6svOAFR
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a8e6031b07a3e78c03c5310e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a8e6031b07a3e78c03c5310e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a8e6031b07a3e78c03c5310e
+            is_playable: true
+            name: Good Times Disco
+            release_date: '2020-11-20'
+            release_date_precision: day
+            total_tracks: 28
+            type: album
+            uri: spotify:album:0HVPLwKbjb7fSwR6svOAFR
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3mQBpAOMWYqAZyxtyeo4Lo
+            href: https://api.spotify.com/v1/artists/3mQBpAOMWYqAZyxtyeo4Lo
+            id: 3mQBpAOMWYqAZyxtyeo4Lo
+            name: KC & The Sunshine Band
+            type: artist
+            uri: spotify:artist:3mQBpAOMWYqAZyxtyeo4Lo
+          disc_number: 1
+          duration_ms: 271493
+          explicit: false
+          external_ids:
+            isrc: USRH10450768
+          external_urls:
+            spotify: https://open.spotify.com/track/4MWUAPXS0nLIP3RNYqlBn1
+          href: https://api.spotify.com/v1/tracks/4MWUAPXS0nLIP3RNYqlBn1
+          id: 4MWUAPXS0nLIP3RNYqlBn1
+          is_local: false
+          is_playable: true
+          name: Keep It Comin' Love
+          track_number: 9
+          type: track
+          uri: spotify:track:4MWUAPXS0nLIP3RNYqlBn1
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/7E4Q8Qp5e85vH9k54xgJ2E
+            href: https://api.spotify.com/v1/albums/7E4Q8Qp5e85vH9k54xgJ2E
+            id: 7E4Q8Qp5e85vH9k54xgJ2E
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273621b584ee4df023e8cc15c2f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02621b584ee4df023e8cc15c2f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851621b584ee4df023e8cc15c2f
+            is_playable: true
+            name: Disco Cuts
+            release_date: '2021-08-20'
+            release_date_precision: day
+            total_tracks: 25
+            type: album
+            uri: spotify:album:7E4Q8Qp5e85vH9k54xgJ2E
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3mQBpAOMWYqAZyxtyeo4Lo
+            href: https://api.spotify.com/v1/artists/3mQBpAOMWYqAZyxtyeo4Lo
+            id: 3mQBpAOMWYqAZyxtyeo4Lo
+            name: KC & The Sunshine Band
+            type: artist
+            uri: spotify:artist:3mQBpAOMWYqAZyxtyeo4Lo
+          disc_number: 1
+          duration_ms: 271493
+          explicit: false
+          external_ids:
+            isrc: USRH10450768
+          external_urls:
+            spotify: https://open.spotify.com/track/7vOH43cEbFYP3PfJcEnWUy
+          href: https://api.spotify.com/v1/tracks/7vOH43cEbFYP3PfJcEnWUy
+          id: 7vOH43cEbFYP3PfJcEnWUy
+          is_local: false
+          is_playable: true
+          name: Keep It Comin' Love
+          track_number: 7
+          type: track
+          uri: spotify:track:7vOH43cEbFYP3PfJcEnWUy
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/7j2pT4W8EfuaFVynm67b3C
+            href: https://api.spotify.com/v1/albums/7j2pT4W8EfuaFVynm67b3C
+            id: 7j2pT4W8EfuaFVynm67b3C
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730629b4d2b80d5e786bbfafef
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020629b4d2b80d5e786bbfafef
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510629b4d2b80d5e786bbfafef
+            is_playable: true
+            name: Dynamite Disco!
+            release_date: '2021-10-22'
+            release_date_precision: day
+            total_tracks: 31
+            type: album
+            uri: spotify:album:7j2pT4W8EfuaFVynm67b3C
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3mQBpAOMWYqAZyxtyeo4Lo
+            href: https://api.spotify.com/v1/artists/3mQBpAOMWYqAZyxtyeo4Lo
+            id: 3mQBpAOMWYqAZyxtyeo4Lo
+            name: KC & The Sunshine Band
+            type: artist
+            uri: spotify:artist:3mQBpAOMWYqAZyxtyeo4Lo
+          disc_number: 1
+          duration_ms: 271493
+          explicit: false
+          external_ids:
+            isrc: USRH10450768
+          external_urls:
+            spotify: https://open.spotify.com/track/4geyWgfP5zQmjjBvalTWLA
+          href: https://api.spotify.com/v1/tracks/4geyWgfP5zQmjjBvalTWLA
+          id: 4geyWgfP5zQmjjBvalTWLA
+          is_local: false
+          is_playable: true
+          name: Keep It Comin' Love
+          track_number: 16
+          type: track
+          uri: spotify:track:4geyWgfP5zQmjjBvalTWLA
+    isrc: USRH10450768

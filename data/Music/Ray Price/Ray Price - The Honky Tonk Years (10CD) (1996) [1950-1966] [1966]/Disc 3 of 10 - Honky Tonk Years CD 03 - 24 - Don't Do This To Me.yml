@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: a8ff5f83-465a-4d46-a3c4-0c49e4049dc9
       recordings:
-      - "ab7604a5-3145-44ae-a4ef-5fab7bf96ce9"
+      - ab7604a5-3145-44ae-a4ef-5fab7bf96ce9
       score: 0.9527294
     status: ok
   path: /data/Music/Ray Price/Ray Price - The Honky Tonk Years (10CD) (1996) [1950-1966] [1966]/Disc 3 of 10 - Honky Tonk Years CD 03 - 24 - Don't Do This To Me.mp3
@@ -37,3 +37,78 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1995-11-08'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/54T4Mv1JnXjJQgnZQoR92G
+    trackId: 54T4Mv1JnXjJQgnZQoR92G
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Don%27t%20Do%20This%20To%20Me%22%20artist%3A%22Ray%20Price%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/0ajCG5WvAA1R5BBLf1mTTi
+            href: https://api.spotify.com/v1/albums/0ajCG5WvAA1R5BBLf1mTTi
+            id: 0ajCG5WvAA1R5BBLf1mTTi
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273aefc68a02cd17b0e2d2407b9
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02aefc68a02cd17b0e2d2407b9
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851aefc68a02cd17b0e2d2407b9
+            is_playable: true
+            name: The Honky Tonk Years (1957-1958), Vol. 4 [Hd Remastered]
+            release_date: '2018-01-01'
+            release_date_precision: day
+            total_tracks: 26
+            type: album
+            uri: spotify:album:0ajCG5WvAA1R5BBLf1mTTi
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          - external_urls:
+              spotify: https://open.spotify.com/artist/65TnYMWeWu7HjIMF9L1o8x
+            href: https://api.spotify.com/v1/artists/65TnYMWeWu7HjIMF9L1o8x
+            id: 65TnYMWeWu7HjIMF9L1o8x
+            name: The Cherokee Cowboys
+            type: artist
+            uri: spotify:artist:65TnYMWeWu7HjIMF9L1o8x
+          disc_number: 1
+          duration_ms: 134100
+          explicit: false
+          external_ids:
+            isrc: UKR791839709
+          external_urls:
+            spotify: https://open.spotify.com/track/54T4Mv1JnXjJQgnZQoR92G
+          href: https://api.spotify.com/v1/tracks/54T4Mv1JnXjJQgnZQoR92G
+          id: 54T4Mv1JnXjJQgnZQoR92G
+          is_local: false
+          is_playable: true
+          name: Don't Do This to Me
+          track_number: 23
+          type: track
+          uri: spotify:track:54T4Mv1JnXjJQgnZQoR92G
+    isrc:

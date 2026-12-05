@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: efa3ce1c-5092-4202-93ec-8f481702853c
       recordings:
-      - "095f36d7-3049-42da-89ef-a7866a40516a"
+      - 095f36d7-3049-42da-89ef-a7866a40516a
       score: 0.9999341
     status: ok
   path: /data/Music/King Crimson/Live at the Marquee [1969]/05 Travel Weary Capricorn.mp3
@@ -37,3 +37,186 @@ trackIdData:
       video: false
       disambiguation: 'live, 1969‐07‐06: The Marquee, London, England, UK'
       firstReleaseDate: 1998-10
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4Q5sgVMnntE5u7AHWnt5Ds
+    trackId: 4Q5sgVMnntE5u7AHWnt5Ds
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Travel%20Weary%20Capricorn%22%20artist%3A%22King%20Crimson%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 3
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+              href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+              id: 7M1FPw29m5FbicYzS2xdpi
+              name: King Crimson
+              type: artist
+              uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+            external_urls:
+              spotify: https://open.spotify.com/album/2bj0CqPMWLn5TWPSAtewPM
+            href: https://api.spotify.com/v1/albums/2bj0CqPMWLn5TWPSAtewPM
+            id: 2bj0CqPMWLn5TWPSAtewPM
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273de3bc6348cddb3b04d11a575
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02de3bc6348cddb3b04d11a575
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851de3bc6348cddb3b04d11a575
+            is_playable: true
+            name: Epitaph (Live, 1969)
+            release_date: 1997-03
+            release_date_precision: month
+            total_tracks: 20
+            type: album
+            uri: spotify:album:2bj0CqPMWLn5TWPSAtewPM
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+            href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+            id: 7M1FPw29m5FbicYzS2xdpi
+            name: King Crimson
+            type: artist
+            uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+          disc_number: 1
+          duration_ms: 197120
+          explicit: false
+          external_ids:
+            isrc: GBCTX1800734
+          external_urls:
+            spotify: https://open.spotify.com/track/4Q5sgVMnntE5u7AHWnt5Ds
+          href: https://api.spotify.com/v1/tracks/4Q5sgVMnntE5u7AHWnt5Ds
+          id: 4Q5sgVMnntE5u7AHWnt5Ds
+          is_local: false
+          is_playable: true
+          name: Travel Weary Capricorn (Live, Fillmore West, Dec. 69)
+          track_number: 9
+          type: track
+          uri: spotify:track:4Q5sgVMnntE5u7AHWnt5Ds
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+              href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+              id: 7M1FPw29m5FbicYzS2xdpi
+              name: King Crimson
+              type: artist
+              uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+            external_urls:
+              spotify: https://open.spotify.com/album/4imon1qIGrrtmb2GEsV2Hn
+            href: https://api.spotify.com/v1/albums/4imon1qIGrrtmb2GEsV2Hn
+            id: 4imon1qIGrrtmb2GEsV2Hn
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b04457139db8ef686f240ccf
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b04457139db8ef686f240ccf
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b04457139db8ef686f240ccf
+            is_playable: true
+            name: Travel Weary Capricorn / Mars (KC50, Vol. 15)
+            release_date: '2019-04-19'
+            release_date_precision: day
+            total_tracks: 2
+            type: album
+            uri: spotify:album:4imon1qIGrrtmb2GEsV2Hn
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+            href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+            id: 7M1FPw29m5FbicYzS2xdpi
+            name: King Crimson
+            type: artist
+            uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+          disc_number: 1
+          duration_ms: 576067
+          explicit: false
+          external_ids:
+            isrc: GBCTX1900044
+          external_urls:
+            spotify: https://open.spotify.com/track/4B8Bi4BDqjkbPTTpPy1jmz
+          href: https://api.spotify.com/v1/tracks/4B8Bi4BDqjkbPTTpPy1jmz
+          id: 4B8Bi4BDqjkbPTTpPy1jmz
+          is_local: false
+          is_playable: true
+          name: Travel Weary Capricorn / Mars (Live at Fillmore West, Dec. 14, 1969)
+          track_number: 2
+          type: track
+          uri: spotify:track:4B8Bi4BDqjkbPTTpPy1jmz
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+              href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+              id: 7M1FPw29m5FbicYzS2xdpi
+              name: King Crimson
+              type: artist
+              uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+            external_urls:
+              spotify: https://open.spotify.com/album/4imon1qIGrrtmb2GEsV2Hn
+            href: https://api.spotify.com/v1/albums/4imon1qIGrrtmb2GEsV2Hn
+            id: 4imon1qIGrrtmb2GEsV2Hn
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b04457139db8ef686f240ccf
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b04457139db8ef686f240ccf
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b04457139db8ef686f240ccf
+            is_playable: true
+            name: Travel Weary Capricorn / Mars (KC50, Vol. 15)
+            release_date: '2019-04-19'
+            release_date_precision: day
+            total_tracks: 2
+            type: album
+            uri: spotify:album:4imon1qIGrrtmb2GEsV2Hn
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+            href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+            id: 7M1FPw29m5FbicYzS2xdpi
+            name: King Crimson
+            type: artist
+            uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6oEbBIHHwWcVC9kR6YnPkU
+            href: https://api.spotify.com/v1/artists/6oEbBIHHwWcVC9kR6YnPkU
+            id: 6oEbBIHHwWcVC9kR6YnPkU
+            name: David Singleton
+            type: artist
+            uri: spotify:artist:6oEbBIHHwWcVC9kR6YnPkU
+          disc_number: 1
+          duration_ms: 152000
+          explicit: false
+          external_ids:
+            isrc: GBCTX1900043
+          external_urls:
+            spotify: https://open.spotify.com/track/5e2K6R1yKS005AiwYKTixz
+          href: https://api.spotify.com/v1/tracks/5e2K6R1yKS005AiwYKTixz
+          id: 5e2K6R1yKS005AiwYKTixz
+          is_local: false
+          is_playable: true
+          name: Travel Weary Capricorn / Mars - Commentary
+          track_number: 1
+          type: track
+          uri: spotify:track:5e2K6R1yKS005AiwYKTixz
+    isrc:

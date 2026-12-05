@@ -24,3 +24,71 @@ trackIdData:
       firstReleaseDate: '1983-12-09'
       isrcs:
       - USMC10346190
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6mfOyqROx7tnXkL9pNAp75
+    trackId: 6mfOyqROx7tnXkL9pNAp75
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSMC10346190&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6jU2Tt13MmXYk0ZBv1KmfO
+              href: https://api.spotify.com/v1/artists/6jU2Tt13MmXYk0ZBv1KmfO
+              id: 6jU2Tt13MmXYk0ZBv1KmfO
+              name: Giorgio Moroder
+              type: artist
+              uri: spotify:artist:6jU2Tt13MmXYk0ZBv1KmfO
+            external_urls:
+              spotify: https://open.spotify.com/album/6ccQdoDqZsqWlflxEIg0F3
+            href: https://api.spotify.com/v1/albums/6ccQdoDqZsqWlflxEIg0F3
+            id: 6ccQdoDqZsqWlflxEIg0F3
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27397475ef2470f186d30235fe3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0297475ef2470f186d30235fe3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485197475ef2470f186d30235fe3
+            is_playable: true
+            name: Scarface (Expanded Motion Picture Soundtrack)
+            release_date: '1983'
+            release_date_precision: year
+            total_tracks: 51
+            type: album
+            uri: spotify:album:6ccQdoDqZsqWlflxEIg0F3
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/14cTO4S2dPhz4XuVEMMX3v
+            href: https://api.spotify.com/v1/artists/14cTO4S2dPhz4XuVEMMX3v
+            id: 14cTO4S2dPhz4XuVEMMX3v
+            name: Amy Holland
+            type: artist
+            uri: spotify:artist:14cTO4S2dPhz4XuVEMMX3v
+          disc_number: 2
+          duration_ms: 223706
+          explicit: false
+          external_ids:
+            isrc: USMC10346190
+          external_urls:
+            spotify: https://open.spotify.com/track/6mfOyqROx7tnXkL9pNAp75
+          href: https://api.spotify.com/v1/tracks/6mfOyqROx7tnXkL9pNAp75
+          id: 6mfOyqROx7tnXkL9pNAp75
+          is_local: false
+          is_playable: true
+          name: She's On Fire
+          track_number: 6
+          type: track
+          uri: spotify:track:6mfOyqROx7tnXkL9pNAp75
+    isrc: USMC10346190

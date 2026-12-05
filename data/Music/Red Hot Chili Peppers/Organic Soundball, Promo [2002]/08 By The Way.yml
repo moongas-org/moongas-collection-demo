@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 004332d5-0250-4cd6-bff2-0d603b8df935
       recordings:
-      - "5c6dd270-01dd-44ce-9386-7fec6751a6fd"
+      - 5c6dd270-01dd-44ce-9386-7fec6751a6fd
       score: 1.0
     status: ok
   path: /data/Music/Red Hot Chili Peppers/Organic Soundball, Promo [2002]/08 By The Way.mp3
@@ -37,3 +37,503 @@ trackIdData:
       video: false
       disambiguation: 'live, 2002-06-29: Rock Werchter 2002, Werchter, Vlaams-Brabant, Belgium'
       firstReleaseDate: '2002'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1f2V8U1BiWaC9aJWmpOARe
+    trackId: 1f2V8U1BiWaC9aJWmpOARe
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22By%20The%20Way%22%20artist%3A%22Red%20Hot%20Chili%20Peppers%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 9
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/6deiaArbeoqp1xPEGdEKp1
+            href: https://api.spotify.com/v1/albums/6deiaArbeoqp1xPEGdEKp1
+            id: 6deiaArbeoqp1xPEGdEKp1
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273de1af2785a83cc660155a0c4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02de1af2785a83cc660155a0c4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851de1af2785a83cc660155a0c4
+            is_playable: true
+            name: By the Way (Deluxe Edition)
+            release_date: '2002-07-09'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:6deiaArbeoqp1xPEGdEKp1
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 216933
+          explicit: false
+          external_ids:
+            isrc: USWB10201688
+          external_urls:
+            spotify: https://open.spotify.com/track/1f2V8U1BiWaC9aJWmpOARe
+          href: https://api.spotify.com/v1/tracks/1f2V8U1BiWaC9aJWmpOARe
+          id: 1f2V8U1BiWaC9aJWmpOARe
+          is_local: false
+          is_playable: true
+          name: By the Way
+          track_number: 1
+          type: track
+          uri: spotify:track:1f2V8U1BiWaC9aJWmpOARe
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/1jWKVgnHX8nwR551hQNx5K
+            href: https://api.spotify.com/v1/albums/1jWKVgnHX8nwR551hQNx5K
+            id: 1jWKVgnHX8nwR551hQNx5K
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273fdbcee40748537ff80a7af70
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02fdbcee40748537ff80a7af70
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851fdbcee40748537ff80a7af70
+            is_playable: true
+            name: By the Way
+            release_date: '2002-07-09'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:1jWKVgnHX8nwR551hQNx5K
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 216973
+          explicit: false
+          external_ids:
+            isrc: USWB10201688
+          external_urls:
+            spotify: https://open.spotify.com/track/2t0ZYmVXMR36fchq1Egs2d
+          href: https://api.spotify.com/v1/tracks/2t0ZYmVXMR36fchq1Egs2d
+          id: 2t0ZYmVXMR36fchq1Egs2d
+          is_local: false
+          is_playable: true
+          name: By the Way
+          track_number: 1
+          type: track
+          uri: spotify:track:2t0ZYmVXMR36fchq1Egs2d
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/53tvjWbVNZKd3CvpENkzOC
+            href: https://api.spotify.com/v1/albums/53tvjWbVNZKd3CvpENkzOC
+            id: 53tvjWbVNZKd3CvpENkzOC
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735590b4ee88187cb06a5b102d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025590b4ee88187cb06a5b102d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515590b4ee88187cb06a5b102d
+            is_playable: true
+            name: Greatest Hits
+            release_date: '2003-11-18'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:53tvjWbVNZKd3CvpENkzOC
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 215666
+          explicit: false
+          external_ids:
+            isrc: USWB10201297
+          external_urls:
+            spotify: https://open.spotify.com/track/5pAGl4nTCwcXdce769jJuI
+          href: https://api.spotify.com/v1/tracks/5pAGl4nTCwcXdce769jJuI
+          id: 5pAGl4nTCwcXdce769jJuI
+          is_local: false
+          is_playable: true
+          name: By the Way
+          track_number: 8
+          type: track
+          uri: spotify:track:5pAGl4nTCwcXdce769jJuI
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/4US5ARBYbzQI177Tc5J37t
+            href: https://api.spotify.com/v1/albums/4US5ARBYbzQI177Tc5J37t
+            id: 4US5ARBYbzQI177Tc5J37t
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c2244fca50540dc4df3b6bbf
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c2244fca50540dc4df3b6bbf
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c2244fca50540dc4df3b6bbf
+            is_playable: true
+            name: 'The Rock & Roll Hall Of Fame: In Concert 2012 & 2013 (Live)'
+            release_date: '2018-04-24'
+            release_date_precision: day
+            total_tracks: 22
+            type: album
+            uri: spotify:album:4US5ARBYbzQI177Tc5J37t
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 217351
+          explicit: false
+          external_ids:
+            isrc: USYRC1800031
+          external_urls:
+            spotify: https://open.spotify.com/track/4nRi0PlIpoy9SyySD1IDGY
+          href: https://api.spotify.com/v1/tracks/4nRi0PlIpoy9SyySD1IDGY
+          id: 4nRi0PlIpoy9SyySD1IDGY
+          is_local: false
+          is_playable: true
+          name: By the Way - Live
+          track_number: 10
+          type: track
+          uri: spotify:track:4nRi0PlIpoy9SyySD1IDGY
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/7aOFj1yM42sm2gzmlPidPP
+            href: https://api.spotify.com/v1/albums/7aOFj1yM42sm2gzmlPidPP
+            id: 7aOFj1yM42sm2gzmlPidPP
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f3686323bf737cb7ba3de792
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f3686323bf737cb7ba3de792
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f3686323bf737cb7ba3de792
+            is_playable: true
+            name: The Studio Album Collection 1991 - 2011
+            release_date: '2014-12-12'
+            release_date_precision: day
+            total_tracks: 103
+            type: album
+            uri: spotify:album:7aOFj1yM42sm2gzmlPidPP
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 4
+          duration_ms: 215666
+          explicit: false
+          external_ids:
+            isrc: USWB10201297
+          external_urls:
+            spotify: https://open.spotify.com/track/1TWGtAjUTEFyrU5CHI2WUT
+          href: https://api.spotify.com/v1/tracks/1TWGtAjUTEFyrU5CHI2WUT
+          id: 1TWGtAjUTEFyrU5CHI2WUT
+          is_local: false
+          is_playable: true
+          name: By the Way
+          track_number: 1
+          type: track
+          uri: spotify:track:1TWGtAjUTEFyrU5CHI2WUT
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/6kLm0YrEESYq7yszohzkA1
+            href: https://api.spotify.com/v1/albums/6kLm0YrEESYq7yszohzkA1
+            id: 6kLm0YrEESYq7yszohzkA1
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d7c5d13d9e92bd1704de0a6f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d7c5d13d9e92bd1704de0a6f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d7c5d13d9e92bd1704de0a6f
+            is_playable: true
+            name: Greatest Hits
+            release_date: '2003-11-18'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:6kLm0YrEESYq7yszohzkA1
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 215666
+          explicit: false
+          external_ids:
+            isrc: USWB10201297
+          external_urls:
+            spotify: https://open.spotify.com/track/560fleQt9ahp7AE47jlKmD
+          href: https://api.spotify.com/v1/tracks/560fleQt9ahp7AE47jlKmD
+          id: 560fleQt9ahp7AE47jlKmD
+          is_local: false
+          is_playable: true
+          name: By the Way
+          track_number: 8
+          type: track
+          uri: spotify:track:560fleQt9ahp7AE47jlKmD
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/0RwqYckaTPSDAhyBvysyQm
+            href: https://api.spotify.com/v1/albums/0RwqYckaTPSDAhyBvysyQm
+            id: 0RwqYckaTPSDAhyBvysyQm
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273393ad81403525bcd3515a7bd
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02393ad81403525bcd3515a7bd
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851393ad81403525bcd3515a7bd
+            is_playable: true
+            name: 00's Hits Massive Bangers
+            release_date: '2005-12-17'
+            release_date_precision: day
+            total_tracks: 60
+            type: album
+            uri: spotify:album:0RwqYckaTPSDAhyBvysyQm
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 215666
+          explicit: false
+          external_ids:
+            isrc: USWB10201297
+          external_urls:
+            spotify: https://open.spotify.com/track/17VPSy3CsmR0B0dc1QiXlp
+          href: https://api.spotify.com/v1/tracks/17VPSy3CsmR0B0dc1QiXlp
+          id: 17VPSy3CsmR0B0dc1QiXlp
+          is_local: false
+          is_playable: true
+          name: By the Way
+          track_number: 8
+          type: track
+          uri: spotify:track:17VPSy3CsmR0B0dc1QiXlp
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/4bAaMlTPXyDlXvYPEGHga3
+            href: https://api.spotify.com/v1/albums/4bAaMlTPXyDlXvYPEGHga3
+            id: 4bAaMlTPXyDlXvYPEGHga3
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731809d1882154fc884ffb4a5d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021809d1882154fc884ffb4a5d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511809d1882154fc884ffb4a5d
+            is_playable: true
+            name: Alternative Rock Mixtape
+            release_date: '2022-10-14'
+            release_date_precision: day
+            total_tracks: 30
+            type: album
+            uri: spotify:album:4bAaMlTPXyDlXvYPEGHga3
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 215666
+          explicit: false
+          external_ids:
+            isrc: USWB10201297
+          external_urls:
+            spotify: https://open.spotify.com/track/12cG3BUpk6PzLAzWK0mryO
+          href: https://api.spotify.com/v1/tracks/12cG3BUpk6PzLAzWK0mryO
+          id: 12cG3BUpk6PzLAzWK0mryO
+          is_local: false
+          is_playable: true
+          name: By the Way
+          track_number: 2
+          type: track
+          uri: spotify:track:12cG3BUpk6PzLAzWK0mryO
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/087anGdsMAEGvvQsRvHOuw
+            href: https://api.spotify.com/v1/albums/087anGdsMAEGvvQsRvHOuw
+            id: 087anGdsMAEGvvQsRvHOuw
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734089fec59148ad309f56a7be
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024089fec59148ad309f56a7be
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514089fec59148ad309f56a7be
+            is_playable: true
+            name: Rock para la carretera
+            release_date: '2023-07-07'
+            release_date_precision: day
+            total_tracks: 38
+            type: album
+            uri: spotify:album:087anGdsMAEGvvQsRvHOuw
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 215666
+          explicit: false
+          external_ids:
+            isrc: USWB10201297
+          external_urls:
+            spotify: https://open.spotify.com/track/1MsvxtTR68jguHIUhzJ0pE
+          href: https://api.spotify.com/v1/tracks/1MsvxtTR68jguHIUhzJ0pE
+          id: 1MsvxtTR68jguHIUhzJ0pE
+          is_local: false
+          is_playable: true
+          name: By the Way
+          track_number: 12
+          type: track
+          uri: spotify:track:1MsvxtTR68jguHIUhzJ0pE
+    isrc:

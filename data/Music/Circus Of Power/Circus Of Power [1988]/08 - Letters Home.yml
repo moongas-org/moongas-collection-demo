@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: e01603aa-76e0-48a1-9433-427a7a075c8a
       recordings:
-      - "2e6a695d-288c-484c-b127-95c222d12e86"
+      - 2e6a695d-288c-484c-b127-95c222d12e86
       score: 0.9781777
     - id: 9494142b-b502-4010-b840-d9f210705a44
       recordings: []
@@ -40,3 +40,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1988'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6fXKiEJo4I45r6TiYqs97S
+    trackId: 6fXKiEJo4I45r6TiYqs97S
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Letters%20Home%22%20artist%3A%22Circus%20Of%20Power%22%20album%3A%22Circus%20Of%20Power%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2GB4YRUimBVvtU7Cm5W2vM
+              href: https://api.spotify.com/v1/artists/2GB4YRUimBVvtU7Cm5W2vM
+              id: 2GB4YRUimBVvtU7Cm5W2vM
+              name: Circus Of Power
+              type: artist
+              uri: spotify:artist:2GB4YRUimBVvtU7Cm5W2vM
+            external_urls:
+              spotify: https://open.spotify.com/album/2nQMwPU1Q7MUO0Ieg9oZeL
+            href: https://api.spotify.com/v1/albums/2nQMwPU1Q7MUO0Ieg9oZeL
+            id: 2nQMwPU1Q7MUO0Ieg9oZeL
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c428ddcae07c9092b124ecc9
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c428ddcae07c9092b124ecc9
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c428ddcae07c9092b124ecc9
+            is_playable: true
+            name: Circus Of Power
+            release_date: '1988'
+            release_date_precision: year
+            total_tracks: 11
+            type: album
+            uri: spotify:album:2nQMwPU1Q7MUO0Ieg9oZeL
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2GB4YRUimBVvtU7Cm5W2vM
+            href: https://api.spotify.com/v1/artists/2GB4YRUimBVvtU7Cm5W2vM
+            id: 2GB4YRUimBVvtU7Cm5W2vM
+            name: Circus Of Power
+            type: artist
+            uri: spotify:artist:2GB4YRUimBVvtU7Cm5W2vM
+          disc_number: 1
+          duration_ms: 200106
+          explicit: false
+          external_ids:
+            isrc: USRC10700248
+          external_urls:
+            spotify: https://open.spotify.com/track/6fXKiEJo4I45r6TiYqs97S
+          href: https://api.spotify.com/v1/tracks/6fXKiEJo4I45r6TiYqs97S
+          id: 6fXKiEJo4I45r6TiYqs97S
+          is_local: false
+          is_playable: true
+          name: Letters Home
+          track_number: 8
+          type: track
+          uri: spotify:track:6fXKiEJo4I45r6TiYqs97S
+    isrc:

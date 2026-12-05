@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: b9c19eb2-3d03-488e-9d1b-0677f9a2ff0d
       recordings:
-      - "2f61787a-800f-4a5e-b67f-554f71bb9d3d"
+      - 2f61787a-800f-4a5e-b67f-554f71bb9d3d
       score: 0.953125
     status: ok
   path: /data/Music/Thievery Corporation/The Cosmic Game [2005]/15 - The Time We Lost Our Way.mp3
@@ -37,3 +37,78 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: 2005-10
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5YnOLZinNHEGIGunPORf3W
+    trackId: 5YnOLZinNHEGIGunPORf3W
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22The%20Time%20We%20Lost%20Our%20Way%22%20artist%3A%22Thievery%20Corporation%22%20album%3A%22The%20Cosmic%20Game%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/25KNo5GDS6ZpLkjasaecA3
+              href: https://api.spotify.com/v1/artists/25KNo5GDS6ZpLkjasaecA3
+              id: 25KNo5GDS6ZpLkjasaecA3
+              name: Thievery Corporation
+              type: artist
+              uri: spotify:artist:25KNo5GDS6ZpLkjasaecA3
+            external_urls:
+              spotify: https://open.spotify.com/album/4Mm9m1oRyTwFxiMiSbk8Ks
+            href: https://api.spotify.com/v1/albums/4Mm9m1oRyTwFxiMiSbk8Ks
+            id: 4Mm9m1oRyTwFxiMiSbk8Ks
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734d1b4d20103937a190f29373
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024d1b4d20103937a190f29373
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514d1b4d20103937a190f29373
+            is_playable: true
+            name: The Cosmic Game
+            release_date: '2005-02-22'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:4Mm9m1oRyTwFxiMiSbk8Ks
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/25KNo5GDS6ZpLkjasaecA3
+            href: https://api.spotify.com/v1/artists/25KNo5GDS6ZpLkjasaecA3
+            id: 25KNo5GDS6ZpLkjasaecA3
+            name: Thievery Corporation
+            type: artist
+            uri: spotify:artist:25KNo5GDS6ZpLkjasaecA3
+          - external_urls:
+              spotify: https://open.spotify.com/artist/450cAtFmSNH0fRvEiLloRa
+            href: https://api.spotify.com/v1/artists/450cAtFmSNH0fRvEiLloRa
+            id: 450cAtFmSNH0fRvEiLloRa
+            name: Loulou
+            type: artist
+            uri: spotify:artist:450cAtFmSNH0fRvEiLloRa
+          disc_number: 1
+          duration_ms: 251706
+          explicit: false
+          external_ids:
+            isrc: USESL0508115
+          external_urls:
+            spotify: https://open.spotify.com/track/5YnOLZinNHEGIGunPORf3W
+          href: https://api.spotify.com/v1/tracks/5YnOLZinNHEGIGunPORf3W
+          id: 5YnOLZinNHEGIGunPORf3W
+          is_local: false
+          is_playable: true
+          name: The Time We Lost Our Way
+          track_number: 15
+          type: track
+          uri: spotify:track:5YnOLZinNHEGIGunPORf3W
+    isrc:

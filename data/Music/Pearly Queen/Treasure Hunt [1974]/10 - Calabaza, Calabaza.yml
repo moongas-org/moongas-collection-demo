@@ -26,3 +26,72 @@ mediaFileData:
   year: 1974
   duration: 235.872
   modTime: 2025-05-12 22:36:15.352112+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6WoUl7lXLZEgbk07yDwfE4
+    trackId: 6WoUl7lXLZEgbk07yDwfE4
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Calabaza%2C%20Calabaza%22%20artist%3A%22Pearly%20Queen%22%20album%3A%22Treasure%20Hunt%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4B7Bax9dDOTKN3TpkoAlxJ
+              href: https://api.spotify.com/v1/artists/4B7Bax9dDOTKN3TpkoAlxJ
+              id: 4B7Bax9dDOTKN3TpkoAlxJ
+              name: Pearly Queen
+              type: artist
+              uri: spotify:artist:4B7Bax9dDOTKN3TpkoAlxJ
+            external_urls:
+              spotify: https://open.spotify.com/album/77SJoJdy6QQjCSPqwG4OKR
+            href: https://api.spotify.com/v1/albums/77SJoJdy6QQjCSPqwG4OKR
+            id: 77SJoJdy6QQjCSPqwG4OKR
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27320ded04ca92c2c14961bd067
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0220ded04ca92c2c14961bd067
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485120ded04ca92c2c14961bd067
+            is_playable: true
+            name: Treasure Hunt
+            release_date: '1974'
+            release_date_precision: year
+            total_tracks: 10
+            type: album
+            uri: spotify:album:77SJoJdy6QQjCSPqwG4OKR
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4B7Bax9dDOTKN3TpkoAlxJ
+            href: https://api.spotify.com/v1/artists/4B7Bax9dDOTKN3TpkoAlxJ
+            id: 4B7Bax9dDOTKN3TpkoAlxJ
+            name: Pearly Queen
+            type: artist
+            uri: spotify:artist:4B7Bax9dDOTKN3TpkoAlxJ
+          disc_number: 1
+          duration_ms: 237786
+          explicit: false
+          external_ids:
+            isrc: USGZ20602856
+          external_urls:
+            spotify: https://open.spotify.com/track/6WoUl7lXLZEgbk07yDwfE4
+          href: https://api.spotify.com/v1/tracks/6WoUl7lXLZEgbk07yDwfE4
+          id: 6WoUl7lXLZEgbk07yDwfE4
+          is_local: false
+          is_playable: true
+          name: Calabaza Calabaza
+          track_number: 10
+          type: track
+          uri: spotify:track:6WoUl7lXLZEgbk07yDwfE4
+    isrc:

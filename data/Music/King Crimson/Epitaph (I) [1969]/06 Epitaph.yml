@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: f8cf3b3f-58d7-41af-b90e-0efc9b743ae5
       recordings:
-      - "67296b36-a857-453b-88db-1e31cb0959e4"
-      - "d35a0611-1f3e-41ac-8535-eda4bbeb7687"
+      - 67296b36-a857-453b-88db-1e31cb0959e4
+      - d35a0611-1f3e-41ac-8535-eda4bbeb7687
       score: 0.99996704
     status: ok
   path: /data/Music/King Crimson/Epitaph (I) [1969]/06 Epitaph.mp3
@@ -45,3 +45,557 @@ trackIdData:
       video: false
       disambiguation: 'live, 1969‐11: Fillmore East, New York, NY, USA'
       firstReleaseDate: '2004-02-20'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5j4fSU12bw4G6JDVPU7JTB
+    trackId: 5j4fSU12bw4G6JDVPU7JTB
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Epitaph%22%20artist%3A%22King%20Crimson%22&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=track%3A%22Epitaph%22%20artist%3A%22King%20Crimson%22&type=track
+        offset: 0
+        previous:
+        total: 13
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+              href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+              id: 7M1FPw29m5FbicYzS2xdpi
+              name: King Crimson
+              type: artist
+              uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+            external_urls:
+              spotify: https://open.spotify.com/album/75ol9OP8bJaRqzGimpFHDm
+            href: https://api.spotify.com/v1/albums/75ol9OP8bJaRqzGimpFHDm
+            id: 75ol9OP8bJaRqzGimpFHDm
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273da7b326bd7ffa7b6b95b0660
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02da7b326bd7ffa7b6b95b0660
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851da7b326bd7ffa7b6b95b0660
+            is_playable: true
+            name: In The Court Of The Crimson King (Expanded & Remastered Original Album Mix)
+            release_date: '1969-10-10'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:75ol9OP8bJaRqzGimpFHDm
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+            href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+            id: 7M1FPw29m5FbicYzS2xdpi
+            name: King Crimson
+            type: artist
+            uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+          disc_number: 1
+          duration_ms: 526822
+          explicit: false
+          external_ids:
+            isrc: GBCTX1400802
+          external_urls:
+            spotify: https://open.spotify.com/track/5j4fSU12bw4G6JDVPU7JTB
+          href: https://api.spotify.com/v1/tracks/5j4fSU12bw4G6JDVPU7JTB
+          id: 5j4fSU12bw4G6JDVPU7JTB
+          is_local: false
+          is_playable: true
+          name: Epitaph - Including "March for No Reason" and "Tomorrow and Tomorrow"
+          track_number: 3
+          type: track
+          uri: spotify:track:5j4fSU12bw4G6JDVPU7JTB
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+              href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+              id: 7M1FPw29m5FbicYzS2xdpi
+              name: King Crimson
+              type: artist
+              uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+            external_urls:
+              spotify: https://open.spotify.com/album/1dbVSQR5jcw5rdngMyA3d8
+            href: https://api.spotify.com/v1/albums/1dbVSQR5jcw5rdngMyA3d8
+            id: 1dbVSQR5jcw5rdngMyA3d8
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e0d2d12a833288b2ecc09c9d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e0d2d12a833288b2ecc09c9d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e0d2d12a833288b2ecc09c9d
+            is_playable: true
+            name: The Condensed 21st Century Guide To King Crimson (1969 - 2003)
+            release_date: '2006-10-16'
+            release_date_precision: day
+            total_tracks: 32
+            type: album
+            uri: spotify:album:1dbVSQR5jcw5rdngMyA3d8
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+            href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+            id: 7M1FPw29m5FbicYzS2xdpi
+            name: King Crimson
+            type: artist
+            uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+          disc_number: 1
+          duration_ms: 535000
+          explicit: false
+          external_ids:
+            isrc: GBCTX1801038
+          external_urls:
+            spotify: https://open.spotify.com/track/0sa4KTTD82VjVaoSYDsuXz
+          href: https://api.spotify.com/v1/tracks/0sa4KTTD82VjVaoSYDsuXz
+          id: 0sa4KTTD82VjVaoSYDsuXz
+          is_local: false
+          is_playable: true
+          name: Epitaph
+          track_number: 2
+          type: track
+          uri: spotify:track:0sa4KTTD82VjVaoSYDsuXz
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+              href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+              id: 7M1FPw29m5FbicYzS2xdpi
+              name: King Crimson
+              type: artist
+              uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+            external_urls:
+              spotify: https://open.spotify.com/album/2AmwQcx982tEYi3FKMjBYL
+            href: https://api.spotify.com/v1/albums/2AmwQcx982tEYi3FKMjBYL
+            id: 2AmwQcx982tEYi3FKMjBYL
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27322ae66ecde907eafdf992f07
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0222ae66ecde907eafdf992f07
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485122ae66ecde907eafdf992f07
+            is_playable: true
+            name: Radical Action To Unseat the Hold of Monkey Mind (Live)
+            release_date: '2017-06-02'
+            release_date_precision: day
+            total_tracks: 25
+            type: album
+            uri: spotify:album:2AmwQcx982tEYi3FKMjBYL
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+            href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+            id: 7M1FPw29m5FbicYzS2xdpi
+            name: King Crimson
+            type: artist
+            uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+          disc_number: 3
+          duration_ms: 521520
+          explicit: false
+          external_ids:
+            isrc: GBCTX1600640
+          external_urls:
+            spotify: https://open.spotify.com/track/6BUHlZzJmda99GUNs0NXZi
+          href: https://api.spotify.com/v1/tracks/6BUHlZzJmda99GUNs0NXZi
+          id: 6BUHlZzJmda99GUNs0NXZi
+          is_local: false
+          is_playable: true
+          name: Epitaph - Live
+          track_number: 3
+          type: track
+          uri: spotify:track:6BUHlZzJmda99GUNs0NXZi
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+              href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+              id: 7M1FPw29m5FbicYzS2xdpi
+              name: King Crimson
+              type: artist
+              uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+            external_urls:
+              spotify: https://open.spotify.com/album/2bj0CqPMWLn5TWPSAtewPM
+            href: https://api.spotify.com/v1/albums/2bj0CqPMWLn5TWPSAtewPM
+            id: 2bj0CqPMWLn5TWPSAtewPM
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273de3bc6348cddb3b04d11a575
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02de3bc6348cddb3b04d11a575
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851de3bc6348cddb3b04d11a575
+            is_playable: true
+            name: Epitaph (Live, 1969)
+            release_date: 1997-03
+            release_date_precision: month
+            total_tracks: 20
+            type: album
+            uri: spotify:album:2bj0CqPMWLn5TWPSAtewPM
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+            href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+            id: 7M1FPw29m5FbicYzS2xdpi
+            name: King Crimson
+            type: artist
+            uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+          disc_number: 1
+          duration_ms: 428787
+          explicit: false
+          external_ids:
+            isrc: GBCTX1800729
+          external_urls:
+            spotify: https://open.spotify.com/track/2CgtLJgKJKs68FIhDTC3js
+          href: https://api.spotify.com/v1/tracks/2CgtLJgKJKs68FIhDTC3js
+          id: 2CgtLJgKJKs68FIhDTC3js
+          is_local: false
+          is_playable: true
+          name: Epitaph (BBC Radio Sessions, 1969)
+          track_number: 4
+          type: track
+          uri: spotify:track:2CgtLJgKJKs68FIhDTC3js
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+              href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+              id: 7M1FPw29m5FbicYzS2xdpi
+              name: King Crimson
+              type: artist
+              uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+            external_urls:
+              spotify: https://open.spotify.com/album/0OTEPfX4VqVc0vNw9OjFWN
+            href: https://api.spotify.com/v1/albums/0OTEPfX4VqVc0vNw9OjFWN
+            id: 0OTEPfX4VqVc0vNw9OjFWN
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273daf4c4830e2c265f4ad4765f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02daf4c4830e2c265f4ad4765f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851daf4c4830e2c265f4ad4765f
+            is_playable: true
+            name: Epitaph (Greg Lake Vox) [KC50, Vol 30]
+            release_date: '2019-08-02'
+            release_date_precision: day
+            total_tracks: 2
+            type: album
+            uri: spotify:album:0OTEPfX4VqVc0vNw9OjFWN
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+            href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+            id: 7M1FPw29m5FbicYzS2xdpi
+            name: King Crimson
+            type: artist
+            uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+          disc_number: 1
+          duration_ms: 340761
+          explicit: false
+          external_ids:
+            isrc: GBCTX1900073
+          external_urls:
+            spotify: https://open.spotify.com/track/4m93wJSVgrq5Yep9sWxDFg
+          href: https://api.spotify.com/v1/tracks/4m93wJSVgrq5Yep9sWxDFg
+          id: 4m93wJSVgrq5Yep9sWxDFg
+          is_local: false
+          is_playable: true
+          name: Epitaph (Greg Lake Vox)
+          track_number: 2
+          type: track
+          uri: spotify:track:4m93wJSVgrq5Yep9sWxDFg
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+              href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+              id: 7M1FPw29m5FbicYzS2xdpi
+              name: King Crimson
+              type: artist
+              uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+            external_urls:
+              spotify: https://open.spotify.com/album/47hLhiGaJJ5FWe7zfElfoS
+            href: https://api.spotify.com/v1/albums/47hLhiGaJJ5FWe7zfElfoS
+            id: 47hLhiGaJJ5FWe7zfElfoS
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c1c75276fde3788ba40eb4eb
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c1c75276fde3788ba40eb4eb
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c1c75276fde3788ba40eb4eb
+            is_playable: true
+            name: Live in Toronto
+            release_date: '2016-03-18'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:47hLhiGaJJ5FWe7zfElfoS
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+            href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+            id: 7M1FPw29m5FbicYzS2xdpi
+            name: King Crimson
+            type: artist
+            uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+          disc_number: 1
+          duration_ms: 550324
+          explicit: false
+          external_ids:
+            isrc: GBCTX1600148
+          external_urls:
+            spotify: https://open.spotify.com/track/3ZJ4znN80GZ3YcvsMN1Du1
+          href: https://api.spotify.com/v1/tracks/3ZJ4znN80GZ3YcvsMN1Du1
+          id: 3ZJ4znN80GZ3YcvsMN1Du1
+          is_local: false
+          is_playable: true
+          name: Epitaph
+          track_number: 10
+          type: track
+          uri: spotify:track:3ZJ4znN80GZ3YcvsMN1Du1
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+              href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+              id: 7M1FPw29m5FbicYzS2xdpi
+              name: King Crimson
+              type: artist
+              uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+            external_urls:
+              spotify: https://open.spotify.com/album/2bj0CqPMWLn5TWPSAtewPM
+            href: https://api.spotify.com/v1/albums/2bj0CqPMWLn5TWPSAtewPM
+            id: 2bj0CqPMWLn5TWPSAtewPM
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273de3bc6348cddb3b04d11a575
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02de3bc6348cddb3b04d11a575
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851de3bc6348cddb3b04d11a575
+            is_playable: true
+            name: Epitaph (Live, 1969)
+            release_date: 1997-03
+            release_date_precision: month
+            total_tracks: 20
+            type: album
+            uri: spotify:album:2bj0CqPMWLn5TWPSAtewPM
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+            href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+            id: 7M1FPw29m5FbicYzS2xdpi
+            name: King Crimson
+            type: artist
+            uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+          disc_number: 2
+          duration_ms: 451206
+          explicit: false
+          external_ids:
+            isrc: GBCTX1800741
+          external_urls:
+            spotify: https://open.spotify.com/track/2YFBoH0kgzRIhcgT53IhYw
+          href: https://api.spotify.com/v1/tracks/2YFBoH0kgzRIhcgT53IhYw
+          id: 2YFBoH0kgzRIhcgT53IhYw
+          is_local: false
+          is_playable: true
+          name: Epitaph (Live, Fillmore West, Dec. 15, 1969)
+          track_number: 5
+          type: track
+          uri: spotify:track:2YFBoH0kgzRIhcgT53IhYw
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+              href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+              id: 7M1FPw29m5FbicYzS2xdpi
+              name: King Crimson
+              type: artist
+              uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+            external_urls:
+              spotify: https://open.spotify.com/album/2bj0CqPMWLn5TWPSAtewPM
+            href: https://api.spotify.com/v1/albums/2bj0CqPMWLn5TWPSAtewPM
+            id: 2bj0CqPMWLn5TWPSAtewPM
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273de3bc6348cddb3b04d11a575
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02de3bc6348cddb3b04d11a575
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851de3bc6348cddb3b04d11a575
+            is_playable: true
+            name: Epitaph (Live, 1969)
+            release_date: 1997-03
+            release_date_precision: month
+            total_tracks: 20
+            type: album
+            uri: spotify:album:2bj0CqPMWLn5TWPSAtewPM
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+            href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+            id: 7M1FPw29m5FbicYzS2xdpi
+            name: King Crimson
+            type: artist
+            uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+          disc_number: 1
+          duration_ms: 462318
+          explicit: false
+          external_ids:
+            isrc: GBCTX1800731
+          external_urls:
+            spotify: https://open.spotify.com/track/2iCKwAguVFGc5kiYE0NW6S
+          href: https://api.spotify.com/v1/tracks/2iCKwAguVFGc5kiYE0NW6S
+          id: 2iCKwAguVFGc5kiYE0NW6S
+          is_local: false
+          is_playable: true
+          name: Epitaph (Live, Fillmore East, Nov. 69)
+          track_number: 6
+          type: track
+          uri: spotify:track:2iCKwAguVFGc5kiYE0NW6S
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+              href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+              id: 7M1FPw29m5FbicYzS2xdpi
+              name: King Crimson
+              type: artist
+              uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+            external_urls:
+              spotify: https://open.spotify.com/album/0JBP7gl7WgYo3Z2o8PKpvc
+            href: https://api.spotify.com/v1/albums/0JBP7gl7WgYo3Z2o8PKpvc
+            id: 0JBP7gl7WgYo3Z2o8PKpvc
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27398c6f770a086b9571a7bc531
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0298c6f770a086b9571a7bc531
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485198c6f770a086b9571a7bc531
+            is_playable: true
+            name: Meltdown (Live in Mexico, 2017)
+            release_date: '2018-10-19'
+            release_date_precision: day
+            total_tracks: 41
+            type: album
+            uri: spotify:album:0JBP7gl7WgYo3Z2o8PKpvc
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+            href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+            id: 7M1FPw29m5FbicYzS2xdpi
+            name: King Crimson
+            type: artist
+            uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+          disc_number: 2
+          duration_ms: 513000
+          explicit: false
+          external_ids:
+            isrc: GBCTX1800959
+          external_urls:
+            spotify: https://open.spotify.com/track/5qsSAQ4ljrbHFDmC8kWdJb
+          href: https://api.spotify.com/v1/tracks/5qsSAQ4ljrbHFDmC8kWdJb
+          id: 5qsSAQ4ljrbHFDmC8kWdJb
+          is_local: false
+          is_playable: true
+          name: Epitaph (Live in Mexico, July 2017)
+          track_number: 4
+          type: track
+          uri: spotify:track:5qsSAQ4ljrbHFDmC8kWdJb
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+              href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+              id: 7M1FPw29m5FbicYzS2xdpi
+              name: King Crimson
+              type: artist
+              uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+            external_urls:
+              spotify: https://open.spotify.com/album/1lecn1cIFz2ukn7FjK1Fyq
+            href: https://api.spotify.com/v1/albums/1lecn1cIFz2ukn7FjK1Fyq
+            id: 1lecn1cIFz2ukn7FjK1Fyq
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738eedb3859acb670f686dd1ab
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028eedb3859acb670f686dd1ab
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518eedb3859acb670f686dd1ab
+            is_playable: true
+            name: Music Is Our Friend (Live in Washington and Albany, 2021)
+            release_date: '2021-11-19'
+            release_date_precision: day
+            total_tracks: 19
+            type: album
+            uri: spotify:album:1lecn1cIFz2ukn7FjK1Fyq
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+            href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+            id: 7M1FPw29m5FbicYzS2xdpi
+            name: King Crimson
+            type: artist
+            uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+          disc_number: 1
+          duration_ms: 547613
+          explicit: false
+          external_ids:
+            isrc: GBCTX2101058
+          external_urls:
+            spotify: https://open.spotify.com/track/1l4gSrz85XQQc1QvJiTI2i
+          href: https://api.spotify.com/v1/tracks/1l4gSrz85XQQc1QvJiTI2i
+          id: 1l4gSrz85XQQc1QvJiTI2i
+          is_local: false
+          is_playable: true
+          name: Epitaph - Live at The Anthem, Washington DC
+          track_number: 11
+          type: track
+          uri: spotify:track:1l4gSrz85XQQc1QvJiTI2i
+    isrc:

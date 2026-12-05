@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: cac98ba7-9563-446f-a849-76988626fbe9
       recordings:
-      - "24e86edf-85d9-47a7-9759-b1f095414aa5"
+      - 24e86edf-85d9-47a7-9759-b1f095414aa5
       score: 0.999077
     status: ok
   path: /data/Music/Taking Back Sunday/New Again [2009]/04 Carpathia.mp3
@@ -37,3 +37,179 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2009-06-02'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/37UigTCUOzs0ZCH7wmAp2I
+    trackId: 37UigTCUOzs0ZCH7wmAp2I
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Carpathia%22%20artist%3A%22Taking%20Back%20Sunday%22%20album%3A%22New%20Again%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 3
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1
+              href: https://api.spotify.com/v1/artists/24XtlMhEMNdi822vi0MhY1
+              id: 24XtlMhEMNdi822vi0MhY1
+              name: Taking Back Sunday
+              type: artist
+              uri: spotify:artist:24XtlMhEMNdi822vi0MhY1
+            external_urls:
+              spotify: https://open.spotify.com/album/5wRjl19Zy5H45GTTQ5olYS
+            href: https://api.spotify.com/v1/albums/5wRjl19Zy5H45GTTQ5olYS
+            id: 5wRjl19Zy5H45GTTQ5olYS
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27387e92c7bc1a8c4bbc5dd4ae1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0287e92c7bc1a8c4bbc5dd4ae1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485187e92c7bc1a8c4bbc5dd4ae1
+            is_playable: true
+            name: New Again
+            release_date: '2009-05-29'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:5wRjl19Zy5H45GTTQ5olYS
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1
+            href: https://api.spotify.com/v1/artists/24XtlMhEMNdi822vi0MhY1
+            id: 24XtlMhEMNdi822vi0MhY1
+            name: Taking Back Sunday
+            type: artist
+            uri: spotify:artist:24XtlMhEMNdi822vi0MhY1
+          disc_number: 1
+          duration_ms: 189906
+          explicit: false
+          external_ids:
+            isrc: USWB10808907
+          external_urls:
+            spotify: https://open.spotify.com/track/37UigTCUOzs0ZCH7wmAp2I
+          href: https://api.spotify.com/v1/tracks/37UigTCUOzs0ZCH7wmAp2I
+          id: 37UigTCUOzs0ZCH7wmAp2I
+          is_local: false
+          is_playable: true
+          name: Carpathia
+          track_number: 10
+          type: track
+          uri: spotify:track:37UigTCUOzs0ZCH7wmAp2I
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1
+              href: https://api.spotify.com/v1/artists/24XtlMhEMNdi822vi0MhY1
+              id: 24XtlMhEMNdi822vi0MhY1
+              name: Taking Back Sunday
+              type: artist
+              uri: spotify:artist:24XtlMhEMNdi822vi0MhY1
+            external_urls:
+              spotify: https://open.spotify.com/album/5UcVHediVCQElEf5XonnaY
+            href: https://api.spotify.com/v1/albums/5UcVHediVCQElEf5XonnaY
+            id: 5UcVHediVCQElEf5XonnaY
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2732c3bb9e897f0ec7763d1cbb8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e022c3bb9e897f0ec7763d1cbb8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048512c3bb9e897f0ec7763d1cbb8
+            is_playable: true
+            name: New Again (Deluxe)
+            release_date: '2009-06-02'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:5UcVHediVCQElEf5XonnaY
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1
+            href: https://api.spotify.com/v1/artists/24XtlMhEMNdi822vi0MhY1
+            id: 24XtlMhEMNdi822vi0MhY1
+            name: Taking Back Sunday
+            type: artist
+            uri: spotify:artist:24XtlMhEMNdi822vi0MhY1
+          disc_number: 1
+          duration_ms: 189906
+          explicit: false
+          external_ids:
+            isrc: USWB10808907
+          external_urls:
+            spotify: https://open.spotify.com/track/5oOMtZ4JAFyEs4WWYI0kH0
+          href: https://api.spotify.com/v1/tracks/5oOMtZ4JAFyEs4WWYI0kH0
+          id: 5oOMtZ4JAFyEs4WWYI0kH0
+          is_local: false
+          is_playable: true
+          name: Carpathia
+          track_number: 10
+          type: track
+          uri: spotify:track:5oOMtZ4JAFyEs4WWYI0kH0
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1
+              href: https://api.spotify.com/v1/artists/24XtlMhEMNdi822vi0MhY1
+              id: 24XtlMhEMNdi822vi0MhY1
+              name: Taking Back Sunday
+              type: artist
+              uri: spotify:artist:24XtlMhEMNdi822vi0MhY1
+            external_urls:
+              spotify: https://open.spotify.com/album/5UcVHediVCQElEf5XonnaY
+            href: https://api.spotify.com/v1/albums/5UcVHediVCQElEf5XonnaY
+            id: 5UcVHediVCQElEf5XonnaY
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2732c3bb9e897f0ec7763d1cbb8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e022c3bb9e897f0ec7763d1cbb8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048512c3bb9e897f0ec7763d1cbb8
+            is_playable: true
+            name: New Again (Deluxe)
+            release_date: '2009-06-02'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:5UcVHediVCQElEf5XonnaY
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1
+            href: https://api.spotify.com/v1/artists/24XtlMhEMNdi822vi0MhY1
+            id: 24XtlMhEMNdi822vi0MhY1
+            name: Taking Back Sunday
+            type: artist
+            uri: spotify:artist:24XtlMhEMNdi822vi0MhY1
+          disc_number: 1
+          duration_ms: 225973
+          explicit: false
+          external_ids:
+            isrc: USWB10901559
+          external_urls:
+            spotify: https://open.spotify.com/track/44fVoTuAClk0pigbFnRQwP
+          href: https://api.spotify.com/v1/tracks/44fVoTuAClk0pigbFnRQwP
+          id: 44fVoTuAClk0pigbFnRQwP
+          is_local: false
+          is_playable: true
+          name: Carpathia - Version Dance Dicaprio
+          track_number: 13
+          type: track
+          uri: spotify:track:44fVoTuAClk0pigbFnRQwP
+    isrc:

@@ -22,3 +22,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '1989'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7vrIlmplylESne5MSKW8s9
+    trackId: 7vrIlmplylESne5MSKW8s9
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22California%20Surf%20Queen%22%20artist%3A%22Didjits%22%20album%3A%22Fizzjob%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5IxSVG89GTeEzSOyXtV2uf
+              href: https://api.spotify.com/v1/artists/5IxSVG89GTeEzSOyXtV2uf
+              id: 5IxSVG89GTeEzSOyXtV2uf
+              name: Didjits
+              type: artist
+              uri: spotify:artist:5IxSVG89GTeEzSOyXtV2uf
+            external_urls:
+              spotify: https://open.spotify.com/album/3dssWIVpDmGZkmxRUuzRME
+            href: https://api.spotify.com/v1/albums/3dssWIVpDmGZkmxRUuzRME
+            id: 3dssWIVpDmGZkmxRUuzRME
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c438791fd4d48feee7b96eb9
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c438791fd4d48feee7b96eb9
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c438791fd4d48feee7b96eb9
+            is_playable: true
+            name: Fizzjob
+            release_date: '1987-01-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:3dssWIVpDmGZkmxRUuzRME
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5IxSVG89GTeEzSOyXtV2uf
+            href: https://api.spotify.com/v1/artists/5IxSVG89GTeEzSOyXtV2uf
+            id: 5IxSVG89GTeEzSOyXtV2uf
+            name: Didjits
+            type: artist
+            uri: spotify:artist:5IxSVG89GTeEzSOyXtV2uf
+          disc_number: 1
+          duration_ms: 144373
+          explicit: false
+          external_ids:
+            isrc: USTG38904203
+          external_urls:
+            spotify: https://open.spotify.com/track/7vrIlmplylESne5MSKW8s9
+          href: https://api.spotify.com/v1/tracks/7vrIlmplylESne5MSKW8s9
+          id: 7vrIlmplylESne5MSKW8s9
+          is_local: false
+          is_playable: true
+          name: California Surf Queen
+          track_number: 3
+          type: track
+          uri: spotify:track:7vrIlmplylESne5MSKW8s9
+    isrc:

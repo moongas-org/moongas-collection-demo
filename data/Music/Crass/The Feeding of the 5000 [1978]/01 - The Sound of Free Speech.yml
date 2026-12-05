@@ -15,3 +15,606 @@ trackIdData:
       disambiguation:
       firstReleaseDate: 1979-02
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6VmNYET7oq1HtvqstsLrcJ
+    trackId: 6VmNYET7oq1HtvqstsLrcJ
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=The%20Sound%20of%20Free%20Speech%20Crass&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=The%20Sound%20of%20Free%20Speech%20Crass&type=track
+        offset: 0
+        previous:
+        total: 1000
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6fYqX8n6gG3FNbSufuvj3E
+              href: https://api.spotify.com/v1/artists/6fYqX8n6gG3FNbSufuvj3E
+              id: 6fYqX8n6gG3FNbSufuvj3E
+              name: John the Ghost
+              type: artist
+              uri: spotify:artist:6fYqX8n6gG3FNbSufuvj3E
+            external_urls:
+              spotify: https://open.spotify.com/album/2E0lh5PP3l3h4ts4K4ClL8
+            href: https://api.spotify.com/v1/albums/2E0lh5PP3l3h4ts4K4ClL8
+            id: 2E0lh5PP3l3h4ts4K4ClL8
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cf4b36fa2a3626f6e24d11f3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cf4b36fa2a3626f6e24d11f3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cf4b36fa2a3626f6e24d11f3
+            is_playable: true
+            name: Sour Grapes
+            release_date: '2016-04-12'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:2E0lh5PP3l3h4ts4K4ClL8
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6fYqX8n6gG3FNbSufuvj3E
+            href: https://api.spotify.com/v1/artists/6fYqX8n6gG3FNbSufuvj3E
+            id: 6fYqX8n6gG3FNbSufuvj3E
+            name: John the Ghost
+            type: artist
+            uri: spotify:artist:6fYqX8n6gG3FNbSufuvj3E
+          disc_number: 1
+          duration_ms: 253043
+          explicit: false
+          external_ids:
+            isrc: TCACN1659578
+          external_urls:
+            spotify: https://open.spotify.com/track/6VmNYET7oq1HtvqstsLrcJ
+          href: https://api.spotify.com/v1/tracks/6VmNYET7oq1HtvqstsLrcJ
+          id: 6VmNYET7oq1HtvqstsLrcJ
+          is_local: false
+          is_playable: true
+          name: Sour Grapes
+          track_number: 1
+          type: track
+          uri: spotify:track:6VmNYET7oq1HtvqstsLrcJ
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4iJLPqClelZOBCBifm8Fzv
+              href: https://api.spotify.com/v1/artists/4iJLPqClelZOBCBifm8Fzv
+              id: 4iJLPqClelZOBCBifm8Fzv
+              name: Pierce The Veil
+              type: artist
+              uri: spotify:artist:4iJLPqClelZOBCBifm8Fzv
+            external_urls:
+              spotify: https://open.spotify.com/album/661Hz0qJK8WIp7vAWsqKvk
+            href: https://api.spotify.com/v1/albums/661Hz0qJK8WIp7vAWsqKvk
+            id: 661Hz0qJK8WIp7vAWsqKvk
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273077cac00c2d9075e6f742570
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02077cac00c2d9075e6f742570
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851077cac00c2d9075e6f742570
+            is_playable: true
+            name: Collide With The Sky
+            release_date: '2012-07-17'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:661Hz0qJK8WIp7vAWsqKvk
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4iJLPqClelZOBCBifm8Fzv
+            href: https://api.spotify.com/v1/artists/4iJLPqClelZOBCBifm8Fzv
+            id: 4iJLPqClelZOBCBifm8Fzv
+            name: Pierce The Veil
+            type: artist
+            uri: spotify:artist:4iJLPqClelZOBCBifm8Fzv
+          disc_number: 1
+          duration_ms: 205933
+          explicit: true
+          external_ids:
+            isrc: US5261216609
+          external_urls:
+            spotify: https://open.spotify.com/track/5FyYyTIwKv4JWRPfLZ2TOS
+          href: https://api.spotify.com/v1/tracks/5FyYyTIwKv4JWRPfLZ2TOS
+          id: 5FyYyTIwKv4JWRPfLZ2TOS
+          is_local: false
+          is_playable: true
+          name: The First Punch
+          track_number: 9
+          type: track
+          uri: spotify:track:5FyYyTIwKv4JWRPfLZ2TOS
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6SLAMfhOi7UJI0fMztaK0m
+              href: https://api.spotify.com/v1/artists/6SLAMfhOi7UJI0fMztaK0m
+              id: 6SLAMfhOi7UJI0fMztaK0m
+              name: Rainbow
+              type: artist
+              uri: spotify:artist:6SLAMfhOi7UJI0fMztaK0m
+            external_urls:
+              spotify: https://open.spotify.com/album/0f65AyIqY5pg9URI3vf2Pw
+            href: https://api.spotify.com/v1/albums/0f65AyIqY5pg9URI3vf2Pw
+            id: 0f65AyIqY5pg9URI3vf2Pw
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273037dacfcb682d6ec0da10b05
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02037dacfcb682d6ec0da10b05
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851037dacfcb682d6ec0da10b05
+            is_playable: true
+            name: Bent Out Of Shape
+            release_date: '1983-01-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:0f65AyIqY5pg9URI3vf2Pw
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6SLAMfhOi7UJI0fMztaK0m
+            href: https://api.spotify.com/v1/artists/6SLAMfhOi7UJI0fMztaK0m
+            id: 6SLAMfhOi7UJI0fMztaK0m
+            name: Rainbow
+            type: artist
+            uri: spotify:artist:6SLAMfhOi7UJI0fMztaK0m
+          disc_number: 1
+          duration_ms: 265506
+          explicit: false
+          external_ids:
+            isrc: USPR38370015
+          external_urls:
+            spotify: https://open.spotify.com/track/2hDopFcMjFcRi5IRpTSSyr
+          href: https://api.spotify.com/v1/tracks/2hDopFcMjFcRi5IRpTSSyr
+          id: 2hDopFcMjFcRi5IRpTSSyr
+          is_local: false
+          is_playable: true
+          name: Street Of Dreams
+          track_number: 7
+          type: track
+          uri: spotify:track:2hDopFcMjFcRi5IRpTSSyr
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6fYqX8n6gG3FNbSufuvj3E
+              href: https://api.spotify.com/v1/artists/6fYqX8n6gG3FNbSufuvj3E
+              id: 6fYqX8n6gG3FNbSufuvj3E
+              name: John the Ghost
+              type: artist
+              uri: spotify:artist:6fYqX8n6gG3FNbSufuvj3E
+            external_urls:
+              spotify: https://open.spotify.com/album/6FQfpAzFCNx8RIzAFvKckj
+            href: https://api.spotify.com/v1/albums/6FQfpAzFCNx8RIzAFvKckj
+            id: 6FQfpAzFCNx8RIzAFvKckj
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273dad7ad688ab6250b8bbe8f5b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02dad7ad688ab6250b8bbe8f5b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851dad7ad688ab6250b8bbe8f5b
+            is_playable: true
+            name: Sincerely, John the Ghost
+            release_date: '2016-04-29'
+            release_date_precision: day
+            total_tracks: 6
+            type: album
+            uri: spotify:album:6FQfpAzFCNx8RIzAFvKckj
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6fYqX8n6gG3FNbSufuvj3E
+            href: https://api.spotify.com/v1/artists/6fYqX8n6gG3FNbSufuvj3E
+            id: 6fYqX8n6gG3FNbSufuvj3E
+            name: John the Ghost
+            type: artist
+            uri: spotify:artist:6fYqX8n6gG3FNbSufuvj3E
+          disc_number: 1
+          duration_ms: 253043
+          explicit: false
+          external_ids:
+            isrc: TCACN1659498
+          external_urls:
+            spotify: https://open.spotify.com/track/7tHDo6DikGmtI66DtvxvfH
+          href: https://api.spotify.com/v1/tracks/7tHDo6DikGmtI66DtvxvfH
+          id: 7tHDo6DikGmtI66DtvxvfH
+          is_local: false
+          is_playable: true
+          name: Sour Grapes
+          track_number: 1
+          type: track
+          uri: spotify:track:7tHDo6DikGmtI66DtvxvfH
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6l3HvQ5sa6mXTsMTB19rO5
+              href: https://api.spotify.com/v1/artists/6l3HvQ5sa6mXTsMTB19rO5
+              id: 6l3HvQ5sa6mXTsMTB19rO5
+              name: J. Cole
+              type: artist
+              uri: spotify:artist:6l3HvQ5sa6mXTsMTB19rO5
+            external_urls:
+              spotify: https://open.spotify.com/album/4jI9SU1GmpIVhHMuYZuvX7
+            href: https://api.spotify.com/v1/albums/4jI9SU1GmpIVhHMuYZuvX7
+            id: 4jI9SU1GmpIVhHMuYZuvX7
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27380788f104c780412212e97e3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0280788f104c780412212e97e3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485180788f104c780412212e97e3
+            is_playable: true
+            name: The Fall-Off
+            release_date: '2026-02-06'
+            release_date_precision: day
+            total_tracks: 24
+            type: album
+            uri: spotify:album:4jI9SU1GmpIVhHMuYZuvX7
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6l3HvQ5sa6mXTsMTB19rO5
+            href: https://api.spotify.com/v1/artists/6l3HvQ5sa6mXTsMTB19rO5
+            id: 6l3HvQ5sa6mXTsMTB19rO5
+            name: J. Cole
+            type: artist
+            uri: spotify:artist:6l3HvQ5sa6mXTsMTB19rO5
+          disc_number: 1
+          duration_ms: 318066
+          explicit: true
+          external_ids:
+            isrc: USUG12600537
+          external_urls:
+            spotify: https://open.spotify.com/track/3sJLoIc9y1b4gKAP8ZNsR9
+          href: https://api.spotify.com/v1/tracks/3sJLoIc9y1b4gKAP8ZNsR9
+          id: 3sJLoIc9y1b4gKAP8ZNsR9
+          is_local: false
+          is_playable: true
+          name: SAFETY
+          track_number: 3
+          type: track
+          uri: spotify:track:3sJLoIc9y1b4gKAP8ZNsR9
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/45KZBIPW9K2Yslr7ccejpk
+              href: https://api.spotify.com/v1/artists/45KZBIPW9K2Yslr7ccejpk
+              id: 45KZBIPW9K2Yslr7ccejpk
+              name: Matthew Kaff
+              type: artist
+              uri: spotify:artist:45KZBIPW9K2Yslr7ccejpk
+            external_urls:
+              spotify: https://open.spotify.com/album/52s99fPzTKKNcNbggc1bJG
+            href: https://api.spotify.com/v1/albums/52s99fPzTKKNcNbggc1bJG
+            id: 52s99fPzTKKNcNbggc1bJG
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273078e1bfd0b444744385a3c3b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02078e1bfd0b444744385a3c3b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851078e1bfd0b444744385a3c3b
+            is_playable: true
+            name: Sound of Speech
+            release_date: '2026-04-26'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:52s99fPzTKKNcNbggc1bJG
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/45KZBIPW9K2Yslr7ccejpk
+            href: https://api.spotify.com/v1/artists/45KZBIPW9K2Yslr7ccejpk
+            id: 45KZBIPW9K2Yslr7ccejpk
+            name: Matthew Kaff
+            type: artist
+            uri: spotify:artist:45KZBIPW9K2Yslr7ccejpk
+          disc_number: 1
+          duration_ms: 147725
+          explicit: false
+          external_ids:
+            isrc: QZAKB2557381
+          external_urls:
+            spotify: https://open.spotify.com/track/7JW97t2t5VSwnInDKb9KaK
+          href: https://api.spotify.com/v1/tracks/7JW97t2t5VSwnInDKb9KaK
+          id: 7JW97t2t5VSwnInDKb9KaK
+          is_local: false
+          is_playable: true
+          name: Sound of Speech
+          track_number: 1
+          type: track
+          uri: spotify:track:7JW97t2t5VSwnInDKb9KaK
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0zg9mF9dX2knvdTKnL22T1
+              href: https://api.spotify.com/v1/artists/0zg9mF9dX2knvdTKnL22T1
+              id: 0zg9mF9dX2knvdTKnL22T1
+              name: Freestylers
+              type: artist
+              uri: spotify:artist:0zg9mF9dX2knvdTKnL22T1
+            external_urls:
+              spotify: https://open.spotify.com/album/4FZN3xzop7bJHHlwak32os
+            href: https://api.spotify.com/v1/albums/4FZN3xzop7bJHHlwak32os
+            id: 4FZN3xzop7bJHHlwak32os
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273960ff49d42e10ecb52b9de82
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02960ff49d42e10ecb52b9de82
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851960ff49d42e10ecb52b9de82
+            is_playable: true
+            name: Cracks
+            release_date: '2010-08-25'
+            release_date_precision: day
+            total_tracks: 6
+            type: album
+            uri: spotify:album:4FZN3xzop7bJHHlwak32os
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0zg9mF9dX2knvdTKnL22T1
+            href: https://api.spotify.com/v1/artists/0zg9mF9dX2knvdTKnL22T1
+            id: 0zg9mF9dX2knvdTKnL22T1
+            name: Freestylers
+            type: artist
+            uri: spotify:artist:0zg9mF9dX2knvdTKnL22T1
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5Uh9Oco0Khv18UvTo2PucM
+            href: https://api.spotify.com/v1/artists/5Uh9Oco0Khv18UvTo2PucM
+            id: 5Uh9Oco0Khv18UvTo2PucM
+            name: Belle Humble
+            type: artist
+            uri: spotify:artist:5Uh9Oco0Khv18UvTo2PucM
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7muzHifhMdnfN1xncRLOqk
+            href: https://api.spotify.com/v1/artists/7muzHifhMdnfN1xncRLOqk
+            id: 7muzHifhMdnfN1xncRLOqk
+            name: Flux Pavilion
+            type: artist
+            uri: spotify:artist:7muzHifhMdnfN1xncRLOqk
+          disc_number: 1
+          duration_ms: 281083
+          explicit: false
+          external_ids:
+            isrc: GB7YL1000502
+          external_urls:
+            spotify: https://open.spotify.com/track/2grynUHH0A3faPhGjdkjeJ
+          href: https://api.spotify.com/v1/tracks/2grynUHH0A3faPhGjdkjeJ
+          id: 2grynUHH0A3faPhGjdkjeJ
+          is_local: false
+          is_playable: true
+          name: Cracks - Flux Pavilion Remix
+          track_number: 2
+          type: track
+          uri: spotify:track:2grynUHH0A3faPhGjdkjeJ
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7muzHifhMdnfN1xncRLOqk
+              href: https://api.spotify.com/v1/artists/7muzHifhMdnfN1xncRLOqk
+              id: 7muzHifhMdnfN1xncRLOqk
+              name: Flux Pavilion
+              type: artist
+              uri: spotify:artist:7muzHifhMdnfN1xncRLOqk
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0zg9mF9dX2knvdTKnL22T1
+              href: https://api.spotify.com/v1/artists/0zg9mF9dX2knvdTKnL22T1
+              id: 0zg9mF9dX2knvdTKnL22T1
+              name: Freestylers
+              type: artist
+              uri: spotify:artist:0zg9mF9dX2knvdTKnL22T1
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5Uh9Oco0Khv18UvTo2PucM
+              href: https://api.spotify.com/v1/artists/5Uh9Oco0Khv18UvTo2PucM
+              id: 5Uh9Oco0Khv18UvTo2PucM
+              name: Belle Humble
+              type: artist
+              uri: spotify:artist:5Uh9Oco0Khv18UvTo2PucM
+            external_urls:
+              spotify: https://open.spotify.com/album/30IYhpkfsp1cIHyRJPabpI
+            href: https://api.spotify.com/v1/albums/30IYhpkfsp1cIHyRJPabpI
+            id: 30IYhpkfsp1cIHyRJPabpI
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d4594080c2817500565b2814
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d4594080c2817500565b2814
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d4594080c2817500565b2814
+            is_playable: true
+            name: Cracks Begin To Show
+            release_date: '2026-08-07'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:30IYhpkfsp1cIHyRJPabpI
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7muzHifhMdnfN1xncRLOqk
+            href: https://api.spotify.com/v1/artists/7muzHifhMdnfN1xncRLOqk
+            id: 7muzHifhMdnfN1xncRLOqk
+            name: Flux Pavilion
+            type: artist
+            uri: spotify:artist:7muzHifhMdnfN1xncRLOqk
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0zg9mF9dX2knvdTKnL22T1
+            href: https://api.spotify.com/v1/artists/0zg9mF9dX2knvdTKnL22T1
+            id: 0zg9mF9dX2knvdTKnL22T1
+            name: Freestylers
+            type: artist
+            uri: spotify:artist:0zg9mF9dX2knvdTKnL22T1
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5Uh9Oco0Khv18UvTo2PucM
+            href: https://api.spotify.com/v1/artists/5Uh9Oco0Khv18UvTo2PucM
+            id: 5Uh9Oco0Khv18UvTo2PucM
+            name: Belle Humble
+            type: artist
+            uri: spotify:artist:5Uh9Oco0Khv18UvTo2PucM
+          disc_number: 1
+          duration_ms: 198857
+          explicit: false
+          external_ids:
+            isrc: GB7YL2600053
+          external_urls:
+            spotify: https://open.spotify.com/track/2Vys0XlrWTjUxmGtRwHLGj
+          href: https://api.spotify.com/v1/tracks/2Vys0XlrWTjUxmGtRwHLGj
+          id: 2Vys0XlrWTjUxmGtRwHLGj
+          is_local: false
+          is_playable: true
+          name: Cracks Begin To Show
+          track_number: 1
+          type: track
+          uri: spotify:track:2Vys0XlrWTjUxmGtRwHLGj
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2OaHYHb2XcFPvqL3VsyPzU
+              href: https://api.spotify.com/v1/artists/2OaHYHb2XcFPvqL3VsyPzU
+              id: 2OaHYHb2XcFPvqL3VsyPzU
+              name: Rico Nasty
+              type: artist
+              uri: spotify:artist:2OaHYHb2XcFPvqL3VsyPzU
+            external_urls:
+              spotify: https://open.spotify.com/album/0HkRlQCLTYsr1K5cD33Gr4
+            href: https://api.spotify.com/v1/albums/0HkRlQCLTYsr1K5cD33Gr4
+            id: 0HkRlQCLTYsr1K5cD33Gr4
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ce70157f34433edb1e080be3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ce70157f34433edb1e080be3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ce70157f34433edb1e080be3
+            is_playable: true
+            name: LETHAL
+            release_date: '2025-05-16'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:0HkRlQCLTYsr1K5cD33Gr4
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2OaHYHb2XcFPvqL3VsyPzU
+            href: https://api.spotify.com/v1/artists/2OaHYHb2XcFPvqL3VsyPzU
+            id: 2OaHYHb2XcFPvqL3VsyPzU
+            name: Rico Nasty
+            type: artist
+            uri: spotify:artist:2OaHYHb2XcFPvqL3VsyPzU
+          disc_number: 1
+          duration_ms: 162000
+          explicit: false
+          external_ids:
+            isrc: USAT22500312
+          external_urls:
+            spotify: https://open.spotify.com/track/2oqoX9JB9mjK9Aomw61kM2
+          href: https://api.spotify.com/v1/tracks/2oqoX9JB9mjK9Aomw61kM2
+          id: 2oqoX9JB9mjK9Aomw61kM2
+          is_local: false
+          is_playable: true
+          name: CRASH
+          track_number: 11
+          type: track
+          uri: spotify:track:2oqoX9JB9mjK9Aomw61kM2
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7vfvYuEyJbh1Tf3QlOTAmZ
+              href: https://api.spotify.com/v1/artists/7vfvYuEyJbh1Tf3QlOTAmZ
+              id: 7vfvYuEyJbh1Tf3QlOTAmZ
+              name: Ravenscoon
+              type: artist
+              uri: spotify:artist:7vfvYuEyJbh1Tf3QlOTAmZ
+            external_urls:
+              spotify: https://open.spotify.com/album/3pna4izltUzZe477nEKBxx
+            href: https://api.spotify.com/v1/albums/3pna4izltUzZe477nEKBxx
+            id: 3pna4izltUzZe477nEKBxx
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739bfbeece3c4919bc6bdda347
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029bfbeece3c4919bc6bdda347
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519bfbeece3c4919bc6bdda347
+            is_playable: true
+            name: SANCTUARY
+            release_date: '2026-11-13'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:3pna4izltUzZe477nEKBxx
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7vfvYuEyJbh1Tf3QlOTAmZ
+            href: https://api.spotify.com/v1/artists/7vfvYuEyJbh1Tf3QlOTAmZ
+            id: 7vfvYuEyJbh1Tf3QlOTAmZ
+            name: Ravenscoon
+            type: artist
+            uri: spotify:artist:7vfvYuEyJbh1Tf3QlOTAmZ
+          - external_urls:
+              spotify: https://open.spotify.com/artist/24PhFqIM2MOH9oAVnPzfRe
+            href: https://api.spotify.com/v1/artists/24PhFqIM2MOH9oAVnPzfRe
+            id: 24PhFqIM2MOH9oAVnPzfRe
+            name: MRJay
+            type: artist
+            uri: spotify:artist:24PhFqIM2MOH9oAVnPzfRe
+          disc_number: 1
+          duration_ms: 196721
+          explicit: false
+          external_ids:
+            isrc: QZTGW2607458
+          external_urls:
+            spotify: https://open.spotify.com/track/2m9Q4P9y6CrIqUOfoo8dpN
+          href: https://api.spotify.com/v1/tracks/2m9Q4P9y6CrIqUOfoo8dpN
+          id: 2m9Q4P9y6CrIqUOfoo8dpN
+          is_local: false
+          is_playable: true
+          name: CRASH
+          track_number: 12
+          type: track
+          uri: spotify:track:2m9Q4P9y6CrIqUOfoo8dpN
+    isrc:

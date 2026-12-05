@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: c3c6469f-0083-4ff9-bfb6-596ba8e60630
       recordings:
-      - "4c7af9f0-a294-403e-96bc-6f9a85493fc6"
+      - 4c7af9f0-a294-403e-96bc-6f9a85493fc6
       score: 0.9694752
     status: ok
   path: /data/Music/Adrian Belew/Lone Rhino [1982]/04 - The Man In The Moon.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: 1982-07
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7fE8GFSocolOw293zn1cpr
+    trackId: 7fE8GFSocolOw293zn1cpr
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22The%20Man%20In%20The%20Moon%22%20artist%3A%22Adrian%20Belew%22%20album%3A%22Lone%20Rhino%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/67ACRXvvMXGf3zGJMefM63
+              href: https://api.spotify.com/v1/artists/67ACRXvvMXGf3zGJMefM63
+              id: 67ACRXvvMXGf3zGJMefM63
+              name: Adrian Belew
+              type: artist
+              uri: spotify:artist:67ACRXvvMXGf3zGJMefM63
+            external_urls:
+              spotify: https://open.spotify.com/album/7yLY5o9dhdTw1FsXJWRzNu
+            href: https://api.spotify.com/v1/albums/7yLY5o9dhdTw1FsXJWRzNu
+            id: 7yLY5o9dhdTw1FsXJWRzNu
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736ed45180795dbb531e6a7a78
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026ed45180795dbb531e6a7a78
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516ed45180795dbb531e6a7a78
+            is_playable: true
+            name: Lone Rhino
+            release_date: '1982-01-01'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:7yLY5o9dhdTw1FsXJWRzNu
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/67ACRXvvMXGf3zGJMefM63
+            href: https://api.spotify.com/v1/artists/67ACRXvvMXGf3zGJMefM63
+            id: 67ACRXvvMXGf3zGJMefM63
+            name: Adrian Belew
+            type: artist
+            uri: spotify:artist:67ACRXvvMXGf3zGJMefM63
+          disc_number: 1
+          duration_ms: 226213
+          explicit: false
+          external_ids:
+            isrc: USWWW0201196
+          external_urls:
+            spotify: https://open.spotify.com/track/7fE8GFSocolOw293zn1cpr
+          href: https://api.spotify.com/v1/tracks/7fE8GFSocolOw293zn1cpr
+          id: 7fE8GFSocolOw293zn1cpr
+          is_local: false
+          is_playable: true
+          name: The Man In The Moon
+          track_number: 4
+          type: track
+          uri: spotify:track:7fE8GFSocolOw293zn1cpr
+    isrc:

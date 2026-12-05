@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 48a2d92c-0d15-419b-af23-41db4cdca86c
       recordings:
-      - "79a470c8-8ce3-4e6e-86db-892c5d56a89f"
-      - "f9c212ba-b2b5-4ac3-9878-3ddf0890a44f"
+      - 79a470c8-8ce3-4e6e-86db-892c5d56a89f
+      - f9c212ba-b2b5-4ac3-9878-3ddf0890a44f
       score: 0.9590915
     status: ok
   path: /data/Music/The Jimmy Bruno Trio/Sleight of Hand [1992]/10 - All The Things You Are (Instrumental).mp3
@@ -45,3 +45,585 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2012-11-12'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5oZKvcbpUhXKmZFuzSEQhK
+    trackId: 5oZKvcbpUhXKmZFuzSEQhK
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=All%20The%20Things%20You%20Are%20%28Instrumental%29%20The%20Jimmy%20Bruno%20Trio&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=All%20The%20Things%20You%20Are%20%28Instrumental%29%20The%20Jimmy%20Bruno%20Trio&type=track
+        offset: 0
+        previous:
+        total: 1000
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/4yw4n0wy0gHUbTNEmATRsI
+            href: https://api.spotify.com/v1/albums/4yw4n0wy0gHUbTNEmATRsI
+            id: 4yw4n0wy0gHUbTNEmATRsI
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273dbf4978566e7031e2b3d9306
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02dbf4978566e7031e2b3d9306
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851dbf4978566e7031e2b3d9306
+            is_playable: true
+            name: Background Jazz
+            release_date: '2023-09-22'
+            release_date_precision: day
+            total_tracks: 24
+            type: album
+            uri: spotify:album:4yw4n0wy0gHUbTNEmATRsI
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1oTIG44ppYw0nUBqFvZ5Q5
+            href: https://api.spotify.com/v1/artists/1oTIG44ppYw0nUBqFvZ5Q5
+            id: 1oTIG44ppYw0nUBqFvZ5Q5
+            name: Jimmy Bruno
+            type: artist
+            uri: spotify:artist:1oTIG44ppYw0nUBqFvZ5Q5
+          disc_number: 1
+          duration_ms: 413533
+          explicit: false
+          external_ids:
+            isrc: USC4R0303676
+          external_urls:
+            spotify: https://open.spotify.com/track/5oZKvcbpUhXKmZFuzSEQhK
+          href: https://api.spotify.com/v1/tracks/5oZKvcbpUhXKmZFuzSEQhK
+          id: 5oZKvcbpUhXKmZFuzSEQhK
+          is_local: false
+          is_playable: true
+          name: All The Things You Are - Instrumental
+          track_number: 12
+          type: track
+          uri: spotify:track:5oZKvcbpUhXKmZFuzSEQhK
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb
+              href: https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb
+              id: 4Z8W4fKeB5YxbusRsdQVPb
+              name: Radiohead
+              type: artist
+              uri: spotify:artist:4Z8W4fKeB5YxbusRsdQVPb
+            external_urls:
+              spotify: https://open.spotify.com/album/3gBVdu4a1MMJVMy6vwPEb8
+            href: https://api.spotify.com/v1/albums/3gBVdu4a1MMJVMy6vwPEb8
+            id: 3gBVdu4a1MMJVMy6vwPEb8
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ec548c00d3ac2f10be73366d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ec548c00d3ac2f10be73366d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ec548c00d3ac2f10be73366d
+            is_playable: true
+            name: Pablo Honey
+            release_date: '1993-02-22'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:3gBVdu4a1MMJVMy6vwPEb8
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb
+            href: https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb
+            id: 4Z8W4fKeB5YxbusRsdQVPb
+            name: Radiohead
+            type: artist
+            uri: spotify:artist:4Z8W4fKeB5YxbusRsdQVPb
+          disc_number: 1
+          duration_ms: 161533
+          explicit: false
+          external_ids:
+            isrc: GBAYE9200114
+          external_urls:
+            spotify: https://open.spotify.com/track/46tfxn5lP7Qsbz7NHsj9iu
+          href: https://api.spotify.com/v1/tracks/46tfxn5lP7Qsbz7NHsj9iu
+          id: 46tfxn5lP7Qsbz7NHsj9iu
+          is_local: false
+          is_playable: true
+          name: Thinking About You
+          track_number: 5
+          type: track
+          uri: spotify:track:46tfxn5lP7Qsbz7NHsj9iu
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0Hlr9LbJJBUjkp6laRZpUl
+              href: https://api.spotify.com/v1/artists/0Hlr9LbJJBUjkp6laRZpUl
+              id: 0Hlr9LbJJBUjkp6laRZpUl
+              name: Jimmy Bruno Trio
+              type: artist
+              uri: spotify:artist:0Hlr9LbJJBUjkp6laRZpUl
+            external_urls:
+              spotify: https://open.spotify.com/album/50iXWuenD72xGtq4sWQNvf
+            href: https://api.spotify.com/v1/albums/50iXWuenD72xGtq4sWQNvf
+            id: 50iXWuenD72xGtq4sWQNvf
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27396cf82a85e3debfd05f4e349
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0296cf82a85e3debfd05f4e349
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485196cf82a85e3debfd05f4e349
+            is_playable: true
+            name: Sleight Of Hand
+            release_date: '1992-01-01'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:50iXWuenD72xGtq4sWQNvf
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1oTIG44ppYw0nUBqFvZ5Q5
+            href: https://api.spotify.com/v1/artists/1oTIG44ppYw0nUBqFvZ5Q5
+            id: 1oTIG44ppYw0nUBqFvZ5Q5
+            name: Jimmy Bruno
+            type: artist
+            uri: spotify:artist:1oTIG44ppYw0nUBqFvZ5Q5
+          disc_number: 1
+          duration_ms: 413533
+          explicit: false
+          external_ids:
+            isrc: USC4R0303676
+          external_urls:
+            spotify: https://open.spotify.com/track/7wIu8JgStIGeU8KWmWYxau
+          href: https://api.spotify.com/v1/tracks/7wIu8JgStIGeU8KWmWYxau
+          id: 7wIu8JgStIGeU8KWmWYxau
+          is_local: false
+          is_playable: true
+          name: All The Things You Are - Instrumental
+          track_number: 10
+          type: track
+          uri: spotify:track:7wIu8JgStIGeU8KWmWYxau
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1vfezMIyCr4XUdYRaKIKi3
+              href: https://api.spotify.com/v1/artists/1vfezMIyCr4XUdYRaKIKi3
+              id: 1vfezMIyCr4XUdYRaKIKi3
+              name: Keyshia Cole
+              type: artist
+              uri: spotify:artist:1vfezMIyCr4XUdYRaKIKi3
+            external_urls:
+              spotify: https://open.spotify.com/album/41NBelLGTvRKamcI4gjOyH
+            href: https://api.spotify.com/v1/albums/41NBelLGTvRKamcI4gjOyH
+            id: 41NBelLGTvRKamcI4gjOyH
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27394840b8534b68dc36020e685
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0294840b8534b68dc36020e685
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485194840b8534b68dc36020e685
+            is_playable: true
+            name: The Way It Is
+            release_date: '2005-01-01'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:41NBelLGTvRKamcI4gjOyH
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1vfezMIyCr4XUdYRaKIKi3
+            href: https://api.spotify.com/v1/artists/1vfezMIyCr4XUdYRaKIKi3
+            id: 1vfezMIyCr4XUdYRaKIKi3
+            name: Keyshia Cole
+            type: artist
+            uri: spotify:artist:1vfezMIyCr4XUdYRaKIKi3
+          disc_number: 1
+          duration_ms: 327693
+          explicit: false
+          external_ids:
+            isrc: USAM10400528
+          external_urls:
+            spotify: https://open.spotify.com/track/4SaCGEHWDAHdUihe5wPtmq
+          href: https://api.spotify.com/v1/tracks/4SaCGEHWDAHdUihe5wPtmq
+          id: 4SaCGEHWDAHdUihe5wPtmq
+          is_local: false
+          is_playable: true
+          name: I Should Have Cheated
+          track_number: 4
+          type: track
+          uri: spotify:track:4SaCGEHWDAHdUihe5wPtmq
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7Bpj43yWq3DUaMlNmTWYXH
+              href: https://api.spotify.com/v1/artists/7Bpj43yWq3DUaMlNmTWYXH
+              id: 7Bpj43yWq3DUaMlNmTWYXH
+              name: Barry Harris Trio
+              type: artist
+              uri: spotify:artist:7Bpj43yWq3DUaMlNmTWYXH
+            external_urls:
+              spotify: https://open.spotify.com/album/5xIu1QvYdJg4xZLw7J8n1S
+            href: https://api.spotify.com/v1/albums/5xIu1QvYdJg4xZLw7J8n1S
+            id: 5xIu1QvYdJg4xZLw7J8n1S
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27341cd4f58260bc60ecfb0ae26
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0241cd4f58260bc60ecfb0ae26
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485141cd4f58260bc60ecfb0ae26
+            is_playable: true
+            name: Breakin' It Up
+            release_date: '1958-07-31'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:5xIu1QvYdJg4xZLw7J8n1S
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7Bpj43yWq3DUaMlNmTWYXH
+            href: https://api.spotify.com/v1/artists/7Bpj43yWq3DUaMlNmTWYXH
+            id: 7Bpj43yWq3DUaMlNmTWYXH
+            name: Barry Harris Trio
+            type: artist
+            uri: spotify:artist:7Bpj43yWq3DUaMlNmTWYXH
+          disc_number: 1
+          duration_ms: 304000
+          explicit: false
+          external_ids:
+            isrc: USUM71819985
+          external_urls:
+            spotify: https://open.spotify.com/track/0NmO85fp4esVv3Hlk2ZUDm
+          href: https://api.spotify.com/v1/tracks/0NmO85fp4esVv3Hlk2ZUDm
+          id: 0NmO85fp4esVv3Hlk2ZUDm
+          is_local: false
+          is_playable: true
+          name: All The Things You Are
+          track_number: 1
+          type: track
+          uri: spotify:track:0NmO85fp4esVv3Hlk2ZUDm
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6Bnvdx2Rqxe2ewzFxObRdU
+              href: https://api.spotify.com/v1/artists/6Bnvdx2Rqxe2ewzFxObRdU
+              id: 6Bnvdx2Rqxe2ewzFxObRdU
+              name: Armel Dupas Trio
+              type: artist
+              uri: spotify:artist:6Bnvdx2Rqxe2ewzFxObRdU
+            external_urls:
+              spotify: https://open.spotify.com/album/7va9AoPkhvFXmgE3eBJWgV
+            href: https://api.spotify.com/v1/albums/7va9AoPkhvFXmgE3eBJWgV
+            id: 7va9AoPkhvFXmgE3eBJWgV
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27302c158e4342e9d1bc30a60b9
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0202c158e4342e9d1bc30a60b9
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485102c158e4342e9d1bc30a60b9
+            is_playable: true
+            name: Standards, Vol.1
+            release_date: '2025-03-07'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:7va9AoPkhvFXmgE3eBJWgV
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6Bnvdx2Rqxe2ewzFxObRdU
+            href: https://api.spotify.com/v1/artists/6Bnvdx2Rqxe2ewzFxObRdU
+            id: 6Bnvdx2Rqxe2ewzFxObRdU
+            name: Armel Dupas Trio
+            type: artist
+            uri: spotify:artist:6Bnvdx2Rqxe2ewzFxObRdU
+          disc_number: 1
+          duration_ms: 324007
+          explicit: false
+          external_ids:
+            isrc: CH6542311036
+          external_urls:
+            spotify: https://open.spotify.com/track/1OSWCiuNpbsLLOw3brUiEN
+          href: https://api.spotify.com/v1/tracks/1OSWCiuNpbsLLOw3brUiEN
+          id: 1OSWCiuNpbsLLOw3brUiEN
+          is_local: false
+          is_playable: true
+          name: All The Things You Are
+          track_number: 2
+          type: track
+          uri: spotify:track:1OSWCiuNpbsLLOw3brUiEN
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4Ww5mwS7BWYjoZTUIrMHfC
+              href: https://api.spotify.com/v1/artists/4Ww5mwS7BWYjoZTUIrMHfC
+              id: 4Ww5mwS7BWYjoZTUIrMHfC
+              name: Charlie Parker
+              type: artist
+              uri: spotify:artist:4Ww5mwS7BWYjoZTUIrMHfC
+            external_urls:
+              spotify: https://open.spotify.com/album/78okwKHPlJKtrd3jOIJdqs
+            href: https://api.spotify.com/v1/albums/78okwKHPlJKtrd3jOIJdqs
+            id: 78okwKHPlJKtrd3jOIJdqs
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273445311dd799093ef3fb14955
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02445311dd799093ef3fb14955
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851445311dd799093ef3fb14955
+            is_playable: true
+            name: Bird After Dark
+            release_date: '2002-08-27'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:78okwKHPlJKtrd3jOIJdqs
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4Ww5mwS7BWYjoZTUIrMHfC
+            href: https://api.spotify.com/v1/artists/4Ww5mwS7BWYjoZTUIrMHfC
+            id: 4Ww5mwS7BWYjoZTUIrMHfC
+            name: Charlie Parker
+            type: artist
+            uri: spotify:artist:4Ww5mwS7BWYjoZTUIrMHfC
+          disc_number: 1
+          duration_ms: 169533
+          explicit: false
+          external_ids:
+            isrc: USSJ10000942
+          external_urls:
+            spotify: https://open.spotify.com/track/6SdnOecNGBzDgAvNVjJ59w
+          href: https://api.spotify.com/v1/tracks/6SdnOecNGBzDgAvNVjJ59w
+          id: 6SdnOecNGBzDgAvNVjJ59w
+          is_local: false
+          is_playable: true
+          name: All The Things You Are
+          track_number: 1
+          type: track
+          uri: spotify:track:6SdnOecNGBzDgAvNVjJ59w
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0etNimDSQLWFbktPBHQ5vb
+              href: https://api.spotify.com/v1/artists/0etNimDSQLWFbktPBHQ5vb
+              id: 0etNimDSQLWFbktPBHQ5vb
+              name: Kevin Sherwood
+              type: artist
+              uri: spotify:artist:0etNimDSQLWFbktPBHQ5vb
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2a1s63oSnZEVny55iHFs5P
+              href: https://api.spotify.com/v1/artists/2a1s63oSnZEVny55iHFs5P
+              id: 2a1s63oSnZEVny55iHFs5P
+              name: James McCawley
+              type: artist
+              uri: spotify:artist:2a1s63oSnZEVny55iHFs5P
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5Hpt9NA27fOu1HhvQ6YITJ
+              href: https://api.spotify.com/v1/artists/5Hpt9NA27fOu1HhvQ6YITJ
+              id: 5Hpt9NA27fOu1HhvQ6YITJ
+              name: Brian Tuey
+              type: artist
+              uri: spotify:artist:5Hpt9NA27fOu1HhvQ6YITJ
+            external_urls:
+              spotify: https://open.spotify.com/album/5iIo9PaIwnmuhKWVaoU2WY
+            href: https://api.spotify.com/v1/albums/5iIo9PaIwnmuhKWVaoU2WY
+            id: 5iIo9PaIwnmuhKWVaoU2WY
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734bc9031ffb86dfa3cea86c52
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024bc9031ffb86dfa3cea86c52
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514bc9031ffb86dfa3cea86c52
+            is_playable: true
+            name: 'Call of Duty: Black Ops – Zombies (Original Game Soundtrack)'
+            release_date: '2011-01-25'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:5iIo9PaIwnmuhKWVaoU2WY
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0etNimDSQLWFbktPBHQ5vb
+            href: https://api.spotify.com/v1/artists/0etNimDSQLWFbktPBHQ5vb
+            id: 0etNimDSQLWFbktPBHQ5vb
+            name: Kevin Sherwood
+            type: artist
+            uri: spotify:artist:0etNimDSQLWFbktPBHQ5vb
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6BlZkvGwQyo011poQEhQ1J
+            href: https://api.spotify.com/v1/artists/6BlZkvGwQyo011poQEhQ1J
+            id: 6BlZkvGwQyo011poQEhQ1J
+            name: Elena Siegman
+            type: artist
+            uri: spotify:artist:6BlZkvGwQyo011poQEhQ1J
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4IEBl7fewvEMHjSirgyW3v
+            href: https://api.spotify.com/v1/artists/4IEBl7fewvEMHjSirgyW3v
+            id: 4IEBl7fewvEMHjSirgyW3v
+            name: Corey Redgrift
+            type: artist
+            uri: spotify:artist:4IEBl7fewvEMHjSirgyW3v
+          disc_number: 1
+          duration_ms: 239240
+          explicit: false
+          external_ids:
+            isrc: USZXT1061466
+          external_urls:
+            spotify: https://open.spotify.com/track/6BrBmkdx076OXG7BalDQhR
+          href: https://api.spotify.com/v1/tracks/6BrBmkdx076OXG7BalDQhR
+          id: 6BrBmkdx076OXG7BalDQhR
+          is_local: false
+          is_playable: true
+          name: Lullaby Of A Deadman
+          track_number: 2
+          type: track
+          uri: spotify:track:6BrBmkdx076OXG7BalDQhR
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6ROfszneZDogjnbgqkxA7E
+              href: https://api.spotify.com/v1/artists/6ROfszneZDogjnbgqkxA7E
+              id: 6ROfszneZDogjnbgqkxA7E
+              name: Midrift
+              type: artist
+              uri: spotify:artist:6ROfszneZDogjnbgqkxA7E
+            external_urls:
+              spotify: https://open.spotify.com/album/7rD3ufVgU9ndj9ORWHHyS1
+            href: https://api.spotify.com/v1/albums/7rD3ufVgU9ndj9ORWHHyS1
+            id: 7rD3ufVgU9ndj9ORWHHyS1
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735f88763cea849d84e6910abc
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025f88763cea849d84e6910abc
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515f88763cea849d84e6910abc
+            is_playable: true
+            name: Reaching For You
+            release_date: '2025-05-06'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:7rD3ufVgU9ndj9ORWHHyS1
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6ROfszneZDogjnbgqkxA7E
+            href: https://api.spotify.com/v1/artists/6ROfszneZDogjnbgqkxA7E
+            id: 6ROfszneZDogjnbgqkxA7E
+            name: Midrift
+            type: artist
+            uri: spotify:artist:6ROfszneZDogjnbgqkxA7E
+          disc_number: 1
+          duration_ms: 203477
+          explicit: false
+          external_ids:
+            isrc: QZQAY2508197
+          external_urls:
+            spotify: https://open.spotify.com/track/58fGJxUM7A0NFwhkAswql7
+          href: https://api.spotify.com/v1/tracks/58fGJxUM7A0NFwhkAswql7
+          id: 58fGJxUM7A0NFwhkAswql7
+          is_local: false
+          is_playable: true
+          name: Reaching For You
+          track_number: 1
+          type: track
+          uri: spotify:track:58fGJxUM7A0NFwhkAswql7
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7HfUJxeVTgrvhk0eWHFzV7
+              href: https://api.spotify.com/v1/artists/7HfUJxeVTgrvhk0eWHFzV7
+              id: 7HfUJxeVTgrvhk0eWHFzV7
+              name: underscores
+              type: artist
+              uri: spotify:artist:7HfUJxeVTgrvhk0eWHFzV7
+            external_urls:
+              spotify: https://open.spotify.com/album/1qSS0T6Ffrb3rFVpizzOuk
+            href: https://api.spotify.com/v1/albums/1qSS0T6Ffrb3rFVpizzOuk
+            id: 1qSS0T6Ffrb3rFVpizzOuk
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cab898cdda3ee7d1e9b25646
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cab898cdda3ee7d1e9b25646
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cab898cdda3ee7d1e9b25646
+            is_playable: true
+            name: U
+            release_date: '2026-03-20'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:1qSS0T6Ffrb3rFVpizzOuk
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7HfUJxeVTgrvhk0eWHFzV7
+            href: https://api.spotify.com/v1/artists/7HfUJxeVTgrvhk0eWHFzV7
+            id: 7HfUJxeVTgrvhk0eWHFzV7
+            name: underscores
+            type: artist
+            uri: spotify:artist:7HfUJxeVTgrvhk0eWHFzV7
+          disc_number: 1
+          duration_ms: 213145
+          explicit: true
+          external_ids:
+            isrc: USQE92500248
+          external_urls:
+            spotify: https://open.spotify.com/track/4BBL8YQ1SUhSbcsEguX8kL
+          href: https://api.spotify.com/v1/tracks/4BBL8YQ1SUhSbcsEguX8kL
+          id: 4BBL8YQ1SUhSbcsEguX8kL
+          is_local: false
+          is_playable: true
+          name: Do It
+          track_number: 7
+          type: track
+          uri: spotify:track:4BBL8YQ1SUhSbcsEguX8kL
+    isrc:
