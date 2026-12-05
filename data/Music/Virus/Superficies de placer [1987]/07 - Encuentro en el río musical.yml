@@ -16,3 +16,125 @@ trackIdData:
       firstReleaseDate: '1987'
       isrcs:
       - ARF038700051
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3282skqQXz0H4vWm3SYWGB
+    trackId: 3282skqQXz0H4vWm3SYWGB
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AARF038700051&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0G7A5LzQAs2egiQl7hO5tV
+              href: https://api.spotify.com/v1/artists/0G7A5LzQAs2egiQl7hO5tV
+              id: 0G7A5LzQAs2egiQl7hO5tV
+              name: Virus
+              type: artist
+              uri: spotify:artist:0G7A5LzQAs2egiQl7hO5tV
+            external_urls:
+              spotify: https://open.spotify.com/album/3U7AIHXCUhuOOkNeFhKoOM
+            href: https://api.spotify.com/v1/albums/3U7AIHXCUhuOOkNeFhKoOM
+            id: 3U7AIHXCUhuOOkNeFhKoOM
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27392c9886cbb891b70decd0535
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0292c9886cbb891b70decd0535
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485192c9886cbb891b70decd0535
+            is_playable: true
+            name: Superficies de Placer
+            release_date: '1987-08-23'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:3U7AIHXCUhuOOkNeFhKoOM
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0G7A5LzQAs2egiQl7hO5tV
+            href: https://api.spotify.com/v1/artists/0G7A5LzQAs2egiQl7hO5tV
+            id: 0G7A5LzQAs2egiQl7hO5tV
+            name: Virus
+            type: artist
+            uri: spotify:artist:0G7A5LzQAs2egiQl7hO5tV
+          disc_number: 1
+          duration_ms: 305093
+          explicit: false
+          external_ids:
+            isrc: ARF038700051
+          external_urls:
+            spotify: https://open.spotify.com/track/3282skqQXz0H4vWm3SYWGB
+          href: https://api.spotify.com/v1/tracks/3282skqQXz0H4vWm3SYWGB
+          id: 3282skqQXz0H4vWm3SYWGB
+          is_local: false
+          is_playable: true
+          name: Encuentro en el Río
+          track_number: 7
+          type: track
+          uri: spotify:track:3282skqQXz0H4vWm3SYWGB
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0G7A5LzQAs2egiQl7hO5tV
+              href: https://api.spotify.com/v1/artists/0G7A5LzQAs2egiQl7hO5tV
+              id: 0G7A5LzQAs2egiQl7hO5tV
+              name: Virus
+              type: artist
+              uri: spotify:artist:0G7A5LzQAs2egiQl7hO5tV
+            external_urls:
+              spotify: https://open.spotify.com/album/6LJlRHluEfsiONhFSDC4bY
+            href: https://api.spotify.com/v1/albums/6LJlRHluEfsiONhFSDC4bY
+            id: 6LJlRHluEfsiONhFSDC4bY
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c8c014ff9c46e6b61b7ddc76
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c8c014ff9c46e6b61b7ddc76
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c8c014ff9c46e6b61b7ddc76
+            is_playable: true
+            name: Obras Cumbres
+            release_date: '2021-02-25'
+            release_date_precision: day
+            total_tracks: 25
+            type: album
+            uri: spotify:album:6LJlRHluEfsiONhFSDC4bY
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0G7A5LzQAs2egiQl7hO5tV
+            href: https://api.spotify.com/v1/artists/0G7A5LzQAs2egiQl7hO5tV
+            id: 0G7A5LzQAs2egiQl7hO5tV
+            name: Virus
+            type: artist
+            uri: spotify:artist:0G7A5LzQAs2egiQl7hO5tV
+          disc_number: 1
+          duration_ms: 305093
+          explicit: false
+          external_ids:
+            isrc: ARF038700051
+          external_urls:
+            spotify: https://open.spotify.com/track/78oblOL6Fd5jB325fOCPtx
+          href: https://api.spotify.com/v1/tracks/78oblOL6Fd5jB325fOCPtx
+          id: 78oblOL6Fd5jB325fOCPtx
+          is_local: false
+          is_playable: true
+          name: Encuentro en el Río
+          track_number: 9
+          type: track
+          uri: spotify:track:78oblOL6Fd5jB325fOCPtx
+    isrc: ARF038700051

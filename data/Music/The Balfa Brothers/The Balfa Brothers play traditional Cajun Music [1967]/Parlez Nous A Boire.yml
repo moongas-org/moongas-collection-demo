@@ -13,9 +13,9 @@ mediaFileData:
     results:
     - id: dcac2d6c-0749-4d7f-afff-67ff3e81dc7b
       recordings:
-      - "4c4bdd85-b7cf-4878-9b9f-9738f457eda4"
-      - "6b68b9ab-c937-4ffd-b3f3-21fe67b3b7c7"
-      - "df0c19e1-bd0e-476f-8eab-48b1f553c745"
+      - 4c4bdd85-b7cf-4878-9b9f-9738f457eda4
+      - 6b68b9ab-c937-4ffd-b3f3-21fe67b3b7c7
+      - df0c19e1-bd0e-476f-8eab-48b1f553c745
       score: 0.96024525
     status: ok
   path: /data/Music/The Balfa Brothers/The Balfa Brothers play traditional Cajun Music [1967]/Parlez Nous A Boire.mp3
@@ -53,3 +53,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1992-02-25'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1aI05f5IBsLRocQIjV8C9E
+    trackId: 1aI05f5IBsLRocQIjV8C9E
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Parlez%20Nous%20A%20Boire%22%20artist%3A%22The%20Balfa%20Brothers%22%20album%3A%22The%20Balfa%20Brothers%20play%20traditional%20Cajun%20Music%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3oXyi8Qg1omMK96jXg8Wic
+              href: https://api.spotify.com/v1/artists/3oXyi8Qg1omMK96jXg8Wic
+              id: 3oXyi8Qg1omMK96jXg8Wic
+              name: The Balfa Brothers
+              type: artist
+              uri: spotify:artist:3oXyi8Qg1omMK96jXg8Wic
+            external_urls:
+              spotify: https://open.spotify.com/album/3xAvsvhKfJ5uikyxwwNC37
+            href: https://api.spotify.com/v1/albums/3xAvsvhKfJ5uikyxwwNC37
+            id: 3xAvsvhKfJ5uikyxwwNC37
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ab32778db8e9af697d8a99c3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ab32778db8e9af697d8a99c3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ab32778db8e9af697d8a99c3
+            is_playable: true
+            name: The Balfa Brothers Play Traditional Cajun Music, Vol. 1 & 2
+            release_date: '1990-07-18'
+            release_date_precision: day
+            total_tracks: 24
+            type: album
+            uri: spotify:album:3xAvsvhKfJ5uikyxwwNC37
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3oXyi8Qg1omMK96jXg8Wic
+            href: https://api.spotify.com/v1/artists/3oXyi8Qg1omMK96jXg8Wic
+            id: 3oXyi8Qg1omMK96jXg8Wic
+            name: The Balfa Brothers
+            type: artist
+            uri: spotify:artist:3oXyi8Qg1omMK96jXg8Wic
+          disc_number: 1
+          duration_ms: 192200
+          explicit: false
+          external_ids:
+            isrc: US9390500239
+          external_urls:
+            spotify: https://open.spotify.com/track/1aI05f5IBsLRocQIjV8C9E
+          href: https://api.spotify.com/v1/tracks/1aI05f5IBsLRocQIjV8C9E
+          id: 1aI05f5IBsLRocQIjV8C9E
+          is_local: false
+          is_playable: true
+          name: Parlez nous a boire
+          track_number: 23
+          type: track
+          uri: spotify:track:1aI05f5IBsLRocQIjV8C9E
+    isrc:

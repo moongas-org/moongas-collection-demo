@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: a330892a-8323-4424-b955-2140941c6a65
       recordings:
-      - "992e9d1f-aa38-46d0-b1cc-07903d7ce7fa"
+      - 992e9d1f-aa38-46d0-b1cc-07903d7ce7fa
       score: 0.97171676
     status: ok
   path: /data/Music/Cancerslug/Whore [1999]/Whore - 15 Circles.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2015-04-02'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0QNI674FwFTlUuXfC7OFms
+    trackId: 0QNI674FwFTlUuXfC7OFms
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Circles%22%20artist%3A%22Cancerslug%22%20album%3A%22Whore%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/62WnJEeYpuoCHAnKtoV3Q0
+              href: https://api.spotify.com/v1/artists/62WnJEeYpuoCHAnKtoV3Q0
+              id: 62WnJEeYpuoCHAnKtoV3Q0
+              name: Cancerslug
+              type: artist
+              uri: spotify:artist:62WnJEeYpuoCHAnKtoV3Q0
+            external_urls:
+              spotify: https://open.spotify.com/album/6fpJkNw6O0nLxC2WSy1xdY
+            href: https://api.spotify.com/v1/albums/6fpJkNw6O0nLxC2WSy1xdY
+            id: 6fpJkNw6O0nLxC2WSy1xdY
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e1c685657b17f1909aa13665
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e1c685657b17f1909aa13665
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e1c685657b17f1909aa13665
+            is_playable: true
+            name: Whore
+            release_date: '1999-11-27'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:6fpJkNw6O0nLxC2WSy1xdY
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/62WnJEeYpuoCHAnKtoV3Q0
+            href: https://api.spotify.com/v1/artists/62WnJEeYpuoCHAnKtoV3Q0
+            id: 62WnJEeYpuoCHAnKtoV3Q0
+            name: Cancerslug
+            type: artist
+            uri: spotify:artist:62WnJEeYpuoCHAnKtoV3Q0
+          disc_number: 1
+          duration_ms: 145092
+          explicit: true
+          external_ids:
+            isrc: QZNWX2017674
+          external_urls:
+            spotify: https://open.spotify.com/track/0QNI674FwFTlUuXfC7OFms
+          href: https://api.spotify.com/v1/tracks/0QNI674FwFTlUuXfC7OFms
+          id: 0QNI674FwFTlUuXfC7OFms
+          is_local: false
+          is_playable: true
+          name: Circles
+          track_number: 15
+          type: track
+          uri: spotify:track:0QNI674FwFTlUuXfC7OFms
+    isrc:
