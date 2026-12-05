@@ -13,9 +13,9 @@ mediaFileData:
     results:
     - id: 83c1df16-a32d-4106-886a-6ae3668033a2
       recordings:
-      - "5ac4e675-69df-415a-ad9b-161b3d3646fc"
-      - "65ecd4f0-0676-4102-8fb5-6f8a5896bf8a"
-      - "6e3ffc2b-6000-4c3f-ad0a-4742e82cea68"
+      - 5ac4e675-69df-415a-ad9b-161b3d3646fc
+      - 65ecd4f0-0676-4102-8fb5-6f8a5896bf8a
+      - 6e3ffc2b-6000-4c3f-ad0a-4742e82cea68
       score: 0.9862311
     status: ok
   path: /data/Music/Blind Melon/Live at Commodore Ballroom on 1995-09-12 [1995]/blind melon live vancouver commodore 2.mp3
@@ -53,3 +53,571 @@ trackIdData:
       video: false
       disambiguation: "live, 1994-08-13: Woodstock '94, Winston Farm, Saugerties, NY, USA"
       firstReleaseDate: '1994'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4HK7GINHoeRD8ojkOYIy1u
+    trackId: 4HK7GINHoeRD8ojkOYIy1u
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=blind%20melon%20live%20vancouver%20commodore%202%20Blind%20Melon&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=blind%20melon%20live%20vancouver%20commodore%202%20Blind%20Melon&type=track
+        offset: 0
+        previous:
+        total: 301
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+              href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+              id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+              name: Blind Melon
+              type: artist
+              uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+            external_urls:
+              spotify: https://open.spotify.com/album/1lNRm11fUAquKAOOvV3h5n
+            href: https://api.spotify.com/v1/albums/1lNRm11fUAquKAOOvV3h5n
+            id: 1lNRm11fUAquKAOOvV3h5n
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27331975d51236c2d516d8f2980
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0231975d51236c2d516d8f2980
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485131975d51236c2d516d8f2980
+            is_playable: true
+            name: Live At The Palace
+            release_date: '2005-01-01'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:1lNRm11fUAquKAOOvV3h5n
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+            href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+            id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+            name: Blind Melon
+            type: artist
+            uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+          disc_number: 1
+          duration_ms: 222120
+          explicit: false
+          external_ids:
+            isrc: USCA20500865
+          external_urls:
+            spotify: https://open.spotify.com/track/4HK7GINHoeRD8ojkOYIy1u
+          href: https://api.spotify.com/v1/tracks/4HK7GINHoeRD8ojkOYIy1u
+          id: 4HK7GINHoeRD8ojkOYIy1u
+          is_local: false
+          is_playable: true
+          name: Change - Live
+          track_number: 6
+          type: track
+          uri: spotify:track:4HK7GINHoeRD8ojkOYIy1u
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+              href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+              id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+              name: Blind Melon
+              type: artist
+              uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+            external_urls:
+              spotify: https://open.spotify.com/album/55jET4vDioHHd7ztX7OX3h
+            href: https://api.spotify.com/v1/albums/55jET4vDioHHd7ztX7OX3h
+            id: 55jET4vDioHHd7ztX7OX3h
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737ed1df1690df31d094d7c2bc
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027ed1df1690df31d094d7c2bc
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517ed1df1690df31d094d7c2bc
+            is_playable: true
+            name: Blind Melon
+            release_date: '1992-01-01'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:55jET4vDioHHd7ztX7OX3h
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+            href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+            id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+            name: Blind Melon
+            type: artist
+            uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+          disc_number: 1
+          duration_ms: 217106
+          explicit: false
+          external_ids:
+            isrc: USCA29200194
+          external_urls:
+            spotify: https://open.spotify.com/track/6txWz9UapYHVxEd7dDIHXT
+          href: https://api.spotify.com/v1/tracks/6txWz9UapYHVxEd7dDIHXT
+          id: 6txWz9UapYHVxEd7dDIHXT
+          is_local: false
+          is_playable: true
+          name: No Rain
+          track_number: 7
+          type: track
+          uri: spotify:track:6txWz9UapYHVxEd7dDIHXT
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+              href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+              id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+              name: Blind Melon
+              type: artist
+              uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+            external_urls:
+              spotify: https://open.spotify.com/album/1oFb2lITfburNYlKeyGnMO
+            href: https://api.spotify.com/v1/albums/1oFb2lITfburNYlKeyGnMO
+            id: 1oFb2lITfburNYlKeyGnMO
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736bfb013eeeb7040dfe761315
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026bfb013eeeb7040dfe761315
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516bfb013eeeb7040dfe761315
+            is_playable: true
+            name: Soup
+            release_date: '1995-01-01'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:1oFb2lITfburNYlKeyGnMO
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+            href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+            id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+            name: Blind Melon
+            type: artist
+            uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+          disc_number: 1
+          duration_ms: 117973
+          explicit: false
+          external_ids:
+            isrc: USCA29500711
+          external_urls:
+            spotify: https://open.spotify.com/track/1LnNC5LlJfLWISdy8tnZw3
+          href: https://api.spotify.com/v1/tracks/1LnNC5LlJfLWISdy8tnZw3
+          id: 1LnNC5LlJfLWISdy8tnZw3
+          is_local: false
+          is_playable: true
+          name: Skinned
+          track_number: 4
+          type: track
+          uri: spotify:track:1LnNC5LlJfLWISdy8tnZw3
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+              href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+              id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+              name: Blind Melon
+              type: artist
+              uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+            external_urls:
+              spotify: https://open.spotify.com/album/4Kr7DLs5Ds3e4VAqlo2vqZ
+            href: https://api.spotify.com/v1/albums/4Kr7DLs5Ds3e4VAqlo2vqZ
+            id: 4Kr7DLs5Ds3e4VAqlo2vqZ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273eaac35c468ad5034241c86ad
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02eaac35c468ad5034241c86ad
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851eaac35c468ad5034241c86ad
+            is_playable: true
+            name: Best Of Blind Melon
+            release_date: '2005-01-01'
+            release_date_precision: day
+            total_tracks: 19
+            type: album
+            uri: spotify:album:4Kr7DLs5Ds3e4VAqlo2vqZ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+            href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+            id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+            name: Blind Melon
+            type: artist
+            uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+          disc_number: 1
+          duration_ms: 172480
+          explicit: false
+          external_ids:
+            isrc: USCA20101423
+          external_urls:
+            spotify: https://open.spotify.com/track/66N5bJMASR4zgcx40hEU9m
+          href: https://api.spotify.com/v1/tracks/66N5bJMASR4zgcx40hEU9m
+          id: 66N5bJMASR4zgcx40hEU9m
+          is_local: false
+          is_playable: true
+          name: Galaxie - 2002 Digital Remaster / 24 Bit Mastering
+          track_number: 7
+          type: track
+          uri: spotify:track:66N5bJMASR4zgcx40hEU9m
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+              href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+              id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+              name: Blind Melon
+              type: artist
+              uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+            external_urls:
+              spotify: https://open.spotify.com/album/55jET4vDioHHd7ztX7OX3h
+            href: https://api.spotify.com/v1/albums/55jET4vDioHHd7ztX7OX3h
+            id: 55jET4vDioHHd7ztX7OX3h
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737ed1df1690df31d094d7c2bc
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027ed1df1690df31d094d7c2bc
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517ed1df1690df31d094d7c2bc
+            is_playable: true
+            name: Blind Melon
+            release_date: '1992-01-01'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:55jET4vDioHHd7ztX7OX3h
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+            href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+            id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+            name: Blind Melon
+            type: artist
+            uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+          disc_number: 1
+          duration_ms: 221866
+          explicit: false
+          external_ids:
+            isrc: USCA29200465
+          external_urls:
+            spotify: https://open.spotify.com/track/44RW9FEY76mLQCRQUjT0Zt
+          href: https://api.spotify.com/v1/tracks/44RW9FEY76mLQCRQUjT0Zt
+          id: 44RW9FEY76mLQCRQUjT0Zt
+          is_local: false
+          is_playable: true
+          name: Change
+          track_number: 6
+          type: track
+          uri: spotify:track:44RW9FEY76mLQCRQUjT0Zt
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+              href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+              id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+              name: Blind Melon
+              type: artist
+              uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+            external_urls:
+              spotify: https://open.spotify.com/album/1oFb2lITfburNYlKeyGnMO
+            href: https://api.spotify.com/v1/albums/1oFb2lITfburNYlKeyGnMO
+            id: 1oFb2lITfburNYlKeyGnMO
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736bfb013eeeb7040dfe761315
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026bfb013eeeb7040dfe761315
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516bfb013eeeb7040dfe761315
+            is_playable: true
+            name: Soup
+            release_date: '1995-01-01'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:1oFb2lITfburNYlKeyGnMO
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+            href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+            id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+            name: Blind Melon
+            type: artist
+            uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+          disc_number: 1
+          duration_ms: 240400
+          explicit: false
+          external_ids:
+            isrc: USCA29500709
+          external_urls:
+            spotify: https://open.spotify.com/track/4jy80oG5ONPMIoO4FrXXJH
+          href: https://api.spotify.com/v1/tracks/4jy80oG5ONPMIoO4FrXXJH
+          id: 4jy80oG5ONPMIoO4FrXXJH
+          is_local: false
+          is_playable: true
+          name: 2 X 4
+          track_number: 2
+          type: track
+          uri: spotify:track:4jy80oG5ONPMIoO4FrXXJH
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3RNrq3jvMZxD9ZyoOZbQOD
+              href: https://api.spotify.com/v1/artists/3RNrq3jvMZxD9ZyoOZbQOD
+              id: 3RNrq3jvMZxD9ZyoOZbQOD
+              name: Korn
+              type: artist
+              uri: spotify:artist:3RNrq3jvMZxD9ZyoOZbQOD
+            external_urls:
+              spotify: https://open.spotify.com/album/1OzMlpOy3QYFYrnM9YShH9
+            href: https://api.spotify.com/v1/albums/1OzMlpOy3QYFYrnM9YShH9
+            id: 1OzMlpOy3QYFYrnM9YShH9
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27316ca70ae96340e9f5f605690
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0216ca70ae96340e9f5f605690
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485116ca70ae96340e9f5f605690
+            is_playable: true
+            name: Live & Rare
+            release_date: '2006-04-28'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:1OzMlpOy3QYFYrnM9YShH9
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3RNrq3jvMZxD9ZyoOZbQOD
+            href: https://api.spotify.com/v1/artists/3RNrq3jvMZxD9ZyoOZbQOD
+            id: 3RNrq3jvMZxD9ZyoOZbQOD
+            name: Korn
+            type: artist
+            uri: spotify:artist:3RNrq3jvMZxD9ZyoOZbQOD
+          disc_number: 1
+          duration_ms: 252400
+          explicit: true
+          external_ids:
+            isrc: USSM10600794
+          external_urls:
+            spotify: https://open.spotify.com/track/3ESohZocQvwRDzedmk4fYi
+          href: https://api.spotify.com/v1/tracks/3ESohZocQvwRDzedmk4fYi
+          id: 3ESohZocQvwRDzedmk4fYi
+          is_local: false
+          is_playable: true
+          name: Blind - Live at CBGB
+          track_number: 2
+          type: track
+          uri: spotify:track:3ESohZocQvwRDzedmk4fYi
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+              href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+              id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+              name: Blind Melon
+              type: artist
+              uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+            external_urls:
+              spotify: https://open.spotify.com/album/4Kr7DLs5Ds3e4VAqlo2vqZ
+            href: https://api.spotify.com/v1/albums/4Kr7DLs5Ds3e4VAqlo2vqZ
+            id: 4Kr7DLs5Ds3e4VAqlo2vqZ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273eaac35c468ad5034241c86ad
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02eaac35c468ad5034241c86ad
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851eaac35c468ad5034241c86ad
+            is_playable: true
+            name: Best Of Blind Melon
+            release_date: '2005-01-01'
+            release_date_precision: day
+            total_tracks: 19
+            type: album
+            uri: spotify:album:4Kr7DLs5Ds3e4VAqlo2vqZ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+            href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+            id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+            name: Blind Melon
+            type: artist
+            uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+          disc_number: 1
+          duration_ms: 217800
+          explicit: false
+          external_ids:
+            isrc: USCA20101428
+          external_urls:
+            spotify: https://open.spotify.com/track/4ptSL1o2pRgNvrC4wsN1Pl
+          href: https://api.spotify.com/v1/tracks/4ptSL1o2pRgNvrC4wsN1Pl
+          id: 4ptSL1o2pRgNvrC4wsN1Pl
+          is_local: false
+          is_playable: true
+          name: No Rain - Remastered 2002
+          track_number: 4
+          type: track
+          uri: spotify:track:4ptSL1o2pRgNvrC4wsN1Pl
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+              href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+              id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+              name: Blind Melon
+              type: artist
+              uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+            external_urls:
+              spotify: https://open.spotify.com/album/1oFb2lITfburNYlKeyGnMO
+            href: https://api.spotify.com/v1/albums/1oFb2lITfburNYlKeyGnMO
+            id: 1oFb2lITfburNYlKeyGnMO
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736bfb013eeeb7040dfe761315
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026bfb013eeeb7040dfe761315
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516bfb013eeeb7040dfe761315
+            is_playable: true
+            name: Soup
+            release_date: '1995-01-01'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:1oFb2lITfburNYlKeyGnMO
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+            href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+            id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+            name: Blind Melon
+            type: artist
+            uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+          disc_number: 1
+          duration_ms: 187133
+          explicit: false
+          external_ids:
+            isrc: USCA29500712
+          external_urls:
+            spotify: https://open.spotify.com/track/3NfLSMOVWDKfYDE0WAm7uf
+          href: https://api.spotify.com/v1/tracks/3NfLSMOVWDKfYDE0WAm7uf
+          id: 3NfLSMOVWDKfYDE0WAm7uf
+          is_local: false
+          is_playable: true
+          name: Toes Across The Floor
+          track_number: 5
+          type: track
+          uri: spotify:track:3NfLSMOVWDKfYDE0WAm7uf
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6AistN6ElZnZYRea9iVJHw
+              href: https://api.spotify.com/v1/artists/6AistN6ElZnZYRea9iVJHw
+              id: 6AistN6ElZnZYRea9iVJHw
+              name: Phran-tic
+              type: artist
+              uri: spotify:artist:6AistN6ElZnZYRea9iVJHw
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0TVEuzKzim1Zi5BJOEfbbb
+              href: https://api.spotify.com/v1/artists/0TVEuzKzim1Zi5BJOEfbbb
+              id: 0TVEuzKzim1Zi5BJOEfbbb
+              name: Surpass Flavor
+              type: artist
+              uri: spotify:artist:0TVEuzKzim1Zi5BJOEfbbb
+            external_urls:
+              spotify: https://open.spotify.com/album/3nJqMSMIw1sTcmDmNsoydT
+            href: https://api.spotify.com/v1/albums/3nJqMSMIw1sTcmDmNsoydT
+            id: 3nJqMSMIw1sTcmDmNsoydT
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27398668261d524599500f4b748
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0298668261d524599500f4b748
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485198668261d524599500f4b748
+            is_playable: true
+            name: Universal Class The Collection 96-98
+            release_date: '1998-06-01'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:3nJqMSMIw1sTcmDmNsoydT
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6AistN6ElZnZYRea9iVJHw
+            href: https://api.spotify.com/v1/artists/6AistN6ElZnZYRea9iVJHw
+            id: 6AistN6ElZnZYRea9iVJHw
+            name: Phran-tic
+            type: artist
+            uri: spotify:artist:6AistN6ElZnZYRea9iVJHw
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0TVEuzKzim1Zi5BJOEfbbb
+            href: https://api.spotify.com/v1/artists/0TVEuzKzim1Zi5BJOEfbbb
+            id: 0TVEuzKzim1Zi5BJOEfbbb
+            name: Surpass Flavor
+            type: artist
+            uri: spotify:artist:0TVEuzKzim1Zi5BJOEfbbb
+          disc_number: 1
+          duration_ms: 315454
+          explicit: true
+          external_ids:
+            isrc: QZZ7X2672164
+          external_urls:
+            spotify: https://open.spotify.com/track/3owM0MTpMTXh1Uw5kGdYRU
+          href: https://api.spotify.com/v1/tracks/3owM0MTpMTXh1Uw5kGdYRU
+          id: 3owM0MTpMTXh1Uw5kGdYRU
+          is_local: false
+          is_playable: true
+          name: Gaining A Step
+          track_number: 9
+          type: track
+          uri: spotify:track:3owM0MTpMTXh1Uw5kGdYRU
+    isrc:

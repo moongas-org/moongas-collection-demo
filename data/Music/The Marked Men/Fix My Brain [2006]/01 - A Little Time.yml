@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: e02cfe7c-5a1e-41f1-a3a7-3c22bfed9278
       recordings:
-      - "7b111568-976f-4fb8-92ef-d59ef1333766"
+      - 7b111568-976f-4fb8-92ef-d59ef1333766
       score: 0.98473763
     status: ok
   path: /data/Music/The Marked Men/Fix My Brain [2006]/01 - A Little Time.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2006-05-16'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4MRBl3Jc6yDREJekAb1NeQ
+    trackId: 4MRBl3Jc6yDREJekAb1NeQ
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22A%20Little%20Time%22%20artist%3A%22The%20Marked%20Men%22%20album%3A%22Fix%20My%20Brain%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5J0D5mXrPaktE9vKqYSumr
+              href: https://api.spotify.com/v1/artists/5J0D5mXrPaktE9vKqYSumr
+              id: 5J0D5mXrPaktE9vKqYSumr
+              name: The Marked Men
+              type: artist
+              uri: spotify:artist:5J0D5mXrPaktE9vKqYSumr
+            external_urls:
+              spotify: https://open.spotify.com/album/0cWL5cdoda6rz3G4UDZ2Cu
+            href: https://api.spotify.com/v1/albums/0cWL5cdoda6rz3G4UDZ2Cu
+            id: 0cWL5cdoda6rz3G4UDZ2Cu
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cf74e123776b556927bf7c92
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cf74e123776b556927bf7c92
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cf74e123776b556927bf7c92
+            is_playable: true
+            name: Fix My Brain
+            release_date: '2006-05-16'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:0cWL5cdoda6rz3G4UDZ2Cu
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5J0D5mXrPaktE9vKqYSumr
+            href: https://api.spotify.com/v1/artists/5J0D5mXrPaktE9vKqYSumr
+            id: 5J0D5mXrPaktE9vKqYSumr
+            name: The Marked Men
+            type: artist
+            uri: spotify:artist:5J0D5mXrPaktE9vKqYSumr
+          disc_number: 1
+          duration_ms: 120546
+          explicit: false
+          external_ids:
+            isrc: US2820613101
+          external_urls:
+            spotify: https://open.spotify.com/track/4MRBl3Jc6yDREJekAb1NeQ
+          href: https://api.spotify.com/v1/tracks/4MRBl3Jc6yDREJekAb1NeQ
+          id: 4MRBl3Jc6yDREJekAb1NeQ
+          is_local: false
+          is_playable: true
+          name: A Little Time
+          track_number: 1
+          type: track
+          uri: spotify:track:4MRBl3Jc6yDREJekAb1NeQ
+    isrc:

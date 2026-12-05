@@ -13,11 +13,11 @@ mediaFileData:
     results:
     - id: 96b64bb6-36a0-4a6d-9dd8-c5e7eebae0af
       recordings:
-      - "bf2bab4d-1a88-41ec-a0e1-0127183831d4"
+      - bf2bab4d-1a88-41ec-a0e1-0127183831d4
       score: 0.99231935
     - id: f8223ee3-eea5-4f2b-bcdb-3b0e0640ed2e
       recordings:
-      - "bf2bab4d-1a88-41ec-a0e1-0127183831d4"
+      - bf2bab4d-1a88-41ec-a0e1-0127183831d4
       score: 0.8256527
     status: ok
   path: /data/Music/Augustus Pablo/King Tubbys Meets Rockers Uptown [1976]/12 - Satta Dub.mp3
@@ -41,3 +41,78 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1976'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4HjY8V2vtN13sUpYfsXYBy
+    trackId: 4HjY8V2vtN13sUpYfsXYBy
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Satta%20Dub%22%20artist%3A%22Augustus%20Pablo%2C%20King%20Tubby%22%20album%3A%22King%20Tubbys%20Meets%20Rockers%20Uptown%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1AMMMSq3rJdZtFGnBXEkz7
+              href: https://api.spotify.com/v1/artists/1AMMMSq3rJdZtFGnBXEkz7
+              id: 1AMMMSq3rJdZtFGnBXEkz7
+              name: King Tubby
+              type: artist
+              uri: spotify:artist:1AMMMSq3rJdZtFGnBXEkz7
+            external_urls:
+              spotify: https://open.spotify.com/album/46kQluxaaZ7LhKGnm3bOal
+            href: https://api.spotify.com/v1/albums/46kQluxaaZ7LhKGnm3bOal
+            id: 46kQluxaaZ7LhKGnm3bOal
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27319c9adf4ba9f133ef949d400
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0219c9adf4ba9f133ef949d400
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485119c9adf4ba9f133ef949d400
+            is_playable: true
+            name: King Tubbys Meets Rockers Uptown
+            release_date: '1976-07-07'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:46kQluxaaZ7LhKGnm3bOal
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1AMMMSq3rJdZtFGnBXEkz7
+            href: https://api.spotify.com/v1/artists/1AMMMSq3rJdZtFGnBXEkz7
+            id: 1AMMMSq3rJdZtFGnBXEkz7
+            name: King Tubby
+            type: artist
+            uri: spotify:artist:1AMMMSq3rJdZtFGnBXEkz7
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5WwEQwX3ruZofwDDqtOXwI
+            href: https://api.spotify.com/v1/artists/5WwEQwX3ruZofwDDqtOXwI
+            id: 5WwEQwX3ruZofwDDqtOXwI
+            name: Augustus Pablo
+            type: artist
+            uri: spotify:artist:5WwEQwX3ruZofwDDqtOXwI
+          disc_number: 1
+          duration_ms: 258041
+          explicit: false
+          external_ids:
+            isrc: USDBY1400475
+          external_urls:
+            spotify: https://open.spotify.com/track/4HjY8V2vtN13sUpYfsXYBy
+          href: https://api.spotify.com/v1/tracks/4HjY8V2vtN13sUpYfsXYBy
+          id: 4HjY8V2vtN13sUpYfsXYBy
+          is_local: false
+          is_playable: true
+          name: Satta Dub
+          track_number: 12
+          type: track
+          uri: spotify:track:4HjY8V2vtN13sUpYfsXYBy
+    isrc:

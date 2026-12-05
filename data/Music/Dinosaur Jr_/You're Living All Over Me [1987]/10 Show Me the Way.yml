@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: d8b3ce29-8da5-49e5-84fa-2aabf29303c8
       recordings:
-      - "feb015df-f991-44af-9174-fd6eec82110d"
+      - feb015df-f991-44af-9174-fd6eec82110d
       score: 0.9584652
     status: ok
   path: /data/Music/Dinosaur Jr_/You're Living All Over Me [1987]/10 Show Me the Way.mp3
@@ -37,3 +37,592 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: 1987-07
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7dZ1Odmx9jWIweQSatnRqo
+    trackId: 7dZ1Odmx9jWIweQSatnRqo
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=Show%20Me%20the%20Way%20Dinosaur%20Jr.&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=Show%20Me%20the%20Way%20Dinosaur%20Jr.&type=track
+        offset: 0
+        previous:
+        total: 1000
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms
+              href: https://api.spotify.com/v1/artists/1HY2Jd0NmPuamShAr6KMms
+              id: 1HY2Jd0NmPuamShAr6KMms
+              name: Lady Gaga
+              type: artist
+              uri: spotify:artist:1HY2Jd0NmPuamShAr6KMms
+            external_urls:
+              spotify: https://open.spotify.com/album/2ZUwFxlWo0gwTsvZ6L4Meh
+            href: https://api.spotify.com/v1/albums/2ZUwFxlWo0gwTsvZ6L4Meh
+            id: 2ZUwFxlWo0gwTsvZ6L4Meh
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738093238ec0c71ef7c95c8fb1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028093238ec0c71ef7c95c8fb1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518093238ec0c71ef7c95c8fb1
+            is_playable: true
+            name: Joanne (Deluxe)
+            release_date: '2016-10-21'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:2ZUwFxlWo0gwTsvZ6L4Meh
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1HY2Jd0NmPuamShAr6KMms
+            href: https://api.spotify.com/v1/artists/1HY2Jd0NmPuamShAr6KMms
+            id: 1HY2Jd0NmPuamShAr6KMms
+            name: Lady Gaga
+            type: artist
+            uri: spotify:artist:1HY2Jd0NmPuamShAr6KMms
+          disc_number: 1
+          duration_ms: 205280
+          explicit: false
+          external_ids:
+            isrc: USUM71609736
+          external_urls:
+            spotify: https://open.spotify.com/track/7dZ1Odmx9jWIweQSatnRqo
+          href: https://api.spotify.com/v1/tracks/7dZ1Odmx9jWIweQSatnRqo
+          id: 7dZ1Odmx9jWIweQSatnRqo
+          is_local: false
+          is_playable: true
+          name: Million Reasons
+          track_number: 7
+          type: track
+          uri: spotify:track:7dZ1Odmx9jWIweQSatnRqo
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/267VY6GX5LyU5c9M85ECZQ
+              href: https://api.spotify.com/v1/artists/267VY6GX5LyU5c9M85ECZQ
+              id: 267VY6GX5LyU5c9M85ECZQ
+              name: Dinosaur Jr.
+              type: artist
+              uri: spotify:artist:267VY6GX5LyU5c9M85ECZQ
+            external_urls:
+              spotify: https://open.spotify.com/album/3peMqhMZ1HT8N4lvSS3GPu
+            href: https://api.spotify.com/v1/albums/3peMqhMZ1HT8N4lvSS3GPu
+            id: 3peMqhMZ1HT8N4lvSS3GPu
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d0440608c09e550faea0ef90
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d0440608c09e550faea0ef90
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d0440608c09e550faea0ef90
+            is_playable: true
+            name: You're Living All Over Me
+            release_date: '1987-12-14'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:3peMqhMZ1HT8N4lvSS3GPu
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/267VY6GX5LyU5c9M85ECZQ
+            href: https://api.spotify.com/v1/artists/267VY6GX5LyU5c9M85ECZQ
+            id: 267VY6GX5LyU5c9M85ECZQ
+            name: Dinosaur Jr.
+            type: artist
+            uri: spotify:artist:267VY6GX5LyU5c9M85ECZQ
+          disc_number: 1
+          duration_ms: 173560
+          explicit: false
+          external_ids:
+            isrc: USMRG0566022
+          external_urls:
+            spotify: https://open.spotify.com/track/69u4YVuqKoVp3nZmpyxC8I
+          href: https://api.spotify.com/v1/tracks/69u4YVuqKoVp3nZmpyxC8I
+          id: 69u4YVuqKoVp3nZmpyxC8I
+          is_local: false
+          is_playable: true
+          name: Just Like Heaven
+          track_number: 10
+          type: track
+          uri: spotify:track:69u4YVuqKoVp3nZmpyxC8I
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/267VY6GX5LyU5c9M85ECZQ
+              href: https://api.spotify.com/v1/artists/267VY6GX5LyU5c9M85ECZQ
+              id: 267VY6GX5LyU5c9M85ECZQ
+              name: Dinosaur Jr.
+              type: artist
+              uri: spotify:artist:267VY6GX5LyU5c9M85ECZQ
+            external_urls:
+              spotify: https://open.spotify.com/album/07m9cMgG70Pznj6M02qvGN
+            href: https://api.spotify.com/v1/albums/07m9cMgG70Pznj6M02qvGN
+            id: 07m9cMgG70Pznj6M02qvGN
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273612e30fdaa4c9d5f758dac6c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02612e30fdaa4c9d5f758dac6c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851612e30fdaa4c9d5f758dac6c
+            is_playable: true
+            name: Without a Sound
+            release_date: '1994-08-23'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:07m9cMgG70Pznj6M02qvGN
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/267VY6GX5LyU5c9M85ECZQ
+            href: https://api.spotify.com/v1/artists/267VY6GX5LyU5c9M85ECZQ
+            id: 267VY6GX5LyU5c9M85ECZQ
+            name: Dinosaur Jr.
+            type: artist
+            uri: spotify:artist:267VY6GX5LyU5c9M85ECZQ
+          disc_number: 1
+          duration_ms: 258066
+          explicit: false
+          external_ids:
+            isrc: GBAHT0105761
+          external_urls:
+            spotify: https://open.spotify.com/track/6xUMt58RCX98m7g0KcMwAS
+          href: https://api.spotify.com/v1/tracks/6xUMt58RCX98m7g0KcMwAS
+          id: 6xUMt58RCX98m7g0KcMwAS
+          is_local: false
+          is_playable: true
+          name: Feel the Pain
+          track_number: 1
+          type: track
+          uri: spotify:track:6xUMt58RCX98m7g0KcMwAS
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6Ghvu1VvMGScGpOUJBAHNH
+              href: https://api.spotify.com/v1/artists/6Ghvu1VvMGScGpOUJBAHNH
+              id: 6Ghvu1VvMGScGpOUJBAHNH
+              name: Deftones
+              type: artist
+              uri: spotify:artist:6Ghvu1VvMGScGpOUJBAHNH
+            external_urls:
+              spotify: https://open.spotify.com/album/1gmWnG5TeRj91Tdm2lpEvJ
+            href: https://api.spotify.com/v1/albums/1gmWnG5TeRj91Tdm2lpEvJ
+            id: 1gmWnG5TeRj91Tdm2lpEvJ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a81aba1785543095f3c56913
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a81aba1785543095f3c56913
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a81aba1785543095f3c56913
+            is_playable: true
+            name: private music
+            release_date: '2025-08-22'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:1gmWnG5TeRj91Tdm2lpEvJ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6Ghvu1VvMGScGpOUJBAHNH
+            href: https://api.spotify.com/v1/artists/6Ghvu1VvMGScGpOUJBAHNH
+            id: 6Ghvu1VvMGScGpOUJBAHNH
+            name: Deftones
+            type: artist
+            uri: spotify:artist:6Ghvu1VvMGScGpOUJBAHNH
+          disc_number: 1
+          duration_ms: 248957
+          explicit: false
+          external_ids:
+            isrc: USRE12500235
+          external_urls:
+            spotify: https://open.spotify.com/track/0M5NH22uVXHSXjSi5SXTXM
+          href: https://api.spotify.com/v1/tracks/0M5NH22uVXHSXjSi5SXTXM
+          id: 0M5NH22uVXHSXjSi5SXTXM
+          is_local: false
+          is_playable: true
+          name: i think about you all the time
+          track_number: 7
+          type: track
+          uri: spotify:track:0M5NH22uVXHSXjSi5SXTXM
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7rkcFChEJ9tCLcVevtu0Nt
+              href: https://api.spotify.com/v1/artists/7rkcFChEJ9tCLcVevtu0Nt
+              id: 7rkcFChEJ9tCLcVevtu0Nt
+              name: Lil Zay Osama
+              type: artist
+              uri: spotify:artist:7rkcFChEJ9tCLcVevtu0Nt
+            external_urls:
+              spotify: https://open.spotify.com/album/6DCJbO7sl27jEBKJcNZGLF
+            href: https://api.spotify.com/v1/albums/6DCJbO7sl27jEBKJcNZGLF
+            id: 6DCJbO7sl27jEBKJcNZGLF
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2732b81b00b962fe0a8b0b49250
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e022b81b00b962fe0a8b0b49250
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048512b81b00b962fe0a8b0b49250
+            is_playable: true
+            name: Hood Bible
+            release_date: '2019-10-25'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:6DCJbO7sl27jEBKJcNZGLF
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7rkcFChEJ9tCLcVevtu0Nt
+            href: https://api.spotify.com/v1/artists/7rkcFChEJ9tCLcVevtu0Nt
+            id: 7rkcFChEJ9tCLcVevtu0Nt
+            name: Lil Zay Osama
+            type: artist
+            uri: spotify:artist:7rkcFChEJ9tCLcVevtu0Nt
+          disc_number: 1
+          duration_ms: 133003
+          explicit: true
+          external_ids:
+            isrc: USWB11900751
+          external_urls:
+            spotify: https://open.spotify.com/track/0VFLE8ndXLZHpgVu6v6NXC
+          href: https://api.spotify.com/v1/tracks/0VFLE8ndXLZHpgVu6v6NXC
+          id: 0VFLE8ndXLZHpgVu6v6NXC
+          is_local: false
+          is_playable: true
+          name: Changed Up
+          track_number: 6
+          type: track
+          uri: spotify:track:0VFLE8ndXLZHpgVu6v6NXC
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5zixe6AbgXPqt4c1uSl94L
+              href: https://api.spotify.com/v1/artists/5zixe6AbgXPqt4c1uSl94L
+              id: 5zixe6AbgXPqt4c1uSl94L
+              name: Connor Price
+              type: artist
+              uri: spotify:artist:5zixe6AbgXPqt4c1uSl94L
+            - external_urls:
+                spotify: https://open.spotify.com/artist/58r1rB5t3VF5X6yXGPequV
+              href: https://api.spotify.com/v1/artists/58r1rB5t3VF5X6yXGPequV
+              id: 58r1rB5t3VF5X6yXGPequV
+              name: Maverick City Music
+              type: artist
+              uri: spotify:artist:58r1rB5t3VF5X6yXGPequV
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5enXh7VYtH8x63M7coq9tJ
+              href: https://api.spotify.com/v1/artists/5enXh7VYtH8x63M7coq9tJ
+              id: 5enXh7VYtH8x63M7coq9tJ
+              name: Taylor Hill
+              type: artist
+              uri: spotify:artist:5enXh7VYtH8x63M7coq9tJ
+            external_urls:
+              spotify: https://open.spotify.com/album/2aaMNz3MYoI1pnJUvqqkC2
+            href: https://api.spotify.com/v1/albums/2aaMNz3MYoI1pnJUvqqkC2
+            id: 2aaMNz3MYoI1pnJUvqqkC2
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27311772b23d9c708c554534769
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0211772b23d9c708c554534769
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485111772b23d9c708c554534769
+            is_playable: true
+            name: I Need Help
+            release_date: '2024-10-18'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:2aaMNz3MYoI1pnJUvqqkC2
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5zixe6AbgXPqt4c1uSl94L
+            href: https://api.spotify.com/v1/artists/5zixe6AbgXPqt4c1uSl94L
+            id: 5zixe6AbgXPqt4c1uSl94L
+            name: Connor Price
+            type: artist
+            uri: spotify:artist:5zixe6AbgXPqt4c1uSl94L
+          - external_urls:
+              spotify: https://open.spotify.com/artist/58r1rB5t3VF5X6yXGPequV
+            href: https://api.spotify.com/v1/artists/58r1rB5t3VF5X6yXGPequV
+            id: 58r1rB5t3VF5X6yXGPequV
+            name: Maverick City Music
+            type: artist
+            uri: spotify:artist:58r1rB5t3VF5X6yXGPequV
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5enXh7VYtH8x63M7coq9tJ
+            href: https://api.spotify.com/v1/artists/5enXh7VYtH8x63M7coq9tJ
+            id: 5enXh7VYtH8x63M7coq9tJ
+            name: Taylor Hill
+            type: artist
+            uri: spotify:artist:5enXh7VYtH8x63M7coq9tJ
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3qk6ZVoPsbOxEvOdXaoeaz
+            href: https://api.spotify.com/v1/artists/3qk6ZVoPsbOxEvOdXaoeaz
+            id: 3qk6ZVoPsbOxEvOdXaoeaz
+            name: Nick Day
+            type: artist
+            uri: spotify:artist:3qk6ZVoPsbOxEvOdXaoeaz
+          disc_number: 1
+          duration_ms: 168998
+          explicit: false
+          external_ids:
+            isrc: QZS7J2419190
+          external_urls:
+            spotify: https://open.spotify.com/track/2wZ6SbRGqB20wbWh4f25q0
+          href: https://api.spotify.com/v1/tracks/2wZ6SbRGqB20wbWh4f25q0
+          id: 2wZ6SbRGqB20wbWh4f25q0
+          is_local: false
+          is_playable: true
+          name: I Need Help
+          track_number: 1
+          type: track
+          uri: spotify:track:2wZ6SbRGqB20wbWh4f25q0
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1moxjboGR7GNWYIMWsRjgG
+              href: https://api.spotify.com/v1/artists/1moxjboGR7GNWYIMWsRjgG
+              id: 1moxjboGR7GNWYIMWsRjgG
+              name: Florence + The Machine
+              type: artist
+              uri: spotify:artist:1moxjboGR7GNWYIMWsRjgG
+            external_urls:
+              spotify: https://open.spotify.com/album/0z7l9VEJyFMv8p8wffRDaF
+            href: https://api.spotify.com/v1/albums/0z7l9VEJyFMv8p8wffRDaF
+            id: 0z7l9VEJyFMv8p8wffRDaF
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27306272cebe18d71e7e4629a38
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0206272cebe18d71e7e4629a38
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485106272cebe18d71e7e4629a38
+            is_playable: true
+            name: Everybody Scream
+            release_date: '2025-10-31'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:0z7l9VEJyFMv8p8wffRDaF
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1moxjboGR7GNWYIMWsRjgG
+            href: https://api.spotify.com/v1/artists/1moxjboGR7GNWYIMWsRjgG
+            id: 1moxjboGR7GNWYIMWsRjgG
+            name: Florence + The Machine
+            type: artist
+            uri: spotify:artist:1moxjboGR7GNWYIMWsRjgG
+          disc_number: 1
+          duration_ms: 263936
+          explicit: false
+          external_ids:
+            isrc: USUM72507828
+          external_urls:
+            spotify: https://open.spotify.com/track/2yuKbNMCQ8Oo6KWWZvUCoV
+          href: https://api.spotify.com/v1/tracks/2yuKbNMCQ8Oo6KWWZvUCoV
+          id: 2yuKbNMCQ8Oo6KWWZvUCoV
+          is_local: false
+          is_playable: true
+          name: Witch Dance
+          track_number: 3
+          type: track
+          uri: spotify:track:2yuKbNMCQ8Oo6KWWZvUCoV
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2dyeCWctcFRt3Pha76ONgb
+              href: https://api.spotify.com/v1/artists/2dyeCWctcFRt3Pha76ONgb
+              id: 2dyeCWctcFRt3Pha76ONgb
+              name: Hank Williams, Jr.
+              type: artist
+              uri: spotify:artist:2dyeCWctcFRt3Pha76ONgb
+            external_urls:
+              spotify: https://open.spotify.com/album/79mbvKfi98UWcUnZvLnAID
+            href: https://api.spotify.com/v1/albums/79mbvKfi98UWcUnZvLnAID
+            id: 79mbvKfi98UWcUnZvLnAID
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733173b49224c2da42444570c6
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023173b49224c2da42444570c6
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513173b49224c2da42444570c6
+            is_playable: true
+            name: Habits Old And New
+            release_date: '1980-06-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:79mbvKfi98UWcUnZvLnAID
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2dyeCWctcFRt3Pha76ONgb
+            href: https://api.spotify.com/v1/artists/2dyeCWctcFRt3Pha76ONgb
+            id: 2dyeCWctcFRt3Pha76ONgb
+            name: Hank Williams, Jr.
+            type: artist
+            uri: spotify:artist:2dyeCWctcFRt3Pha76ONgb
+          disc_number: 1
+          duration_ms: 199666
+          explicit: false
+          external_ids:
+            isrc: USCRB0101108
+          external_urls:
+            spotify: https://open.spotify.com/track/0SW6NfA6MTCC6OWNt6SAkV
+          href: https://api.spotify.com/v1/tracks/0SW6NfA6MTCC6OWNt6SAkV
+          id: 0SW6NfA6MTCC6OWNt6SAkV
+          is_local: false
+          is_playable: true
+          name: Dinosaur
+          track_number: 2
+          type: track
+          uri: spotify:track:0SW6NfA6MTCC6OWNt6SAkV
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0543y7yrvny4KymoaneT4W
+              href: https://api.spotify.com/v1/artists/0543y7yrvny4KymoaneT4W
+              id: 0543y7yrvny4KymoaneT4W
+              name: Peter Frampton
+              type: artist
+              uri: spotify:artist:0543y7yrvny4KymoaneT4W
+            external_urls:
+              spotify: https://open.spotify.com/album/0mRXKbepKXO0Il8H1uMaaX
+            href: https://api.spotify.com/v1/albums/0mRXKbepKXO0Il8H1uMaaX
+            id: 0mRXKbepKXO0Il8H1uMaaX
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2732aadbe54b2c387d44f49834d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e022aadbe54b2c387d44f49834d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048512aadbe54b2c387d44f49834d
+            is_playable: true
+            name: Frampton
+            release_date: '1975-01-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:0mRXKbepKXO0Il8H1uMaaX
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0543y7yrvny4KymoaneT4W
+            href: https://api.spotify.com/v1/artists/0543y7yrvny4KymoaneT4W
+            id: 0543y7yrvny4KymoaneT4W
+            name: Peter Frampton
+            type: artist
+            uri: spotify:artist:0543y7yrvny4KymoaneT4W
+          disc_number: 1
+          duration_ms: 243266
+          explicit: false
+          external_ids:
+            isrc: USAM17700401
+          external_urls:
+            spotify: https://open.spotify.com/track/6BD1X1PeV5UzYUdiVaD2yL
+          href: https://api.spotify.com/v1/tracks/6BD1X1PeV5UzYUdiVaD2yL
+          id: 6BD1X1PeV5UzYUdiVaD2yL
+          is_local: false
+          is_playable: true
+          name: Show Me The Way
+          track_number: 2
+          type: track
+          uri: spotify:track:6BD1X1PeV5UzYUdiVaD2yL
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/267VY6GX5LyU5c9M85ECZQ
+              href: https://api.spotify.com/v1/artists/267VY6GX5LyU5c9M85ECZQ
+              id: 267VY6GX5LyU5c9M85ECZQ
+              name: Dinosaur Jr.
+              type: artist
+              uri: spotify:artist:267VY6GX5LyU5c9M85ECZQ
+            external_urls:
+              spotify: https://open.spotify.com/album/3peMqhMZ1HT8N4lvSS3GPu
+            href: https://api.spotify.com/v1/albums/3peMqhMZ1HT8N4lvSS3GPu
+            id: 3peMqhMZ1HT8N4lvSS3GPu
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d0440608c09e550faea0ef90
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d0440608c09e550faea0ef90
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d0440608c09e550faea0ef90
+            is_playable: true
+            name: You're Living All Over Me
+            release_date: '1987-12-14'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:3peMqhMZ1HT8N4lvSS3GPu
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/267VY6GX5LyU5c9M85ECZQ
+            href: https://api.spotify.com/v1/artists/267VY6GX5LyU5c9M85ECZQ
+            id: 267VY6GX5LyU5c9M85ECZQ
+            name: Dinosaur Jr.
+            type: artist
+            uri: spotify:artist:267VY6GX5LyU5c9M85ECZQ
+          disc_number: 1
+          duration_ms: 208666
+          explicit: false
+          external_ids:
+            isrc: USMRG0566019
+          external_urls:
+            spotify: https://open.spotify.com/track/7CGCtE7X2QNH2jeBroGqDq
+          href: https://api.spotify.com/v1/tracks/7CGCtE7X2QNH2jeBroGqDq
+          id: 7CGCtE7X2QNH2jeBroGqDq
+          is_local: false
+          is_playable: true
+          name: In a Jar
+          track_number: 7
+          type: track
+          uri: spotify:track:7CGCtE7X2QNH2jeBroGqDq
+    isrc:
