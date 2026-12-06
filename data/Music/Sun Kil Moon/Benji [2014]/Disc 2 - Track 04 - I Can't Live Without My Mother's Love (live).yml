@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 5f5f09fd-a8e6-4657-939b-4b48248ee334
       recordings:
-      - "0bc84614-3b64-461e-8483-6ccedd79d0cb"
-      - "378b84ac-c170-4c5c-9954-de51d4178b91"
+      - 0bc84614-3b64-461e-8483-6ccedd79d0cb
+      - 378b84ac-c170-4c5c-9954-de51d4178b91
       score: 0.96561843
     status: ok
   path: /data/Music/Sun Kil Moon/Benji [2014]/Disc 2 - Track 04 - I Can't Live Without My Mother's Love (live).mp3
@@ -45,3 +45,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2014-02-11'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7sTddjQBIfNDMQs9VGYvNi
+    trackId: 7sTddjQBIfNDMQs9VGYvNi
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22I%20Can%27t%20Live%20Without%20My%20Mother%27s%20Love%20%28live%29%22%20artist%3A%22Sun%20Kil%20Moon%22%20album%3A%22Benji%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4G0XDEk7RbA4BBCTs917U9
+              href: https://api.spotify.com/v1/artists/4G0XDEk7RbA4BBCTs917U9
+              id: 4G0XDEk7RbA4BBCTs917U9
+              name: Sun Kil Moon
+              type: artist
+              uri: spotify:artist:4G0XDEk7RbA4BBCTs917U9
+            external_urls:
+              spotify: https://open.spotify.com/album/2y2QZ4uDpzoZHgH2il5Ktu
+            href: https://api.spotify.com/v1/albums/2y2QZ4uDpzoZHgH2il5Ktu
+            id: 2y2QZ4uDpzoZHgH2il5Ktu
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736defc25db5ae055fa65e0508
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026defc25db5ae055fa65e0508
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516defc25db5ae055fa65e0508
+            is_playable: true
+            name: Benji
+            release_date: '2014-08-19'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:2y2QZ4uDpzoZHgH2il5Ktu
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4G0XDEk7RbA4BBCTs917U9
+            href: https://api.spotify.com/v1/artists/4G0XDEk7RbA4BBCTs917U9
+            id: 4G0XDEk7RbA4BBCTs917U9
+            name: Sun Kil Moon
+            type: artist
+            uri: spotify:artist:4G0XDEk7RbA4BBCTs917U9
+          disc_number: 1
+          duration_ms: 238986
+          explicit: false
+          external_ids:
+            isrc: USA2B1400036
+          external_urls:
+            spotify: https://open.spotify.com/track/7sTddjQBIfNDMQs9VGYvNi
+          href: https://api.spotify.com/v1/tracks/7sTddjQBIfNDMQs9VGYvNi
+          id: 7sTddjQBIfNDMQs9VGYvNi
+          is_local: false
+          is_playable: true
+          name: I Can't Live Without My Mother's Love
+          track_number: 2
+          type: track
+          uri: spotify:track:7sTddjQBIfNDMQs9VGYvNi
+    isrc:

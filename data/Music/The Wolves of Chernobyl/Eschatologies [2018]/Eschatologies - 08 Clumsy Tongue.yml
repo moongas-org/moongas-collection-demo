@@ -23,3 +23,72 @@ mediaFileData:
   year: 2018
   duration: 283.198253968254
   modTime: 2024-03-22 00:11:03.713874+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0WwXVilQrz4KHRQ2HgQcYX
+    trackId: 0WwXVilQrz4KHRQ2HgQcYX
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Clumsy%20Tongue%22%20artist%3A%22The%20Wolves%20of%20Chernobyl%22%20album%3A%22Eschatologies%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0YHy5e4gKq8VM9vpBMGdub
+              href: https://api.spotify.com/v1/artists/0YHy5e4gKq8VM9vpBMGdub
+              id: 0YHy5e4gKq8VM9vpBMGdub
+              name: The Wolves of Chernobyl
+              type: artist
+              uri: spotify:artist:0YHy5e4gKq8VM9vpBMGdub
+            external_urls:
+              spotify: https://open.spotify.com/album/35kK9o0ESGzpe0Uj8TPKYq
+            href: https://api.spotify.com/v1/albums/35kK9o0ESGzpe0Uj8TPKYq
+            id: 35kK9o0ESGzpe0Uj8TPKYq
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a3b9a7e5b2859e0e1f3529a2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a3b9a7e5b2859e0e1f3529a2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a3b9a7e5b2859e0e1f3529a2
+            is_playable: true
+            name: Eschatologies
+            release_date: '2017-11-07'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:35kK9o0ESGzpe0Uj8TPKYq
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0YHy5e4gKq8VM9vpBMGdub
+            href: https://api.spotify.com/v1/artists/0YHy5e4gKq8VM9vpBMGdub
+            id: 0YHy5e4gKq8VM9vpBMGdub
+            name: The Wolves of Chernobyl
+            type: artist
+            uri: spotify:artist:0YHy5e4gKq8VM9vpBMGdub
+          disc_number: 1
+          duration_ms: 283198
+          explicit: false
+          external_ids:
+            isrc: QZ9ZV1700008
+          external_urls:
+            spotify: https://open.spotify.com/track/0WwXVilQrz4KHRQ2HgQcYX
+          href: https://api.spotify.com/v1/tracks/0WwXVilQrz4KHRQ2HgQcYX
+          id: 0WwXVilQrz4KHRQ2HgQcYX
+          is_local: false
+          is_playable: true
+          name: Clumsy Tongue
+          track_number: 8
+          type: track
+          uri: spotify:track:0WwXVilQrz4KHRQ2HgQcYX
+    isrc:

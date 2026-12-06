@@ -13,12 +13,12 @@ mediaFileData:
     results:
     - id: 5de41b68-068a-410e-b7ba-3c25b4db46b1
       recordings:
-      - "2f5feffc-9b2b-4f35-958f-c5bcb8d530fb"
-      - "b9f4b363-47a4-483a-a03f-eb60f4ae9911"
+      - 2f5feffc-9b2b-4f35-958f-c5bcb8d530fb
+      - b9f4b363-47a4-483a-a03f-eb60f4ae9911
       score: 0.9940335
     - id: 35db9ff3-82d9-4d3a-ae29-a79435f37a7c
       recordings:
-      - "2f5feffc-9b2b-4f35-958f-c5bcb8d530fb"
+      - 2f5feffc-9b2b-4f35-958f-c5bcb8d530fb
       score: 0.8477057
     status: ok
   path: /data/Music/Gil Scott-Heron/Real Eyes [1980]/5 - Legend In His Own Mind.mp3
@@ -49,3 +49,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1990'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1rzKzDBMmgWgxQi1cQS0qZ
+    trackId: 1rzKzDBMmgWgxQi1cQS0qZ
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Legend%20In%20His%20Own%20Mind%22%20artist%3A%22Gil%20Scott-Heron%22%20album%3A%22Real%20Eyes%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0kEfub5RzlZOB2zGomqVSU
+              href: https://api.spotify.com/v1/artists/0kEfub5RzlZOB2zGomqVSU
+              id: 0kEfub5RzlZOB2zGomqVSU
+              name: Gil Scott-Heron
+              type: artist
+              uri: spotify:artist:0kEfub5RzlZOB2zGomqVSU
+            external_urls:
+              spotify: https://open.spotify.com/album/3GlD97HHslKO74Ef1yW2JF
+            href: https://api.spotify.com/v1/albums/3GlD97HHslKO74Ef1yW2JF
+            id: 3GlD97HHslKO74Ef1yW2JF
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273efa66d2bb6d065c72b3545df
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02efa66d2bb6d065c72b3545df
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851efa66d2bb6d065c72b3545df
+            is_playable: true
+            name: Real Eyes
+            release_date: '1980'
+            release_date_precision: year
+            total_tracks: 8
+            type: album
+            uri: spotify:album:3GlD97HHslKO74Ef1yW2JF
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0kEfub5RzlZOB2zGomqVSU
+            href: https://api.spotify.com/v1/artists/0kEfub5RzlZOB2zGomqVSU
+            id: 0kEfub5RzlZOB2zGomqVSU
+            name: Gil Scott-Heron
+            type: artist
+            uri: spotify:artist:0kEfub5RzlZOB2zGomqVSU
+          disc_number: 1
+          duration_ms: 221213
+          explicit: false
+          external_ids:
+            isrc: USAR11000153
+          external_urls:
+            spotify: https://open.spotify.com/track/1rzKzDBMmgWgxQi1cQS0qZ
+          href: https://api.spotify.com/v1/tracks/1rzKzDBMmgWgxQi1cQS0qZ
+          id: 1rzKzDBMmgWgxQi1cQS0qZ
+          is_local: false
+          is_playable: true
+          name: Legend In His Own Mind
+          track_number: 5
+          type: track
+          uri: spotify:track:1rzKzDBMmgWgxQi1cQS0qZ
+    isrc:

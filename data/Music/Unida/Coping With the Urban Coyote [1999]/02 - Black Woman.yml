@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 5df38ec2-d00f-42f9-a737-f591daa55775
       recordings:
-      - "6dbcc8fe-2e47-4d39-aa20-f632826acdd5"
+      - 6dbcc8fe-2e47-4d39-aa20-f632826acdd5
       score: 0.9781118
     - id: d2a6ef2f-24eb-4876-894e-57675fe9e9db
       recordings: []
@@ -40,3 +40,585 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1999-08-25'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5RNs1ofyPluSKzHaupN187
+    trackId: 5RNs1ofyPluSKzHaupN187
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=Black%20Woman%20Unida&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=Black%20Woman%20Unida&type=track
+        offset: 0
+        previous:
+        total: 1000
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3hqkLzons6lli901a1MHnC
+              href: https://api.spotify.com/v1/artists/3hqkLzons6lli901a1MHnC
+              id: 3hqkLzons6lli901a1MHnC
+              name: Alan Lomax
+              type: artist
+              uri: spotify:artist:3hqkLzons6lli901a1MHnC
+            external_urls:
+              spotify: https://open.spotify.com/album/7lXqoJ3JvHVAbaKBT8XSQi
+            href: https://api.spotify.com/v1/albums/7lXqoJ3JvHVAbaKBT8XSQi
+            id: 7lXqoJ3JvHVAbaKBT8XSQi
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737ed05b1ca454acda4cb0a94b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027ed05b1ca454acda4cb0a94b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517ed05b1ca454acda4cb0a94b
+            is_playable: true
+            name: Negro Prison Blues And Songs
+            release_date: '1990'
+            release_date_precision: year
+            total_tracks: 23
+            type: album
+            uri: spotify:album:7lXqoJ3JvHVAbaKBT8XSQi
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3hqkLzons6lli901a1MHnC
+            href: https://api.spotify.com/v1/artists/3hqkLzons6lli901a1MHnC
+            id: 3hqkLzons6lli901a1MHnC
+            name: Alan Lomax
+            type: artist
+            uri: spotify:artist:3hqkLzons6lli901a1MHnC
+          disc_number: 1
+          duration_ms: 178000
+          explicit: false
+          external_ids:
+            isrc: USEEC0612502
+          external_urls:
+            spotify: https://open.spotify.com/track/5RNs1ofyPluSKzHaupN187
+          href: https://api.spotify.com/v1/tracks/5RNs1ofyPluSKzHaupN187
+          id: 5RNs1ofyPluSKzHaupN187
+          is_local: false
+          is_playable: true
+          name: Black Woman
+          track_number: 4
+          type: track
+          uri: spotify:track:5RNs1ofyPluSKzHaupN187
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/7J1vB1yn7iaNR6GX3htJiy
+            href: https://api.spotify.com/v1/albums/7J1vB1yn7iaNR6GX3htJiy
+            id: 7J1vB1yn7iaNR6GX3htJiy
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a4fa698602b0df04eda5b9a4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a4fa698602b0df04eda5b9a4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a4fa698602b0df04eda5b9a4
+            is_playable: true
+            name: Negro Prison Songs from the Mississippi State Penitentiary Recorded by Alan Lomax
+            release_date: '2016-08-19'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:7J1vB1yn7iaNR6GX3htJiy
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5B23i9UYydAHatuuzuPE3O
+            href: https://api.spotify.com/v1/artists/5B23i9UYydAHatuuzuPE3O
+            id: 5B23i9UYydAHatuuzuPE3O
+            name: B.B And Six Others
+            type: artist
+            uri: spotify:artist:5B23i9UYydAHatuuzuPE3O
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3hqkLzons6lli901a1MHnC
+            href: https://api.spotify.com/v1/artists/3hqkLzons6lli901a1MHnC
+            id: 3hqkLzons6lli901a1MHnC
+            name: Alan Lomax
+            type: artist
+            uri: spotify:artist:3hqkLzons6lli901a1MHnC
+          disc_number: 1
+          duration_ms: 175171
+          explicit: false
+          external_ids:
+            isrc: US6R21506837
+          external_urls:
+            spotify: https://open.spotify.com/track/6G7weZYS8RII1waQe97QtH
+          href: https://api.spotify.com/v1/tracks/6G7weZYS8RII1waQe97QtH
+          id: 6G7weZYS8RII1waQe97QtH
+          is_local: false
+          is_playable: true
+          name: Black Woman
+          track_number: 4
+          type: track
+          uri: spotify:track:6G7weZYS8RII1waQe97QtH
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865
+              href: https://api.spotify.com/v1/artists/55Aa2cqylxrFIXC767Z865
+              id: 55Aa2cqylxrFIXC767Z865
+              name: Lil Wayne
+              type: artist
+              uri: spotify:artist:55Aa2cqylxrFIXC767Z865
+            external_urls:
+              spotify: https://open.spotify.com/album/5vfnsOgLqsgmEb3vGyc2FO
+            href: https://api.spotify.com/v1/albums/5vfnsOgLqsgmEb3vGyc2FO
+            id: 5vfnsOgLqsgmEb3vGyc2FO
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273229411bccce65156241b6190
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02229411bccce65156241b6190
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851229411bccce65156241b6190
+            is_playable: true
+            name: I Am Not A Human Being
+            release_date: '2010-01-01'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:5vfnsOgLqsgmEb3vGyc2FO
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865
+            href: https://api.spotify.com/v1/artists/55Aa2cqylxrFIXC767Z865
+            id: 55Aa2cqylxrFIXC767Z865
+            name: Lil Wayne
+            type: artist
+            uri: spotify:artist:55Aa2cqylxrFIXC767Z865
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4
+            href: https://api.spotify.com/v1/artists/3TVXtAsR1Inumwj472S9r4
+            id: 3TVXtAsR1Inumwj472S9r4
+            name: Drake
+            type: artist
+            uri: spotify:artist:3TVXtAsR1Inumwj472S9r4
+          disc_number: 1
+          duration_ms: 271946
+          explicit: true
+          external_ids:
+            isrc: USCM51000537
+          external_urls:
+            spotify: https://open.spotify.com/track/1kMuU3TNQvHbqvXCWBodmP
+          href: https://api.spotify.com/v1/tracks/1kMuU3TNQvHbqvXCWBodmP
+          id: 1kMuU3TNQvHbqvXCWBodmP
+          is_local: false
+          is_playable: true
+          name: Right Above It
+          track_number: 7
+          type: track
+          uri: spotify:track:1kMuU3TNQvHbqvXCWBodmP
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4Fx9JQTrRogacwiF4Drhoy
+              href: https://api.spotify.com/v1/artists/4Fx9JQTrRogacwiF4Drhoy
+              id: 4Fx9JQTrRogacwiF4Drhoy
+              name: Ginton
+              type: artist
+              uri: spotify:artist:4Fx9JQTrRogacwiF4Drhoy
+            - external_urls:
+                spotify: https://open.spotify.com/artist/30Umdbc6mDkhyrfyPw2quC
+              href: https://api.spotify.com/v1/artists/30Umdbc6mDkhyrfyPw2quC
+              id: 30Umdbc6mDkhyrfyPw2quC
+              name: Kaylan Arnold
+              type: artist
+              uri: spotify:artist:30Umdbc6mDkhyrfyPw2quC
+            external_urls:
+              spotify: https://open.spotify.com/album/4tWsyDsJaSDp0Z0PTa0vLP
+            href: https://api.spotify.com/v1/albums/4tWsyDsJaSDp0Z0PTa0vLP
+            id: 4tWsyDsJaSDp0Z0PTa0vLP
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27393427fb3783e594bd0fb25c8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0293427fb3783e594bd0fb25c8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485193427fb3783e594bd0fb25c8
+            is_playable: true
+            name: Black Magic Woman
+            release_date: '2024-02-16'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:4tWsyDsJaSDp0Z0PTa0vLP
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4Fx9JQTrRogacwiF4Drhoy
+            href: https://api.spotify.com/v1/artists/4Fx9JQTrRogacwiF4Drhoy
+            id: 4Fx9JQTrRogacwiF4Drhoy
+            name: Ginton
+            type: artist
+            uri: spotify:artist:4Fx9JQTrRogacwiF4Drhoy
+          - external_urls:
+              spotify: https://open.spotify.com/artist/30Umdbc6mDkhyrfyPw2quC
+            href: https://api.spotify.com/v1/artists/30Umdbc6mDkhyrfyPw2quC
+            id: 30Umdbc6mDkhyrfyPw2quC
+            name: Kaylan Arnold
+            type: artist
+            uri: spotify:artist:30Umdbc6mDkhyrfyPw2quC
+          disc_number: 1
+          duration_ms: 218625
+          explicit: false
+          external_ids:
+            isrc: NL9YF2400001
+          external_urls:
+            spotify: https://open.spotify.com/track/6Y1szSzgBTj39XorUpxGXV
+          href: https://api.spotify.com/v1/tracks/6Y1szSzgBTj39XorUpxGXV
+          id: 6Y1szSzgBTj39XorUpxGXV
+          is_local: false
+          is_playable: true
+          name: Black Magic Woman
+          track_number: 1
+          type: track
+          uri: spotify:track:6Y1szSzgBTj39XorUpxGXV
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6GI52t8N5F02MxU0g5U69P
+              href: https://api.spotify.com/v1/artists/6GI52t8N5F02MxU0g5U69P
+              id: 6GI52t8N5F02MxU0g5U69P
+              name: Santana
+              type: artist
+              uri: spotify:artist:6GI52t8N5F02MxU0g5U69P
+            external_urls:
+              spotify: https://open.spotify.com/album/1YrdGK2y2Edq2R5gFja2ai
+            href: https://api.spotify.com/v1/albums/1YrdGK2y2Edq2R5gFja2ai
+            id: 1YrdGK2y2Edq2R5gFja2ai
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c6abdd4f54d7dcef9f4bd649
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c6abdd4f54d7dcef9f4bd649
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c6abdd4f54d7dcef9f4bd649
+            is_playable: true
+            name: Santana's Greatest Hits
+            release_date: '1994-07-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:1YrdGK2y2Edq2R5gFja2ai
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6GI52t8N5F02MxU0g5U69P
+            href: https://api.spotify.com/v1/artists/6GI52t8N5F02MxU0g5U69P
+            id: 6GI52t8N5F02MxU0g5U69P
+            name: Santana
+            type: artist
+            uri: spotify:artist:6GI52t8N5F02MxU0g5U69P
+          disc_number: 1
+          duration_ms: 199220
+          explicit: false
+          external_ids:
+            isrc: USSM17000643
+          external_urls:
+            spotify: https://open.spotify.com/track/4YMQXzscifAREG0a7KNGhB
+          href: https://api.spotify.com/v1/tracks/4YMQXzscifAREG0a7KNGhB
+          id: 4YMQXzscifAREG0a7KNGhB
+          is_local: false
+          is_playable: true
+          name: Black Magic Woman - Single Version
+          track_number: 6
+          type: track
+          uri: spotify:track:4YMQXzscifAREG0a7KNGhB
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/6Qp4G1QaBiW779QONedBka
+            href: https://api.spotify.com/v1/albums/6Qp4G1QaBiW779QONedBka
+            id: 6Qp4G1QaBiW779QONedBka
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273edcef7b414ee6524e42f5e01
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02edcef7b414ee6524e42f5e01
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851edcef7b414ee6524e42f5e01
+            is_playable: true
+            name: 'Negro Folk Music of Alabama, Vol. 1: Secular'
+            release_date: '1951-01-01'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:6Qp4G1QaBiW779QONedBka
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6MqAyw0TOftXXh09V1uwvY
+            href: https://api.spotify.com/v1/artists/6MqAyw0TOftXXh09V1uwvY
+            id: 6MqAyw0TOftXXh09V1uwvY
+            name: Rich Amerson
+            type: artist
+            uri: spotify:artist:6MqAyw0TOftXXh09V1uwvY
+          disc_number: 1
+          duration_ms: 300080
+          explicit: false
+          external_ids:
+            isrc: USSF15141703
+          external_urls:
+            spotify: https://open.spotify.com/track/5kGpdRUBEYSHtcr8RfFoFT
+          href: https://api.spotify.com/v1/tracks/5kGpdRUBEYSHtcr8RfFoFT
+          id: 5kGpdRUBEYSHtcr8RfFoFT
+          is_local: false
+          is_playable: true
+          name: Black Woman
+          track_number: 3
+          type: track
+          uri: spotify:track:5kGpdRUBEYSHtcr8RfFoFT
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x
+              href: https://api.spotify.com/v1/artists/5K4W6rqBFWDnAN6FQUkS6x
+              id: 5K4W6rqBFWDnAN6FQUkS6x
+              name: Kanye West
+              type: artist
+              uri: spotify:artist:5K4W6rqBFWDnAN6FQUkS6x
+            external_urls:
+              spotify: https://open.spotify.com/album/5CnpZV3q5BcESefcB3WJmz
+            href: https://api.spotify.com/v1/albums/5CnpZV3q5BcESefcB3WJmz
+            id: 5CnpZV3q5BcESefcB3WJmz
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cad190f1a73c024e5a40dddd
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cad190f1a73c024e5a40dddd
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cad190f1a73c024e5a40dddd
+            is_playable: true
+            name: Donda
+            release_date: '2021-08-29'
+            release_date_precision: day
+            total_tracks: 27
+            type: album
+            uri: spotify:album:5CnpZV3q5BcESefcB3WJmz
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x
+            href: https://api.spotify.com/v1/artists/5K4W6rqBFWDnAN6FQUkS6x
+            id: 5K4W6rqBFWDnAN6FQUkS6x
+            name: Kanye West
+            type: artist
+            uri: spotify:artist:5K4W6rqBFWDnAN6FQUkS6x
+          disc_number: 1
+          duration_ms: 226652
+          explicit: false
+          external_ids:
+            isrc: USUM72116287
+          external_urls:
+            spotify: https://open.spotify.com/track/0WSEq9Ko4kFPt8yo3ICd6T
+          href: https://api.spotify.com/v1/tracks/0WSEq9Ko4kFPt8yo3ICd6T
+          id: 0WSEq9Ko4kFPt8yo3ICd6T
+          is_local: false
+          is_playable: true
+          name: Praise God
+          track_number: 6
+          type: track
+          uri: spotify:track:0WSEq9Ko4kFPt8yo3ICd6T
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg
+              href: https://api.spotify.com/v1/artists/2YZyLoL8N0Wb9xBt1NhZWg
+              id: 2YZyLoL8N0Wb9xBt1NhZWg
+              name: Kendrick Lamar
+              type: artist
+              uri: spotify:artist:2YZyLoL8N0Wb9xBt1NhZWg
+            external_urls:
+              spotify: https://open.spotify.com/album/0hvT3yIEysuuvkK73vgdcW
+            href: https://api.spotify.com/v1/albums/0hvT3yIEysuuvkK73vgdcW
+            id: 0hvT3yIEysuuvkK73vgdcW
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e2a0a166493a2bde5480a420
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e2a0a166493a2bde5480a420
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e2a0a166493a2bde5480a420
+            is_playable: true
+            name: GNX
+            release_date: '2024-11-22'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:0hvT3yIEysuuvkK73vgdcW
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg
+            href: https://api.spotify.com/v1/artists/2YZyLoL8N0Wb9xBt1NhZWg
+            id: 2YZyLoL8N0Wb9xBt1NhZWg
+            name: Kendrick Lamar
+            type: artist
+            uri: spotify:artist:2YZyLoL8N0Wb9xBt1NhZWg
+          disc_number: 1
+          duration_ms: 275740
+          explicit: true
+          external_ids:
+            isrc: USUG12408500
+          external_urls:
+            spotify: https://open.spotify.com/track/0RgjEkSbeuStKfT2Pa4Zai
+          href: https://api.spotify.com/v1/tracks/0RgjEkSbeuStKfT2Pa4Zai
+          id: 0RgjEkSbeuStKfT2Pa4Zai
+          is_local: false
+          is_playable: true
+          name: reincarnated
+          track_number: 6
+          type: track
+          uri: spotify:track:0RgjEkSbeuStKfT2Pa4Zai
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3o7rfKaMhmxynZyNb9uziE
+              href: https://api.spotify.com/v1/artists/3o7rfKaMhmxynZyNb9uziE
+              id: 3o7rfKaMhmxynZyNb9uziE
+              name: Danielle Brooks
+              type: artist
+              uri: spotify:artist:3o7rfKaMhmxynZyNb9uziE
+            external_urls:
+              spotify: https://open.spotify.com/album/3Ek8F9NkwDbwcHGGw326Kb
+            href: https://api.spotify.com/v1/albums/3Ek8F9NkwDbwcHGGw326Kb
+            id: 3Ek8F9NkwDbwcHGGw326Kb
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c16fe21405b73571c28500ed
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c16fe21405b73571c28500ed
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c16fe21405b73571c28500ed
+            is_playable: true
+            name: Black Woman
+            release_date: '2019-02-01'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:3Ek8F9NkwDbwcHGGw326Kb
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3o7rfKaMhmxynZyNb9uziE
+            href: https://api.spotify.com/v1/artists/3o7rfKaMhmxynZyNb9uziE
+            id: 3o7rfKaMhmxynZyNb9uziE
+            name: Danielle Brooks
+            type: artist
+            uri: spotify:artist:3o7rfKaMhmxynZyNb9uziE
+          disc_number: 1
+          duration_ms: 249732
+          explicit: false
+          external_ids:
+            isrc: QM24S1903130
+          external_urls:
+            spotify: https://open.spotify.com/track/5tyD0d7gkhtVtiDZibjzem
+          href: https://api.spotify.com/v1/tracks/5tyD0d7gkhtVtiDZibjzem
+          id: 5tyD0d7gkhtVtiDZibjzem
+          is_local: false
+          is_playable: true
+          name: Black Woman
+          track_number: 1
+          type: track
+          uri: spotify:track:5tyD0d7gkhtVtiDZibjzem
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5m7wCUhYhBh7A3A3YMxrbt
+              href: https://api.spotify.com/v1/artists/5m7wCUhYhBh7A3A3YMxrbt
+              id: 5m7wCUhYhBh7A3A3YMxrbt
+              name: Queen Latifah
+              type: artist
+              uri: spotify:artist:5m7wCUhYhBh7A3A3YMxrbt
+            external_urls:
+              spotify: https://open.spotify.com/album/7fSY44jcjgt6jGzSQdZZjJ
+            href: https://api.spotify.com/v1/albums/7fSY44jcjgt6jGzSQdZZjJ
+            id: 7fSY44jcjgt6jGzSQdZZjJ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d6834622fdef95dc4ff1594f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d6834622fdef95dc4ff1594f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d6834622fdef95dc4ff1594f
+            is_playable: true
+            name: Black Reign
+            release_date: '1993-11-16'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:7fSY44jcjgt6jGzSQdZZjJ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5m7wCUhYhBh7A3A3YMxrbt
+            href: https://api.spotify.com/v1/artists/5m7wCUhYhBh7A3A3YMxrbt
+            id: 5m7wCUhYhBh7A3A3YMxrbt
+            name: Queen Latifah
+            type: artist
+            uri: spotify:artist:5m7wCUhYhBh7A3A3YMxrbt
+          disc_number: 1
+          duration_ms: 250840
+          explicit: false
+          external_ids:
+            isrc: USMC19545525
+          external_urls:
+            spotify: https://open.spotify.com/track/4OxXBAN51tjVBEjSwuWWbv
+          href: https://api.spotify.com/v1/tracks/4OxXBAN51tjVBEjSwuWWbv
+          id: 4OxXBAN51tjVBEjSwuWWbv
+          is_local: false
+          is_playable: true
+          name: U.N.I.T.Y.
+          track_number: 12
+          type: track
+          uri: spotify:track:4OxXBAN51tjVBEjSwuWWbv
+    isrc:

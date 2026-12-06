@@ -13,15 +13,15 @@ mediaFileData:
     results:
     - id: 6c40df65-6cd6-4944-9353-8690c299e5c8
       recordings:
-      - "fe567897-ea10-4942-8161-13ee98ce032f"
+      - fe567897-ea10-4942-8161-13ee98ce032f
       score: 0.97326607
     - id: 1b0ae729-4da9-45cb-8247-61618811d4b8
       recordings:
-      - "fe567897-ea10-4942-8161-13ee98ce032f"
+      - fe567897-ea10-4942-8161-13ee98ce032f
       score: 0.87120914
     - id: 47a2a124-7c30-44a0-ab8c-b241effb332d
       recordings:
-      - "fe567897-ea10-4942-8161-13ee98ce032f"
+      - fe567897-ea10-4942-8161-13ee98ce032f
       score: 0.80936843
     - id: 3f9e145e-7a91-4087-8622-dc79901616d5
       recordings: []
@@ -48,3 +48,125 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2001-02-13'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/39QBkWKnap8wRSW4WB9OK0
+    trackId: 39QBkWKnap8wRSW4WB9OK0
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Gin%20And%20Juice%22%20artist%3A%22Snoop%20Dogg%22%20album%3A%22Doggystyle%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7hJcb9fa4alzcOq3EaNPoG
+              href: https://api.spotify.com/v1/artists/7hJcb9fa4alzcOq3EaNPoG
+              id: 7hJcb9fa4alzcOq3EaNPoG
+              name: Snoop Dogg
+              type: artist
+              uri: spotify:artist:7hJcb9fa4alzcOq3EaNPoG
+            external_urls:
+              spotify: https://open.spotify.com/album/5IFOummNcGXY3qCBWRchqP
+            href: https://api.spotify.com/v1/albums/5IFOummNcGXY3qCBWRchqP
+            id: 5IFOummNcGXY3qCBWRchqP
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273733af86f8dea9692a3f59d29
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02733af86f8dea9692a3f59d29
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851733af86f8dea9692a3f59d29
+            is_playable: true
+            name: Doggystyle
+            release_date: '1993-11-23'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:5IFOummNcGXY3qCBWRchqP
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7hJcb9fa4alzcOq3EaNPoG
+            href: https://api.spotify.com/v1/artists/7hJcb9fa4alzcOq3EaNPoG
+            id: 7hJcb9fa4alzcOq3EaNPoG
+            name: Snoop Dogg
+            type: artist
+            uri: spotify:artist:7hJcb9fa4alzcOq3EaNPoG
+          disc_number: 1
+          duration_ms: 211866
+          explicit: true
+          external_ids:
+            isrc: USKO10403590
+          external_urls:
+            spotify: https://open.spotify.com/track/39QBkWKnap8wRSW4WB9OK0
+          href: https://api.spotify.com/v1/tracks/39QBkWKnap8wRSW4WB9OK0
+          id: 39QBkWKnap8wRSW4WB9OK0
+          is_local: false
+          is_playable: true
+          name: Gin and Juice
+          track_number: 3
+          type: track
+          uri: spotify:track:39QBkWKnap8wRSW4WB9OK0
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7hJcb9fa4alzcOq3EaNPoG
+              href: https://api.spotify.com/v1/artists/7hJcb9fa4alzcOq3EaNPoG
+              id: 7hJcb9fa4alzcOq3EaNPoG
+              name: Snoop Dogg
+              type: artist
+              uri: spotify:artist:7hJcb9fa4alzcOq3EaNPoG
+            external_urls:
+              spotify: https://open.spotify.com/album/2QioUoh1jheynkUHP4XsCN
+            href: https://api.spotify.com/v1/albums/2QioUoh1jheynkUHP4XsCN
+            id: 2QioUoh1jheynkUHP4XsCN
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738ead8b6eb8d7bc24b26ef26c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028ead8b6eb8d7bc24b26ef26c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518ead8b6eb8d7bc24b26ef26c
+            is_playable: true
+            name: Doggystyle (30th Anniversary Edition)
+            release_date: '2023-11-24'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:2QioUoh1jheynkUHP4XsCN
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7hJcb9fa4alzcOq3EaNPoG
+            href: https://api.spotify.com/v1/artists/7hJcb9fa4alzcOq3EaNPoG
+            id: 7hJcb9fa4alzcOq3EaNPoG
+            name: Snoop Dogg
+            type: artist
+            uri: spotify:artist:7hJcb9fa4alzcOq3EaNPoG
+          disc_number: 1
+          duration_ms: 211866
+          explicit: true
+          external_ids:
+            isrc: USKO10403590
+          external_urls:
+            spotify: https://open.spotify.com/track/4APUhaxWBxr0aeE4K25kLm
+          href: https://api.spotify.com/v1/tracks/4APUhaxWBxr0aeE4K25kLm
+          id: 4APUhaxWBxr0aeE4K25kLm
+          is_local: false
+          is_playable: true
+          name: Gin and Juice
+          track_number: 3
+          type: track
+          uri: spotify:track:4APUhaxWBxr0aeE4K25kLm
+    isrc:

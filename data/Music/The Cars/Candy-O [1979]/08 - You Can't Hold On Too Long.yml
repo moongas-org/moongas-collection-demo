@@ -5,3 +5,126 @@ trackData:
   genre: Classic Rock
   title: You Can't Hold On Too Long
   year: 1979
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4GLQAX7QLWKDCvnZW4GcKr
+    trackId: 4GLQAX7QLWKDCvnZW4GcKr
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22You%20Can%27t%20Hold%20On%20Too%20Long%22%20artist%3A%22The%20Cars%22%20album%3A%22Candy-O%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6DCIj8jNaNpBz8e5oKFPtp
+              href: https://api.spotify.com/v1/artists/6DCIj8jNaNpBz8e5oKFPtp
+              id: 6DCIj8jNaNpBz8e5oKFPtp
+              name: The Cars
+              type: artist
+              uri: spotify:artist:6DCIj8jNaNpBz8e5oKFPtp
+            external_urls:
+              spotify: https://open.spotify.com/album/4UFgeduzEZegQE74xUwI6J
+            href: https://api.spotify.com/v1/albums/4UFgeduzEZegQE74xUwI6J
+            id: 4UFgeduzEZegQE74xUwI6J
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273975e4ea669bae6009a4996c5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02975e4ea669bae6009a4996c5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851975e4ea669bae6009a4996c5
+            is_playable: true
+            name: Candy-O
+            release_date: '1979'
+            release_date_precision: year
+            total_tracks: 11
+            type: album
+            uri: spotify:album:4UFgeduzEZegQE74xUwI6J
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6DCIj8jNaNpBz8e5oKFPtp
+            href: https://api.spotify.com/v1/artists/6DCIj8jNaNpBz8e5oKFPtp
+            id: 6DCIj8jNaNpBz8e5oKFPtp
+            name: The Cars
+            type: artist
+            uri: spotify:artist:6DCIj8jNaNpBz8e5oKFPtp
+          disc_number: 1
+          duration_ms: 169040
+          explicit: false
+          external_ids:
+            isrc: USEE10170457
+          external_urls:
+            spotify: https://open.spotify.com/track/4GLQAX7QLWKDCvnZW4GcKr
+          href: https://api.spotify.com/v1/tracks/4GLQAX7QLWKDCvnZW4GcKr
+          id: 4GLQAX7QLWKDCvnZW4GcKr
+          is_local: false
+          is_playable: true
+          name: You Can't Hold on Too Long
+          track_number: 8
+          type: track
+          uri: spotify:track:4GLQAX7QLWKDCvnZW4GcKr
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6DCIj8jNaNpBz8e5oKFPtp
+              href: https://api.spotify.com/v1/artists/6DCIj8jNaNpBz8e5oKFPtp
+              id: 6DCIj8jNaNpBz8e5oKFPtp
+              name: The Cars
+              type: artist
+              uri: spotify:artist:6DCIj8jNaNpBz8e5oKFPtp
+            external_urls:
+              spotify: https://open.spotify.com/album/4KnAHiizOLIE3O6Taypr8t
+            href: https://api.spotify.com/v1/albums/4KnAHiizOLIE3O6Taypr8t
+            id: 4KnAHiizOLIE3O6Taypr8t
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e146690526b210a396987d81
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e146690526b210a396987d81
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e146690526b210a396987d81
+            is_playable: true
+            name: Candy-O (Expanded Edition)
+            release_date: '2017-07-28'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:4KnAHiizOLIE3O6Taypr8t
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6DCIj8jNaNpBz8e5oKFPtp
+            href: https://api.spotify.com/v1/artists/6DCIj8jNaNpBz8e5oKFPtp
+            id: 6DCIj8jNaNpBz8e5oKFPtp
+            name: The Cars
+            type: artist
+            uri: spotify:artist:6DCIj8jNaNpBz8e5oKFPtp
+          disc_number: 1
+          duration_ms: 169106
+          explicit: false
+          external_ids:
+            isrc: USRH11509787
+          external_urls:
+            spotify: https://open.spotify.com/track/6vW52QlmRrVJzP53jgXV99
+          href: https://api.spotify.com/v1/tracks/6vW52QlmRrVJzP53jgXV99
+          id: 6vW52QlmRrVJzP53jgXV99
+          is_local: false
+          is_playable: true
+          name: You Can't Hold on Too Long - 2016 Remaster
+          track_number: 8
+          type: track
+          uri: spotify:track:6vW52QlmRrVJzP53jgXV99
+    isrc:

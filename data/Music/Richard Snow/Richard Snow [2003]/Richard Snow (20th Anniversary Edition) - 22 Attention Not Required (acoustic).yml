@@ -26,3 +26,72 @@ mediaFileData:
   year: 2003
   duration: 211.09333333333333
   modTime: 2025-04-01 19:48:05.730009+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4gh1lzHHjcBYL9Vp5vt3iJ
+    trackId: 4gh1lzHHjcBYL9Vp5vt3iJ
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Attention%20Not%20Required%20%28acoustic%29%22%20artist%3A%22Richard%20Snow%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6NEFGRY2cfdQzElhb68aTR
+              href: https://api.spotify.com/v1/artists/6NEFGRY2cfdQzElhb68aTR
+              id: 6NEFGRY2cfdQzElhb68aTR
+              name: Richard Snow
+              type: artist
+              uri: spotify:artist:6NEFGRY2cfdQzElhb68aTR
+            external_urls:
+              spotify: https://open.spotify.com/album/6oVPSS3cO513zYpblmDTaS
+            href: https://api.spotify.com/v1/albums/6oVPSS3cO513zYpblmDTaS
+            id: 6oVPSS3cO513zYpblmDTaS
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e82f35c9eea098d2cdd31dee
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e82f35c9eea098d2cdd31dee
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e82f35c9eea098d2cdd31dee
+            is_playable: true
+            name: Tuesday Music
+            release_date: '2008-08-13'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:6oVPSS3cO513zYpblmDTaS
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6NEFGRY2cfdQzElhb68aTR
+            href: https://api.spotify.com/v1/artists/6NEFGRY2cfdQzElhb68aTR
+            id: 6NEFGRY2cfdQzElhb68aTR
+            name: Richard Snow
+            type: artist
+            uri: spotify:artist:6NEFGRY2cfdQzElhb68aTR
+          disc_number: 1
+          duration_ms: 211093
+          explicit: false
+          external_ids:
+            isrc: ushm20838521
+          external_urls:
+            spotify: https://open.spotify.com/track/4gh1lzHHjcBYL9Vp5vt3iJ
+          href: https://api.spotify.com/v1/tracks/4gh1lzHHjcBYL9Vp5vt3iJ
+          id: 4gh1lzHHjcBYL9Vp5vt3iJ
+          is_local: false
+          is_playable: true
+          name: Attention Not Required - Acoustic Mix
+          track_number: 13
+          type: track
+          uri: spotify:track:4gh1lzHHjcBYL9Vp5vt3iJ
+    isrc:

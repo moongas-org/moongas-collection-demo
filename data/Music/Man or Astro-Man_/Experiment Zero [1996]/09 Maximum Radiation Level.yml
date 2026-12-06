@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: ed55d86a-8172-46fa-8f6d-00d254b6b1be
       recordings:
-      - "88c79470-b3f2-44ec-beec-154697482f72"
+      - 88c79470-b3f2-44ec-beec-154697482f72
       score: 0.9590529
     status: ok
   path: /data/Music/Man or Astro-Man_/Experiment Zero [1996]/09 Maximum Radiation Level.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1996-02-20'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0Rf0xhGwX97xAzhjnuF9ri
+    trackId: 0Rf0xhGwX97xAzhjnuF9ri
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Maximum%20Radiation%20Level%22%20artist%3A%22Man%20or%20Astro-Man%3F%22%20album%3A%22Experiment%20Zero%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3z3lEz2qH5h6qJa8DYukxY
+              href: https://api.spotify.com/v1/artists/3z3lEz2qH5h6qJa8DYukxY
+              id: 3z3lEz2qH5h6qJa8DYukxY
+              name: Man Or Astro-Man?
+              type: artist
+              uri: spotify:artist:3z3lEz2qH5h6qJa8DYukxY
+            external_urls:
+              spotify: https://open.spotify.com/album/7jZKv67uF3Vjmkaez08ekk
+            href: https://api.spotify.com/v1/albums/7jZKv67uF3Vjmkaez08ekk
+            id: 7jZKv67uF3Vjmkaez08ekk
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ec5239e385e37ea85003552d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ec5239e385e37ea85003552d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ec5239e385e37ea85003552d
+            is_playable: true
+            name: Experiment Zero
+            release_date: '1996-04-16'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:7jZKv67uF3Vjmkaez08ekk
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3z3lEz2qH5h6qJa8DYukxY
+            href: https://api.spotify.com/v1/artists/3z3lEz2qH5h6qJa8DYukxY
+            id: 3z3lEz2qH5h6qJa8DYukxY
+            name: Man Or Astro-Man?
+            type: artist
+            uri: spotify:artist:3z3lEz2qH5h6qJa8DYukxY
+          disc_number: 1
+          duration_ms: 115093
+          explicit: false
+          external_ids:
+            isrc: USTG39615709
+          external_urls:
+            spotify: https://open.spotify.com/track/0Rf0xhGwX97xAzhjnuF9ri
+          href: https://api.spotify.com/v1/tracks/0Rf0xhGwX97xAzhjnuF9ri
+          id: 0Rf0xhGwX97xAzhjnuF9ri
+          is_local: false
+          is_playable: true
+          name: Maximum Radiation Level
+          track_number: 9
+          type: track
+          uri: spotify:track:0Rf0xhGwX97xAzhjnuF9ri
+    isrc:

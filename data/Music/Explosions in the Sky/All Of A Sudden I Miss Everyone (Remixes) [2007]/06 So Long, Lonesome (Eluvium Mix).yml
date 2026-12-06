@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 8a2b9e73-459e-4feb-ad92-02489bb0a877
       recordings:
-      - "118ca375-daca-40d0-82d8-15ac0a07e336"
+      - 118ca375-daca-40d0-82d8-15ac0a07e336
       score: 0.9839794
     status: ok
   path: /data/Music/Explosions in the Sky/All Of A Sudden I Miss Everyone (Remixes) [2007]/06 So Long, Lonesome (Eluvium Mix).mp3
@@ -37,3 +37,78 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2007-02-19'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2WLwSA3cdfKATfMVnAKv2W
+    trackId: 2WLwSA3cdfKATfMVnAKv2W
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22So%20Long%2C%20Lonesome%20%28Eluvium%20Mix%29%22%20artist%3A%22Explosions%20In%20The%20Sky%22%20album%3A%22All%20Of%20A%20Sudden%20I%20Miss%20Everyone%20%28Remixes%29%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1uQWmt1OhuHGRKmZ2ZcL6p
+              href: https://api.spotify.com/v1/artists/1uQWmt1OhuHGRKmZ2ZcL6p
+              id: 1uQWmt1OhuHGRKmZ2ZcL6p
+              name: Explosions In The Sky
+              type: artist
+              uri: spotify:artist:1uQWmt1OhuHGRKmZ2ZcL6p
+            external_urls:
+              spotify: https://open.spotify.com/album/6WNggU8A8DVHl2Qvjq6HL4
+            href: https://api.spotify.com/v1/albums/6WNggU8A8DVHl2Qvjq6HL4
+            id: 6WNggU8A8DVHl2Qvjq6HL4
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e6be6a0b27f9b2a665188dd6
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e6be6a0b27f9b2a665188dd6
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e6be6a0b27f9b2a665188dd6
+            is_playable: true
+            name: All of a Sudden I Miss Everyone (Remixes)
+            release_date: '2007-02-20'
+            release_date_precision: day
+            total_tracks: 6
+            type: album
+            uri: spotify:album:6WNggU8A8DVHl2Qvjq6HL4
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1uQWmt1OhuHGRKmZ2ZcL6p
+            href: https://api.spotify.com/v1/artists/1uQWmt1OhuHGRKmZ2ZcL6p
+            id: 1uQWmt1OhuHGRKmZ2ZcL6p
+            name: Explosions In The Sky
+            type: artist
+            uri: spotify:artist:1uQWmt1OhuHGRKmZ2ZcL6p
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4QK3YJ6hzJdhJHE9q7kbVV
+            href: https://api.spotify.com/v1/artists/4QK3YJ6hzJdhJHE9q7kbVV
+            id: 4QK3YJ6hzJdhJHE9q7kbVV
+            name: Eluvium
+            type: artist
+            uri: spotify:artist:4QK3YJ6hzJdhJHE9q7kbVV
+          disc_number: 1
+          duration_ms: 340133
+          explicit: false
+          external_ids:
+            isrc: USY6C0709912
+          external_urls:
+            spotify: https://open.spotify.com/track/2WLwSA3cdfKATfMVnAKv2W
+          href: https://api.spotify.com/v1/tracks/2WLwSA3cdfKATfMVnAKv2W
+          id: 2WLwSA3cdfKATfMVnAKv2W
+          is_local: false
+          is_playable: true
+          name: So Long, Lonesome - Eluvium Mix
+          track_number: 6
+          type: track
+          uri: spotify:track:2WLwSA3cdfKATfMVnAKv2W
+    isrc:

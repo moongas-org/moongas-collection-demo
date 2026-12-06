@@ -16,3 +16,132 @@ trackIdData:
       firstReleaseDate: '1999-10-19'
       isrcs:
       - US2S71104004
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3DHwAcNbSb953gz2X8oo3h
+    trackId: 3DHwAcNbSb953gz2X8oo3h
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUS2S71104004&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2pAWfrd7WFF3XhVt9GooDL
+              href: https://api.spotify.com/v1/artists/2pAWfrd7WFF3XhVt9GooDL
+              id: 2pAWfrd7WFF3XhVt9GooDL
+              name: MF DOOM
+              type: artist
+              uri: spotify:artist:2pAWfrd7WFF3XhVt9GooDL
+            external_urls:
+              spotify: https://open.spotify.com/album/5bjUbZPVTEQcb6W3LquX1E
+            href: https://api.spotify.com/v1/albums/5bjUbZPVTEQcb6W3LquX1E
+            id: 5bjUbZPVTEQcb6W3LquX1E
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736ce90ec627a0198a8efd127f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026ce90ec627a0198a8efd127f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516ce90ec627a0198a8efd127f
+            is_playable: true
+            name: 'Operation: Doomsday (Complete)'
+            release_date: '1999-10-19'
+            release_date_precision: day
+            total_tracks: 42
+            type: album
+            uri: spotify:album:5bjUbZPVTEQcb6W3LquX1E
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2pAWfrd7WFF3XhVt9GooDL
+            href: https://api.spotify.com/v1/artists/2pAWfrd7WFF3XhVt9GooDL
+            id: 2pAWfrd7WFF3XhVt9GooDL
+            name: MF DOOM
+            type: artist
+            uri: spotify:artist:2pAWfrd7WFF3XhVt9GooDL
+          - external_urls:
+              spotify: https://open.spotify.com/artist/099SRjEqnWmxXRydZXTWiN
+            href: https://api.spotify.com/v1/artists/099SRjEqnWmxXRydZXTWiN
+            id: 099SRjEqnWmxXRydZXTWiN
+            name: Tommy Gunn
+            type: artist
+            uri: spotify:artist:099SRjEqnWmxXRydZXTWiN
+          disc_number: 1
+          duration_ms: 240986
+          explicit: true
+          external_ids:
+            isrc: US2S71104004
+          external_urls:
+            spotify: https://open.spotify.com/track/3DHwAcNbSb953gz2X8oo3h
+          href: https://api.spotify.com/v1/tracks/3DHwAcNbSb953gz2X8oo3h
+          id: 3DHwAcNbSb953gz2X8oo3h
+          is_local: false
+          is_playable: true
+          name: The Finest
+          track_number: 4
+          type: track
+          uri: spotify:track:3DHwAcNbSb953gz2X8oo3h
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5vOd3otGL9q1qe6CdY3MEB
+              href: https://api.spotify.com/v1/artists/5vOd3otGL9q1qe6CdY3MEB
+              id: 5vOd3otGL9q1qe6CdY3MEB
+              name: Maker
+              type: artist
+              uri: spotify:artist:5vOd3otGL9q1qe6CdY3MEB
+            external_urls:
+              spotify: https://open.spotify.com/album/3J9haHv4udbT6e720LrvFA
+            href: https://api.spotify.com/v1/albums/3J9haHv4udbT6e720LrvFA
+            id: 3J9haHv4udbT6e720LrvFA
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27342e3d469154ce817083c7582
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0242e3d469154ce817083c7582
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485142e3d469154ce817083c7582
+            is_playable: true
+            name: Maker vs Now-Again
+            release_date: '2011-06-21'
+            release_date_precision: day
+            total_tracks: 20
+            type: album
+            uri: spotify:album:3J9haHv4udbT6e720LrvFA
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5vOd3otGL9q1qe6CdY3MEB
+            href: https://api.spotify.com/v1/artists/5vOd3otGL9q1qe6CdY3MEB
+            id: 5vOd3otGL9q1qe6CdY3MEB
+            name: Maker
+            type: artist
+            uri: spotify:artist:5vOd3otGL9q1qe6CdY3MEB
+          disc_number: 1
+          duration_ms: 189840
+          explicit: false
+          external_ids:
+            isrc: US2S71104004
+          external_urls:
+            spotify: https://open.spotify.com/track/3sWzRpvmhkYLiJPCCjbN5N
+          href: https://api.spotify.com/v1/tracks/3sWzRpvmhkYLiJPCCjbN5N
+          id: 3sWzRpvmhkYLiJPCCjbN5N
+          is_local: false
+          is_playable: true
+          name: Everyone Else
+          track_number: 4
+          type: track
+          uri: spotify:track:3sWzRpvmhkYLiJPCCjbN5N
+    isrc: US2S71104004

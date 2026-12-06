@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 12386206-8f6f-4bd9-958c-76c22d05251a
       recordings:
-      - "3109c6f7-9b1b-4521-a3fa-075ba4aeb7a1"
-      - "d9c17e4d-9500-483e-8981-57171262ee24"
+      - 3109c6f7-9b1b-4521-a3fa-075ba4aeb7a1
+      - d9c17e4d-9500-483e-8981-57171262ee24
       score: 0.97751844
     status: ok
   path: /data/Music/Sonic Youth/Bad Moon Rising [1985]/03 - Society Is a Hole.mp3
@@ -45,3 +45,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2015-04-14'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0idAQimda9sALR8hFIkJTx
+    trackId: 0idAQimda9sALR8hFIkJTx
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Society%20Is%20a%20Hole%22%20artist%3A%22Sonic%20Youth%22%20album%3A%22Bad%20Moon%20Rising%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6
+              href: https://api.spotify.com/v1/artists/5UqTO8smerMvxHYA5xsXb6
+              id: 5UqTO8smerMvxHYA5xsXb6
+              name: Sonic Youth
+              type: artist
+              uri: spotify:artist:5UqTO8smerMvxHYA5xsXb6
+            external_urls:
+              spotify: https://open.spotify.com/album/5qZwFWvjfQF6uqrtMaCbO6
+            href: https://api.spotify.com/v1/albums/5qZwFWvjfQF6uqrtMaCbO6
+            id: 5qZwFWvjfQF6uqrtMaCbO6
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ad727f82cb593812b6c97d18
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ad727f82cb593812b6c97d18
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ad727f82cb593812b6c97d18
+            is_playable: true
+            name: Bad Moon Rising
+            release_date: '1985-04-09'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:5qZwFWvjfQF6uqrtMaCbO6
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6
+            href: https://api.spotify.com/v1/artists/5UqTO8smerMvxHYA5xsXb6
+            id: 5UqTO8smerMvxHYA5xsXb6
+            name: Sonic Youth
+            type: artist
+            uri: spotify:artist:5UqTO8smerMvxHYA5xsXb6
+          disc_number: 1
+          duration_ms: 291266
+          explicit: false
+          external_ids:
+            isrc: USIR10110392
+          external_urls:
+            spotify: https://open.spotify.com/track/0idAQimda9sALR8hFIkJTx
+          href: https://api.spotify.com/v1/tracks/0idAQimda9sALR8hFIkJTx
+          id: 0idAQimda9sALR8hFIkJTx
+          is_local: false
+          is_playable: true
+          name: Society Is a Hole
+          track_number: 3
+          type: track
+          uri: spotify:track:0idAQimda9sALR8hFIkJTx
+    isrc:

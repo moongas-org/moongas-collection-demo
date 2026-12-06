@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: ee5c80fd-9ab1-43f2-b3b1-29d6ddf8733b
       recordings:
-      - "eb41e65c-dd2b-481a-b049-552fe8767c25"
+      - eb41e65c-dd2b-481a-b049-552fe8767c25
       score: 0.9756725
     status: ok
   path: /data/Music/Daikaiju/Daikaiju - Daikaiju [2004]/10 - Farewell to Monster Island.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2005-03-08'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4L84ElkLcocqS6iuQjbL9m
+    trackId: 4L84ElkLcocqS6iuQjbL9m
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Farewell%20to%20Monster%20Island%22%20artist%3A%22Daikaiju%22%20album%3A%22Daikaiju%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1boMjUeqvfISOyhMtR89QC
+              href: https://api.spotify.com/v1/artists/1boMjUeqvfISOyhMtR89QC
+              id: 1boMjUeqvfISOyhMtR89QC
+              name: Daikaiju
+              type: artist
+              uri: spotify:artist:1boMjUeqvfISOyhMtR89QC
+            external_urls:
+              spotify: https://open.spotify.com/album/2JeW42eEkcpxw1UHvZFfVG
+            href: https://api.spotify.com/v1/albums/2JeW42eEkcpxw1UHvZFfVG
+            id: 2JeW42eEkcpxw1UHvZFfVG
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273494612456a2346fdf7af2f94
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02494612456a2346fdf7af2f94
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851494612456a2346fdf7af2f94
+            is_playable: true
+            name: Daikaiju
+            release_date: '2005-03-08'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:2JeW42eEkcpxw1UHvZFfVG
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1boMjUeqvfISOyhMtR89QC
+            href: https://api.spotify.com/v1/artists/1boMjUeqvfISOyhMtR89QC
+            id: 1boMjUeqvfISOyhMtR89QC
+            name: Daikaiju
+            type: artist
+            uri: spotify:artist:1boMjUeqvfISOyhMtR89QC
+          disc_number: 1
+          duration_ms: 506360
+          explicit: false
+          external_ids:
+            isrc: USTCZ0912803
+          external_urls:
+            spotify: https://open.spotify.com/track/4L84ElkLcocqS6iuQjbL9m
+          href: https://api.spotify.com/v1/tracks/4L84ElkLcocqS6iuQjbL9m
+          id: 4L84ElkLcocqS6iuQjbL9m
+          is_local: false
+          is_playable: true
+          name: Farewell to Monster Island
+          track_number: 10
+          type: track
+          uri: spotify:track:4L84ElkLcocqS6iuQjbL9m
+    isrc:

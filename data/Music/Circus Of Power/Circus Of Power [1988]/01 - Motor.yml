@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: f52f6424-e8c2-4e06-b1d6-a20e2b074099
       recordings:
-      - "f03b00ad-4ed8-44c4-a0c0-f13c8ae11188"
+      - f03b00ad-4ed8-44c4-a0c0-f13c8ae11188
       score: 0.9286327
     status: ok
   path: /data/Music/Circus Of Power/Circus Of Power [1988]/01 - Motor.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1988'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7FXY203Emq555ZeBnNgzcR
+    trackId: 7FXY203Emq555ZeBnNgzcR
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Motor%22%20artist%3A%22Circus%20Of%20Power%22%20album%3A%22Circus%20Of%20Power%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2GB4YRUimBVvtU7Cm5W2vM
+              href: https://api.spotify.com/v1/artists/2GB4YRUimBVvtU7Cm5W2vM
+              id: 2GB4YRUimBVvtU7Cm5W2vM
+              name: Circus Of Power
+              type: artist
+              uri: spotify:artist:2GB4YRUimBVvtU7Cm5W2vM
+            external_urls:
+              spotify: https://open.spotify.com/album/2nQMwPU1Q7MUO0Ieg9oZeL
+            href: https://api.spotify.com/v1/albums/2nQMwPU1Q7MUO0Ieg9oZeL
+            id: 2nQMwPU1Q7MUO0Ieg9oZeL
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c428ddcae07c9092b124ecc9
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c428ddcae07c9092b124ecc9
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c428ddcae07c9092b124ecc9
+            is_playable: true
+            name: Circus Of Power
+            release_date: '1988'
+            release_date_precision: year
+            total_tracks: 11
+            type: album
+            uri: spotify:album:2nQMwPU1Q7MUO0Ieg9oZeL
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2GB4YRUimBVvtU7Cm5W2vM
+            href: https://api.spotify.com/v1/artists/2GB4YRUimBVvtU7Cm5W2vM
+            id: 2GB4YRUimBVvtU7Cm5W2vM
+            name: Circus Of Power
+            type: artist
+            uri: spotify:artist:2GB4YRUimBVvtU7Cm5W2vM
+          disc_number: 1
+          duration_ms: 201466
+          explicit: false
+          external_ids:
+            isrc: USRC10700241
+          external_urls:
+            spotify: https://open.spotify.com/track/7FXY203Emq555ZeBnNgzcR
+          href: https://api.spotify.com/v1/tracks/7FXY203Emq555ZeBnNgzcR
+          id: 7FXY203Emq555ZeBnNgzcR
+          is_local: false
+          is_playable: true
+          name: Motor
+          track_number: 1
+          type: track
+          uri: spotify:track:7FXY203Emq555ZeBnNgzcR
+    isrc:

@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: de6b92b6-7ad2-4462-b52b-f2c2748f2932
       recordings:
-      - "7583845d-356d-40d6-82fc-406a4c56bfa8"
-      - "7c07daff-a4b9-48bc-bd45-fdeb0aa02aa9"
+      - 7583845d-356d-40d6-82fc-406a4c56bfa8
+      - 7c07daff-a4b9-48bc-bd45-fdeb0aa02aa9
       score: 0.98651767
     status: ok
   path: /data/Music/Tres/Smile On My Face (Single) [1985]/02 - Operator.mp3
@@ -45,3 +45,78 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2A6jiW5qc8TPZmaZ41AVc0
+    trackId: 2A6jiW5qc8TPZmaZ41AVc0
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Operator%22%20artist%3A%22Tres%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4CxzmoBhnrpRHoLaQJz5jT
+              href: https://api.spotify.com/v1/artists/4CxzmoBhnrpRHoLaQJz5jT
+              id: 4CxzmoBhnrpRHoLaQJz5jT
+              name: Tres Aurland
+              type: artist
+              uri: spotify:artist:4CxzmoBhnrpRHoLaQJz5jT
+            external_urls:
+              spotify: https://open.spotify.com/album/4JoR6xD3MLAgZ5ShjxR3U5
+            href: https://api.spotify.com/v1/albums/4JoR6xD3MLAgZ5ShjxR3U5
+            id: 4JoR6xD3MLAgZ5ShjxR3U5
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736eea0ad127286f97f7eb739c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026eea0ad127286f97f7eb739c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516eea0ad127286f97f7eb739c
+            is_playable: true
+            name: Smooth Operator
+            release_date: '2026-06-18'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:4JoR6xD3MLAgZ5ShjxR3U5
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4CxzmoBhnrpRHoLaQJz5jT
+            href: https://api.spotify.com/v1/artists/4CxzmoBhnrpRHoLaQJz5jT
+            id: 4CxzmoBhnrpRHoLaQJz5jT
+            name: Tres Aurland
+            type: artist
+            uri: spotify:artist:4CxzmoBhnrpRHoLaQJz5jT
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4Uxs0VBl84DvfAxO9DUIHQ
+            href: https://api.spotify.com/v1/artists/4Uxs0VBl84DvfAxO9DUIHQ
+            id: 4Uxs0VBl84DvfAxO9DUIHQ
+            name: Braheem
+            type: artist
+            uri: spotify:artist:4Uxs0VBl84DvfAxO9DUIHQ
+          disc_number: 1
+          duration_ms: 237034
+          explicit: true
+          external_ids:
+            isrc: QT3FF2653421
+          external_urls:
+            spotify: https://open.spotify.com/track/2A6jiW5qc8TPZmaZ41AVc0
+          href: https://api.spotify.com/v1/tracks/2A6jiW5qc8TPZmaZ41AVc0
+          id: 2A6jiW5qc8TPZmaZ41AVc0
+          is_local: false
+          is_playable: true
+          name: Smooth Operator
+          track_number: 1
+          type: track
+          uri: spotify:track:2A6jiW5qc8TPZmaZ41AVc0
+    isrc:

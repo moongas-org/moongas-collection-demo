@@ -23,3 +23,72 @@ mediaFileData:
   year: 2019
   duration: 305.34530612244896
   modTime: 2026-07-22 22:53:31.443057+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1ro6N2lfEEwh6RGBh9T0VO
+    trackId: 1ro6N2lfEEwh6RGBh9T0VO
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22WALLFLOWER%22%20artist%3A%22Element%20XI%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/33eQObZ9LXPOqfBVkuEv07
+              href: https://api.spotify.com/v1/artists/33eQObZ9LXPOqfBVkuEv07
+              id: 33eQObZ9LXPOqfBVkuEv07
+              name: Element XI
+              type: artist
+              uri: spotify:artist:33eQObZ9LXPOqfBVkuEv07
+            external_urls:
+              spotify: https://open.spotify.com/album/2TGbOVwvTkTykTlCYtO2ND
+            href: https://api.spotify.com/v1/albums/2TGbOVwvTkTykTlCYtO2ND
+            id: 2TGbOVwvTkTykTlCYtO2ND
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d5a400609e1aee7c07d66d2c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d5a400609e1aee7c07d66d2c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d5a400609e1aee7c07d66d2c
+            is_playable: true
+            name: Wallflower.
+            release_date: '2019-03-08'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:2TGbOVwvTkTykTlCYtO2ND
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/33eQObZ9LXPOqfBVkuEv07
+            href: https://api.spotify.com/v1/artists/33eQObZ9LXPOqfBVkuEv07
+            id: 33eQObZ9LXPOqfBVkuEv07
+            name: Element XI
+            type: artist
+            uri: spotify:artist:33eQObZ9LXPOqfBVkuEv07
+          disc_number: 1
+          duration_ms: 298752
+          explicit: false
+          external_ids:
+            isrc: uscgj1933556
+          external_urls:
+            spotify: https://open.spotify.com/track/1ro6N2lfEEwh6RGBh9T0VO
+          href: https://api.spotify.com/v1/tracks/1ro6N2lfEEwh6RGBh9T0VO
+          id: 1ro6N2lfEEwh6RGBh9T0VO
+          is_local: false
+          is_playable: true
+          name: Wallflower.
+          track_number: 1
+          type: track
+          uri: spotify:track:1ro6N2lfEEwh6RGBh9T0VO
+    isrc:

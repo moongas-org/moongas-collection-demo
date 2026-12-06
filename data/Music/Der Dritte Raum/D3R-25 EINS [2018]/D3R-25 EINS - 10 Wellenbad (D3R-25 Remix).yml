@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: f49ff3d2-dd87-46ed-8e70-d0ce81acb030
       recordings:
-      - "5e0c8a79-e858-49ac-9a12-a85ab378e203"
+      - 5e0c8a79-e858-49ac-9a12-a85ab378e203
       score: 0.9785872
     status: ok
   path: /data/Music/Der Dritte Raum/D3R-25 EINS [2018]/D3R-25 EINS - 10 Wellenbad (D3R-25 Remix).mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2017-12-08'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6IusubD5v2bjURopVYzSQo
+    trackId: 6IusubD5v2bjURopVYzSQo
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Wellenbad%20%28D3R-25%20Remix%29%22%20artist%3A%22Der%20Dritte%20Raum%22%20album%3A%22D3R-25%20EINS%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5RZGHff3PE1rPUKOpDIqaO
+              href: https://api.spotify.com/v1/artists/5RZGHff3PE1rPUKOpDIqaO
+              id: 5RZGHff3PE1rPUKOpDIqaO
+              name: Der Dritte Raum
+              type: artist
+              uri: spotify:artist:5RZGHff3PE1rPUKOpDIqaO
+            external_urls:
+              spotify: https://open.spotify.com/album/77rn7AXG1dA6hL2kY6cJRn
+            href: https://api.spotify.com/v1/albums/77rn7AXG1dA6hL2kY6cJRn
+            id: 77rn7AXG1dA6hL2kY6cJRn
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b04d7771497a866f6e5bd6ff
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b04d7771497a866f6e5bd6ff
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b04d7771497a866f6e5bd6ff
+            is_playable: true
+            name: D3R-25 EINS
+            release_date: '2017-12-08'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:77rn7AXG1dA6hL2kY6cJRn
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5RZGHff3PE1rPUKOpDIqaO
+            href: https://api.spotify.com/v1/artists/5RZGHff3PE1rPUKOpDIqaO
+            id: 5RZGHff3PE1rPUKOpDIqaO
+            name: Der Dritte Raum
+            type: artist
+            uri: spotify:artist:5RZGHff3PE1rPUKOpDIqaO
+          disc_number: 1
+          duration_ms: 406666
+          explicit: false
+          external_ids:
+            isrc: DEAZ31705926
+          external_urls:
+            spotify: https://open.spotify.com/track/6IusubD5v2bjURopVYzSQo
+          href: https://api.spotify.com/v1/tracks/6IusubD5v2bjURopVYzSQo
+          id: 6IusubD5v2bjURopVYzSQo
+          is_local: false
+          is_playable: true
+          name: Wellenbad - D3R-25 Remix
+          track_number: 10
+          type: track
+          uri: spotify:track:6IusubD5v2bjURopVYzSQo
+    isrc:

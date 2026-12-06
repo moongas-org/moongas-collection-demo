@@ -66,3 +66,287 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2019-07-30'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4LloVtxNZpeh7q7xdi1DQc
+    trackId: 4LloVtxNZpeh7q7xdi1DQc
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM10801204&type=track
+        limit: 5
+        next: https://api.spotify.com/v1/search?offset=5&limit=5&query=isrc%3AUSSM10801204&type=track
+        offset: 0
+        previous:
+        total: 11
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0hEurMDQu99nJRq8pTxO14
+              href: https://api.spotify.com/v1/artists/0hEurMDQu99nJRq8pTxO14
+              id: 0hEurMDQu99nJRq8pTxO14
+              name: John Mayer
+              type: artist
+              uri: spotify:artist:0hEurMDQu99nJRq8pTxO14
+            external_urls:
+              spotify: https://open.spotify.com/album/4Dgxy95K9BWkDUvQPTaYBb
+            href: https://api.spotify.com/v1/albums/4Dgxy95K9BWkDUvQPTaYBb
+            id: 4Dgxy95K9BWkDUvQPTaYBb
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735b9c332f9f76cabc137e400f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025b9c332f9f76cabc137e400f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515b9c332f9f76cabc137e400f
+            is_playable: true
+            name: 'Where the Light Is: John Mayer Live In Los Angeles'
+            release_date: '2008'
+            release_date_precision: year
+            total_tracks: 22
+            type: album
+            uri: spotify:album:4Dgxy95K9BWkDUvQPTaYBb
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0hEurMDQu99nJRq8pTxO14
+            href: https://api.spotify.com/v1/artists/0hEurMDQu99nJRq8pTxO14
+            id: 0hEurMDQu99nJRq8pTxO14
+            name: John Mayer
+            type: artist
+            uri: spotify:artist:0hEurMDQu99nJRq8pTxO14
+          disc_number: 1
+          duration_ms: 263573
+          explicit: false
+          external_ids:
+            isrc: USSM10801204
+          external_urls:
+            spotify: https://open.spotify.com/track/4LloVtxNZpeh7q7xdi1DQc
+          href: https://api.spotify.com/v1/tracks/4LloVtxNZpeh7q7xdi1DQc
+          id: 4LloVtxNZpeh7q7xdi1DQc
+          is_local: false
+          is_playable: true
+          name: Free Fallin' - Live at the Nokia Theatre, Los Angeles, CA - December 2007
+          track_number: 5
+          type: track
+          uri: spotify:track:4LloVtxNZpeh7q7xdi1DQc
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/161xeNOk3Lo651g65Hd8uq
+            href: https://api.spotify.com/v1/albums/161xeNOk3Lo651g65Hd8uq
+            id: 161xeNOk3Lo651g65Hd8uq
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739facbe3f16e1689535066483
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029facbe3f16e1689535066483
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519facbe3f16e1689535066483
+            is_playable: true
+            name: Short Days, Long Nights
+            release_date: '2016-11-18'
+            release_date_precision: day
+            total_tracks: 30
+            type: album
+            uri: spotify:album:161xeNOk3Lo651g65Hd8uq
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0hEurMDQu99nJRq8pTxO14
+            href: https://api.spotify.com/v1/artists/0hEurMDQu99nJRq8pTxO14
+            id: 0hEurMDQu99nJRq8pTxO14
+            name: John Mayer
+            type: artist
+            uri: spotify:artist:0hEurMDQu99nJRq8pTxO14
+          disc_number: 1
+          duration_ms: 263573
+          explicit: false
+          external_ids:
+            isrc: USSM10801204
+          external_urls:
+            spotify: https://open.spotify.com/track/3Ua2DhGrdRLNYHwl3B0vOY
+          href: https://api.spotify.com/v1/tracks/3Ua2DhGrdRLNYHwl3B0vOY
+          id: 3Ua2DhGrdRLNYHwl3B0vOY
+          is_local: false
+          is_playable: true
+          name: Free Fallin' - Live at the Nokia Theatre, Los Angeles, CA - December 2007
+          track_number: 3
+          type: track
+          uri: spotify:track:3Ua2DhGrdRLNYHwl3B0vOY
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/7uwawRuxHhKsxeesnevBQn
+            href: https://api.spotify.com/v1/albums/7uwawRuxHhKsxeesnevBQn
+            id: 7uwawRuxHhKsxeesnevBQn
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27349bfa451ba88ffdd6476f54a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0249bfa451ba88ffdd6476f54a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485149bfa451ba88ffdd6476f54a
+            is_playable: true
+            name: Surf Music Chill
+            release_date: '2018-08-31'
+            release_date_precision: day
+            total_tracks: 38
+            type: album
+            uri: spotify:album:7uwawRuxHhKsxeesnevBQn
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0hEurMDQu99nJRq8pTxO14
+            href: https://api.spotify.com/v1/artists/0hEurMDQu99nJRq8pTxO14
+            id: 0hEurMDQu99nJRq8pTxO14
+            name: John Mayer
+            type: artist
+            uri: spotify:artist:0hEurMDQu99nJRq8pTxO14
+          disc_number: 1
+          duration_ms: 263213
+          explicit: false
+          external_ids:
+            isrc: USSM10801204
+          external_urls:
+            spotify: https://open.spotify.com/track/4NuJpZZLyPjvtxpYdDsHyh
+          href: https://api.spotify.com/v1/tracks/4NuJpZZLyPjvtxpYdDsHyh
+          id: 4NuJpZZLyPjvtxpYdDsHyh
+          is_local: false
+          is_playable: true
+          name: Free Fallin' - Live at the Nokia Theatre, Los Angeles, CA - December 2007
+          track_number: 1
+          type: track
+          uri: spotify:track:4NuJpZZLyPjvtxpYdDsHyh
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/7wuSwTZXsxsUlXCPfTX2vh
+            href: https://api.spotify.com/v1/albums/7wuSwTZXsxsUlXCPfTX2vh
+            id: 7wuSwTZXsxsUlXCPfTX2vh
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733d2303e9329b3aa2ace58d33
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023d2303e9329b3aa2ace58d33
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513d2303e9329b3aa2ace58d33
+            is_playable: true
+            name: 4th of July
+            release_date: '2022-05-27'
+            release_date_precision: day
+            total_tracks: 92
+            type: album
+            uri: spotify:album:7wuSwTZXsxsUlXCPfTX2vh
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0hEurMDQu99nJRq8pTxO14
+            href: https://api.spotify.com/v1/artists/0hEurMDQu99nJRq8pTxO14
+            id: 0hEurMDQu99nJRq8pTxO14
+            name: John Mayer
+            type: artist
+            uri: spotify:artist:0hEurMDQu99nJRq8pTxO14
+          disc_number: 1
+          duration_ms: 263573
+          explicit: false
+          external_ids:
+            isrc: USSM10801204
+          external_urls:
+            spotify: https://open.spotify.com/track/2x4rkXelp56WqOWXmqBJzl
+          href: https://api.spotify.com/v1/tracks/2x4rkXelp56WqOWXmqBJzl
+          id: 2x4rkXelp56WqOWXmqBJzl
+          is_local: false
+          is_playable: true
+          name: Free Fallin' - Live at the Nokia Theatre, Los Angeles, CA - December 2007
+          track_number: 81
+          type: track
+          uri: spotify:track:2x4rkXelp56WqOWXmqBJzl
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/736Kw6nP6AfUF7olazsnMd
+            href: https://api.spotify.com/v1/albums/736Kw6nP6AfUF7olazsnMd
+            id: 736Kw6nP6AfUF7olazsnMd
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273dcda74079d2fe16a5d3c99db
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02dcda74079d2fe16a5d3c99db
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851dcda74079d2fe16a5d3c99db
+            is_playable: true
+            name: Serenity Songs
+            release_date: '2024-02-16'
+            release_date_precision: day
+            total_tracks: 43
+            type: album
+            uri: spotify:album:736Kw6nP6AfUF7olazsnMd
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0hEurMDQu99nJRq8pTxO14
+            href: https://api.spotify.com/v1/artists/0hEurMDQu99nJRq8pTxO14
+            id: 0hEurMDQu99nJRq8pTxO14
+            name: John Mayer
+            type: artist
+            uri: spotify:artist:0hEurMDQu99nJRq8pTxO14
+          disc_number: 1
+          duration_ms: 263213
+          explicit: false
+          external_ids:
+            isrc: USSM10801204
+          external_urls:
+            spotify: https://open.spotify.com/track/5JgzOqzdLvZRt7Zettogfv
+          href: https://api.spotify.com/v1/tracks/5JgzOqzdLvZRt7Zettogfv
+          id: 5JgzOqzdLvZRt7Zettogfv
+          is_local: false
+          is_playable: true
+          name: Free Fallin' - Live at the Nokia Theatre, Los Angeles, CA - December 2007
+          track_number: 32
+          type: track
+          uri: spotify:track:5JgzOqzdLvZRt7Zettogfv
+    isrc: USSM10801204

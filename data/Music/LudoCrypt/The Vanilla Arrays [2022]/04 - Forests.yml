@@ -15,3 +15,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2022-11-22'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7FcHi5kUyoVsW7Vikz1IXJ
+    trackId: 7FcHi5kUyoVsW7Vikz1IXJ
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Forests%22%20artist%3A%22LudoCrypt%22%20album%3A%22The%20Vanilla%20Arrays%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/68YtlfmCDOni6VNJiHw7qo
+              href: https://api.spotify.com/v1/artists/68YtlfmCDOni6VNJiHw7qo
+              id: 68YtlfmCDOni6VNJiHw7qo
+              name: LudoCrypt
+              type: artist
+              uri: spotify:artist:68YtlfmCDOni6VNJiHw7qo
+            external_urls:
+              spotify: https://open.spotify.com/album/2wRhteEOn92yFKfvcxDHC2
+            href: https://api.spotify.com/v1/albums/2wRhteEOn92yFKfvcxDHC2
+            id: 2wRhteEOn92yFKfvcxDHC2
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731d4a431d6b49eadbe555471c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021d4a431d6b49eadbe555471c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511d4a431d6b49eadbe555471c
+            is_playable: true
+            name: The Vanilla Arrays
+            release_date: '2022-11-22'
+            release_date_precision: day
+            total_tracks: 6
+            type: album
+            uri: spotify:album:2wRhteEOn92yFKfvcxDHC2
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/68YtlfmCDOni6VNJiHw7qo
+            href: https://api.spotify.com/v1/artists/68YtlfmCDOni6VNJiHw7qo
+            id: 68YtlfmCDOni6VNJiHw7qo
+            name: LudoCrypt
+            type: artist
+            uri: spotify:artist:68YtlfmCDOni6VNJiHw7qo
+          disc_number: 1
+          duration_ms: 350758
+          explicit: false
+          external_ids:
+            isrc: QZTB22291593
+          external_urls:
+            spotify: https://open.spotify.com/track/7FcHi5kUyoVsW7Vikz1IXJ
+          href: https://api.spotify.com/v1/tracks/7FcHi5kUyoVsW7Vikz1IXJ
+          id: 7FcHi5kUyoVsW7Vikz1IXJ
+          is_local: false
+          is_playable: true
+          name: Forests
+          track_number: 4
+          type: track
+          uri: spotify:track:7FcHi5kUyoVsW7Vikz1IXJ
+    isrc:

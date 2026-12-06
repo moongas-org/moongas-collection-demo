@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 3a24d2bf-e06d-402e-83ea-ed03ec81214e
       recordings:
-      - "f81b23d2-4cc4-4fcb-9d8a-9407e6036ce5"
+      - f81b23d2-4cc4-4fcb-9d8a-9407e6036ce5
       score: 0.98964924
     status: ok
   path: /data/Music/King Khan and The Shrines/Mr_ Supernatural [2004]/11 - Burnin' inside.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2004'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3ZbvnoBpdEMpNzy3kqMNOu
+    trackId: 3ZbvnoBpdEMpNzy3kqMNOu
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Burnin%27%20inside%22%20artist%3A%22King%20Khan%20%26%20The%20Shrines%22%20album%3A%22Mr.%20Supernatural%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/36cEnU1vYfohStmnt8y3T2
+              href: https://api.spotify.com/v1/artists/36cEnU1vYfohStmnt8y3T2
+              id: 36cEnU1vYfohStmnt8y3T2
+              name: King Khan and the Shrines
+              type: artist
+              uri: spotify:artist:36cEnU1vYfohStmnt8y3T2
+            external_urls:
+              spotify: https://open.spotify.com/album/491CtkMdUaqim8g7CILc0V
+            href: https://api.spotify.com/v1/albums/491CtkMdUaqim8g7CILc0V
+            id: 491CtkMdUaqim8g7CILc0V
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c38d2abd946cb346763f5ce4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c38d2abd946cb346763f5ce4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c38d2abd946cb346763f5ce4
+            is_playable: true
+            name: Mr. Supernatural
+            release_date: '2004-08-10'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:491CtkMdUaqim8g7CILc0V
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/36cEnU1vYfohStmnt8y3T2
+            href: https://api.spotify.com/v1/artists/36cEnU1vYfohStmnt8y3T2
+            id: 36cEnU1vYfohStmnt8y3T2
+            name: King Khan and the Shrines
+            type: artist
+            uri: spotify:artist:36cEnU1vYfohStmnt8y3T2
+          disc_number: 1
+          duration_ms: 541560
+          explicit: false
+          external_ids:
+            isrc: TCACD1597169
+          external_urls:
+            spotify: https://open.spotify.com/track/3ZbvnoBpdEMpNzy3kqMNOu
+          href: https://api.spotify.com/v1/tracks/3ZbvnoBpdEMpNzy3kqMNOu
+          id: 3ZbvnoBpdEMpNzy3kqMNOu
+          is_local: false
+          is_playable: true
+          name: Burnin' inside
+          track_number: 11
+          type: track
+          uri: spotify:track:3ZbvnoBpdEMpNzy3kqMNOu
+    isrc:

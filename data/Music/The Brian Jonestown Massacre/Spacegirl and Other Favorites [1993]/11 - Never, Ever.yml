@@ -13,9 +13,9 @@ mediaFileData:
     results:
     - id: b470af2f-1c60-4c78-a572-6a837ac6eb5e
       recordings:
-      - "5888c6e8-1101-4908-be4b-85ba5cc08622"
-      - "8a991813-dd74-4236-8cf5-f65b5d3c9a13"
-      - "b46d2499-ac36-4be9-be17-84f370e09c86"
+      - 5888c6e8-1101-4908-be4b-85ba5cc08622
+      - 8a991813-dd74-4236-8cf5-f65b5d3c9a13
+      - b46d2499-ac36-4be9-be17-84f370e09c86
       score: 0.9762329
     status: ok
   path: /data/Music/The Brian Jonestown Massacre/Spacegirl and Other Favorites [1993]/11 - Never, Ever.mp3
@@ -53,3 +53,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2003-05-27'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3qQjeOwc64WMWkpW1dfH1m
+    trackId: 3qQjeOwc64WMWkpW1dfH1m
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Never%2C%20Ever%21%22%20artist%3A%22The%20Brian%20Jonestown%20Massacre%22%20album%3A%22Spacegirl%20And%20Other%20Favourites%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/30uiS1n3uIGXJEYFR1GVDy
+              href: https://api.spotify.com/v1/artists/30uiS1n3uIGXJEYFR1GVDy
+              id: 30uiS1n3uIGXJEYFR1GVDy
+              name: The Brian Jonestown Massacre
+              type: artist
+              uri: spotify:artist:30uiS1n3uIGXJEYFR1GVDy
+            external_urls:
+              spotify: https://open.spotify.com/album/26AdudCj78NKv6du72sLMM
+            href: https://api.spotify.com/v1/albums/26AdudCj78NKv6du72sLMM
+            id: 26AdudCj78NKv6du72sLMM
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2732cbdee211d01cdbb534f8c2f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e022cbdee211d01cdbb534f8c2f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048512cbdee211d01cdbb534f8c2f
+            is_playable: true
+            name: Spacegirl And Other Favourites
+            release_date: '2008-06-09'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:26AdudCj78NKv6du72sLMM
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/30uiS1n3uIGXJEYFR1GVDy
+            href: https://api.spotify.com/v1/artists/30uiS1n3uIGXJEYFR1GVDy
+            id: 30uiS1n3uIGXJEYFR1GVDy
+            name: The Brian Jonestown Massacre
+            type: artist
+            uri: spotify:artist:30uiS1n3uIGXJEYFR1GVDy
+          disc_number: 1
+          duration_ms: 361480
+          explicit: false
+          external_ids:
+            isrc: GBSLX0810121
+          external_urls:
+            spotify: https://open.spotify.com/track/3qQjeOwc64WMWkpW1dfH1m
+          href: https://api.spotify.com/v1/tracks/3qQjeOwc64WMWkpW1dfH1m
+          id: 3qQjeOwc64WMWkpW1dfH1m
+          is_local: false
+          is_playable: true
+          name: Never, Ever!
+          track_number: 11
+          type: track
+          uri: spotify:track:3qQjeOwc64WMWkpW1dfH1m
+    isrc:

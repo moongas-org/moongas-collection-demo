@@ -13,12 +13,12 @@ mediaFileData:
     results:
     - id: fc634818-ef79-4bbf-9f08-36687b1fd768
       recordings:
-      - "78f5b5ee-5b6e-4d13-8745-040483bc09c6"
-      - "eb7bee15-550f-4c41-8381-47d4a1304f8d"
+      - 78f5b5ee-5b6e-4d13-8745-040483bc09c6
+      - eb7bee15-550f-4c41-8381-47d4a1304f8d
       score: 0.8959982
     - id: 0f727331-e76b-4647-8f3b-7ba6c2446bc8
       recordings:
-      - "eb7bee15-550f-4c41-8381-47d4a1304f8d"
+      - eb7bee15-550f-4c41-8381-47d4a1304f8d
       score: 0.82083994
     status: ok
   path: /data/Music/UK Decay/Pneumania, UK Decay - Split Single (Single) [1979]/UK Decay.mp3
@@ -49,3 +49,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2007'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6C8Wu8nlF1soOFOT1OSDU3
+    trackId: 6C8Wu8nlF1soOFOT1OSDU3
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22UK%20Decay%22%20artist%3A%22UK%20Decay%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6H5OWZM0OWKOogqFwxVAGg
+              href: https://api.spotify.com/v1/artists/6H5OWZM0OWKOogqFwxVAGg
+              id: 6H5OWZM0OWKOogqFwxVAGg
+              name: UK Decay
+              type: artist
+              uri: spotify:artist:6H5OWZM0OWKOogqFwxVAGg
+            external_urls:
+              spotify: https://open.spotify.com/album/4cAgTbADfrSf9OkVYRsv3Y
+            href: https://api.spotify.com/v1/albums/4cAgTbADfrSf9OkVYRsv3Y
+            id: 4cAgTbADfrSf9OkVYRsv3Y
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273734a51c8212924cd492793b2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02734a51c8212924cd492793b2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851734a51c8212924cd492793b2
+            is_playable: true
+            name: For Madmen Only
+            release_date: '2009-01-01'
+            release_date_precision: day
+            total_tracks: 19
+            type: album
+            uri: spotify:album:4cAgTbADfrSf9OkVYRsv3Y
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6H5OWZM0OWKOogqFwxVAGg
+            href: https://api.spotify.com/v1/artists/6H5OWZM0OWKOogqFwxVAGg
+            id: 6H5OWZM0OWKOogqFwxVAGg
+            name: UK Decay
+            type: artist
+            uri: spotify:artist:6H5OWZM0OWKOogqFwxVAGg
+          disc_number: 1
+          duration_ms: 299666
+          explicit: false
+          external_ids:
+            isrc: DEXO61917535
+          external_urls:
+            spotify: https://open.spotify.com/track/6C8Wu8nlF1soOFOT1OSDU3
+          href: https://api.spotify.com/v1/tracks/6C8Wu8nlF1soOFOT1OSDU3
+          id: 6C8Wu8nlF1soOFOT1OSDU3
+          is_local: false
+          is_playable: true
+          name: Unexpected Guest
+          track_number: 10
+          type: track
+          uri: spotify:track:6C8Wu8nlF1soOFOT1OSDU3
+    isrc:

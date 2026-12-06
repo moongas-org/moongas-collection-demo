@@ -15,3 +15,564 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2002'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6jZ1SNPuYqCqJsZhJlSGe1
+    trackId: 6jZ1SNPuYqCqJsZhJlSGe1
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=The%20Way%20You%20Do%20It%20%28dirty%29%20Little%20Brother&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=The%20Way%20You%20Do%20It%20%28dirty%29%20Little%20Brother&type=track
+        offset: 0
+        previous:
+        total: 1000
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0s9MrSopEoAn8JqwBipgdO
+              href: https://api.spotify.com/v1/artists/0s9MrSopEoAn8JqwBipgdO
+              id: 0s9MrSopEoAn8JqwBipgdO
+              name: Little Brother
+              type: artist
+              uri: spotify:artist:0s9MrSopEoAn8JqwBipgdO
+            external_urls:
+              spotify: https://open.spotify.com/album/3TCtnxxB0OSY5sRtYzpYGG
+            href: https://api.spotify.com/v1/albums/3TCtnxxB0OSY5sRtYzpYGG
+            id: 3TCtnxxB0OSY5sRtYzpYGG
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b365b2001cab3bbac86d074a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b365b2001cab3bbac86d074a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b365b2001cab3bbac86d074a
+            is_playable: true
+            name: The Listening
+            release_date: '2003-02-25'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:3TCtnxxB0OSY5sRtYzpYGG
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0s9MrSopEoAn8JqwBipgdO
+            href: https://api.spotify.com/v1/artists/0s9MrSopEoAn8JqwBipgdO
+            id: 0s9MrSopEoAn8JqwBipgdO
+            name: Little Brother
+            type: artist
+            uri: spotify:artist:0s9MrSopEoAn8JqwBipgdO
+          disc_number: 1
+          duration_ms: 272066
+          explicit: true
+          external_ids:
+            isrc: USUYG1402904
+          external_urls:
+            spotify: https://open.spotify.com/track/6jZ1SNPuYqCqJsZhJlSGe1
+          href: https://api.spotify.com/v1/tracks/6jZ1SNPuYqCqJsZhJlSGe1
+          id: 6jZ1SNPuYqCqJsZhJlSGe1
+          is_local: false
+          is_playable: true
+          name: The Way You Do It
+          track_number: 11
+          type: track
+          uri: spotify:track:6jZ1SNPuYqCqJsZhJlSGe1
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0s9MrSopEoAn8JqwBipgdO
+              href: https://api.spotify.com/v1/artists/0s9MrSopEoAn8JqwBipgdO
+              id: 0s9MrSopEoAn8JqwBipgdO
+              name: Little Brother
+              type: artist
+              uri: spotify:artist:0s9MrSopEoAn8JqwBipgdO
+            external_urls:
+              spotify: https://open.spotify.com/album/1amoRIjOnIdjpdCNYJsOwA
+            href: https://api.spotify.com/v1/albums/1amoRIjOnIdjpdCNYJsOwA
+            id: 1amoRIjOnIdjpdCNYJsOwA
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27328faee2ae3de4a7a707a0808
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0228faee2ae3de4a7a707a0808
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485128faee2ae3de4a7a707a0808
+            is_playable: true
+            name: The Chittlin' Circuit Circuit 1.5 (Deluxe Edition)
+            release_date: '2005-06-21'
+            release_date_precision: day
+            total_tracks: 21
+            type: album
+            uri: spotify:album:1amoRIjOnIdjpdCNYJsOwA
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0s9MrSopEoAn8JqwBipgdO
+            href: https://api.spotify.com/v1/artists/0s9MrSopEoAn8JqwBipgdO
+            id: 0s9MrSopEoAn8JqwBipgdO
+            name: Little Brother
+            type: artist
+            uri: spotify:artist:0s9MrSopEoAn8JqwBipgdO
+          disc_number: 1
+          duration_ms: 222026
+          explicit: true
+          external_ids:
+            isrc: USUYG1370924
+          external_urls:
+            spotify: https://open.spotify.com/track/29Ssagh7w5HdRr3IWjlhih
+          href: https://api.spotify.com/v1/tracks/29Ssagh7w5HdRr3IWjlhih
+          id: 29Ssagh7w5HdRr3IWjlhih
+          is_local: false
+          is_playable: true
+          name: The Way You Do It - Remix
+          track_number: 9
+          type: track
+          uri: spotify:track:29Ssagh7w5HdRr3IWjlhih
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0s9MrSopEoAn8JqwBipgdO
+              href: https://api.spotify.com/v1/artists/0s9MrSopEoAn8JqwBipgdO
+              id: 0s9MrSopEoAn8JqwBipgdO
+              name: Little Brother
+              type: artist
+              uri: spotify:artist:0s9MrSopEoAn8JqwBipgdO
+            external_urls:
+              spotify: https://open.spotify.com/album/6F8SWDwraNNuosAPM9KMDx
+            href: https://api.spotify.com/v1/albums/6F8SWDwraNNuosAPM9KMDx
+            id: 6F8SWDwraNNuosAPM9KMDx
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273beb420589a06dcf32228f476
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02beb420589a06dcf32228f476
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851beb420589a06dcf32228f476
+            is_playable: true
+            name: The Way You Do It/The Get Up
+            release_date: '2002-01-01'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:6F8SWDwraNNuosAPM9KMDx
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0s9MrSopEoAn8JqwBipgdO
+            href: https://api.spotify.com/v1/artists/0s9MrSopEoAn8JqwBipgdO
+            id: 0s9MrSopEoAn8JqwBipgdO
+            name: Little Brother
+            type: artist
+            uri: spotify:artist:0s9MrSopEoAn8JqwBipgdO
+          disc_number: 1
+          duration_ms: 235813
+          explicit: true
+          external_ids:
+            isrc: USUYG1407548
+          external_urls:
+            spotify: https://open.spotify.com/track/2iDV7B1nHaPW27wIKODyKG
+          href: https://api.spotify.com/v1/tracks/2iDV7B1nHaPW27wIKODyKG
+          id: 2iDV7B1nHaPW27wIKODyKG
+          is_local: false
+          is_playable: true
+          name: The Way You Do It
+          track_number: 2
+          type: track
+          uri: spotify:track:2iDV7B1nHaPW27wIKODyKG
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0s9MrSopEoAn8JqwBipgdO
+              href: https://api.spotify.com/v1/artists/0s9MrSopEoAn8JqwBipgdO
+              id: 0s9MrSopEoAn8JqwBipgdO
+              name: Little Brother
+              type: artist
+              uri: spotify:artist:0s9MrSopEoAn8JqwBipgdO
+            external_urls:
+              spotify: https://open.spotify.com/album/6a85jis68PZPgsMNr2PoXh
+            href: https://api.spotify.com/v1/albums/6a85jis68PZPgsMNr2PoXh
+            id: 6a85jis68PZPgsMNr2PoXh
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27369a500a3641c302c4ebdefec
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0269a500a3641c302c4ebdefec
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485169a500a3641c302c4ebdefec
+            is_playable: true
+            name: The Listening (Deluxe Edition)
+            release_date: '2003-02-25'
+            release_date_precision: day
+            total_tracks: 43
+            type: album
+            uri: spotify:album:6a85jis68PZPgsMNr2PoXh
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0s9MrSopEoAn8JqwBipgdO
+            href: https://api.spotify.com/v1/artists/0s9MrSopEoAn8JqwBipgdO
+            id: 0s9MrSopEoAn8JqwBipgdO
+            name: Little Brother
+            type: artist
+            uri: spotify:artist:0s9MrSopEoAn8JqwBipgdO
+          disc_number: 1
+          duration_ms: 272066
+          explicit: true
+          external_ids:
+            isrc: USUYG1402904
+          external_urls:
+            spotify: https://open.spotify.com/track/2K1egclbZdZMjtxXswQznk
+          href: https://api.spotify.com/v1/tracks/2K1egclbZdZMjtxXswQznk
+          id: 2K1egclbZdZMjtxXswQznk
+          is_local: false
+          is_playable: true
+          name: The Way You Do It
+          track_number: 11
+          type: track
+          uri: spotify:track:2K1egclbZdZMjtxXswQznk
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2gsggkzM5R49q6jpPvazou
+              href: https://api.spotify.com/v1/artists/2gsggkzM5R49q6jpPvazou
+              id: 2gsggkzM5R49q6jpPvazou
+              name: Jessie J
+              type: artist
+              uri: spotify:artist:2gsggkzM5R49q6jpPvazou
+            external_urls:
+              spotify: https://open.spotify.com/album/0FQIdb4PLexlIf7cGrsf2b
+            href: https://api.spotify.com/v1/albums/0FQIdb4PLexlIf7cGrsf2b
+            id: 0FQIdb4PLexlIf7cGrsf2b
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733b7656c684e66399ca7fd29a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023b7656c684e66399ca7fd29a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513b7656c684e66399ca7fd29a
+            is_playable: true
+            name: Who You Are (Deluxe Edition)
+            release_date: '2011-01-01'
+            release_date_precision: day
+            total_tracks: 19
+            type: album
+            uri: spotify:album:0FQIdb4PLexlIf7cGrsf2b
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2gsggkzM5R49q6jpPvazou
+            href: https://api.spotify.com/v1/artists/2gsggkzM5R49q6jpPvazou
+            id: 2gsggkzM5R49q6jpPvazou
+            name: Jessie J
+            type: artist
+            uri: spotify:artist:2gsggkzM5R49q6jpPvazou
+          disc_number: 1
+          duration_ms: 195240
+          explicit: true
+          external_ids:
+            isrc: USUM71027808
+          external_urls:
+            spotify: https://open.spotify.com/track/0TtDAc8rXQPjkj1HLK5va6
+          href: https://api.spotify.com/v1/tracks/0TtDAc8rXQPjkj1HLK5va6
+          id: 0TtDAc8rXQPjkj1HLK5va6
+          is_local: false
+          is_playable: true
+          name: Do It Like A Dude
+          track_number: 8
+          type: track
+          uri: spotify:track:0TtDAc8rXQPjkj1HLK5va6
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/66W9LaWS0DPdL7Sz8iYGYe
+              href: https://api.spotify.com/v1/artists/66W9LaWS0DPdL7Sz8iYGYe
+              id: 66W9LaWS0DPdL7Sz8iYGYe
+              name: JP Saxe
+              type: artist
+              uri: spotify:artist:66W9LaWS0DPdL7Sz8iYGYe
+            external_urls:
+              spotify: https://open.spotify.com/album/39VxwsWPa8KvcM8tIdKtp6
+            href: https://api.spotify.com/v1/albums/39VxwsWPa8KvcM8tIdKtp6
+            id: 39VxwsWPa8KvcM8tIdKtp6
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273be3d9947f970174a9ac24544
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02be3d9947f970174a9ac24544
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851be3d9947f970174a9ac24544
+            is_playable: true
+            name: Hey Stupid, I Love You
+            release_date: '2020-06-25'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:39VxwsWPa8KvcM8tIdKtp6
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/66W9LaWS0DPdL7Sz8iYGYe
+            href: https://api.spotify.com/v1/artists/66W9LaWS0DPdL7Sz8iYGYe
+            id: 66W9LaWS0DPdL7Sz8iYGYe
+            name: JP Saxe
+            type: artist
+            uri: spotify:artist:66W9LaWS0DPdL7Sz8iYGYe
+          disc_number: 1
+          duration_ms: 181000
+          explicit: false
+          external_ids:
+            isrc: USQX92002635
+          external_urls:
+            spotify: https://open.spotify.com/track/5inDa3sWj8zqJBOdj7Bjqc
+          href: https://api.spotify.com/v1/tracks/5inDa3sWj8zqJBOdj7Bjqc
+          id: 5inDa3sWj8zqJBOdj7Bjqc
+          is_local: false
+          is_playable: true
+          name: Hey Stupid, I Love You
+          track_number: 1
+          type: track
+          uri: spotify:track:5inDa3sWj8zqJBOdj7Bjqc
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/38C8DlknCTvXM8D1hSCjBP
+              href: https://api.spotify.com/v1/artists/38C8DlknCTvXM8D1hSCjBP
+              id: 38C8DlknCTvXM8D1hSCjBP
+              name: Lennie Rayen
+              type: artist
+              uri: spotify:artist:38C8DlknCTvXM8D1hSCjBP
+            external_urls:
+              spotify: https://open.spotify.com/album/1qtek4ncBDO5HYjOrbUTbX
+            href: https://api.spotify.com/v1/albums/1qtek4ncBDO5HYjOrbUTbX
+            id: 1qtek4ncBDO5HYjOrbUTbX
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27303e83b8bc2716726c760e09b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0203e83b8bc2716726c760e09b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485103e83b8bc2716726c760e09b
+            is_playable: true
+            name: Like You Do
+            release_date: '2021-07-23'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:1qtek4ncBDO5HYjOrbUTbX
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/38C8DlknCTvXM8D1hSCjBP
+            href: https://api.spotify.com/v1/artists/38C8DlknCTvXM8D1hSCjBP
+            id: 38C8DlknCTvXM8D1hSCjBP
+            name: Lennie Rayen
+            type: artist
+            uri: spotify:artist:38C8DlknCTvXM8D1hSCjBP
+          disc_number: 1
+          duration_ms: 235172
+          explicit: false
+          external_ids:
+            isrc: ushm82118531
+          external_urls:
+            spotify: https://open.spotify.com/track/6bpWedLJqI8q0xMqJT88HP
+          href: https://api.spotify.com/v1/tracks/6bpWedLJqI8q0xMqJT88HP
+          id: 6bpWedLJqI8q0xMqJT88HP
+          is_local: false
+          is_playable: true
+          name: Like You Do
+          track_number: 1
+          type: track
+          uri: spotify:track:6bpWedLJqI8q0xMqJT88HP
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/63wjoROpeh5f11Qm93UiJ1
+              href: https://api.spotify.com/v1/artists/63wjoROpeh5f11Qm93UiJ1
+              id: 63wjoROpeh5f11Qm93UiJ1
+              name: Keri Hilson
+              type: artist
+              uri: spotify:artist:63wjoROpeh5f11Qm93UiJ1
+            external_urls:
+              spotify: https://open.spotify.com/album/4FdIO8yB9bNtcWlRcStXvZ
+            href: https://api.spotify.com/v1/albums/4FdIO8yB9bNtcWlRcStXvZ
+            id: 4FdIO8yB9bNtcWlRcStXvZ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737cee1418480bc213ffca6b05
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027cee1418480bc213ffca6b05
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517cee1418480bc213ffca6b05
+            is_playable: true
+            name: In A Perfect World...
+            release_date: '2009-01-01'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:4FdIO8yB9bNtcWlRcStXvZ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/63wjoROpeh5f11Qm93UiJ1
+            href: https://api.spotify.com/v1/artists/63wjoROpeh5f11Qm93UiJ1
+            id: 63wjoROpeh5f11Qm93UiJ1
+            name: Keri Hilson
+            type: artist
+            uri: spotify:artist:63wjoROpeh5f11Qm93UiJ1
+          - external_urls:
+              spotify: https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865
+            href: https://api.spotify.com/v1/artists/55Aa2cqylxrFIXC767Z865
+            id: 55Aa2cqylxrFIXC767Z865
+            name: Lil Wayne
+            type: artist
+            uri: spotify:artist:55Aa2cqylxrFIXC767Z865
+          disc_number: 1
+          duration_ms: 247800
+          explicit: false
+          external_ids:
+            isrc: USUM70849547
+          external_urls:
+            spotify: https://open.spotify.com/track/1jEtDqwYCKpR0mlrMrrITx
+          href: https://api.spotify.com/v1/tracks/1jEtDqwYCKpR0mlrMrrITx
+          id: 1jEtDqwYCKpR0mlrMrrITx
+          is_local: false
+          is_playable: true
+          name: Turnin Me On - Original Clean
+          track_number: 2
+          type: track
+          uri: spotify:track:1jEtDqwYCKpR0mlrMrrITx
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5TDUXxLBWChlnAtGOdwtmQ
+              href: https://api.spotify.com/v1/artists/5TDUXxLBWChlnAtGOdwtmQ
+              id: 5TDUXxLBWChlnAtGOdwtmQ
+              name: Shubel
+              type: artist
+              uri: spotify:artist:5TDUXxLBWChlnAtGOdwtmQ
+            external_urls:
+              spotify: https://open.spotify.com/album/12vHKoIuYJGM3y4tawzbRS
+            href: https://api.spotify.com/v1/albums/12vHKoIuYJGM3y4tawzbRS
+            id: 12vHKoIuYJGM3y4tawzbRS
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d82656fa961b3ca4324b03ad
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d82656fa961b3ca4324b03ad
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d82656fa961b3ca4324b03ad
+            is_playable: true
+            name: Komole
+            release_date: '2020-09-02'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:12vHKoIuYJGM3y4tawzbRS
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5TDUXxLBWChlnAtGOdwtmQ
+            href: https://api.spotify.com/v1/artists/5TDUXxLBWChlnAtGOdwtmQ
+            id: 5TDUXxLBWChlnAtGOdwtmQ
+            name: Shubel
+            type: artist
+            uri: spotify:artist:5TDUXxLBWChlnAtGOdwtmQ
+          disc_number: 1
+          duration_ms: 180035
+          explicit: false
+          external_ids:
+            isrc: QZK6L2064536
+          external_urls:
+            spotify: https://open.spotify.com/track/7qRb2uYwjrVV5Ld8IJ6m7S
+          href: https://api.spotify.com/v1/tracks/7qRb2uYwjrVV5Ld8IJ6m7S
+          id: 7qRb2uYwjrVV5Ld8IJ6m7S
+          is_local: false
+          is_playable: true
+          name: Komole
+          track_number: 1
+          type: track
+          uri: spotify:track:7qRb2uYwjrVV5Ld8IJ6m7S
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2NW8Cm3B8JBOnaoTot9dES
+              href: https://api.spotify.com/v1/artists/2NW8Cm3B8JBOnaoTot9dES
+              id: 2NW8Cm3B8JBOnaoTot9dES
+              name: Somto O'laker
+              type: artist
+              uri: spotify:artist:2NW8Cm3B8JBOnaoTot9dES
+            external_urls:
+              spotify: https://open.spotify.com/album/3Ns7qVNnFBzCQWFTDQFQJz
+            href: https://api.spotify.com/v1/albums/3Ns7qVNnFBzCQWFTDQFQJz
+            id: 3Ns7qVNnFBzCQWFTDQFQJz
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734fef5164c618bfc9bf44583e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024fef5164c618bfc9bf44583e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514fef5164c618bfc9bf44583e
+            is_playable: true
+            name: Lady
+            release_date: '2024-06-25'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:3Ns7qVNnFBzCQWFTDQFQJz
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2NW8Cm3B8JBOnaoTot9dES
+            href: https://api.spotify.com/v1/artists/2NW8Cm3B8JBOnaoTot9dES
+            id: 2NW8Cm3B8JBOnaoTot9dES
+            name: Somto O'laker
+            type: artist
+            uri: spotify:artist:2NW8Cm3B8JBOnaoTot9dES
+          disc_number: 1
+          duration_ms: 150588
+          explicit: false
+          external_ids:
+            isrc: UK43Q2494730
+          external_urls:
+            spotify: https://open.spotify.com/track/2FWlWVMhwUPve7P69QkEEn
+          href: https://api.spotify.com/v1/tracks/2FWlWVMhwUPve7P69QkEEn
+          id: 2FWlWVMhwUPve7P69QkEEn
+          is_local: false
+          is_playable: true
+          name: Lady
+          track_number: 1
+          type: track
+          uri: spotify:track:2FWlWVMhwUPve7P69QkEEn
+    isrc:

@@ -13,12 +13,12 @@ mediaFileData:
     results:
     - id: b5ea7cfc-0f18-4e43-acd0-89dba10fbaaf
       recordings:
-      - "cd481bee-bd18-446c-ad43-740c050bc66a"
+      - cd481bee-bd18-446c-ad43-740c050bc66a
       score: 0.9823642
     - id: f6a58b82-6236-482b-b7a6-4f9dad967d1f
       recordings:
-      - "4dbf4096-191b-4a18-84b1-4e99af744707"
-      - "cd481bee-bd18-446c-ad43-740c050bc66a"
+      - 4dbf4096-191b-4a18-84b1-4e99af744707
+      - cd481bee-bd18-446c-ad43-740c050bc66a
       score: 0.97148603
     status: ok
   path: /data/Music/Red Hot Chili Peppers/Out In LA [2004]/04 Behind The Sun (Ben Grosse Remix).mp3
@@ -49,3 +49,571 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1994'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3zdwufbi1yI6ponXozBOv5
+    trackId: 3zdwufbi1yI6ponXozBOv5
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=Behind%20The%20Sun%20%28Ben%20Grosse%20Remix%29%20Red%20Hot%20Chili%20Peppers&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=Behind%20The%20Sun%20%28Ben%20Grosse%20Remix%29%20Red%20Hot%20Chili%20Peppers&type=track
+        offset: 0
+        previous:
+        total: 18
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/7dIsfCWVbZ0cnBK0HyaP6O
+            href: https://api.spotify.com/v1/albums/7dIsfCWVbZ0cnBK0HyaP6O
+            id: 7dIsfCWVbZ0cnBK0HyaP6O
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734d25f6c694e9b96c2a1e6699
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024d25f6c694e9b96c2a1e6699
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514d25f6c694e9b96c2a1e6699
+            is_playable: true
+            name: The Uplift Mofo Party Plan
+            release_date: '1987'
+            release_date_precision: year
+            total_tracks: 12
+            type: album
+            uri: spotify:album:7dIsfCWVbZ0cnBK0HyaP6O
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 280933
+          explicit: false
+          external_ids:
+            isrc: USEM30200289
+          external_urls:
+            spotify: https://open.spotify.com/track/3zdwufbi1yI6ponXozBOv5
+          href: https://api.spotify.com/v1/tracks/3zdwufbi1yI6ponXozBOv5
+          id: 3zdwufbi1yI6ponXozBOv5
+          is_local: false
+          is_playable: true
+          name: Behind The Sun - 2003 Remaster
+          track_number: 6
+          type: track
+          uri: spotify:track:3zdwufbi1yI6ponXozBOv5
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/1wQbOBp1HBPsPOXxTgdgzf
+            href: https://api.spotify.com/v1/albums/1wQbOBp1HBPsPOXxTgdgzf
+            id: 1wQbOBp1HBPsPOXxTgdgzf
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273fe8a62aa460a54820dd2b95b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02fe8a62aa460a54820dd2b95b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851fe8a62aa460a54820dd2b95b
+            is_playable: true
+            name: The Uplift Mofo Party Plan
+            release_date: '1987-09-29'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:1wQbOBp1HBPsPOXxTgdgzf
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 280933
+          explicit: false
+          external_ids:
+            isrc: USEM30200289
+          external_urls:
+            spotify: https://open.spotify.com/track/3J0coCKJjtFGiEn3X069uI
+          href: https://api.spotify.com/v1/tracks/3J0coCKJjtFGiEn3X069uI
+          id: 3J0coCKJjtFGiEn3X069uI
+          is_local: false
+          is_playable: true
+          name: Behind The Sun - 2003 Remaster
+          track_number: 6
+          type: track
+          uri: spotify:track:3J0coCKJjtFGiEn3X069uI
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/40Yq4vzPs9VNUrIBG5Jr2i
+              href: https://api.spotify.com/v1/artists/40Yq4vzPs9VNUrIBG5Jr2i
+              id: 40Yq4vzPs9VNUrIBG5Jr2i
+              name: The Smashing Pumpkins
+              type: artist
+              uri: spotify:artist:40Yq4vzPs9VNUrIBG5Jr2i
+            external_urls:
+              spotify: https://open.spotify.com/album/4ER7jVHX7ReeKbsvDqQVrb
+            href: https://api.spotify.com/v1/albums/4ER7jVHX7ReeKbsvDqQVrb
+            id: 4ER7jVHX7ReeKbsvDqQVrb
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e033c01b5e6d74b41b8b1289
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e033c01b5e6d74b41b8b1289
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e033c01b5e6d74b41b8b1289
+            is_playable: true
+            name: The Interview
+            release_date: '2010-08-23'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:4ER7jVHX7ReeKbsvDqQVrb
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/40Yq4vzPs9VNUrIBG5Jr2i
+            href: https://api.spotify.com/v1/artists/40Yq4vzPs9VNUrIBG5Jr2i
+            id: 40Yq4vzPs9VNUrIBG5Jr2i
+            name: The Smashing Pumpkins
+            type: artist
+            uri: spotify:artist:40Yq4vzPs9VNUrIBG5Jr2i
+          disc_number: 1
+          duration_ms: 2749933
+          explicit: false
+          external_ids:
+            isrc: GB4FJ0909935
+          external_urls:
+            spotify: https://open.spotify.com/track/1vd6RAAMj6SZyXFKtsW2jl
+          href: https://api.spotify.com/v1/tracks/1vd6RAAMj6SZyXFKtsW2jl
+          id: 1vd6RAAMj6SZyXFKtsW2jl
+          is_local: false
+          is_playable: true
+          name: The Interview
+          track_number: 1
+          type: track
+          uri: spotify:track:1vd6RAAMj6SZyXFKtsW2jl
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/53tvjWbVNZKd3CvpENkzOC
+            href: https://api.spotify.com/v1/albums/53tvjWbVNZKd3CvpENkzOC
+            id: 53tvjWbVNZKd3CvpENkzOC
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735590b4ee88187cb06a5b102d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025590b4ee88187cb06a5b102d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515590b4ee88187cb06a5b102d
+            is_playable: true
+            name: Greatest Hits
+            release_date: '2003-11-18'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:53tvjWbVNZKd3CvpENkzOC
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 265506
+          explicit: false
+          external_ids:
+            isrc: USWB19901576
+          external_urls:
+            spotify: https://open.spotify.com/track/23NPGXlSaIqWzvxIRhM2oG
+          href: https://api.spotify.com/v1/tracks/23NPGXlSaIqWzvxIRhM2oG
+          id: 23NPGXlSaIqWzvxIRhM2oG
+          is_local: false
+          is_playable: true
+          name: Under the Bridge
+          track_number: 1
+          type: track
+          uri: spotify:track:23NPGXlSaIqWzvxIRhM2oG
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/1DCI2yWmV4UI7Aga71yx9B
+            href: https://api.spotify.com/v1/albums/1DCI2yWmV4UI7Aga71yx9B
+            id: 1DCI2yWmV4UI7Aga71yx9B
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e7957730bc48a85ee53657fd
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e7957730bc48a85ee53657fd
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e7957730bc48a85ee53657fd
+            is_playable: true
+            name: Blood Sugar Sex Magik
+            release_date: '1991-09-24'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:1DCI2yWmV4UI7Aga71yx9B
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 264306
+          explicit: false
+          external_ids:
+            isrc: USWB19901576
+          external_urls:
+            spotify: https://open.spotify.com/track/5PclxRY6shIQzSKxxbdZso
+          href: https://api.spotify.com/v1/tracks/5PclxRY6shIQzSKxxbdZso
+          id: 5PclxRY6shIQzSKxxbdZso
+          is_local: false
+          is_playable: true
+          name: Under the Bridge
+          track_number: 11
+          type: track
+          uri: spotify:track:5PclxRY6shIQzSKxxbdZso
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7asXjmWh1IOKbuCwtfkaoR
+              href: https://api.spotify.com/v1/artists/7asXjmWh1IOKbuCwtfkaoR
+              id: 7asXjmWh1IOKbuCwtfkaoR
+              name: BruddahDaBoss
+              type: artist
+              uri: spotify:artist:7asXjmWh1IOKbuCwtfkaoR
+            external_urls:
+              spotify: https://open.spotify.com/album/3rNcuJ9nZwFzlr5JrYh5UX
+            href: https://api.spotify.com/v1/albums/3rNcuJ9nZwFzlr5JrYh5UX
+            id: 3rNcuJ9nZwFzlr5JrYh5UX
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27321966379879b6297306a88d0
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0221966379879b6297306a88d0
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485121966379879b6297306a88d0
+            is_playable: true
+            name: The Hills Possess Value
+            release_date: '2025-03-24'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:3rNcuJ9nZwFzlr5JrYh5UX
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7asXjmWh1IOKbuCwtfkaoR
+            href: https://api.spotify.com/v1/artists/7asXjmWh1IOKbuCwtfkaoR
+            id: 7asXjmWh1IOKbuCwtfkaoR
+            name: BruddahDaBoss
+            type: artist
+            uri: spotify:artist:7asXjmWh1IOKbuCwtfkaoR
+          disc_number: 1
+          duration_ms: 331531
+          explicit: true
+          external_ids:
+            isrc: QZK6P2555933
+          external_urls:
+            spotify: https://open.spotify.com/track/41Z0CdfBIt3ZzkEufB2xRD
+          href: https://api.spotify.com/v1/tracks/41Z0CdfBIt3ZzkEufB2xRD
+          id: 41Z0CdfBIt3ZzkEufB2xRD
+          is_local: false
+          is_playable: true
+          name: Hot
+          track_number: 2
+          type: track
+          uri: spotify:track:41Z0CdfBIt3ZzkEufB2xRD
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2bwR166mSJEJrYJqfyust3
+              href: https://api.spotify.com/v1/artists/2bwR166mSJEJrYJqfyust3
+              id: 2bwR166mSJEJrYJqfyust3
+              name: Keith Murray
+              type: artist
+              uri: spotify:artist:2bwR166mSJEJrYJqfyust3
+            external_urls:
+              spotify: https://open.spotify.com/album/0HBTT6y7teDfa7bltjj1IQ
+            href: https://api.spotify.com/v1/albums/0HBTT6y7teDfa7bltjj1IQ
+            id: 0HBTT6y7teDfa7bltjj1IQ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27362975077bbbb640ed58a23f7
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0262975077bbbb640ed58a23f7
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485162975077bbbb640ed58a23f7
+            is_playable: true
+            name: Enigma
+            release_date: '1996-11-26'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:0HBTT6y7teDfa7bltjj1IQ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2bwR166mSJEJrYJqfyust3
+            href: https://api.spotify.com/v1/artists/2bwR166mSJEJrYJqfyust3
+            id: 2bwR166mSJEJrYJqfyust3
+            name: Keith Murray
+            type: artist
+            uri: spotify:artist:2bwR166mSJEJrYJqfyust3
+          disc_number: 1
+          duration_ms: 222600
+          explicit: true
+          external_ids:
+            isrc: USJI10400228
+          external_urls:
+            spotify: https://open.spotify.com/track/5LJAqwhFVxvjbwlwOrtQyb
+          href: https://api.spotify.com/v1/tracks/5LJAqwhFVxvjbwlwOrtQyb
+          id: 5LJAqwhFVxvjbwlwOrtQyb
+          is_local: false
+          is_playable: true
+          name: Call My Name
+          track_number: 2
+          type: track
+          uri: spotify:track:5LJAqwhFVxvjbwlwOrtQyb
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7FOsYNFcjBDcXWcR6fmBms
+              href: https://api.spotify.com/v1/artists/7FOsYNFcjBDcXWcR6fmBms
+              id: 7FOsYNFcjBDcXWcR6fmBms
+              name: Showtym
+              type: artist
+              uri: spotify:artist:7FOsYNFcjBDcXWcR6fmBms
+            external_urls:
+              spotify: https://open.spotify.com/album/4K1NcyR5WP7fBbBFHwqVcD
+            href: https://api.spotify.com/v1/albums/4K1NcyR5WP7fBbBFHwqVcD
+            id: 4K1NcyR5WP7fBbBFHwqVcD
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731f1887ce6fba981818055ace
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021f1887ce6fba981818055ace
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511f1887ce6fba981818055ace
+            is_playable: true
+            name: It Only Gets Better
+            release_date: '2019-11-03'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:4K1NcyR5WP7fBbBFHwqVcD
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7FOsYNFcjBDcXWcR6fmBms
+            href: https://api.spotify.com/v1/artists/7FOsYNFcjBDcXWcR6fmBms
+            id: 7FOsYNFcjBDcXWcR6fmBms
+            name: Showtym
+            type: artist
+            uri: spotify:artist:7FOsYNFcjBDcXWcR6fmBms
+          disc_number: 1
+          duration_ms: 165302
+          explicit: true
+          external_ids:
+            isrc: QZHN81997957
+          external_urls:
+            spotify: https://open.spotify.com/track/3XOr30jLrRev1w9n0NhPTx
+          href: https://api.spotify.com/v1/tracks/3XOr30jLrRev1w9n0NhPTx
+          id: 3XOr30jLrRev1w9n0NhPTx
+          is_local: false
+          is_playable: true
+          name: Play Wit the Bands
+          track_number: 5
+          type: track
+          uri: spotify:track:3XOr30jLrRev1w9n0NhPTx
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6ZR1C9CIu3qdRoBPaRCwfy
+              href: https://api.spotify.com/v1/artists/6ZR1C9CIu3qdRoBPaRCwfy
+              id: 6ZR1C9CIu3qdRoBPaRCwfy
+              name: MASTERPIECE
+              type: artist
+              uri: spotify:artist:6ZR1C9CIu3qdRoBPaRCwfy
+            external_urls:
+              spotify: https://open.spotify.com/album/4BaDnqj2lVn628Ng8T7jkT
+            href: https://api.spotify.com/v1/albums/4BaDnqj2lVn628Ng8T7jkT
+            id: 4BaDnqj2lVn628Ng8T7jkT
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ad70c91ca4d7caa27c9bb7b6
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ad70c91ca4d7caa27c9bb7b6
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ad70c91ca4d7caa27c9bb7b6
+            is_playable: true
+            name: Summer Long
+            release_date: '2025-08-22'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:4BaDnqj2lVn628Ng8T7jkT
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6ZR1C9CIu3qdRoBPaRCwfy
+            href: https://api.spotify.com/v1/artists/6ZR1C9CIu3qdRoBPaRCwfy
+            id: 6ZR1C9CIu3qdRoBPaRCwfy
+            name: MASTERPIECE
+            type: artist
+            uri: spotify:artist:6ZR1C9CIu3qdRoBPaRCwfy
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4kk61PsY9cErQ3mlcolWNS
+            href: https://api.spotify.com/v1/artists/4kk61PsY9cErQ3mlcolWNS
+            id: 4kk61PsY9cErQ3mlcolWNS
+            name: DRIEL
+            type: artist
+            uri: spotify:artist:4kk61PsY9cErQ3mlcolWNS
+          - external_urls:
+              spotify: https://open.spotify.com/artist/68MIvpYOOBeAB82rlt5K7R
+            href: https://api.spotify.com/v1/artists/68MIvpYOOBeAB82rlt5K7R
+            id: 68MIvpYOOBeAB82rlt5K7R
+            name: Xaje
+            type: artist
+            uri: spotify:artist:68MIvpYOOBeAB82rlt5K7R
+          disc_number: 1
+          duration_ms: 135424
+          explicit: false
+          external_ids:
+            isrc: GB4FJ0909935
+          external_urls:
+            spotify: https://open.spotify.com/track/56DqIsrDZzhULt30k4Y4JY
+          href: https://api.spotify.com/v1/tracks/56DqIsrDZzhULt30k4Y4JY
+          id: 56DqIsrDZzhULt30k4Y4JY
+          is_local: false
+          is_playable: true
+          name: Summer Long
+          track_number: 1
+          type: track
+          uri: spotify:track:56DqIsrDZzhULt30k4Y4JY
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/06zf4M4XMfFPkwK7H0zRFz
+              href: https://api.spotify.com/v1/artists/06zf4M4XMfFPkwK7H0zRFz
+              id: 06zf4M4XMfFPkwK7H0zRFz
+              name: MC Apollo
+              type: artist
+              uri: spotify:artist:06zf4M4XMfFPkwK7H0zRFz
+            external_urls:
+              spotify: https://open.spotify.com/album/14WXld517M2ETqfuZ3jKmJ
+            href: https://api.spotify.com/v1/albums/14WXld517M2ETqfuZ3jKmJ
+            id: 14WXld517M2ETqfuZ3jKmJ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27386f2597a7b000d444f6baac2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0286f2597a7b000d444f6baac2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485186f2597a7b000d444f6baac2
+            is_playable: true
+            name: Funky revival
+            release_date: '2026-04-01'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:14WXld517M2ETqfuZ3jKmJ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/06zf4M4XMfFPkwK7H0zRFz
+            href: https://api.spotify.com/v1/artists/06zf4M4XMfFPkwK7H0zRFz
+            id: 06zf4M4XMfFPkwK7H0zRFz
+            name: MC Apollo
+            type: artist
+            uri: spotify:artist:06zf4M4XMfFPkwK7H0zRFz
+          disc_number: 1
+          duration_ms: 210834
+          explicit: false
+          external_ids:
+            isrc: QT6Y22531419
+          external_urls:
+            spotify: https://open.spotify.com/track/05yRcLsAnmGBcvfFs1fSRK
+          href: https://api.spotify.com/v1/tracks/05yRcLsAnmGBcvfFs1fSRK
+          id: 05yRcLsAnmGBcvfFs1fSRK
+          is_local: false
+          is_playable: true
+          name: Funky revival
+          track_number: 1
+          type: track
+          uri: spotify:track:05yRcLsAnmGBcvfFs1fSRK
+    isrc:

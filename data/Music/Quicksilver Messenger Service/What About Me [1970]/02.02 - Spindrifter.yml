@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 8d7fee93-2f0e-4648-a49c-f6ad437736aa
       recordings:
-      - "e292a85b-59b2-42c5-a8c8-4174be6324b4"
+      - e292a85b-59b2-42c5-a8c8-4174be6324b4
       score: 0.9933742
     status: ok
   path: /data/Music/Quicksilver Messenger Service/What About Me [1970]/02.02 - Spindrifter.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2026-05-29'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6busJ5UjXp5W2LhG3oL9xl
+    trackId: 6busJ5UjXp5W2LhG3oL9xl
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Spindrifter%22%20artist%3A%22Quicksilver%20Messenger%20Service%22%20album%3A%22What%20About%20Me%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7DCnwoFMqGN6eZULdcLZeL
+              href: https://api.spotify.com/v1/artists/7DCnwoFMqGN6eZULdcLZeL
+              id: 7DCnwoFMqGN6eZULdcLZeL
+              name: Quicksilver Messenger Service
+              type: artist
+              uri: spotify:artist:7DCnwoFMqGN6eZULdcLZeL
+            external_urls:
+              spotify: https://open.spotify.com/album/2rsN4oAkX8UBTSPr9BRpuK
+            href: https://api.spotify.com/v1/albums/2rsN4oAkX8UBTSPr9BRpuK
+            id: 2rsN4oAkX8UBTSPr9BRpuK
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27387c9100fa895d2bf1eada9f6
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0287c9100fa895d2bf1eada9f6
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485187c9100fa895d2bf1eada9f6
+            is_playable: true
+            name: What About Me
+            release_date: '1970-12-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:2rsN4oAkX8UBTSPr9BRpuK
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7DCnwoFMqGN6eZULdcLZeL
+            href: https://api.spotify.com/v1/artists/7DCnwoFMqGN6eZULdcLZeL
+            id: 7DCnwoFMqGN6eZULdcLZeL
+            name: Quicksilver Messenger Service
+            type: artist
+            uri: spotify:artist:7DCnwoFMqGN6eZULdcLZeL
+          disc_number: 1
+          duration_ms: 275306
+          explicit: false
+          external_ids:
+            isrc: USCA20802691
+          external_urls:
+            spotify: https://open.spotify.com/track/6busJ5UjXp5W2LhG3oL9xl
+          href: https://api.spotify.com/v1/tracks/6busJ5UjXp5W2LhG3oL9xl
+          id: 6busJ5UjXp5W2LhG3oL9xl
+          is_local: false
+          is_playable: true
+          name: Spindrifter
+          track_number: 7
+          type: track
+          uri: spotify:track:6busJ5UjXp5W2LhG3oL9xl
+    isrc:

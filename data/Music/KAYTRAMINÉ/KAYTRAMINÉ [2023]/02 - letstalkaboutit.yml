@@ -16,3 +16,106 @@ trackIdData:
       firstReleaseDate: '2023-05-19'
       isrcs:
       - QZLBC2309366
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3LSk8X1vRPoqQZsWWP3odZ
+    trackId: 3LSk8X1vRPoqQZsWWP3odZ
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AQZLBC2309366&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5oifjQw72WO7Jut07fVWMy
+              href: https://api.spotify.com/v1/artists/5oifjQw72WO7Jut07fVWMy
+              id: 5oifjQw72WO7Jut07fVWMy
+              name: KAYTRAMINÉ
+              type: artist
+              uri: spotify:artist:5oifjQw72WO7Jut07fVWMy
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3Gm5F95VdRxW3mqCn8RPBJ
+              href: https://api.spotify.com/v1/artists/3Gm5F95VdRxW3mqCn8RPBJ
+              id: 3Gm5F95VdRxW3mqCn8RPBJ
+              name: Aminé
+              type: artist
+              uri: spotify:artist:3Gm5F95VdRxW3mqCn8RPBJ
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6qgnBH6iDM91ipVXv28OMu
+              href: https://api.spotify.com/v1/artists/6qgnBH6iDM91ipVXv28OMu
+              id: 6qgnBH6iDM91ipVXv28OMu
+              name: KAYTRANADA
+              type: artist
+              uri: spotify:artist:6qgnBH6iDM91ipVXv28OMu
+            external_urls:
+              spotify: https://open.spotify.com/album/0iAbMGXKXGfmtmneJrsNcl
+            href: https://api.spotify.com/v1/albums/0iAbMGXKXGfmtmneJrsNcl
+            id: 0iAbMGXKXGfmtmneJrsNcl
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27359a76b58fa95e166986866e7
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0259a76b58fa95e166986866e7
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485159a76b58fa95e166986866e7
+            is_playable: true
+            name: KAYTRAMINÉ
+            release_date: '2023-05-19'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:0iAbMGXKXGfmtmneJrsNcl
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5oifjQw72WO7Jut07fVWMy
+            href: https://api.spotify.com/v1/artists/5oifjQw72WO7Jut07fVWMy
+            id: 5oifjQw72WO7Jut07fVWMy
+            name: KAYTRAMINÉ
+            type: artist
+            uri: spotify:artist:5oifjQw72WO7Jut07fVWMy
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3Gm5F95VdRxW3mqCn8RPBJ
+            href: https://api.spotify.com/v1/artists/3Gm5F95VdRxW3mqCn8RPBJ
+            id: 3Gm5F95VdRxW3mqCn8RPBJ
+            name: Aminé
+            type: artist
+            uri: spotify:artist:3Gm5F95VdRxW3mqCn8RPBJ
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6qgnBH6iDM91ipVXv28OMu
+            href: https://api.spotify.com/v1/artists/6qgnBH6iDM91ipVXv28OMu
+            id: 6qgnBH6iDM91ipVXv28OMu
+            name: KAYTRANADA
+            type: artist
+            uri: spotify:artist:6qgnBH6iDM91ipVXv28OMu
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0Y4inQK6OespitzD6ijMwb
+            href: https://api.spotify.com/v1/artists/0Y4inQK6OespitzD6ijMwb
+            id: 0Y4inQK6OespitzD6ijMwb
+            name: Freddie Gibbs
+            type: artist
+            uri: spotify:artist:0Y4inQK6OespitzD6ijMwb
+          disc_number: 1
+          duration_ms: 166994
+          explicit: true
+          external_ids:
+            isrc: QZLBC2309366
+          external_urls:
+            spotify: https://open.spotify.com/track/3LSk8X1vRPoqQZsWWP3odZ
+          href: https://api.spotify.com/v1/tracks/3LSk8X1vRPoqQZsWWP3odZ
+          id: 3LSk8X1vRPoqQZsWWP3odZ
+          is_local: false
+          is_playable: true
+          name: letstalkaboutit
+          track_number: 2
+          type: track
+          uri: spotify:track:3LSk8X1vRPoqQZsWWP3odZ
+    isrc: QZLBC2309366

@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: bd189e41-7c5b-46e2-b0ec-856b0b63266b
       recordings:
-      - "186fc6e2-72c6-4cde-8388-bd289a183e49"
-      - "8e6970f0-bf76-4e90-9a32-34be4dd4f1c6"
+      - 186fc6e2-72c6-4cde-8388-bd289a183e49
+      - 8e6970f0-bf76-4e90-9a32-34be4dd4f1c6
       score: 0.99726397
     status: ok
   path: /data/Music/Ray Price/Ray Price - The Honky Tonk Years (10CD) (1996) [1950-1966] [1966]/Disc 2 of 10 - Honky Tonk Years CD 02 - 06 - Time.mp3
@@ -45,3 +45,571 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1995-11-08'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1XuwkiH87JdwKw3UlJY07E
+    trackId: 1XuwkiH87JdwKw3UlJY07E
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Time%22%20artist%3A%22Ray%20Price%22&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=track%3A%22Time%22%20artist%3A%22Ray%20Price%22&type=track
+        offset: 0
+        previous:
+        total: 52
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/2YOYGLsiPp5ktNAjV0uR5A
+            href: https://api.spotify.com/v1/albums/2YOYGLsiPp5ktNAjV0uR5A
+            id: 2YOYGLsiPp5ktNAjV0uR5A
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273767c57cd800d2775d36d5799
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02767c57cd800d2775d36d5799
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851767c57cd800d2775d36d5799
+            is_playable: true
+            name: For the Good Times
+            release_date: '1970'
+            release_date_precision: year
+            total_tracks: 11
+            type: album
+            uri: spotify:album:2YOYGLsiPp5ktNAjV0uR5A
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 232204
+          explicit: false
+          external_ids:
+            isrc: USSM16500096
+          external_urls:
+            spotify: https://open.spotify.com/track/1XuwkiH87JdwKw3UlJY07E
+          href: https://api.spotify.com/v1/tracks/1XuwkiH87JdwKw3UlJY07E
+          id: 1XuwkiH87JdwKw3UlJY07E
+          is_local: false
+          is_playable: true
+          name: For the Good Times
+          track_number: 1
+          type: track
+          uri: spotify:track:1XuwkiH87JdwKw3UlJY07E
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/5ficfpIRTeXi6BRePNGQCQ
+            href: https://api.spotify.com/v1/albums/5ficfpIRTeXi6BRePNGQCQ
+            id: 5ficfpIRTeXi6BRePNGQCQ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733bc085a67c575d2b790dcea1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023bc085a67c575d2b790dcea1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513bc085a67c575d2b790dcea1
+            is_playable: true
+            name: The Essential Ray Price
+            release_date: '2007-05-29'
+            release_date_precision: day
+            total_tracks: 40
+            type: album
+            uri: spotify:album:5ficfpIRTeXi6BRePNGQCQ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 2
+          duration_ms: 227786
+          explicit: false
+          external_ids:
+            isrc: USSM19932245
+          external_urls:
+            spotify: https://open.spotify.com/track/4cIGNFaKpoVuJfVvixS0mU
+          href: https://api.spotify.com/v1/tracks/4cIGNFaKpoVuJfVvixS0mU
+          id: 4cIGNFaKpoVuJfVvixS0mU
+          is_local: false
+          is_playable: true
+          name: For the Good Times
+          track_number: 16
+          type: track
+          uri: spotify:track:4cIGNFaKpoVuJfVvixS0mU
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/6KJrpAaoqXM9FYWJEM76LV
+            href: https://api.spotify.com/v1/albums/6KJrpAaoqXM9FYWJEM76LV
+            id: 6KJrpAaoqXM9FYWJEM76LV
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273963bcd97fb60438e51718aea
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02963bcd97fb60438e51718aea
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851963bcd97fb60438e51718aea
+            is_playable: true
+            name: Super Hits
+            release_date: '1997-08-12'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:6KJrpAaoqXM9FYWJEM76LV
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 227893
+          explicit: false
+          external_ids:
+            isrc: USSM16500096
+          external_urls:
+            spotify: https://open.spotify.com/track/5J4e1T4aqU6aS8g5IjceIr
+          href: https://api.spotify.com/v1/tracks/5J4e1T4aqU6aS8g5IjceIr
+          id: 5J4e1T4aqU6aS8g5IjceIr
+          is_local: false
+          is_playable: true
+          name: For the Good Times
+          track_number: 9
+          type: track
+          uri: spotify:track:5J4e1T4aqU6aS8g5IjceIr
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/1HEGLe8BWyzfENg0tk3B8c
+            href: https://api.spotify.com/v1/albums/1HEGLe8BWyzfENg0tk3B8c
+            id: 1HEGLe8BWyzfENg0tk3B8c
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733acf70bba025051761a6eac4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023acf70bba025051761a6eac4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513acf70bba025051761a6eac4
+            is_playable: true
+            name: 20 All Time Greatest Hits (Original Step One Recordings)
+            release_date: '2009-07-01'
+            release_date_precision: day
+            total_tracks: 20
+            type: album
+            uri: spotify:album:1HEGLe8BWyzfENg0tk3B8c
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 244106
+          explicit: false
+          external_ids:
+            isrc: USACU0502621
+          external_urls:
+            spotify: https://open.spotify.com/track/4EZHP9LluztFAZblvSv8z8
+          href: https://api.spotify.com/v1/tracks/4EZHP9LluztFAZblvSv8z8
+          id: 4EZHP9LluztFAZblvSv8z8
+          is_local: false
+          is_playable: true
+          name: For The Good Times
+          track_number: 1
+          type: track
+          uri: spotify:track:4EZHP9LluztFAZblvSv8z8
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/3nYLXQ2m1xOIC5hGRRVffI
+            href: https://api.spotify.com/v1/albums/3nYLXQ2m1xOIC5hGRRVffI
+            id: 3nYLXQ2m1xOIC5hGRRVffI
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27315970ac0c84ac297fb72fc5c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0215970ac0c84ac297fb72fc5c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485115970ac0c84ac297fb72fc5c
+            is_playable: true
+            name: Time
+            release_date: '2002-08-27'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:3nYLXQ2m1xOIC5hGRRVffI
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 237106
+          explicit: false
+          external_ids:
+            isrc: US5ED2507725
+          external_urls:
+            spotify: https://open.spotify.com/track/4QeFCHZs1Y6Hqa6mpNZ6dL
+          href: https://api.spotify.com/v1/tracks/4QeFCHZs1Y6Hqa6mpNZ6dL
+          id: 4QeFCHZs1Y6Hqa6mpNZ6dL
+          is_local: false
+          is_playable: true
+          name: Time
+          track_number: 3
+          type: track
+          uri: spotify:track:4QeFCHZs1Y6Hqa6mpNZ6dL
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/04SpyksXWidqvdpTMc8UL4
+            href: https://api.spotify.com/v1/albums/04SpyksXWidqvdpTMc8UL4
+            id: 04SpyksXWidqvdpTMc8UL4
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738607cd54083be79b35c112aa
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028607cd54083be79b35c112aa
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518607cd54083be79b35c112aa
+            is_playable: true
+            name: The Other Woman
+            release_date: '1965-07-22'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:04SpyksXWidqvdpTMc8UL4
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 217906
+          explicit: false
+          external_ids:
+            isrc: USSM16501667
+          external_urls:
+            spotify: https://open.spotify.com/track/1NLljotFnmjBJPcllYCxWi
+          href: https://api.spotify.com/v1/tracks/1NLljotFnmjBJPcllYCxWi
+          id: 1NLljotFnmjBJPcllYCxWi
+          is_local: false
+          is_playable: true
+          name: Funny How Time Slips Away
+          track_number: 7
+          type: track
+          uri: spotify:track:1NLljotFnmjBJPcllYCxWi
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/1iIdCS3AKg1XSovy1KsfXX
+            href: https://api.spotify.com/v1/albums/1iIdCS3AKg1XSovy1KsfXX
+            id: 1iIdCS3AKg1XSovy1KsfXX
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736b3ff291369cd9bd6c2258cd
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026b3ff291369cd9bd6c2258cd
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516b3ff291369cd9bd6c2258cd
+            is_playable: true
+            name: Greatest Hits
+            release_date: '1987-04-07'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:1iIdCS3AKg1XSovy1KsfXX
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 165133
+          explicit: false
+          external_ids:
+            isrc: USSM19913566
+          external_urls:
+            spotify: https://open.spotify.com/track/5p5md2Tw3pA1mBu9SdWN95
+          href: https://api.spotify.com/v1/tracks/5p5md2Tw3pA1mBu9SdWN95
+          id: 5p5md2Tw3pA1mBu9SdWN95
+          is_local: false
+          is_playable: true
+          name: One More Time
+          track_number: 10
+          type: track
+          uri: spotify:track:5p5md2Tw3pA1mBu9SdWN95
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/1OjxpXXkyBqMXkBbfTiX9q
+            href: https://api.spotify.com/v1/albums/1OjxpXXkyBqMXkBbfTiX9q
+            id: 1OjxpXXkyBqMXkBbfTiX9q
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273245956bb578f6ee1a89a2f60
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02245956bb578f6ee1a89a2f60
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851245956bb578f6ee1a89a2f60
+            is_playable: true
+            name: Sings San Antonio Rose
+            release_date: '1962'
+            release_date_precision: year
+            total_tracks: 13
+            type: album
+            uri: spotify:album:1OjxpXXkyBqMXkBbfTiX9q
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 173341
+          explicit: false
+          external_ids:
+            isrc: USG4X0800069
+          external_urls:
+            spotify: https://open.spotify.com/track/63nmXLmNPgtlvmN7wrg1Zh
+          href: https://api.spotify.com/v1/tracks/63nmXLmNPgtlvmN7wrg1Zh
+          id: 63nmXLmNPgtlvmN7wrg1Zh
+          is_local: false
+          is_playable: true
+          name: Time Changes Everything
+          track_number: 11
+          type: track
+          uri: spotify:track:63nmXLmNPgtlvmN7wrg1Zh
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6uvq6FeVsmhOWfJHxVNeBL
+              href: https://api.spotify.com/v1/artists/6uvq6FeVsmhOWfJHxVNeBL
+              id: 6uvq6FeVsmhOWfJHxVNeBL
+              name: Faron Young
+              type: artist
+              uri: spotify:artist:6uvq6FeVsmhOWfJHxVNeBL
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/3MLKtJJ6tG0gpc0vYoAQpi
+            href: https://api.spotify.com/v1/albums/3MLKtJJ6tG0gpc0vYoAQpi
+            id: 3MLKtJJ6tG0gpc0vYoAQpi
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733d5eab95acc17e78797ba935
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023d5eab95acc17e78797ba935
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513d5eab95acc17e78797ba935
+            is_playable: true
+            name: Memories That Last
+            release_date: '2005'
+            release_date_precision: year
+            total_tracks: 12
+            type: album
+            uri: spotify:album:3MLKtJJ6tG0gpc0vYoAQpi
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6uvq6FeVsmhOWfJHxVNeBL
+            href: https://api.spotify.com/v1/artists/6uvq6FeVsmhOWfJHxVNeBL
+            id: 6uvq6FeVsmhOWfJHxVNeBL
+            name: Faron Young
+            type: artist
+            uri: spotify:artist:6uvq6FeVsmhOWfJHxVNeBL
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 172800
+          explicit: false
+          external_ids:
+            isrc: USACU0510889
+          external_urls:
+            spotify: https://open.spotify.com/track/514ZJoB4Cpz8sBiMgv2J3Q
+          href: https://api.spotify.com/v1/tracks/514ZJoB4Cpz8sBiMgv2J3Q
+          id: 514ZJoB4Cpz8sBiMgv2J3Q
+          is_local: false
+          is_playable: true
+          name: Funny How Time Slips Away
+          track_number: 12
+          type: track
+          uri: spotify:track:514ZJoB4Cpz8sBiMgv2J3Q
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/4qBsJSAQvZ7CYjWZ3Xplsm
+            href: https://api.spotify.com/v1/albums/4qBsJSAQvZ7CYjWZ3Xplsm
+            id: 4qBsJSAQvZ7CYjWZ3Xplsm
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733aaedb3e95a4e1ed392485b7
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023aaedb3e95a4e1ed392485b7
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513aaedb3e95a4e1ed392485b7
+            is_playable: true
+            name: Ray Price - 16 Biggest Hits
+            release_date: '1999-08-03'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:4qBsJSAQvZ7CYjWZ3Xplsm
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 228533
+          explicit: false
+          external_ids:
+            isrc: USSM17000840
+          external_urls:
+            spotify: https://open.spotify.com/track/6b42V0AvjyRhGXsCod2nQe
+          href: https://api.spotify.com/v1/tracks/6b42V0AvjyRhGXsCod2nQe
+          id: 6b42V0AvjyRhGXsCod2nQe
+          is_local: false
+          is_playable: true
+          name: For The Good Times
+          track_number: 11
+          type: track
+          uri: spotify:track:6b42V0AvjyRhGXsCod2nQe
+    isrc:

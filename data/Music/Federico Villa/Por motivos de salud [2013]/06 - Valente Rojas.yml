@@ -15,3 +15,125 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2013'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0trguStXePTdrePRviNNEE
+    trackId: 0trguStXePTdrePRviNNEE
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Valente%20Rojas%22%20artist%3A%22Federico%20Villa%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/79LwwKFdbXN9RoZAKefN7u
+              href: https://api.spotify.com/v1/artists/79LwwKFdbXN9RoZAKefN7u
+              id: 79LwwKFdbXN9RoZAKefN7u
+              name: Federico Villa
+              type: artist
+              uri: spotify:artist:79LwwKFdbXN9RoZAKefN7u
+            external_urls:
+              spotify: https://open.spotify.com/album/6hpx2HHnaYyUShwm6aAL5t
+            href: https://api.spotify.com/v1/albums/6hpx2HHnaYyUShwm6aAL5t
+            id: 6hpx2HHnaYyUShwm6aAL5t
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a9b3b9e72ff20b59072b7406
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a9b3b9e72ff20b59072b7406
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a9b3b9e72ff20b59072b7406
+            is_playable: true
+            name: Caminos De Michoacan, Volume 2
+            release_date: '1999'
+            release_date_precision: year
+            total_tracks: 12
+            type: album
+            uri: spotify:album:6hpx2HHnaYyUShwm6aAL5t
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/79LwwKFdbXN9RoZAKefN7u
+            href: https://api.spotify.com/v1/artists/79LwwKFdbXN9RoZAKefN7u
+            id: 79LwwKFdbXN9RoZAKefN7u
+            name: Federico Villa
+            type: artist
+            uri: spotify:artist:79LwwKFdbXN9RoZAKefN7u
+          disc_number: 1
+          duration_ms: 196754
+          explicit: false
+          external_ids:
+            isrc: USJ3V1092315
+          external_urls:
+            spotify: https://open.spotify.com/track/0trguStXePTdrePRviNNEE
+          href: https://api.spotify.com/v1/tracks/0trguStXePTdrePRviNNEE
+          id: 0trguStXePTdrePRviNNEE
+          is_local: false
+          is_playable: true
+          name: Valente Rojas
+          track_number: 5
+          type: track
+          uri: spotify:track:0trguStXePTdrePRviNNEE
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/79LwwKFdbXN9RoZAKefN7u
+              href: https://api.spotify.com/v1/artists/79LwwKFdbXN9RoZAKefN7u
+              id: 79LwwKFdbXN9RoZAKefN7u
+              name: Federico Villa
+              type: artist
+              uri: spotify:artist:79LwwKFdbXN9RoZAKefN7u
+            external_urls:
+              spotify: https://open.spotify.com/album/6f5uKCs4uEJUVE4SrpwVmz
+            href: https://api.spotify.com/v1/albums/6f5uKCs4uEJUVE4SrpwVmz
+            id: 6f5uKCs4uEJUVE4SrpwVmz
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d7f3f97cfc2dd60d844a2e1a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d7f3f97cfc2dd60d844a2e1a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d7f3f97cfc2dd60d844a2e1a
+            is_playable: true
+            name: Exitos Con Banda Y Mariachi Norteno
+            release_date: '2000'
+            release_date_precision: year
+            total_tracks: 10
+            type: album
+            uri: spotify:album:6f5uKCs4uEJUVE4SrpwVmz
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/79LwwKFdbXN9RoZAKefN7u
+            href: https://api.spotify.com/v1/artists/79LwwKFdbXN9RoZAKefN7u
+            id: 79LwwKFdbXN9RoZAKefN7u
+            name: Federico Villa
+            type: artist
+            uri: spotify:artist:79LwwKFdbXN9RoZAKefN7u
+          disc_number: 1
+          duration_ms: 198060
+          explicit: false
+          external_ids:
+            isrc: USJ3V1137969
+          external_urls:
+            spotify: https://open.spotify.com/track/1db2FEWPAn7ZMdytLLEhWc
+          href: https://api.spotify.com/v1/tracks/1db2FEWPAn7ZMdytLLEhWc
+          id: 1db2FEWPAn7ZMdytLLEhWc
+          is_local: false
+          is_playable: true
+          name: Valente Rojas
+          track_number: 6
+          type: track
+          uri: spotify:track:1db2FEWPAn7ZMdytLLEhWc
+    isrc:

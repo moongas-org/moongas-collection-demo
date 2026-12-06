@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 95f71c15-bbf7-4a59-80a8-998ab6cf1df8
       recordings:
-      - "69c9d667-5536-4049-9604-3dd9d1af29ec"
-      - "a9fc1aa8-1599-4f17-b05c-6855bf7f59b0"
+      - 69c9d667-5536-4049-9604-3dd9d1af29ec
+      - a9fc1aa8-1599-4f17-b05c-6855bf7f59b0
       score: 0.9663766
     status: ok
   path: /data/Music/Liam Lynch/United States of Whatever (Single) [2002]/02 United States Of Whatever.mp3
@@ -45,3 +45,233 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2003'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6Jub05dvpbF4Im83NqMCUg
+    trackId: 6Jub05dvpbF4Im83NqMCUg
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22United%20States%20Of%20Whatever%22%20artist%3A%22Liam%20Lynch%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 4
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4NlzjQkGReI7SiSeMNHbWP
+              href: https://api.spotify.com/v1/artists/4NlzjQkGReI7SiSeMNHbWP
+              id: 4NlzjQkGReI7SiSeMNHbWP
+              name: Liam Lynch
+              type: artist
+              uri: spotify:artist:4NlzjQkGReI7SiSeMNHbWP
+            external_urls:
+              spotify: https://open.spotify.com/album/6LGx2GBdjcJb4naTlvyPMw
+            href: https://api.spotify.com/v1/albums/6LGx2GBdjcJb4naTlvyPMw
+            id: 6LGx2GBdjcJb4naTlvyPMw
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737b1f8a6d8332d726cf5bfc95
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027b1f8a6d8332d726cf5bfc95
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517b1f8a6d8332d726cf5bfc95
+            is_playable: true
+            name: Fake Songs
+            release_date: '2003-01-01'
+            release_date_precision: day
+            total_tracks: 20
+            type: album
+            uri: spotify:album:6LGx2GBdjcJb4naTlvyPMw
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4NlzjQkGReI7SiSeMNHbWP
+            href: https://api.spotify.com/v1/artists/4NlzjQkGReI7SiSeMNHbWP
+            id: 4NlzjQkGReI7SiSeMNHbWP
+            name: Liam Lynch
+            type: artist
+            uri: spotify:artist:4NlzjQkGReI7SiSeMNHbWP
+          disc_number: 1
+          duration_ms: 91226
+          explicit: false
+          external_ids:
+            isrc: USESC0300018
+          external_urls:
+            spotify: https://open.spotify.com/track/6Jub05dvpbF4Im83NqMCUg
+          href: https://api.spotify.com/v1/tracks/6Jub05dvpbF4Im83NqMCUg
+          id: 6Jub05dvpbF4Im83NqMCUg
+          is_local: false
+          is_playable: true
+          name: United States Of Whatever
+          track_number: 2
+          type: track
+          uri: spotify:track:6Jub05dvpbF4Im83NqMCUg
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/0MY18wjSV25Ynz1wVEy6m1
+            href: https://api.spotify.com/v1/albums/0MY18wjSV25Ynz1wVEy6m1
+            id: 0MY18wjSV25Ynz1wVEy6m1
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27330c333a549bbe0a2d5fe293d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0230c333a549bbe0a2d5fe293d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485130c333a549bbe0a2d5fe293d
+            is_playable: true
+            name: The Ultimate Skate Punk Album Vol.3
+            release_date: '2019-08-09'
+            release_date_precision: day
+            total_tracks: 45
+            type: album
+            uri: spotify:album:0MY18wjSV25Ynz1wVEy6m1
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4NlzjQkGReI7SiSeMNHbWP
+            href: https://api.spotify.com/v1/artists/4NlzjQkGReI7SiSeMNHbWP
+            id: 4NlzjQkGReI7SiSeMNHbWP
+            name: Liam Lynch
+            type: artist
+            uri: spotify:artist:4NlzjQkGReI7SiSeMNHbWP
+          disc_number: 1
+          duration_ms: 91226
+          explicit: false
+          external_ids:
+            isrc: USESC0300018
+          external_urls:
+            spotify: https://open.spotify.com/track/7ugLUai4AHQ0bhHQ0CV4CR
+          href: https://api.spotify.com/v1/tracks/7ugLUai4AHQ0bhHQ0CV4CR
+          id: 7ugLUai4AHQ0bhHQ0CV4CR
+          is_local: false
+          is_playable: true
+          name: United States Of Whatever
+          track_number: 11
+          type: track
+          uri: spotify:track:7ugLUai4AHQ0bhHQ0CV4CR
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/485LROKZChFOie99Ln5MPC
+            href: https://api.spotify.com/v1/albums/485LROKZChFOie99Ln5MPC
+            id: 485LROKZChFOie99Ln5MPC
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27316e23867ee41c3d596a67245
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0216e23867ee41c3d596a67245
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485116e23867ee41c3d596a67245
+            is_playable: true
+            name: 2000's Rock Hits
+            release_date: '2021-02-19'
+            release_date_precision: day
+            total_tracks: 38
+            type: album
+            uri: spotify:album:485LROKZChFOie99Ln5MPC
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4NlzjQkGReI7SiSeMNHbWP
+            href: https://api.spotify.com/v1/artists/4NlzjQkGReI7SiSeMNHbWP
+            id: 4NlzjQkGReI7SiSeMNHbWP
+            name: Liam Lynch
+            type: artist
+            uri: spotify:artist:4NlzjQkGReI7SiSeMNHbWP
+          disc_number: 1
+          duration_ms: 91226
+          explicit: false
+          external_ids:
+            isrc: USESC0300018
+          external_urls:
+            spotify: https://open.spotify.com/track/2XivrRanDfv3QHQALxkVp2
+          href: https://api.spotify.com/v1/tracks/2XivrRanDfv3QHQALxkVp2
+          id: 2XivrRanDfv3QHQALxkVp2
+          is_local: false
+          is_playable: true
+          name: United States Of Whatever
+          track_number: 26
+          type: track
+          uri: spotify:track:2XivrRanDfv3QHQALxkVp2
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/15R74d8GXxY8CkTsfQOiZs
+            href: https://api.spotify.com/v1/albums/15R74d8GXxY8CkTsfQOiZs
+            id: 15R74d8GXxY8CkTsfQOiZs
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273901317a808d0a1188bfa0da4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02901317a808d0a1188bfa0da4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851901317a808d0a1188bfa0da4
+            is_playable: true
+            name: The Ultimate Skate Punk Album Vol.1
+            release_date: '2019-08-02'
+            release_date_precision: day
+            total_tracks: 40
+            type: album
+            uri: spotify:album:15R74d8GXxY8CkTsfQOiZs
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4NlzjQkGReI7SiSeMNHbWP
+            href: https://api.spotify.com/v1/artists/4NlzjQkGReI7SiSeMNHbWP
+            id: 4NlzjQkGReI7SiSeMNHbWP
+            name: Liam Lynch
+            type: artist
+            uri: spotify:artist:4NlzjQkGReI7SiSeMNHbWP
+          disc_number: 1
+          duration_ms: 91226
+          explicit: false
+          external_ids:
+            isrc: USESC0300018
+          external_urls:
+            spotify: https://open.spotify.com/track/6wUZ205S2CxbVmKxjXBSJn
+          href: https://api.spotify.com/v1/tracks/6wUZ205S2CxbVmKxjXBSJn
+          id: 6wUZ205S2CxbVmKxjXBSJn
+          is_local: false
+          is_playable: true
+          name: United States Of Whatever
+          track_number: 7
+          type: track
+          uri: spotify:track:6wUZ205S2CxbVmKxjXBSJn
+    isrc:

@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 8cbd7c66-a481-4d89-8b0a-6de458fcb8bc
       recordings:
-      - "d2326218-a93d-4368-b3fa-8302a1139b3c"
+      - d2326218-a93d-4368-b3fa-8302a1139b3c
       score: 0.98378164
     status: ok
   path: /data/Music/Red Dons/Fake Meets Failure [2010]/02 Unheard Words.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2010-01-01'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3s8PX5I01nkssrTz6rRamD
+    trackId: 3s8PX5I01nkssrTz6rRamD
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Unheard%20Words%22%20artist%3A%22Red%20Dons%22%20album%3A%22Fake%20Meets%20Failure%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2jySmOUleYg6WfRsaAaMrG
+              href: https://api.spotify.com/v1/artists/2jySmOUleYg6WfRsaAaMrG
+              id: 2jySmOUleYg6WfRsaAaMrG
+              name: Red Dons
+              type: artist
+              uri: spotify:artist:2jySmOUleYg6WfRsaAaMrG
+            external_urls:
+              spotify: https://open.spotify.com/album/5Gj9tM42DOUKcknPBaQUPg
+            href: https://api.spotify.com/v1/albums/5Gj9tM42DOUKcknPBaQUPg
+            id: 5Gj9tM42DOUKcknPBaQUPg
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730cd60cc4111ab117b6a46ce2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020cd60cc4111ab117b6a46ce2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510cd60cc4111ab117b6a46ce2
+            is_playable: true
+            name: Fake Meets Failure
+            release_date: '2010-06-04'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:5Gj9tM42DOUKcknPBaQUPg
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2jySmOUleYg6WfRsaAaMrG
+            href: https://api.spotify.com/v1/artists/2jySmOUleYg6WfRsaAaMrG
+            id: 2jySmOUleYg6WfRsaAaMrG
+            name: Red Dons
+            type: artist
+            uri: spotify:artist:2jySmOUleYg6WfRsaAaMrG
+          disc_number: 1
+          duration_ms: 170573
+          explicit: false
+          external_ids:
+            isrc: CADE60700856
+          external_urls:
+            spotify: https://open.spotify.com/track/3s8PX5I01nkssrTz6rRamD
+          href: https://api.spotify.com/v1/tracks/3s8PX5I01nkssrTz6rRamD
+          id: 3s8PX5I01nkssrTz6rRamD
+          is_local: false
+          is_playable: true
+          name: Unheard Words
+          track_number: 2
+          type: track
+          uri: spotify:track:3s8PX5I01nkssrTz6rRamD
+    isrc:

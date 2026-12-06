@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: a7af387b-02bf-4305-8933-fa48b385baf1
       recordings:
-      - "9edd9357-964b-4913-b44a-2cc279533d92"
+      - 9edd9357-964b-4913-b44a-2cc279533d92
       score: 0.98196864
     status: ok
   path: /data/Music/Ray Price/Ray Price - The Honky Tonk Years (10CD) (1996) [1950-1966] [1966]/Disc 1 of 10 - Honky Tonk Years CD 01 - 07 - Hey La La.mp3
@@ -37,3 +37,571 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1995-11-08'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7KXJLrMlgQbGMY8kr6yJlB
+    trackId: 7KXJLrMlgQbGMY8kr6yJlB
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=Hey%20La%20La%20Ray%20Price&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=Hey%20La%20La%20Ray%20Price&type=track
+        offset: 0
+        previous:
+        total: 18
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4i2mkyKkRrc0OvPrWqb4BE
+              href: https://api.spotify.com/v1/artists/4i2mkyKkRrc0OvPrWqb4BE
+              id: 4i2mkyKkRrc0OvPrWqb4BE
+              name: Jason Gray
+              type: artist
+              uri: spotify:artist:4i2mkyKkRrc0OvPrWqb4BE
+            external_urls:
+              spotify: https://open.spotify.com/album/0UFiXLJ1RtHrQfvBgplPhR
+            href: https://api.spotify.com/v1/albums/0UFiXLJ1RtHrQfvBgplPhR
+            id: 0UFiXLJ1RtHrQfvBgplPhR
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27385148e8b663762e3df3995ca
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0285148e8b663762e3df3995ca
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485185148e8b663762e3df3995ca
+            is_playable: true
+            name: Where the Light Gets In
+            release_date: '2016-06-17'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:0UFiXLJ1RtHrQfvBgplPhR
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4i2mkyKkRrc0OvPrWqb4BE
+            href: https://api.spotify.com/v1/artists/4i2mkyKkRrc0OvPrWqb4BE
+            id: 4i2mkyKkRrc0OvPrWqb4BE
+            name: Jason Gray
+            type: artist
+            uri: spotify:artist:4i2mkyKkRrc0OvPrWqb4BE
+          disc_number: 1
+          duration_ms: 206578
+          explicit: false
+          external_ids:
+            isrc: US8391600024
+          external_urls:
+            spotify: https://open.spotify.com/track/7KXJLrMlgQbGMY8kr6yJlB
+          href: https://api.spotify.com/v1/tracks/7KXJLrMlgQbGMY8kr6yJlB
+          id: 7KXJLrMlgQbGMY8kr6yJlB
+          is_local: false
+          is_playable: true
+          name: Sparrows
+          track_number: 2
+          type: track
+          uri: spotify:track:7KXJLrMlgQbGMY8kr6yJlB
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4QvgGvpgzgyUOo8Yp8LDm9
+              href: https://api.spotify.com/v1/artists/4QvgGvpgzgyUOo8Yp8LDm9
+              id: 4QvgGvpgzgyUOo8Yp8LDm9
+              name: Mrs. GREEN APPLE
+              type: artist
+              uri: spotify:artist:4QvgGvpgzgyUOo8Yp8LDm9
+            external_urls:
+              spotify: https://open.spotify.com/album/3bRSI9DOQA2KdJ7t6zdW0V
+            href: https://api.spotify.com/v1/albums/3bRSI9DOQA2KdJ7t6zdW0V
+            id: 3bRSI9DOQA2KdJ7t6zdW0V
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27381f55cd879e9480e3ed313df
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0281f55cd879e9480e3ed313df
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485181f55cd879e9480e3ed313df
+            is_playable: true
+            name: Attitude
+            release_date: '2019-10-01'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:3bRSI9DOQA2KdJ7t6zdW0V
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4QvgGvpgzgyUOo8Yp8LDm9
+            href: https://api.spotify.com/v1/artists/4QvgGvpgzgyUOo8Yp8LDm9
+            id: 4QvgGvpgzgyUOo8Yp8LDm9
+            name: Mrs. GREEN APPLE
+            type: artist
+            uri: spotify:artist:4QvgGvpgzgyUOo8Yp8LDm9
+          disc_number: 1
+          duration_ms: 213613
+          explicit: false
+          external_ids:
+            isrc: JPPO01900466
+          external_urls:
+            spotify: https://open.spotify.com/track/0JcI7OdALbpSFkyKoufRYs
+          href: https://api.spotify.com/v1/tracks/0JcI7OdALbpSFkyKoufRYs
+          id: 0JcI7OdALbpSFkyKoufRYs
+          is_local: false
+          is_playable: true
+          name: ロマンチシズム
+          track_number: 12
+          type: track
+          uri: spotify:track:0JcI7OdALbpSFkyKoufRYs
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6TKOZZDd5uV5KnyC5G4MUt
+              href: https://api.spotify.com/v1/artists/6TKOZZDd5uV5KnyC5G4MUt
+              id: 6TKOZZDd5uV5KnyC5G4MUt
+              name: Smokey Robinson & The Miracles
+              type: artist
+              uri: spotify:artist:6TKOZZDd5uV5KnyC5G4MUt
+            external_urls:
+              spotify: https://open.spotify.com/album/2NT1Pc0MXlXORHLBkHyKQW
+            href: https://api.spotify.com/v1/albums/2NT1Pc0MXlXORHLBkHyKQW
+            id: 2NT1Pc0MXlXORHLBkHyKQW
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27396ebd8447b29307e31f95090
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0296ebd8447b29307e31f95090
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485196ebd8447b29307e31f95090
+            is_playable: true
+            name: Going To A Go-Go
+            release_date: '1965-11-01'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:2NT1Pc0MXlXORHLBkHyKQW
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6TKOZZDd5uV5KnyC5G4MUt
+            href: https://api.spotify.com/v1/artists/6TKOZZDd5uV5KnyC5G4MUt
+            id: 6TKOZZDd5uV5KnyC5G4MUt
+            name: Smokey Robinson & The Miracles
+            type: artist
+            uri: spotify:artist:6TKOZZDd5uV5KnyC5G4MUt
+          disc_number: 1
+          duration_ms: 164160
+          explicit: false
+          external_ids:
+            isrc: USMO16572024
+          external_urls:
+            spotify: https://open.spotify.com/track/3nsJGZ5RV2ZHkbKvD771gU
+          href: https://api.spotify.com/v1/tracks/3nsJGZ5RV2ZHkbKvD771gU
+          id: 3nsJGZ5RV2ZHkbKvD771gU
+          is_local: false
+          is_playable: true
+          name: Ooo Baby Baby
+          track_number: 3
+          type: track
+          uri: spotify:track:3nsJGZ5RV2ZHkbKvD771gU
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/04SpyksXWidqvdpTMc8UL4
+            href: https://api.spotify.com/v1/albums/04SpyksXWidqvdpTMc8UL4
+            id: 04SpyksXWidqvdpTMc8UL4
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738607cd54083be79b35c112aa
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028607cd54083be79b35c112aa
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518607cd54083be79b35c112aa
+            is_playable: true
+            name: The Other Woman
+            release_date: '1965-07-22'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:04SpyksXWidqvdpTMc8UL4
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 168240
+          explicit: false
+          external_ids:
+            isrc: USSM10413945
+          external_urls:
+            spotify: https://open.spotify.com/track/6QAJbtf8Qb69AKsp8soPmN
+          href: https://api.spotify.com/v1/tracks/6QAJbtf8Qb69AKsp8soPmN
+          id: 6QAJbtf8Qb69AKsp8soPmN
+          is_local: false
+          is_playable: true
+          name: Don't You Ever Get Tired of Hurting Me
+          track_number: 2
+          type: track
+          uri: spotify:track:6QAJbtf8Qb69AKsp8soPmN
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6J7biCazzYhU3gM9j1wfid
+              href: https://api.spotify.com/v1/artists/6J7biCazzYhU3gM9j1wfid
+              id: 6J7biCazzYhU3gM9j1wfid
+              name: Jamiroquai
+              type: artist
+              uri: spotify:artist:6J7biCazzYhU3gM9j1wfid
+            external_urls:
+              spotify: https://open.spotify.com/album/3emhnEQ76nUUehouSvnGxk
+            href: https://api.spotify.com/v1/albums/3emhnEQ76nUUehouSvnGxk
+            id: 3emhnEQ76nUUehouSvnGxk
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27315b3727c6abdcfe4826f91ff
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0215b3727c6abdcfe4826f91ff
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485115b3727c6abdcfe4826f91ff
+            is_playable: true
+            name: The Return of the Space Cowboy (Remastered)
+            release_date: '1994-10-17'
+            release_date_precision: day
+            total_tracks: 21
+            type: album
+            uri: spotify:album:3emhnEQ76nUUehouSvnGxk
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6J7biCazzYhU3gM9j1wfid
+            href: https://api.spotify.com/v1/artists/6J7biCazzYhU3gM9j1wfid
+            id: 6J7biCazzYhU3gM9j1wfid
+            name: Jamiroquai
+            type: artist
+            uri: spotify:artist:6J7biCazzYhU3gM9j1wfid
+          disc_number: 1
+          duration_ms: 256640
+          explicit: false
+          external_ids:
+            isrc: GBARL1201207
+          external_urls:
+            spotify: https://open.spotify.com/track/704D4dPfn1ubgJ1UHXwg3Q
+          href: https://api.spotify.com/v1/tracks/704D4dPfn1ubgJ1UHXwg3Q
+          id: 704D4dPfn1ubgJ1UHXwg3Q
+          is_local: false
+          is_playable: true
+          name: Stillness in Time
+          track_number: 2
+          type: track
+          uri: spotify:track:704D4dPfn1ubgJ1UHXwg3Q
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT
+              href: https://api.spotify.com/v1/artists/4HiLipaDjOwRkhJlk5s1uT
+              id: 4HiLipaDjOwRkhJlk5s1uT
+              name: Jae Stephens
+              type: artist
+              uri: spotify:artist:4HiLipaDjOwRkhJlk5s1uT
+            external_urls:
+              spotify: https://open.spotify.com/album/03QBipeNRLRu3DRb48t6yi
+            href: https://api.spotify.com/v1/albums/03QBipeNRLRu3DRb48t6yi
+            id: 03QBipeNRLRu3DRb48t6yi
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273072fb1519c99852c1e61c29a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02072fb1519c99852c1e61c29a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851072fb1519c99852c1e61c29a
+            is_playable: true
+            name: AUDACITY
+            release_date: '2026-09-25'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:03QBipeNRLRu3DRb48t6yi
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4HiLipaDjOwRkhJlk5s1uT
+            href: https://api.spotify.com/v1/artists/4HiLipaDjOwRkhJlk5s1uT
+            id: 4HiLipaDjOwRkhJlk5s1uT
+            name: Jae Stephens
+            type: artist
+            uri: spotify:artist:4HiLipaDjOwRkhJlk5s1uT
+          disc_number: 1
+          duration_ms: 169093
+          explicit: false
+          external_ids:
+            isrc: USUG12606249
+          external_urls:
+            spotify: https://open.spotify.com/track/5M2AlK2QmQEgWbtGjj0epX
+          href: https://api.spotify.com/v1/tracks/5M2AlK2QmQEgWbtGjj0epX
+          id: 5M2AlK2QmQEgWbtGjj0epX
+          is_local: false
+          is_playable: true
+          name: Expensive & Difficult
+          track_number: 10
+          type: track
+          uri: spotify:track:5M2AlK2QmQEgWbtGjj0epX
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/5ficfpIRTeXi6BRePNGQCQ
+            href: https://api.spotify.com/v1/albums/5ficfpIRTeXi6BRePNGQCQ
+            id: 5ficfpIRTeXi6BRePNGQCQ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733bc085a67c575d2b790dcea1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023bc085a67c575d2b790dcea1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513bc085a67c575d2b790dcea1
+            is_playable: true
+            name: The Essential Ray Price
+            release_date: '2007-05-29'
+            release_date_precision: day
+            total_tracks: 40
+            type: album
+            uri: spotify:album:5ficfpIRTeXi6BRePNGQCQ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 2
+          duration_ms: 227786
+          explicit: false
+          external_ids:
+            isrc: USSM19932245
+          external_urls:
+            spotify: https://open.spotify.com/track/4cIGNFaKpoVuJfVvixS0mU
+          href: https://api.spotify.com/v1/tracks/4cIGNFaKpoVuJfVvixS0mU
+          id: 4cIGNFaKpoVuJfVvixS0mU
+          is_local: false
+          is_playable: true
+          name: For the Good Times
+          track_number: 16
+          type: track
+          uri: spotify:track:4cIGNFaKpoVuJfVvixS0mU
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0GgY7hjMoGDsX8ZDe2mwds
+              href: https://api.spotify.com/v1/artists/0GgY7hjMoGDsX8ZDe2mwds
+              id: 0GgY7hjMoGDsX8ZDe2mwds
+              name: Soolking
+              type: artist
+              uri: spotify:artist:0GgY7hjMoGDsX8ZDe2mwds
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5gqmbbfjcikQBzPB5Hv13I
+              href: https://api.spotify.com/v1/artists/5gqmbbfjcikQBzPB5Hv13I
+              id: 5gqmbbfjcikQBzPB5Hv13I
+              name: Gazo
+              type: artist
+              uri: spotify:artist:5gqmbbfjcikQBzPB5Hv13I
+            external_urls:
+              spotify: https://open.spotify.com/album/2m57s4b2rbxphb86w4LeeA
+            href: https://api.spotify.com/v1/albums/2m57s4b2rbxphb86w4LeeA
+            id: 2m57s4b2rbxphb86w4LeeA
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735e90edde8fea572f0400c369
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025e90edde8fea572f0400c369
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515e90edde8fea572f0400c369
+            is_playable: true
+            name: Casanova
+            release_date: '2023-07-06'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:2m57s4b2rbxphb86w4LeeA
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0GgY7hjMoGDsX8ZDe2mwds
+            href: https://api.spotify.com/v1/artists/0GgY7hjMoGDsX8ZDe2mwds
+            id: 0GgY7hjMoGDsX8ZDe2mwds
+            name: Soolking
+            type: artist
+            uri: spotify:artist:0GgY7hjMoGDsX8ZDe2mwds
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5gqmbbfjcikQBzPB5Hv13I
+            href: https://api.spotify.com/v1/artists/5gqmbbfjcikQBzPB5Hv13I
+            id: 5gqmbbfjcikQBzPB5Hv13I
+            name: Gazo
+            type: artist
+            uri: spotify:artist:5gqmbbfjcikQBzPB5Hv13I
+          disc_number: 1
+          duration_ms: 189090
+          explicit: false
+          external_ids:
+            isrc: FRPZ92324651
+          external_urls:
+            spotify: https://open.spotify.com/track/30D9x5LFgL2o9xidjX2wtE
+          href: https://api.spotify.com/v1/tracks/30D9x5LFgL2o9xidjX2wtE
+          id: 30D9x5LFgL2o9xidjX2wtE
+          is_local: false
+          is_playable: true
+          name: Casanova
+          track_number: 1
+          type: track
+          uri: spotify:track:30D9x5LFgL2o9xidjX2wtE
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3RwQ26hR2tJtA8F9p2n7jG
+              href: https://api.spotify.com/v1/artists/3RwQ26hR2tJtA8F9p2n7jG
+              id: 3RwQ26hR2tJtA8F9p2n7jG
+              name: The Temptations
+              type: artist
+              uri: spotify:artist:3RwQ26hR2tJtA8F9p2n7jG
+            external_urls:
+              spotify: https://open.spotify.com/album/2kzUxFepw1uLjbgqV537eP
+            href: https://api.spotify.com/v1/albums/2kzUxFepw1uLjbgqV537eP
+            id: 2kzUxFepw1uLjbgqV537eP
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273dabb260cf41a2fbb2c842787
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02dabb260cf41a2fbb2c842787
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851dabb260cf41a2fbb2c842787
+            is_playable: true
+            name: "20th Century Masters: The Millennium Collection: Best Of The Temptations, Vol. 2 - The '70s, '80s, '90s"
+            release_date: '2000-01-11'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:2kzUxFepw1uLjbgqV537eP
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3RwQ26hR2tJtA8F9p2n7jG
+            href: https://api.spotify.com/v1/artists/3RwQ26hR2tJtA8F9p2n7jG
+            id: 3RwQ26hR2tJtA8F9p2n7jG
+            name: The Temptations
+            type: artist
+            uri: spotify:artist:3RwQ26hR2tJtA8F9p2n7jG
+          disc_number: 1
+          duration_ms: 258666
+          explicit: false
+          external_ids:
+            isrc: USMO18400060
+          external_urls:
+            spotify: https://open.spotify.com/track/71EMeSBrRJjWMJ314mPayo
+          href: https://api.spotify.com/v1/tracks/71EMeSBrRJjWMJ314mPayo
+          id: 71EMeSBrRJjWMJ314mPayo
+          is_local: false
+          is_playable: true
+          name: Treat Her Like A Lady - Single Version
+          track_number: 10
+          type: track
+          uri: spotify:track:71EMeSBrRJjWMJ314mPayo
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3iOE5ItEv5xr9fmKi7GNh2
+              href: https://api.spotify.com/v1/artists/3iOE5ItEv5xr9fmKi7GNh2
+              id: 3iOE5ItEv5xr9fmKi7GNh2
+              name: Lloyd Price
+              type: artist
+              uri: spotify:artist:3iOE5ItEv5xr9fmKi7GNh2
+            external_urls:
+              spotify: https://open.spotify.com/album/0bSLOSMVI5D7y5XUB9yUQL
+            href: https://api.spotify.com/v1/albums/0bSLOSMVI5D7y5XUB9yUQL
+            id: 0bSLOSMVI5D7y5XUB9yUQL
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27353d2e92b72a19537889b0c37
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0253d2e92b72a19537889b0c37
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485153d2e92b72a19537889b0c37
+            is_playable: true
+            name: Mr. Personality
+            release_date: '1959-01-01'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:0bSLOSMVI5D7y5XUB9yUQL
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3iOE5ItEv5xr9fmKi7GNh2
+            href: https://api.spotify.com/v1/artists/3iOE5ItEv5xr9fmKi7GNh2
+            id: 3iOE5ItEv5xr9fmKi7GNh2
+            name: Lloyd Price
+            type: artist
+            uri: spotify:artist:3iOE5ItEv5xr9fmKi7GNh2
+          disc_number: 1
+          duration_ms: 155213
+          explicit: false
+          external_ids:
+            isrc: USMC16019930
+          external_urls:
+            spotify: https://open.spotify.com/track/7JI1MoBWRQAZFTL5FxrQla
+          href: https://api.spotify.com/v1/tracks/7JI1MoBWRQAZFTL5FxrQla
+          id: 7JI1MoBWRQAZFTL5FxrQla
+          is_local: false
+          is_playable: true
+          name: Personality
+          track_number: 1
+          type: track
+          uri: spotify:track:7JI1MoBWRQAZFTL5FxrQla
+    isrc:

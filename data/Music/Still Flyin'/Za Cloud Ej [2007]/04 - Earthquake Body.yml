@@ -26,3 +26,72 @@ mediaFileData:
   year: 2007
   duration: 241.09333333333333
   modTime: 2023-08-16 23:07:36+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/69rZXBV36KrUEjlcZu0fbi
+    trackId: 69rZXBV36KrUEjlcZu0fbi
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Earthquake%20Body%22%20artist%3A%22Still%20Flyin%27%22%20album%3A%22Za%20Cloud%20EJ%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1aTWAh5GbLoDzg0G3hDULG
+              href: https://api.spotify.com/v1/artists/1aTWAh5GbLoDzg0G3hDULG
+              id: 1aTWAh5GbLoDzg0G3hDULG
+              name: Still Flyin'
+              type: artist
+              uri: spotify:artist:1aTWAh5GbLoDzg0G3hDULG
+            external_urls:
+              spotify: https://open.spotify.com/album/77F4As7Bv8LsQfFHO4GmVR
+            href: https://api.spotify.com/v1/albums/77F4As7Bv8LsQfFHO4GmVR
+            id: 77F4As7Bv8LsQfFHO4GmVR
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273838c13a7c3742a5717e73076
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02838c13a7c3742a5717e73076
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851838c13a7c3742a5717e73076
+            is_playable: true
+            name: Za Cloud Ej
+            release_date: '2007-05-29'
+            release_date_precision: day
+            total_tracks: 5
+            type: album
+            uri: spotify:album:77F4As7Bv8LsQfFHO4GmVR
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1aTWAh5GbLoDzg0G3hDULG
+            href: https://api.spotify.com/v1/artists/1aTWAh5GbLoDzg0G3hDULG
+            id: 1aTWAh5GbLoDzg0G3hDULG
+            name: Still Flyin'
+            type: artist
+            uri: spotify:artist:1aTWAh5GbLoDzg0G3hDULG
+          disc_number: 1
+          duration_ms: 241093
+          explicit: false
+          external_ids:
+            isrc: US4AJ0752204
+          external_urls:
+            spotify: https://open.spotify.com/track/69rZXBV36KrUEjlcZu0fbi
+          href: https://api.spotify.com/v1/tracks/69rZXBV36KrUEjlcZu0fbi
+          id: 69rZXBV36KrUEjlcZu0fbi
+          is_local: false
+          is_playable: true
+          name: Earthquake Body
+          track_number: 4
+          type: track
+          uri: spotify:track:69rZXBV36KrUEjlcZu0fbi
+    isrc:

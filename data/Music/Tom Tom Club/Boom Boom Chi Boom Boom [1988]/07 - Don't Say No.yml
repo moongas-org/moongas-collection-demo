@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 2a1984a9-da49-4de0-b3d5-e23ca8406163
       recordings:
-      - "b32ec519-1ac8-4b00-9b6b-32aa874aa7a0"
+      - b32ec519-1ac8-4b00-9b6b-32aa874aa7a0
       score: 0.99848366
     status: ok
   path: /data/Music/Tom Tom Club/Boom Boom Chi Boom Boom [1988]/07 - Don't Say No.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1989'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0yz9qrX9YiVzyppbZd6Jck
+    trackId: 0yz9qrX9YiVzyppbZd6Jck
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Don%27t%20Say%20No%22%20artist%3A%22Tom%20Tom%20Club%22%20album%3A%22Boom%20Boom%20Chi%20Boom%20Boom%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1m24736Bdew1oQVxTePOCo
+              href: https://api.spotify.com/v1/artists/1m24736Bdew1oQVxTePOCo
+              id: 1m24736Bdew1oQVxTePOCo
+              name: Tom Tom Club
+              type: artist
+              uri: spotify:artist:1m24736Bdew1oQVxTePOCo
+            external_urls:
+              spotify: https://open.spotify.com/album/30ujXqK17Zuu83Rr16PacU
+            href: https://api.spotify.com/v1/albums/30ujXqK17Zuu83Rr16PacU
+            id: 30ujXqK17Zuu83Rr16PacU
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273673f49d2d66908094ba69aad
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02673f49d2d66908094ba69aad
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851673f49d2d66908094ba69aad
+            is_playable: true
+            name: Boom Boom Chi Boom Boom
+            release_date: '1988'
+            release_date_precision: year
+            total_tracks: 11
+            type: album
+            uri: spotify:album:30ujXqK17Zuu83Rr16PacU
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1m24736Bdew1oQVxTePOCo
+            href: https://api.spotify.com/v1/artists/1m24736Bdew1oQVxTePOCo
+            id: 1m24736Bdew1oQVxTePOCo
+            name: Tom Tom Club
+            type: artist
+            uri: spotify:artist:1m24736Bdew1oQVxTePOCo
+          disc_number: 1
+          duration_ms: 262866
+          explicit: false
+          external_ids:
+            isrc: USWB10400994
+          external_urls:
+            spotify: https://open.spotify.com/track/0yz9qrX9YiVzyppbZd6Jck
+          href: https://api.spotify.com/v1/tracks/0yz9qrX9YiVzyppbZd6Jck
+          id: 0yz9qrX9YiVzyppbZd6Jck
+          is_local: false
+          is_playable: true
+          name: Don't Say No
+          track_number: 7
+          type: track
+          uri: spotify:track:0yz9qrX9YiVzyppbZd6Jck
+    isrc:

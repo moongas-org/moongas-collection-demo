@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 92e69f9e-9510-4db9-8966-f90dea1f8c7c
       recordings:
-      - "d308fb11-4b2f-4d82-a3d7-4d33f6b7bcd3"
+      - d308fb11-4b2f-4d82-a3d7-4d33f6b7bcd3
       score: 0.9887592
     status: ok
   path: /data/Music/Sonic Youth/Daydream Nation [1988]/19 - Silver Rocket (Live).mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: 'live, 1989-03-27: The Philipshalle, Düsseldorf, Germany'
       firstReleaseDate: '2007-06-12'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1HgYAn6KJrBabUm2Dvegpz
+    trackId: 1HgYAn6KJrBabUm2Dvegpz
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Silver%20Rocket%20%28Live%29%22%20artist%3A%22Sonic%20Youth%22%20album%3A%22Daydream%20Nation%20%28Deluxe%20Edition%29%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6
+              href: https://api.spotify.com/v1/artists/5UqTO8smerMvxHYA5xsXb6
+              id: 5UqTO8smerMvxHYA5xsXb6
+              name: Sonic Youth
+              type: artist
+              uri: spotify:artist:5UqTO8smerMvxHYA5xsXb6
+            external_urls:
+              spotify: https://open.spotify.com/album/23O4F21GDWiGd33tFN3ZgI
+            href: https://api.spotify.com/v1/albums/23O4F21GDWiGd33tFN3ZgI
+            id: 23O4F21GDWiGd33tFN3ZgI
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27320f51363b9e2cbd207f158ba
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0220f51363b9e2cbd207f158ba
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485120f51363b9e2cbd207f158ba
+            is_playable: true
+            name: Daydream Nation (Deluxe Edition)
+            release_date: '1988-10-04'
+            release_date_precision: day
+            total_tracks: 34
+            type: album
+            uri: spotify:album:23O4F21GDWiGd33tFN3ZgI
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6
+            href: https://api.spotify.com/v1/artists/5UqTO8smerMvxHYA5xsXb6
+            id: 5UqTO8smerMvxHYA5xsXb6
+            name: Sonic Youth
+            type: artist
+            uri: spotify:artist:5UqTO8smerMvxHYA5xsXb6
+          disc_number: 1
+          duration_ms: 258959
+          explicit: false
+          external_ids:
+            isrc: USUM70737339
+          external_urls:
+            spotify: https://open.spotify.com/track/1HgYAn6KJrBabUm2Dvegpz
+          href: https://api.spotify.com/v1/tracks/1HgYAn6KJrBabUm2Dvegpz
+          id: 1HgYAn6KJrBabUm2Dvegpz
+          is_local: false
+          is_playable: true
+          name: Silver Rocket (Live)
+          track_number: 19
+          type: track
+          uri: spotify:track:1HgYAn6KJrBabUm2Dvegpz
+    isrc:

@@ -13,11 +13,11 @@ mediaFileData:
     results:
     - id: 163f532e-c7a9-44a2-b1cb-3539e3f3ecab
       recordings:
-      - "e1766e2c-57fe-4538-ba1f-363560e87d03"
+      - e1766e2c-57fe-4538-ba1f-363560e87d03
       score: 0.9290282
     - id: c5d60473-52d3-4eef-94b4-f679310a35c3
       recordings:
-      - "8e995d18-97fe-4f89-9c05-57e2a2538a59"
+      - 8e995d18-97fe-4f89-9c05-57e2a2538a59
       score: 0.88416404
     status: ok
   path: /data/Music/Sammy Kershaw/Feelin' Good Train [1994]/Third Rate Romance.mp3
@@ -48,3 +48,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2004-10-19'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6Wq2himUlF1WXAAl6WIH8b
+    trackId: 6Wq2himUlF1WXAAl6WIH8b
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Third%20Rate%20Romance%22%20artist%3A%22Sammy%20Kershaw%22%20album%3A%22Feelin%27%20Good%20Train%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3tkZthBATD0S45hm1DmB2O
+              href: https://api.spotify.com/v1/artists/3tkZthBATD0S45hm1DmB2O
+              id: 3tkZthBATD0S45hm1DmB2O
+              name: Sammy Kershaw
+              type: artist
+              uri: spotify:artist:3tkZthBATD0S45hm1DmB2O
+            external_urls:
+              spotify: https://open.spotify.com/album/2rnCqy8dYnntVGBW5VM5HC
+            href: https://api.spotify.com/v1/albums/2rnCqy8dYnntVGBW5VM5HC
+            id: 2rnCqy8dYnntVGBW5VM5HC
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730b11d9c1bddfaa94ab4ed4e1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020b11d9c1bddfaa94ab4ed4e1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510b11d9c1bddfaa94ab4ed4e1
+            is_playable: true
+            name: Feelin' Good Train
+            release_date: '1994-07-07'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:2rnCqy8dYnntVGBW5VM5HC
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3tkZthBATD0S45hm1DmB2O
+            href: https://api.spotify.com/v1/artists/3tkZthBATD0S45hm1DmB2O
+            id: 3tkZthBATD0S45hm1DmB2O
+            name: Sammy Kershaw
+            type: artist
+            uri: spotify:artist:3tkZthBATD0S45hm1DmB2O
+          disc_number: 1
+          duration_ms: 203333
+          explicit: false
+          external_ids:
+            isrc: USPR39401468
+          external_urls:
+            spotify: https://open.spotify.com/track/6Wq2himUlF1WXAAl6WIH8b
+          href: https://api.spotify.com/v1/tracks/6Wq2himUlF1WXAAl6WIH8b
+          id: 6Wq2himUlF1WXAAl6WIH8b
+          is_local: false
+          is_playable: true
+          name: Third Rate Romance
+          track_number: 2
+          type: track
+          uri: spotify:track:6Wq2himUlF1WXAAl6WIH8b
+    isrc:

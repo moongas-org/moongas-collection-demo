@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 925955ad-c0e2-404d-aacc-1c828504ad72
       recordings:
-      - "1c223caa-7ca6-4474-a857-7f0a60b7a95a"
+      - 1c223caa-7ca6-4474-a857-7f0a60b7a95a
       score: 0.97056305
     status: ok
   path: /data/Music/Les Ordures Ioniques/Se soûlagent [2001]/Se soûlagent - 07 Ainsi soit-il.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2001'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/64sjOf2UPaPnDvDJS9CyVa
+    trackId: 64sjOf2UPaPnDvDJS9CyVa
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Ainsi%20soit-il%22%20artist%3A%22Les%20Ordures%20Ioniques%22%20album%3A%22Se%20so%C3%BBlagent%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/23Elw8DjY7XF7vhaVa67Xa
+              href: https://api.spotify.com/v1/artists/23Elw8DjY7XF7vhaVa67Xa
+              id: 23Elw8DjY7XF7vhaVa67Xa
+              name: Les Ordures Ioniques
+              type: artist
+              uri: spotify:artist:23Elw8DjY7XF7vhaVa67Xa
+            external_urls:
+              spotify: https://open.spotify.com/album/0leyZCYmspiMmOe5voaTpv
+            href: https://api.spotify.com/v1/albums/0leyZCYmspiMmOe5voaTpv
+            id: 0leyZCYmspiMmOe5voaTpv
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273caf27676a1d471d0e14a3ece
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02caf27676a1d471d0e14a3ece
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851caf27676a1d471d0e14a3ece
+            is_playable: true
+            name: Se soûlagent!
+            release_date: '2018-10-19'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:0leyZCYmspiMmOe5voaTpv
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/23Elw8DjY7XF7vhaVa67Xa
+            href: https://api.spotify.com/v1/artists/23Elw8DjY7XF7vhaVa67Xa
+            id: 23Elw8DjY7XF7vhaVa67Xa
+            name: Les Ordures Ioniques
+            type: artist
+            uri: spotify:artist:23Elw8DjY7XF7vhaVa67Xa
+          disc_number: 1
+          duration_ms: 185229
+          explicit: false
+          external_ids:
+            isrc: FR96X1866939
+          external_urls:
+            spotify: https://open.spotify.com/track/64sjOf2UPaPnDvDJS9CyVa
+          href: https://api.spotify.com/v1/tracks/64sjOf2UPaPnDvDJS9CyVa
+          id: 64sjOf2UPaPnDvDJS9CyVa
+          is_local: false
+          is_playable: true
+          name: Ainsi soit-il
+          track_number: 7
+          type: track
+          uri: spotify:track:64sjOf2UPaPnDvDJS9CyVa
+    isrc:

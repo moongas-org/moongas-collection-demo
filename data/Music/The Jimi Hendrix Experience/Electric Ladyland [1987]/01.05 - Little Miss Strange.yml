@@ -74,3 +74,71 @@ trackIdData:
       isrcs:
       - USQX90900739
       - USMC19341506
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5x2Tnvimoyyi3S1QZbdujG
+    trackId: 5x2Tnvimoyyi3S1QZbdujG
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSQX91802204&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/776Uo845nYHJpNaStv1Ds4
+              href: https://api.spotify.com/v1/artists/776Uo845nYHJpNaStv1Ds4
+              id: 776Uo845nYHJpNaStv1Ds4
+              name: Jimi Hendrix
+              type: artist
+              uri: spotify:artist:776Uo845nYHJpNaStv1Ds4
+            external_urls:
+              spotify: https://open.spotify.com/album/7GDfHbjTweLEQMSn7aiyV3
+            href: https://api.spotify.com/v1/albums/7GDfHbjTweLEQMSn7aiyV3
+            id: 7GDfHbjTweLEQMSn7aiyV3
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273caa831a6be45001f3b5b5e4a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02caa831a6be45001f3b5b5e4a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851caa831a6be45001f3b5b5e4a
+            is_playable: true
+            name: Electric Ladyland - 50th Anniversary Deluxe Edition
+            release_date: '2018-11-09'
+            release_date_precision: day
+            total_tracks: 36
+            type: album
+            uri: spotify:album:7GDfHbjTweLEQMSn7aiyV3
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/776Uo845nYHJpNaStv1Ds4
+            href: https://api.spotify.com/v1/artists/776Uo845nYHJpNaStv1Ds4
+            id: 776Uo845nYHJpNaStv1Ds4
+            name: Jimi Hendrix
+            type: artist
+            uri: spotify:artist:776Uo845nYHJpNaStv1Ds4
+          disc_number: 2
+          duration_ms: 210586
+          explicit: false
+          external_ids:
+            isrc: USQX91802204
+          external_urls:
+            spotify: https://open.spotify.com/track/5x2Tnvimoyyi3S1QZbdujG
+          href: https://api.spotify.com/v1/tracks/5x2Tnvimoyyi3S1QZbdujG
+          id: 5x2Tnvimoyyi3S1QZbdujG
+          is_local: false
+          is_playable: true
+          name: Little Miss Strange - Demo
+          track_number: 15
+          type: track
+          uri: spotify:track:5x2Tnvimoyyi3S1QZbdujG
+    isrc: USQX91802204

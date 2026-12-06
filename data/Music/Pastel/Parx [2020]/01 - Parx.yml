@@ -37,3 +37,125 @@ trackIdData:
       firstReleaseDate: '2020-12-04'
       isrcs:
       - FRPES2000270
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1wRWljBrWSMbUtUzhYMpF2
+    trackId: 1wRWljBrWSMbUtUzhYMpF2
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AFRPES2000270&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6wa2PiIWrIhhz6lRQEGQpO
+              href: https://api.spotify.com/v1/artists/6wa2PiIWrIhhz6lRQEGQpO
+              id: 6wa2PiIWrIhhz6lRQEGQpO
+              name: Pastel
+              type: artist
+              uri: spotify:artist:6wa2PiIWrIhhz6lRQEGQpO
+            external_urls:
+              spotify: https://open.spotify.com/album/78QTgD4N5xiyp7rAYFbC5R
+            href: https://api.spotify.com/v1/albums/78QTgD4N5xiyp7rAYFbC5R
+            id: 78QTgD4N5xiyp7rAYFbC5R
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d38f43189feeaab0795226b4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d38f43189feeaab0795226b4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d38f43189feeaab0795226b4
+            is_playable: true
+            name: Cereal
+            release_date: '2020-12-04'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:78QTgD4N5xiyp7rAYFbC5R
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6wa2PiIWrIhhz6lRQEGQpO
+            href: https://api.spotify.com/v1/artists/6wa2PiIWrIhhz6lRQEGQpO
+            id: 6wa2PiIWrIhhz6lRQEGQpO
+            name: Pastel
+            type: artist
+            uri: spotify:artist:6wa2PiIWrIhhz6lRQEGQpO
+          disc_number: 1
+          duration_ms: 194825
+          explicit: false
+          external_ids:
+            isrc: FRPES2000270
+          external_urls:
+            spotify: https://open.spotify.com/track/1wRWljBrWSMbUtUzhYMpF2
+          href: https://api.spotify.com/v1/tracks/1wRWljBrWSMbUtUzhYMpF2
+          id: 1wRWljBrWSMbUtUzhYMpF2
+          is_local: false
+          is_playable: true
+          name: Parx
+          track_number: 3
+          type: track
+          uri: spotify:track:1wRWljBrWSMbUtUzhYMpF2
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6wa2PiIWrIhhz6lRQEGQpO
+              href: https://api.spotify.com/v1/artists/6wa2PiIWrIhhz6lRQEGQpO
+              id: 6wa2PiIWrIhhz6lRQEGQpO
+              name: Pastel
+              type: artist
+              uri: spotify:artist:6wa2PiIWrIhhz6lRQEGQpO
+            external_urls:
+              spotify: https://open.spotify.com/album/1qVkmhqtns8xdZ0VBR2rZR
+            href: https://api.spotify.com/v1/albums/1qVkmhqtns8xdZ0VBR2rZR
+            id: 1qVkmhqtns8xdZ0VBR2rZR
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f859fc639e3dd22e889e127e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f859fc639e3dd22e889e127e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f859fc639e3dd22e889e127e
+            is_playable: true
+            name: Parx
+            release_date: '2020-03-27'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:1qVkmhqtns8xdZ0VBR2rZR
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6wa2PiIWrIhhz6lRQEGQpO
+            href: https://api.spotify.com/v1/artists/6wa2PiIWrIhhz6lRQEGQpO
+            id: 6wa2PiIWrIhhz6lRQEGQpO
+            name: Pastel
+            type: artist
+            uri: spotify:artist:6wa2PiIWrIhhz6lRQEGQpO
+          disc_number: 1
+          duration_ms: 194825
+          explicit: false
+          external_ids:
+            isrc: FRPES2000270
+          external_urls:
+            spotify: https://open.spotify.com/track/59Y3aA4eXWRnRkAb8QyeKa
+          href: https://api.spotify.com/v1/tracks/59Y3aA4eXWRnRkAb8QyeKa
+          id: 59Y3aA4eXWRnRkAb8QyeKa
+          is_local: false
+          is_playable: true
+          name: Parx
+          track_number: 1
+          type: track
+          uri: spotify:track:59Y3aA4eXWRnRkAb8QyeKa
+    isrc: FRPES2000270

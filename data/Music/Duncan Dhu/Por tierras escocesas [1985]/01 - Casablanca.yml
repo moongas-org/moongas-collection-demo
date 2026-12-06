@@ -39,3 +39,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2003'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2fyQPiEi2QJZWvV3PJThsQ
+    trackId: 2fyQPiEi2QJZWvV3PJThsQ
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AES5151701800&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2MLHBMApNE5h8wIufiTPs7
+              href: https://api.spotify.com/v1/artists/2MLHBMApNE5h8wIufiTPs7
+              id: 2MLHBMApNE5h8wIufiTPs7
+              name: Duncan Dhu
+              type: artist
+              uri: spotify:artist:2MLHBMApNE5h8wIufiTPs7
+            external_urls:
+              spotify: https://open.spotify.com/album/7C10pHLT4Uxxy5DGhAwFg3
+            href: https://api.spotify.com/v1/albums/7C10pHLT4Uxxy5DGhAwFg3
+            id: 7C10pHLT4Uxxy5DGhAwFg3
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e103ee302dcf211c5127c93a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e103ee302dcf211c5127c93a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e103ee302dcf211c5127c93a
+            is_playable: true
+            name: Por tierras escocesas
+            release_date: '1985-06-15'
+            release_date_precision: day
+            total_tracks: 25
+            type: album
+            uri: spotify:album:7C10pHLT4Uxxy5DGhAwFg3
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2MLHBMApNE5h8wIufiTPs7
+            href: https://api.spotify.com/v1/artists/2MLHBMApNE5h8wIufiTPs7
+            id: 2MLHBMApNE5h8wIufiTPs7
+            name: Duncan Dhu
+            type: artist
+            uri: spotify:artist:2MLHBMApNE5h8wIufiTPs7
+          disc_number: 1
+          duration_ms: 276986
+          explicit: false
+          external_ids:
+            isrc: ES5151701800
+          external_urls:
+            spotify: https://open.spotify.com/track/2fyQPiEi2QJZWvV3PJThsQ
+          href: https://api.spotify.com/v1/tracks/2fyQPiEi2QJZWvV3PJThsQ
+          id: 2fyQPiEi2QJZWvV3PJThsQ
+          is_local: false
+          is_playable: true
+          name: Casablanca - Maqueta 6/10/84
+          track_number: 17
+          type: track
+          uri: spotify:track:2fyQPiEi2QJZWvV3PJThsQ
+    isrc: ES5151701800

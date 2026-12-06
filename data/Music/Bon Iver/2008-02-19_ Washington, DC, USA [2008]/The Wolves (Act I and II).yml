@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 771404a4-a166-4f49-ac4a-a5b11cd54af5
       recordings:
-      - "47b0f17f-0f07-4565-9ec1-b576d599a3f4"
+      - 47b0f17f-0f07-4565-9ec1-b576d599a3f4
       score: 0.9999341
     status: ok
   path: /data/Music/Bon Iver/2008-02-19_ Washington, DC, USA [2008]/The Wolves (Act I and II).mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: 'live, 2008‐02‐19: Rock & Roll Hotel, Washington, DC, USA'
       firstReleaseDate: '2008-02-19'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3TO6wG55HdfwC8zfOaXAlJ
+    trackId: 3TO6wG55HdfwC8zfOaXAlJ
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22The%20Wolves%20%28Act%20I%20and%20II%29%22%20artist%3A%22Bon%20Iver%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4LEiUm1SRbFMgfqnQTwUbQ
+              href: https://api.spotify.com/v1/artists/4LEiUm1SRbFMgfqnQTwUbQ
+              id: 4LEiUm1SRbFMgfqnQTwUbQ
+              name: Bon Iver
+              type: artist
+              uri: spotify:artist:4LEiUm1SRbFMgfqnQTwUbQ
+            external_urls:
+              spotify: https://open.spotify.com/album/7EJ0OT5ZqybXxcYRa6mccM
+            href: https://api.spotify.com/v1/albums/7EJ0OT5ZqybXxcYRa6mccM
+            id: 7EJ0OT5ZqybXxcYRa6mccM
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273bf7c317a63c4f128b8823406
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02bf7c317a63c4f128b8823406
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851bf7c317a63c4f128b8823406
+            is_playable: true
+            name: For Emma, Forever Ago
+            release_date: '2008-02-19'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:7EJ0OT5ZqybXxcYRa6mccM
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4LEiUm1SRbFMgfqnQTwUbQ
+            href: https://api.spotify.com/v1/artists/4LEiUm1SRbFMgfqnQTwUbQ
+            id: 4LEiUm1SRbFMgfqnQTwUbQ
+            name: Bon Iver
+            type: artist
+            uri: spotify:artist:4LEiUm1SRbFMgfqnQTwUbQ
+          disc_number: 1
+          duration_ms: 322040
+          explicit: false
+          external_ids:
+            isrc: US38Y0811504
+          external_urls:
+            spotify: https://open.spotify.com/track/3TO6wG55HdfwC8zfOaXAlJ
+          href: https://api.spotify.com/v1/tracks/3TO6wG55HdfwC8zfOaXAlJ
+          id: 3TO6wG55HdfwC8zfOaXAlJ
+          is_local: false
+          is_playable: true
+          name: The Wolves (Act I and II)
+          track_number: 4
+          type: track
+          uri: spotify:track:3TO6wG55HdfwC8zfOaXAlJ
+    isrc:

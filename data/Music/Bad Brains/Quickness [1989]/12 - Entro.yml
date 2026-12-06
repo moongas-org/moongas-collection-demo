@@ -13,16 +13,16 @@ mediaFileData:
     results:
     - id: 073e2488-ea53-4b91-8312-b29e92b6236a
       recordings:
-      - "41b0f789-d7a1-48f5-985c-8f87b14108c5"
+      - 41b0f789-d7a1-48f5-985c-8f87b14108c5
       score: 0.98219836
     - id: 5fc2bbb6-1953-4add-ba74-bae0bfb3883f
       recordings:
-      - "41b0f789-d7a1-48f5-985c-8f87b14108c5"
-      - "6ffed2a1-8210-4fad-9359-b062473af1d9"
+      - 41b0f789-d7a1-48f5-985c-8f87b14108c5
+      - 6ffed2a1-8210-4fad-9359-b062473af1d9
       score: 0.9624384
     - id: cee48c85-0361-4e5c-b0f4-edb52acbcecb
       recordings:
-      - "41b0f789-d7a1-48f5-985c-8f87b14108c5"
+      - 41b0f789-d7a1-48f5-985c-8f87b14108c5
       score: 0.9446583
     status: ok
   path: /data/Music/Bad Brains/Quickness [1989]/12 - Entro.mp3
@@ -53,3 +53,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1989'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7o0q4Aml7HCAWG9hHhxXIM
+    trackId: 7o0q4Aml7HCAWG9hHhxXIM
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Entro%22%20artist%3A%22Bad%20Brains%22%20album%3A%22Quickness%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1oVj9JmPUPg4SQ2uerV2xc
+              href: https://api.spotify.com/v1/artists/1oVj9JmPUPg4SQ2uerV2xc
+              id: 1oVj9JmPUPg4SQ2uerV2xc
+              name: Bad Brains
+              type: artist
+              uri: spotify:artist:1oVj9JmPUPg4SQ2uerV2xc
+            external_urls:
+              spotify: https://open.spotify.com/album/381wFIQ9C0IRrgXscnej3d
+            href: https://api.spotify.com/v1/albums/381wFIQ9C0IRrgXscnej3d
+            id: 381wFIQ9C0IRrgXscnej3d
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ab0874fec22e81520e4c62f8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ab0874fec22e81520e4c62f8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ab0874fec22e81520e4c62f8
+            is_playable: true
+            name: Quickness
+            release_date: '1989'
+            release_date_precision: year
+            total_tracks: 12
+            type: album
+            uri: spotify:album:381wFIQ9C0IRrgXscnej3d
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1oVj9JmPUPg4SQ2uerV2xc
+            href: https://api.spotify.com/v1/artists/1oVj9JmPUPg4SQ2uerV2xc
+            id: 1oVj9JmPUPg4SQ2uerV2xc
+            name: Bad Brains
+            type: artist
+            uri: spotify:artist:1oVj9JmPUPg4SQ2uerV2xc
+          disc_number: 1
+          duration_ms: 52906
+          explicit: false
+          external_ids:
+            isrc: USCN39100065
+          external_urls:
+            spotify: https://open.spotify.com/track/7o0q4Aml7HCAWG9hHhxXIM
+          href: https://api.spotify.com/v1/tracks/7o0q4Aml7HCAWG9hHhxXIM
+          id: 7o0q4Aml7HCAWG9hHhxXIM
+          is_local: false
+          is_playable: true
+          name: Entro
+          track_number: 12
+          type: track
+          uri: spotify:track:7o0q4Aml7HCAWG9hHhxXIM
+    isrc:

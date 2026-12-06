@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: fcccd3ac-ee95-4e40-b066-7a92f94a5bc3
       recordings:
-      - "99f37234-534c-4693-8ef7-55c791ca0f2f"
+      - 99f37234-534c-4693-8ef7-55c791ca0f2f
       score: 0.965386
     status: ok
   path: /data/Music/The Marked Men/The Marked Men [2003]/03 - Not Too Late.mp3
@@ -37,3 +37,125 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2003-05-20'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1kPy7YqElJ2SpYS4dAxyzS
+    trackId: 1kPy7YqElJ2SpYS4dAxyzS
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Not%20Too%20Late%22%20artist%3A%22The%20Marked%20Men%22%20album%3A%22The%20Marked%20Men%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5J0D5mXrPaktE9vKqYSumr
+              href: https://api.spotify.com/v1/artists/5J0D5mXrPaktE9vKqYSumr
+              id: 5J0D5mXrPaktE9vKqYSumr
+              name: The Marked Men
+              type: artist
+              uri: spotify:artist:5J0D5mXrPaktE9vKqYSumr
+            external_urls:
+              spotify: https://open.spotify.com/album/2WnSgUqAvHsWZYRW5HC5ff
+            href: https://api.spotify.com/v1/albums/2WnSgUqAvHsWZYRW5HC5ff
+            id: 2WnSgUqAvHsWZYRW5HC5ff
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b174bd3dadc217dc809f3d4e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b174bd3dadc217dc809f3d4e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b174bd3dadc217dc809f3d4e
+            is_playable: true
+            name: The Marked Men
+            release_date: '2003-05-20'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:2WnSgUqAvHsWZYRW5HC5ff
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5J0D5mXrPaktE9vKqYSumr
+            href: https://api.spotify.com/v1/artists/5J0D5mXrPaktE9vKqYSumr
+            id: 5J0D5mXrPaktE9vKqYSumr
+            name: The Marked Men
+            type: artist
+            uri: spotify:artist:5J0D5mXrPaktE9vKqYSumr
+          disc_number: 1
+          duration_ms: 90040
+          explicit: false
+          external_ids:
+            isrc: USQY51304607
+          external_urls:
+            spotify: https://open.spotify.com/track/1kPy7YqElJ2SpYS4dAxyzS
+          href: https://api.spotify.com/v1/tracks/1kPy7YqElJ2SpYS4dAxyzS
+          id: 1kPy7YqElJ2SpYS4dAxyzS
+          is_local: false
+          is_playable: true
+          name: Not Too Late
+          track_number: 3
+          type: track
+          uri: spotify:track:1kPy7YqElJ2SpYS4dAxyzS
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5J0D5mXrPaktE9vKqYSumr
+              href: https://api.spotify.com/v1/artists/5J0D5mXrPaktE9vKqYSumr
+              id: 5J0D5mXrPaktE9vKqYSumr
+              name: The Marked Men
+              type: artist
+              uri: spotify:artist:5J0D5mXrPaktE9vKqYSumr
+            external_urls:
+              spotify: https://open.spotify.com/album/4KmZeVg0mMupT3Y9jXi85O
+            href: https://api.spotify.com/v1/albums/4KmZeVg0mMupT3Y9jXi85O
+            id: 4KmZeVg0mMupT3Y9jXi85O
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27324fa12ceba80f1fa8a1de52b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0224fa12ceba80f1fa8a1de52b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485124fa12ceba80f1fa8a1de52b
+            is_playable: true
+            name: The Marked Men
+            release_date: '2008-08-05'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:4KmZeVg0mMupT3Y9jXi85O
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5J0D5mXrPaktE9vKqYSumr
+            href: https://api.spotify.com/v1/artists/5J0D5mXrPaktE9vKqYSumr
+            id: 5J0D5mXrPaktE9vKqYSumr
+            name: The Marked Men
+            type: artist
+            uri: spotify:artist:5J0D5mXrPaktE9vKqYSumr
+          disc_number: 1
+          duration_ms: 92040
+          explicit: false
+          external_ids:
+            isrc: USQZB0807503
+          external_urls:
+            spotify: https://open.spotify.com/track/0KPEnd1Mkvu5hu3RjgG993
+          href: https://api.spotify.com/v1/tracks/0KPEnd1Mkvu5hu3RjgG993
+          id: 0KPEnd1Mkvu5hu3RjgG993
+          is_local: false
+          is_playable: true
+          name: Not Too Late
+          track_number: 3
+          type: track
+          uri: spotify:track:0KPEnd1Mkvu5hu3RjgG993
+    isrc:

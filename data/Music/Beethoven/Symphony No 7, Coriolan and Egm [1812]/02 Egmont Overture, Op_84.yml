@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: a3530e40-e63b-4a13-99d7-dc05eb7dc965
       recordings:
-      - "af790575-fca7-4316-95f1-f1850251c59b"
+      - af790575-fca7-4316-95f1-f1850251c59b
       score: 0.9741232
     status: ok
   path: /data/Music/Beethoven/Symphony No 7, Coriolan and Egm [1812]/02 Egmont Overture, Op_84.mp3
@@ -37,3 +37,92 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1989'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5bVvYYq3lhK7OlmyeGsigD
+    trackId: 5bVvYYq3lhK7OlmyeGsigD
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Egmont%20Overture%2C%20Op.84%22%20artist%3A%22Beethoven%22%20album%3A%22Symphony%20No.%207%2C%20Coriolan%20%26%20Egm%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+              href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+              id: 2wOqMjp9TyABvtHdOSOTUS
+              name: Ludwig van Beethoven
+              type: artist
+              uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7vYApDOY4EzZIAk3vkisIj
+              href: https://api.spotify.com/v1/artists/7vYApDOY4EzZIAk3vkisIj
+              id: 7vYApDOY4EzZIAk3vkisIj
+              name: Frankfurt Opera Orchestra
+              type: artist
+              uri: spotify:artist:7vYApDOY4EzZIAk3vkisIj
+            external_urls:
+              spotify: https://open.spotify.com/album/0XaLlJBnB1b2nyqCMAK4nF
+            href: https://api.spotify.com/v1/albums/0XaLlJBnB1b2nyqCMAK4nF
+            id: 0XaLlJBnB1b2nyqCMAK4nF
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d14814a09e0f7ab6a42f618d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d14814a09e0f7ab6a42f618d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d14814a09e0f7ab6a42f618d
+            is_playable: true
+            name: 'Beethoven: Symphony No. 6 (Pastorale), Egmont Overture - Incidental Music, Op. 84, Fidelio Overture - March, Op. 72, Coriolan Overture, Op. 62'
+            release_date: '1965-05-07'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:0XaLlJBnB1b2nyqCMAK4nF
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+            href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+            id: 2wOqMjp9TyABvtHdOSOTUS
+            name: Ludwig van Beethoven
+            type: artist
+            uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5yxyJsFanEAuwSM5kOuZKc
+            href: https://api.spotify.com/v1/artists/5yxyJsFanEAuwSM5kOuZKc
+            id: 5yxyJsFanEAuwSM5kOuZKc
+            name: London Symphony Orchestra
+            type: artist
+            uri: spotify:artist:5yxyJsFanEAuwSM5kOuZKc
+          - external_urls:
+              spotify: https://open.spotify.com/artist/55ZzUX5aeX7bKQyRMsQMbG
+            href: https://api.spotify.com/v1/artists/55ZzUX5aeX7bKQyRMsQMbG
+            id: 55ZzUX5aeX7bKQyRMsQMbG
+            name: Josef Krips
+            type: artist
+            uri: spotify:artist:55ZzUX5aeX7bKQyRMsQMbG
+          disc_number: 1
+          duration_ms: 485984
+          explicit: false
+          external_ids:
+            isrc: QM6MZ1980357
+          external_urls:
+            spotify: https://open.spotify.com/track/5bVvYYq3lhK7OlmyeGsigD
+          href: https://api.spotify.com/v1/tracks/5bVvYYq3lhK7OlmyeGsigD
+          id: 5bVvYYq3lhK7OlmyeGsigD
+          is_local: false
+          is_playable: true
+          name: Egmont Overture, Op. 84
+          track_number: 6
+          type: track
+          uri: spotify:track:5bVvYYq3lhK7OlmyeGsigD
+    isrc:

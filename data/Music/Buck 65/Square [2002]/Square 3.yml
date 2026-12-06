@@ -13,11 +13,11 @@ mediaFileData:
     results:
     - id: 6eb38c61-e9fc-40f2-a0d4-3c828aba3da7
       recordings:
-      - "83b251bf-c4cc-4bda-9fbc-787ae10efc46"
+      - 83b251bf-c4cc-4bda-9fbc-787ae10efc46
       score: 0.9868803
     - id: 244c3e0f-efb2-4d0e-a394-4bf36706af56
       recordings:
-      - "83b251bf-c4cc-4bda-9fbc-787ae10efc46"
+      - 83b251bf-c4cc-4bda-9fbc-787ae10efc46
       score: 0.9488726
     status: ok
   path: /data/Music/Buck 65/Square [2002]/Square 3.mp3
@@ -41,3 +41,557 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2002'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0yMzLskiSKtddrJCGy3UI5
+    trackId: 0yMzLskiSKtddrJCGy3UI5
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=Square%203%20Buck%2065&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=Square%203%20Buck%2065&type=track
+        offset: 0
+        previous:
+        total: 319
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/7mloZ9YzubITf8yMY5S428
+            href: https://api.spotify.com/v1/albums/7mloZ9YzubITf8yMY5S428
+            id: 7mloZ9YzubITf8yMY5S428
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731d8a4d6f7e0854be17077ac5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021d8a4d6f7e0854be17077ac5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511d8a4d6f7e0854be17077ac5
+            is_playable: true
+            name: Downtempo
+            release_date: '2020-12-04'
+            release_date_precision: day
+            total_tracks: 23
+            type: album
+            uri: spotify:album:7mloZ9YzubITf8yMY5S428
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6jbuMVAvWgoPxEb1wMglyz
+            href: https://api.spotify.com/v1/artists/6jbuMVAvWgoPxEb1wMglyz
+            id: 6jbuMVAvWgoPxEb1wMglyz
+            name: Buck 65
+            type: artist
+            uri: spotify:artist:6jbuMVAvWgoPxEb1wMglyz
+          disc_number: 1
+          duration_ms: 841226
+          explicit: false
+          external_ids:
+            isrc: CAW110202214
+          external_urls:
+            spotify: https://open.spotify.com/track/0yMzLskiSKtddrJCGy3UI5
+          href: https://api.spotify.com/v1/tracks/0yMzLskiSKtddrJCGy3UI5
+          id: 0yMzLskiSKtddrJCGy3UI5
+          is_local: false
+          is_playable: true
+          name: Square 2
+          track_number: 23
+          type: track
+          uri: spotify:track:0yMzLskiSKtddrJCGy3UI5
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/61UT1Zj9dFgPAjZfwnsqsb
+              href: https://api.spotify.com/v1/artists/61UT1Zj9dFgPAjZfwnsqsb
+              id: 61UT1Zj9dFgPAjZfwnsqsb
+              name: Teena Marie
+              type: artist
+              uri: spotify:artist:61UT1Zj9dFgPAjZfwnsqsb
+            external_urls:
+              spotify: https://open.spotify.com/album/0kCD8uT94URPZcr2vZOhW7
+            href: https://api.spotify.com/v1/albums/0kCD8uT94URPZcr2vZOhW7
+            id: 0kCD8uT94URPZcr2vZOhW7
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734d1b5a32231b8a3ae8c8a99d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024d1b5a32231b8a3ae8c8a99d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514d1b5a32231b8a3ae8c8a99d
+            is_playable: true
+            name: Best Of/20th Century
+            release_date: '2001-01-01'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:0kCD8uT94URPZcr2vZOhW7
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/61UT1Zj9dFgPAjZfwnsqsb
+            href: https://api.spotify.com/v1/artists/61UT1Zj9dFgPAjZfwnsqsb
+            id: 61UT1Zj9dFgPAjZfwnsqsb
+            name: Teena Marie
+            type: artist
+            uri: spotify:artist:61UT1Zj9dFgPAjZfwnsqsb
+          disc_number: 1
+          duration_ms: 383706
+          explicit: false
+          external_ids:
+            isrc: USMO18100041
+          external_urls:
+            spotify: https://open.spotify.com/track/52bz3fOCyr6GgkJQsLK9PM
+          href: https://api.spotify.com/v1/tracks/52bz3fOCyr6GgkJQsLK9PM
+          id: 52bz3fOCyr6GgkJQsLK9PM
+          is_local: false
+          is_playable: true
+          name: Square Biz
+          track_number: 9
+          type: track
+          uri: spotify:track:52bz3fOCyr6GgkJQsLK9PM
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0C07HpMBzSy9NWj98eod3R
+              href: https://api.spotify.com/v1/artists/0C07HpMBzSy9NWj98eod3R
+              id: 0C07HpMBzSy9NWj98eod3R
+              name: 501Bryze
+              type: artist
+              uri: spotify:artist:0C07HpMBzSy9NWj98eod3R
+            external_urls:
+              spotify: https://open.spotify.com/album/73YFA5H7iu3pJ06W4tNu6j
+            href: https://api.spotify.com/v1/albums/73YFA5H7iu3pJ06W4tNu6j
+            id: 73YFA5H7iu3pJ06W4tNu6j
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ba73416d648a901235c1a922
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ba73416d648a901235c1a922
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ba73416d648a901235c1a922
+            is_playable: true
+            name: Square Toe Steppa
+            release_date: '2024-11-27'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:73YFA5H7iu3pJ06W4tNu6j
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0C07HpMBzSy9NWj98eod3R
+            href: https://api.spotify.com/v1/artists/0C07HpMBzSy9NWj98eod3R
+            id: 0C07HpMBzSy9NWj98eod3R
+            name: 501Bryze
+            type: artist
+            uri: spotify:artist:0C07HpMBzSy9NWj98eod3R
+          disc_number: 1
+          duration_ms: 153460
+          explicit: true
+          external_ids:
+            isrc: QZZ7N2444404
+          external_urls:
+            spotify: https://open.spotify.com/track/13Mi6319vmk4ZRdRjn1BbN
+          href: https://api.spotify.com/v1/tracks/13Mi6319vmk4ZRdRjn1BbN
+          id: 13Mi6319vmk4ZRdRjn1BbN
+          is_local: false
+          is_playable: true
+          name: Square Toe Steppa
+          track_number: 1
+          type: track
+          uri: spotify:track:13Mi6319vmk4ZRdRjn1BbN
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0t4OC45mZTJBIjcIJmu4xw
+              href: https://api.spotify.com/v1/artists/0t4OC45mZTJBIjcIJmu4xw
+              id: 0t4OC45mZTJBIjcIJmu4xw
+              name: Shotgun Shane
+              type: artist
+              uri: spotify:artist:0t4OC45mZTJBIjcIJmu4xw
+            external_urls:
+              spotify: https://open.spotify.com/album/2ICXcRoVqM8ubYOHMneDy4
+            href: https://api.spotify.com/v1/albums/2ICXcRoVqM8ubYOHMneDy4
+            id: 2ICXcRoVqM8ubYOHMneDy4
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273506a1bd0f723ea2278c18ed9
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02506a1bd0f723ea2278c18ed9
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851506a1bd0f723ea2278c18ed9
+            is_playable: true
+            name: The Reload 2.0
+            release_date: '2017-05-12'
+            release_date_precision: day
+            total_tracks: 7
+            type: album
+            uri: spotify:album:2ICXcRoVqM8ubYOHMneDy4
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0t4OC45mZTJBIjcIJmu4xw
+            href: https://api.spotify.com/v1/artists/0t4OC45mZTJBIjcIJmu4xw
+            id: 0t4OC45mZTJBIjcIJmu4xw
+            name: Shotgun Shane
+            type: artist
+            uri: spotify:artist:0t4OC45mZTJBIjcIJmu4xw
+          disc_number: 1
+          duration_ms: 227200
+          explicit: false
+          external_ids:
+            isrc: USASN1710051
+          external_urls:
+            spotify: https://open.spotify.com/track/0gC81aADDGOgJrFYSBCob9
+          href: https://api.spotify.com/v1/tracks/0gC81aADDGOgJrFYSBCob9
+          id: 0gC81aADDGOgJrFYSBCob9
+          is_local: false
+          is_playable: true
+          name: Square Body
+          track_number: 3
+          type: track
+          uri: spotify:track:0gC81aADDGOgJrFYSBCob9
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/61UT1Zj9dFgPAjZfwnsqsb
+              href: https://api.spotify.com/v1/artists/61UT1Zj9dFgPAjZfwnsqsb
+              id: 61UT1Zj9dFgPAjZfwnsqsb
+              name: Teena Marie
+              type: artist
+              uri: spotify:artist:61UT1Zj9dFgPAjZfwnsqsb
+            external_urls:
+              spotify: https://open.spotify.com/album/0ROB2BCrsG8kODFK5mxSf8
+            href: https://api.spotify.com/v1/albums/0ROB2BCrsG8kODFK5mxSf8
+            id: 0ROB2BCrsG8kODFK5mxSf8
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a461aa397f93763839b17ce0
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a461aa397f93763839b17ce0
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a461aa397f93763839b17ce0
+            is_playable: true
+            name: It Must Be Magic (Remastered 2002 / Expanded Edition)
+            release_date: '1981-05-14'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:0ROB2BCrsG8kODFK5mxSf8
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/61UT1Zj9dFgPAjZfwnsqsb
+            href: https://api.spotify.com/v1/artists/61UT1Zj9dFgPAjZfwnsqsb
+            id: 61UT1Zj9dFgPAjZfwnsqsb
+            name: Teena Marie
+            type: artist
+            uri: spotify:artist:61UT1Zj9dFgPAjZfwnsqsb
+          disc_number: 1
+          duration_ms: 400666
+          explicit: false
+          external_ids:
+            isrc: USMO18100041
+          external_urls:
+            spotify: https://open.spotify.com/track/7eh1Fov3OjwOx0vqiwnFaK
+          href: https://api.spotify.com/v1/tracks/7eh1Fov3OjwOx0vqiwnFaK
+          id: 7eh1Fov3OjwOx0vqiwnFaK
+          is_local: false
+          is_playable: true
+          name: Square Biz - Remastered 2002
+          track_number: 6
+          type: track
+          uri: spotify:track:7eh1Fov3OjwOx0vqiwnFaK
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3ROTuxpbVooOYY7OanW7No
+              href: https://api.spotify.com/v1/artists/3ROTuxpbVooOYY7OanW7No
+              id: 3ROTuxpbVooOYY7OanW7No
+              name: X-Raided
+              type: artist
+              uri: spotify:artist:3ROTuxpbVooOYY7OanW7No
+            external_urls:
+              spotify: https://open.spotify.com/album/2Bed0wbc05uJzTmPpCx2bH
+            href: https://api.spotify.com/v1/albums/2Bed0wbc05uJzTmPpCx2bH
+            id: 2Bed0wbc05uJzTmPpCx2bH
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733bda6f6ebbcad0dc06c85c60
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023bda6f6ebbcad0dc06c85c60
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513bda6f6ebbcad0dc06c85c60
+            is_playable: true
+            name: The Initiation
+            release_date: '2012-07-16'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:2Bed0wbc05uJzTmPpCx2bH
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3ROTuxpbVooOYY7OanW7No
+            href: https://api.spotify.com/v1/artists/3ROTuxpbVooOYY7OanW7No
+            id: 3ROTuxpbVooOYY7OanW7No
+            name: X-Raided
+            type: artist
+            uri: spotify:artist:3ROTuxpbVooOYY7OanW7No
+          disc_number: 1
+          duration_ms: 245681
+          explicit: true
+          external_ids:
+            isrc: USAE81283206
+          external_urls:
+            spotify: https://open.spotify.com/track/4Wb3QImYmYC1anvghWmfPf
+          href: https://api.spotify.com/v1/tracks/4Wb3QImYmYC1anvghWmfPf
+          id: 4Wb3QImYmYC1anvghWmfPf
+          is_local: false
+          is_playable: true
+          name: Let It Be Known
+          track_number: 5
+          type: track
+          uri: spotify:track:4Wb3QImYmYC1anvghWmfPf
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6KVPfr3ujUkKOrJf4QeRWD
+              href: https://api.spotify.com/v1/artists/6KVPfr3ujUkKOrJf4QeRWD
+              id: 6KVPfr3ujUkKOrJf4QeRWD
+              name: Capone-N-Noreaga
+              type: artist
+              uri: spotify:artist:6KVPfr3ujUkKOrJf4QeRWD
+            external_urls:
+              spotify: https://open.spotify.com/album/0ZuL9pJhFqvRK1HxASAMGY
+            href: https://api.spotify.com/v1/albums/0ZuL9pJhFqvRK1HxASAMGY
+            id: 0ZuL9pJhFqvRK1HxASAMGY
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734b7dbe10267c00ebb569162c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024b7dbe10267c00ebb569162c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514b7dbe10267c00ebb569162c
+            is_playable: true
+            name: The Reunion
+            release_date: '2000-11-21'
+            release_date_precision: day
+            total_tracks: 19
+            type: album
+            uri: spotify:album:0ZuL9pJhFqvRK1HxASAMGY
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6KVPfr3ujUkKOrJf4QeRWD
+            href: https://api.spotify.com/v1/artists/6KVPfr3ujUkKOrJf4QeRWD
+            id: 6KVPfr3ujUkKOrJf4QeRWD
+            name: Capone-N-Noreaga
+            type: artist
+            uri: spotify:artist:6KVPfr3ujUkKOrJf4QeRWD
+          disc_number: 1
+          duration_ms: 248626
+          explicit: true
+          external_ids:
+            isrc: USTB10250157
+          external_urls:
+            spotify: https://open.spotify.com/track/2R21tETaAX2rKQcD7SJese
+          href: https://api.spotify.com/v1/tracks/2R21tETaAX2rKQcD7SJese
+          id: 2R21tETaAX2rKQcD7SJese
+          is_local: false
+          is_playable: true
+          name: Gunz In Da Air
+          track_number: 14
+          type: track
+          uri: spotify:track:2R21tETaAX2rKQcD7SJese
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1aXYp8lW2fx0Wz6vg1R3M2
+              href: https://api.spotify.com/v1/artists/1aXYp8lW2fx0Wz6vg1R3M2
+              id: 1aXYp8lW2fx0Wz6vg1R3M2
+              name: Ja Money
+              type: artist
+              uri: spotify:artist:1aXYp8lW2fx0Wz6vg1R3M2
+            external_urls:
+              spotify: https://open.spotify.com/album/3nybfcenGpNDZ0iSgP5I0v
+            href: https://api.spotify.com/v1/albums/3nybfcenGpNDZ0iSgP5I0v
+            id: 3nybfcenGpNDZ0iSgP5I0v
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e5249dd82c29304f653704fe
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e5249dd82c29304f653704fe
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e5249dd82c29304f653704fe
+            is_playable: true
+            name: All Bout Money
+            release_date: '2023-03-04'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:3nybfcenGpNDZ0iSgP5I0v
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1aXYp8lW2fx0Wz6vg1R3M2
+            href: https://api.spotify.com/v1/artists/1aXYp8lW2fx0Wz6vg1R3M2
+            id: 1aXYp8lW2fx0Wz6vg1R3M2
+            name: Ja Money
+            type: artist
+            uri: spotify:artist:1aXYp8lW2fx0Wz6vg1R3M2
+          disc_number: 1
+          duration_ms: 257021
+          explicit: true
+          external_ids:
+            isrc: TCAGX2355373
+          external_urls:
+            spotify: https://open.spotify.com/track/4HJiCqKoZkJA2VC2wQI8ef
+          href: https://api.spotify.com/v1/tracks/4HJiCqKoZkJA2VC2wQI8ef
+          id: 4HJiCqKoZkJA2VC2wQI8ef
+          is_local: false
+          is_playable: true
+          name: Ap Law
+          track_number: 3
+          type: track
+          uri: spotify:track:4HJiCqKoZkJA2VC2wQI8ef
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5653ak3uR2iQ6m7WbpUVrk
+              href: https://api.spotify.com/v1/artists/5653ak3uR2iQ6m7WbpUVrk
+              id: 5653ak3uR2iQ6m7WbpUVrk
+              name: I-Juggle
+              type: artist
+              uri: spotify:artist:5653ak3uR2iQ6m7WbpUVrk
+            external_urls:
+              spotify: https://open.spotify.com/album/0r9u3k67ReAVSclSz9TUN6
+            href: https://api.spotify.com/v1/albums/0r9u3k67ReAVSclSz9TUN6
+            id: 0r9u3k67ReAVSclSz9TUN6
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273161bc8599a56bfaecb937835
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02161bc8599a56bfaecb937835
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851161bc8599a56bfaecb937835
+            is_playable: true
+            name: Maji
+            release_date: '2020-01-16'
+            release_date_precision: day
+            total_tracks: 20
+            type: album
+            uri: spotify:album:0r9u3k67ReAVSclSz9TUN6
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5653ak3uR2iQ6m7WbpUVrk
+            href: https://api.spotify.com/v1/artists/5653ak3uR2iQ6m7WbpUVrk
+            id: 5653ak3uR2iQ6m7WbpUVrk
+            name: I-Juggle
+            type: artist
+            uri: spotify:artist:5653ak3uR2iQ6m7WbpUVrk
+          disc_number: 1
+          duration_ms: 204159
+          explicit: true
+          external_ids:
+            isrc: QZFYX2031945
+          external_urls:
+            spotify: https://open.spotify.com/track/6564ffOQgLZctEb5yTNAYR
+          href: https://api.spotify.com/v1/tracks/6564ffOQgLZctEb5yTNAYR
+          id: 6564ffOQgLZctEb5yTNAYR
+          is_local: false
+          is_playable: true
+          name: Spirit of Fela Skit
+          track_number: 4
+          type: track
+          uri: spotify:track:6564ffOQgLZctEb5yTNAYR
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3nFkdlSjzX9mRTtwJOzDYB
+              href: https://api.spotify.com/v1/artists/3nFkdlSjzX9mRTtwJOzDYB
+              id: 3nFkdlSjzX9mRTtwJOzDYB
+              name: JAŸ-Z
+              type: artist
+              uri: spotify:artist:3nFkdlSjzX9mRTtwJOzDYB
+            external_urls:
+              spotify: https://open.spotify.com/album/28AHDQ1V84NiZp32uCc5pG
+            href: https://api.spotify.com/v1/albums/28AHDQ1V84NiZp32uCc5pG
+            id: 28AHDQ1V84NiZp32uCc5pG
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27304d6ad905cfb1e52a1b4e258
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0204d6ad905cfb1e52a1b4e258
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485104d6ad905cfb1e52a1b4e258
+            is_playable: true
+            name: Magna Carta... Holy Grail
+            release_date: '2013-07-04'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:28AHDQ1V84NiZp32uCc5pG
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3nFkdlSjzX9mRTtwJOzDYB
+            href: https://api.spotify.com/v1/artists/3nFkdlSjzX9mRTtwJOzDYB
+            id: 3nFkdlSjzX9mRTtwJOzDYB
+            name: JAŸ-Z
+            type: artist
+            uri: spotify:artist:3nFkdlSjzX9mRTtwJOzDYB
+          disc_number: 1
+          duration_ms: 192386
+          explicit: false
+          external_ids:
+            isrc: QMJMT1300054
+          external_urls:
+            spotify: https://open.spotify.com/track/7zZpKw7dblEr20Mlhk7cJx
+          href: https://api.spotify.com/v1/tracks/7zZpKw7dblEr20Mlhk7cJx
+          id: 7zZpKw7dblEr20Mlhk7cJx
+          is_local: false
+          is_playable: true
+          name: BBC
+          track_number: 13
+          type: track
+          uri: spotify:track:7zZpKw7dblEr20Mlhk7cJx
+    isrc:

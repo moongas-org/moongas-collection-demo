@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: d64932f5-abfa-4986-b371-189187fc8aa8
       recordings:
-      - "2f52dba3-594b-4ffe-954f-24fb25271006"
-      - "ee644b02-4e64-4d09-bce7-6c877aee9e21"
+      - 2f52dba3-594b-4ffe-954f-24fb25271006
+      - ee644b02-4e64-4d09-bce7-6c877aee9e21
       score: 0.99996704
     status: ok
   path: /data/Music/Red Hot Chili Peppers/Live At The Madison Square Garden [1996]/04 Warped.mp3
@@ -45,3 +45,287 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1985'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1eLAEzLXUu6SFHS5rSCrx1
+    trackId: 1eLAEzLXUu6SFHS5rSCrx1
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Warped%22%20artist%3A%22Red%20Hot%20Chili%20Peppers%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 5
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/2rQ135imvelvp89D8eEZOi
+            href: https://api.spotify.com/v1/albums/2rQ135imvelvp89D8eEZOi
+            id: 2rQ135imvelvp89D8eEZOi
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737f3dcf99224570b053294ccf
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027f3dcf99224570b053294ccf
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517f3dcf99224570b053294ccf
+            is_playable: true
+            name: One Hot Minute (Deluxe Edition)
+            release_date: '1995-09-12'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:2rQ135imvelvp89D8eEZOi
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 304680
+          explicit: false
+          external_ids:
+            isrc: USWB19901557
+          external_urls:
+            spotify: https://open.spotify.com/track/1eLAEzLXUu6SFHS5rSCrx1
+          href: https://api.spotify.com/v1/tracks/1eLAEzLXUu6SFHS5rSCrx1
+          id: 1eLAEzLXUu6SFHS5rSCrx1
+          is_local: false
+          is_playable: true
+          name: Warped
+          track_number: 1
+          type: track
+          uri: spotify:track:1eLAEzLXUu6SFHS5rSCrx1
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/74cQBDmkkzRBntR064f0SD
+            href: https://api.spotify.com/v1/albums/74cQBDmkkzRBntR064f0SD
+            id: 74cQBDmkkzRBntR064f0SD
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27384b9d450917fbae37b2e3d91
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0284b9d450917fbae37b2e3d91
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485184b9d450917fbae37b2e3d91
+            is_playable: true
+            name: One Hot Minute
+            release_date: '1995-09-12'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:74cQBDmkkzRBntR064f0SD
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 304680
+          explicit: false
+          external_ids:
+            isrc: USWB19901557
+          external_urls:
+            spotify: https://open.spotify.com/track/2xRLe9CwyZCP9RahXOP768
+          href: https://api.spotify.com/v1/tracks/2xRLe9CwyZCP9RahXOP768
+          id: 2xRLe9CwyZCP9RahXOP768
+          is_local: false
+          is_playable: true
+          name: Warped
+          track_number: 1
+          type: track
+          uri: spotify:track:2xRLe9CwyZCP9RahXOP768
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/49x1AxjRGMdJ7p8JpFCsMq
+            href: https://api.spotify.com/v1/albums/49x1AxjRGMdJ7p8JpFCsMq
+            id: 49x1AxjRGMdJ7p8JpFCsMq
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d5a83e0f7d3be6ca952bba7f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d5a83e0f7d3be6ca952bba7f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d5a83e0f7d3be6ca952bba7f
+            is_playable: true
+            name: descarga rock para un mal día
+            release_date: '2024-09-20'
+            release_date_precision: day
+            total_tracks: 27
+            type: album
+            uri: spotify:album:49x1AxjRGMdJ7p8JpFCsMq
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 304680
+          explicit: false
+          external_ids:
+            isrc: USWB19901557
+          external_urls:
+            spotify: https://open.spotify.com/track/54U8U6KsX7dlhinfqAceQr
+          href: https://api.spotify.com/v1/tracks/54U8U6KsX7dlhinfqAceQr
+          id: 54U8U6KsX7dlhinfqAceQr
+          is_local: false
+          is_playable: true
+          name: Warped
+          track_number: 13
+          type: track
+          uri: spotify:track:54U8U6KsX7dlhinfqAceQr
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/7aOFj1yM42sm2gzmlPidPP
+            href: https://api.spotify.com/v1/albums/7aOFj1yM42sm2gzmlPidPP
+            id: 7aOFj1yM42sm2gzmlPidPP
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f3686323bf737cb7ba3de792
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f3686323bf737cb7ba3de792
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f3686323bf737cb7ba3de792
+            is_playable: true
+            name: The Studio Album Collection 1991 - 2011
+            release_date: '2014-12-12'
+            release_date_precision: day
+            total_tracks: 103
+            type: album
+            uri: spotify:album:7aOFj1yM42sm2gzmlPidPP
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 2
+          duration_ms: 304680
+          explicit: false
+          external_ids:
+            isrc: USWB19901557
+          external_urls:
+            spotify: https://open.spotify.com/track/4baFXb20WBJmlUPYqhCslB
+          href: https://api.spotify.com/v1/tracks/4baFXb20WBJmlUPYqhCslB
+          id: 4baFXb20WBJmlUPYqhCslB
+          is_local: false
+          is_playable: true
+          name: Warped
+          track_number: 1
+          type: track
+          uri: spotify:track:4baFXb20WBJmlUPYqhCslB
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/53KW3NzdjHfAtSIOMOX9NF
+            href: https://api.spotify.com/v1/albums/53KW3NzdjHfAtSIOMOX9NF
+            id: 53KW3NzdjHfAtSIOMOX9NF
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27327cce31d840bf7e192ced3e1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0227cce31d840bf7e192ced3e1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485127cce31d840bf7e192ced3e1
+            is_playable: true
+            name: 100 from the 90's - Rock
+            release_date: '2023-11-11'
+            release_date_precision: day
+            total_tracks: 100
+            type: album
+            uri: spotify:album:53KW3NzdjHfAtSIOMOX9NF
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 304680
+          explicit: false
+          external_ids:
+            isrc: USWB19901557
+          external_urls:
+            spotify: https://open.spotify.com/track/5XFbC05gntJ8C3w2kna4SJ
+          href: https://api.spotify.com/v1/tracks/5XFbC05gntJ8C3w2kna4SJ
+          id: 5XFbC05gntJ8C3w2kna4SJ
+          is_local: false
+          is_playable: true
+          name: Warped
+          track_number: 46
+          type: track
+          uri: spotify:track:5XFbC05gntJ8C3w2kna4SJ
+    isrc:

@@ -41,3 +41,125 @@ trackIdData:
       firstReleaseDate: '2006-10-03'
       isrcs:
       - GBCFB2500627
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4Kq797LUw86mYdSZVclZIn
+    trackId: 4Kq797LUw86mYdSZVclZIn
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBCFB2500627&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/29XOeO6KIWxGthejQqn793
+              href: https://api.spotify.com/v1/artists/29XOeO6KIWxGthejQqn793
+              id: 29XOeO6KIWxGthejQqn793
+              name: Flying Lotus
+              type: artist
+              uri: spotify:artist:29XOeO6KIWxGthejQqn793
+            external_urls:
+              spotify: https://open.spotify.com/album/5xoi3q0KDpSlFVryc9qCKj
+            href: https://api.spotify.com/v1/albums/5xoi3q0KDpSlFVryc9qCKj
+            id: 5xoi3q0KDpSlFVryc9qCKj
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273310d247fb2cf770ab90b2f02
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02310d247fb2cf770ab90b2f02
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851310d247fb2cf770ab90b2f02
+            is_playable: true
+            name: '1983'
+            release_date: '2026-04-09'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:5xoi3q0KDpSlFVryc9qCKj
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/29XOeO6KIWxGthejQqn793
+            href: https://api.spotify.com/v1/artists/29XOeO6KIWxGthejQqn793
+            id: 29XOeO6KIWxGthejQqn793
+            name: Flying Lotus
+            type: artist
+            uri: spotify:artist:29XOeO6KIWxGthejQqn793
+          disc_number: 1
+          duration_ms: 310373
+          explicit: false
+          external_ids:
+            isrc: GBCFB2500627
+          external_urls:
+            spotify: https://open.spotify.com/track/4Kq797LUw86mYdSZVclZIn
+          href: https://api.spotify.com/v1/tracks/4Kq797LUw86mYdSZVclZIn
+          id: 4Kq797LUw86mYdSZVclZIn
+          is_local: false
+          is_playable: true
+          name: '1983'
+          track_number: 1
+          type: track
+          uri: spotify:track:4Kq797LUw86mYdSZVclZIn
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/29XOeO6KIWxGthejQqn793
+              href: https://api.spotify.com/v1/artists/29XOeO6KIWxGthejQqn793
+              id: 29XOeO6KIWxGthejQqn793
+              name: Flying Lotus
+              type: artist
+              uri: spotify:artist:29XOeO6KIWxGthejQqn793
+            external_urls:
+              spotify: https://open.spotify.com/album/2WdDBUfqvkdZ7hsudUNs5m
+            href: https://api.spotify.com/v1/albums/2WdDBUfqvkdZ7hsudUNs5m
+            id: 2WdDBUfqvkdZ7hsudUNs5m
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736f842c9eac41960e2cbe7261
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026f842c9eac41960e2cbe7261
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516f842c9eac41960e2cbe7261
+            is_playable: true
+            name: '1983'
+            release_date: '2026-04-17'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:2WdDBUfqvkdZ7hsudUNs5m
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/29XOeO6KIWxGthejQqn793
+            href: https://api.spotify.com/v1/artists/29XOeO6KIWxGthejQqn793
+            id: 29XOeO6KIWxGthejQqn793
+            name: Flying Lotus
+            type: artist
+            uri: spotify:artist:29XOeO6KIWxGthejQqn793
+          disc_number: 1
+          duration_ms: 310373
+          explicit: false
+          external_ids:
+            isrc: GBCFB2500627
+          external_urls:
+            spotify: https://open.spotify.com/track/1Kp5d6hIrg1bj0H2beA7ON
+          href: https://api.spotify.com/v1/tracks/1Kp5d6hIrg1bj0H2beA7ON
+          id: 1Kp5d6hIrg1bj0H2beA7ON
+          is_local: false
+          is_playable: true
+          name: '1983'
+          track_number: 1
+          type: track
+          uri: spotify:track:1Kp5d6hIrg1bj0H2beA7ON
+    isrc: GBCFB2500627

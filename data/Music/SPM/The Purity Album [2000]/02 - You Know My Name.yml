@@ -15,3 +15,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2000-08-15'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2to7lyxrfBNb1TGyz6xrrd
+    trackId: 2to7lyxrfBNb1TGyz6xrrd
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22You%20Know%20My%20Name%22%20artist%3A%22SPM%22%20album%3A%22The%20Purity%20Album%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/0pktbiljs3V5CO45IK5Bxt
+            href: https://api.spotify.com/v1/albums/0pktbiljs3V5CO45IK5Bxt
+            id: 0pktbiljs3V5CO45IK5Bxt
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273597a0fe707a90bcc66d13d1d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02597a0fe707a90bcc66d13d1d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851597a0fe707a90bcc66d13d1d
+            is_playable: true
+            name: The Purity Album
+            release_date: '2000-08-15'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:0pktbiljs3V5CO45IK5Bxt
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4kKaAWGdu6WW0W415RWaQA
+            href: https://api.spotify.com/v1/artists/4kKaAWGdu6WW0W415RWaQA
+            id: 4kKaAWGdu6WW0W415RWaQA
+            name: South Park Mexican
+            type: artist
+            uri: spotify:artist:4kKaAWGdu6WW0W415RWaQA
+          disc_number: 1
+          duration_ms: 284306
+          explicit: true
+          external_ids:
+            isrc: US4A80500066
+          external_urls:
+            spotify: https://open.spotify.com/track/2to7lyxrfBNb1TGyz6xrrd
+          href: https://api.spotify.com/v1/tracks/2to7lyxrfBNb1TGyz6xrrd
+          id: 2to7lyxrfBNb1TGyz6xrrd
+          is_local: false
+          is_playable: true
+          name: You Know My Name
+          track_number: 2
+          type: track
+          uri: spotify:track:2to7lyxrfBNb1TGyz6xrrd
+    isrc:

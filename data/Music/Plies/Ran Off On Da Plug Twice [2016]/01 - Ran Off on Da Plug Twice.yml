@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 2d3b35ff-030b-41a0-bedb-eb71e60f8b3d
       recordings:
-      - "0a3150fd-48ce-490f-8011-b8f46d2b3128"
-      - "86aebc53-9974-4904-ae80-ffa33a325672"
+      - 0a3150fd-48ce-490f-8011-b8f46d2b3128
+      - 86aebc53-9974-4904-ae80-ffa33a325672
       score: 0.8775712
     status: ok
   path: /data/Music/Plies/Ran Off On Da Plug Twice [2016]/01 - Ran Off on Da Plug Twice.mp3
@@ -45,3 +45,125 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2016-01-15'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0I6wh8pETh9PS7dVTzykQd
+    trackId: 0I6wh8pETh9PS7dVTzykQd
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Ran%20Off%20on%20Da%20Plug%20Twice%22%20artist%3A%22Plies%22%20album%3A%22Ran%20Off%20on%20Da%20Plug%20Twice%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3jksrX4oBklxR78ft8gv3j
+              href: https://api.spotify.com/v1/artists/3jksrX4oBklxR78ft8gv3j
+              id: 3jksrX4oBklxR78ft8gv3j
+              name: Plies
+              type: artist
+              uri: spotify:artist:3jksrX4oBklxR78ft8gv3j
+            external_urls:
+              spotify: https://open.spotify.com/album/3gjBLAFnc4dtQu39XoPghe
+            href: https://api.spotify.com/v1/albums/3gjBLAFnc4dtQu39XoPghe
+            id: 3gjBLAFnc4dtQu39XoPghe
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b4a3f65c64453b9339f49279
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b4a3f65c64453b9339f49279
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b4a3f65c64453b9339f49279
+            is_playable: true
+            name: Ran off on Da Plug Twice
+            release_date: '2016-01-29'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:3gjBLAFnc4dtQu39XoPghe
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3jksrX4oBklxR78ft8gv3j
+            href: https://api.spotify.com/v1/artists/3jksrX4oBklxR78ft8gv3j
+            id: 3jksrX4oBklxR78ft8gv3j
+            name: Plies
+            type: artist
+            uri: spotify:artist:3jksrX4oBklxR78ft8gv3j
+          disc_number: 1
+          duration_ms: 153346
+          explicit: true
+          external_ids:
+            isrc: USAT21600373
+          external_urls:
+            spotify: https://open.spotify.com/track/0I6wh8pETh9PS7dVTzykQd
+          href: https://api.spotify.com/v1/tracks/0I6wh8pETh9PS7dVTzykQd
+          id: 0I6wh8pETh9PS7dVTzykQd
+          is_local: false
+          is_playable: true
+          name: Ran off on Da Plug Twice
+          track_number: 1
+          type: track
+          uri: spotify:track:0I6wh8pETh9PS7dVTzykQd
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3jksrX4oBklxR78ft8gv3j
+              href: https://api.spotify.com/v1/artists/3jksrX4oBklxR78ft8gv3j
+              id: 3jksrX4oBklxR78ft8gv3j
+              name: Plies
+              type: artist
+              uri: spotify:artist:3jksrX4oBklxR78ft8gv3j
+            external_urls:
+              spotify: https://open.spotify.com/album/4eB6HO4MkNvJzxeTh3R5L5
+            href: https://api.spotify.com/v1/albums/4eB6HO4MkNvJzxeTh3R5L5
+            id: 4eB6HO4MkNvJzxeTh3R5L5
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735dc43ce18f574f857448ac91
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025dc43ce18f574f857448ac91
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515dc43ce18f574f857448ac91
+            is_playable: true
+            name: Ran off on Da Plug Twice
+            release_date: '2016-01-29'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:4eB6HO4MkNvJzxeTh3R5L5
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3jksrX4oBklxR78ft8gv3j
+            href: https://api.spotify.com/v1/artists/3jksrX4oBklxR78ft8gv3j
+            id: 3jksrX4oBklxR78ft8gv3j
+            name: Plies
+            type: artist
+            uri: spotify:artist:3jksrX4oBklxR78ft8gv3j
+          disc_number: 1
+          duration_ms: 153813
+          explicit: false
+          external_ids:
+            isrc: USAT21600375
+          external_urls:
+            spotify: https://open.spotify.com/track/2CSBHQuyp9z2XJmKLVdE3w
+          href: https://api.spotify.com/v1/tracks/2CSBHQuyp9z2XJmKLVdE3w
+          id: 2CSBHQuyp9z2XJmKLVdE3w
+          is_local: false
+          is_playable: true
+          name: Ran off on Da Plug Twice
+          track_number: 1
+          type: track
+          uri: spotify:track:2CSBHQuyp9z2XJmKLVdE3w
+    isrc:

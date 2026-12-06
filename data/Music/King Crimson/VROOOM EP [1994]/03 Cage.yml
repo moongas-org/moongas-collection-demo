@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: d3587c73-5b6c-490c-baa4-6d54dea6e74a
       recordings:
-      - "41756645-0649-4ab3-9303-8c8cde85b7e8"
+      - 41756645-0649-4ab3-9303-8c8cde85b7e8
       score: 0.98567706
     status: ok
   path: /data/Music/King Crimson/VROOOM EP [1994]/03 Cage.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1994-10-21'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3ukYqpHaub5hMIUIcxsIjI
+    trackId: 3ukYqpHaub5hMIUIcxsIjI
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Cage%22%20artist%3A%22King%20Crimson%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+              href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+              id: 7M1FPw29m5FbicYzS2xdpi
+              name: King Crimson
+              type: artist
+              uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+            external_urls:
+              spotify: https://open.spotify.com/album/4hLxyKPMgvBfv6qPJS6Xmu
+            href: https://api.spotify.com/v1/albums/4hLxyKPMgvBfv6qPJS6Xmu
+            id: 4hLxyKPMgvBfv6qPJS6Xmu
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27372a0a23330f754fc2a5b4b01
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0272a0a23330f754fc2a5b4b01
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485172a0a23330f754fc2a5b4b01
+            is_playable: true
+            name: Heavy ConstruKction (Live in Europe, 2000)
+            release_date: '2000-12-01'
+            release_date_precision: day
+            total_tracks: 31
+            type: album
+            uri: spotify:album:4hLxyKPMgvBfv6qPJS6Xmu
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7M1FPw29m5FbicYzS2xdpi
+            href: https://api.spotify.com/v1/artists/7M1FPw29m5FbicYzS2xdpi
+            id: 7M1FPw29m5FbicYzS2xdpi
+            name: King Crimson
+            type: artist
+            uri: spotify:artist:7M1FPw29m5FbicYzS2xdpi
+          disc_number: 2
+          duration_ms: 234053
+          explicit: false
+          external_ids:
+            isrc: GBCTX1800837
+          external_urls:
+            spotify: https://open.spotify.com/track/3ukYqpHaub5hMIUIcxsIjI
+          href: https://api.spotify.com/v1/tracks/3ukYqpHaub5hMIUIcxsIjI
+          id: 3ukYqpHaub5hMIUIcxsIjI
+          is_local: false
+          is_playable: true
+          name: Cage (Live in Offenbach, June 2000)
+          track_number: 3
+          type: track
+          uri: spotify:track:3ukYqpHaub5hMIUIcxsIjI
+    isrc:

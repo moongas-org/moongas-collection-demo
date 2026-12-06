@@ -36,3 +36,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2016-10-14'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0CcOUsBeAqhG9QZykFv4q3
+    trackId: 0CcOUsBeAqhG9QZykFv4q3
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Sommeil%20Trompeur%22%20artist%3A%22Le%20Roi%20Angus%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/24SITlEUrtGnnTd0yD6sOy
+              href: https://api.spotify.com/v1/artists/24SITlEUrtGnnTd0yD6sOy
+              id: 24SITlEUrtGnnTd0yD6sOy
+              name: Le Roi Angus
+              type: artist
+              uri: spotify:artist:24SITlEUrtGnnTd0yD6sOy
+            external_urls:
+              spotify: https://open.spotify.com/album/5Xm3ktQq1Wo38OuzSORddC
+            href: https://api.spotify.com/v1/albums/5Xm3ktQq1Wo38OuzSORddC
+            id: 5Xm3ktQq1Wo38OuzSORddC
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c6f3bb9617913c700967e9ac
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c6f3bb9617913c700967e9ac
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c6f3bb9617913c700967e9ac
+            is_playable: true
+            name: Îles essentiel
+            release_date: '2015-09-18'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:5Xm3ktQq1Wo38OuzSORddC
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/24SITlEUrtGnnTd0yD6sOy
+            href: https://api.spotify.com/v1/artists/24SITlEUrtGnnTd0yD6sOy
+            id: 24SITlEUrtGnnTd0yD6sOy
+            name: Le Roi Angus
+            type: artist
+            uri: spotify:artist:24SITlEUrtGnnTd0yD6sOy
+          disc_number: 1
+          duration_ms: 162280
+          explicit: false
+          external_ids:
+            isrc: CHC031500301
+          external_urls:
+            spotify: https://open.spotify.com/track/0CcOUsBeAqhG9QZykFv4q3
+          href: https://api.spotify.com/v1/tracks/0CcOUsBeAqhG9QZykFv4q3
+          id: 0CcOUsBeAqhG9QZykFv4q3
+          is_local: false
+          is_playable: true
+          name: Sommeil trompeur
+          track_number: 1
+          type: track
+          uri: spotify:track:0CcOUsBeAqhG9QZykFv4q3
+    isrc:

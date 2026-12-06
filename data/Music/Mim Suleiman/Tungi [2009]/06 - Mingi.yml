@@ -22,3 +22,71 @@ trackIdData:
       disambiguation: part of “Soulwax FM” DJ‐mix
       firstReleaseDate: '2013-09-17'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4GGbfzseTn7rzm14WzHWLJ
+    trackId: 4GGbfzseTn7rzm14WzHWLJ
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Mingi%22%20artist%3A%22Mim%20Suleiman%22%20album%3A%22Tungi%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5qcxrZvndwOptgzTElt5bV
+              href: https://api.spotify.com/v1/artists/5qcxrZvndwOptgzTElt5bV
+              id: 5qcxrZvndwOptgzTElt5bV
+              name: Mim Suleiman
+              type: artist
+              uri: spotify:artist:5qcxrZvndwOptgzTElt5bV
+            external_urls:
+              spotify: https://open.spotify.com/album/2W9kMxHUPaJ91CJiCpTp9f
+            href: https://api.spotify.com/v1/albums/2W9kMxHUPaJ91CJiCpTp9f
+            id: 2W9kMxHUPaJ91CJiCpTp9f
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273022492be2fc53e88a0782972
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02022492be2fc53e88a0782972
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851022492be2fc53e88a0782972
+            is_playable: true
+            name: Tungi
+            release_date: '2009-11-09'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:2W9kMxHUPaJ91CJiCpTp9f
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5qcxrZvndwOptgzTElt5bV
+            href: https://api.spotify.com/v1/artists/5qcxrZvndwOptgzTElt5bV
+            id: 5qcxrZvndwOptgzTElt5bV
+            name: Mim Suleiman
+            type: artist
+            uri: spotify:artist:5qcxrZvndwOptgzTElt5bV
+          disc_number: 1
+          duration_ms: 322973
+          explicit: false
+          external_ids:
+            isrc: USTCB0938347
+          external_urls:
+            spotify: https://open.spotify.com/track/4GGbfzseTn7rzm14WzHWLJ
+          href: https://api.spotify.com/v1/tracks/4GGbfzseTn7rzm14WzHWLJ
+          id: 4GGbfzseTn7rzm14WzHWLJ
+          is_local: false
+          is_playable: true
+          name: Mingi
+          track_number: 6
+          type: track
+          uri: spotify:track:4GGbfzseTn7rzm14WzHWLJ
+    isrc:

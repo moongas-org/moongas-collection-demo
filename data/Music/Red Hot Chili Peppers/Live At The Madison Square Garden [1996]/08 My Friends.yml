@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 1fa68a7d-40be-42c6-bd2b-936ead6181bf
       recordings:
-      - "7ac06b05-20aa-472e-944e-e0e7df3b65b4"
-      - "93a9e7ae-37d9-431e-b5b0-12f4a4ca6388"
+      - 7ac06b05-20aa-472e-944e-e0e7df3b65b4
+      - 93a9e7ae-37d9-431e-b5b0-12f4a4ca6388
       score: 0.99996704
     status: ok
   path: /data/Music/Red Hot Chili Peppers/Live At The Madison Square Garden [1996]/08 My Friends.mp3
@@ -45,3 +45,503 @@ trackIdData:
       video: false
       disambiguation: 'live, 1996-02-09: The Garden: Madison Square Garden, New York City, NY, USA'
       firstReleaseDate: '1996'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6HksxcBzMVdT17aq1Q79Xe
+    trackId: 6HksxcBzMVdT17aq1Q79Xe
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22My%20Friends%22%20artist%3A%22Red%20Hot%20Chili%20Peppers%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 9
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/2rQ135imvelvp89D8eEZOi
+            href: https://api.spotify.com/v1/albums/2rQ135imvelvp89D8eEZOi
+            id: 2rQ135imvelvp89D8eEZOi
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737f3dcf99224570b053294ccf
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027f3dcf99224570b053294ccf
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517f3dcf99224570b053294ccf
+            is_playable: true
+            name: One Hot Minute (Deluxe Edition)
+            release_date: '1995-09-12'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:2rQ135imvelvp89D8eEZOi
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 248640
+          explicit: false
+          external_ids:
+            isrc: USWB19901559
+          external_urls:
+            spotify: https://open.spotify.com/track/6HksxcBzMVdT17aq1Q79Xe
+          href: https://api.spotify.com/v1/tracks/6HksxcBzMVdT17aq1Q79Xe
+          id: 6HksxcBzMVdT17aq1Q79Xe
+          is_local: false
+          is_playable: true
+          name: My Friends
+          track_number: 4
+          type: track
+          uri: spotify:track:6HksxcBzMVdT17aq1Q79Xe
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/74cQBDmkkzRBntR064f0SD
+            href: https://api.spotify.com/v1/albums/74cQBDmkkzRBntR064f0SD
+            id: 74cQBDmkkzRBntR064f0SD
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27384b9d450917fbae37b2e3d91
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0284b9d450917fbae37b2e3d91
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485184b9d450917fbae37b2e3d91
+            is_playable: true
+            name: One Hot Minute
+            release_date: '1995-09-12'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:74cQBDmkkzRBntR064f0SD
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 248640
+          explicit: false
+          external_ids:
+            isrc: USWB19901559
+          external_urls:
+            spotify: https://open.spotify.com/track/3iHvXVAXLpoGMWnDhpFspL
+          href: https://api.spotify.com/v1/tracks/3iHvXVAXLpoGMWnDhpFspL
+          id: 3iHvXVAXLpoGMWnDhpFspL
+          is_local: false
+          is_playable: true
+          name: My Friends
+          track_number: 4
+          type: track
+          uri: spotify:track:3iHvXVAXLpoGMWnDhpFspL
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/53tvjWbVNZKd3CvpENkzOC
+            href: https://api.spotify.com/v1/albums/53tvjWbVNZKd3CvpENkzOC
+            id: 53tvjWbVNZKd3CvpENkzOC
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735590b4ee88187cb06a5b102d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025590b4ee88187cb06a5b102d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515590b4ee88187cb06a5b102d
+            is_playable: true
+            name: Greatest Hits
+            release_date: '2003-11-18'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:53tvjWbVNZKd3CvpENkzOC
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 249333
+          explicit: false
+          external_ids:
+            isrc: USWB19901559
+          external_urls:
+            spotify: https://open.spotify.com/track/6eQaHKjZTXIhO2olrWmvoD
+          href: https://api.spotify.com/v1/tracks/6eQaHKjZTXIhO2olrWmvoD
+          id: 6eQaHKjZTXIhO2olrWmvoD
+          is_local: false
+          is_playable: true
+          name: My Friends
+          track_number: 11
+          type: track
+          uri: spotify:track:6eQaHKjZTXIhO2olrWmvoD
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/7aOFj1yM42sm2gzmlPidPP
+            href: https://api.spotify.com/v1/albums/7aOFj1yM42sm2gzmlPidPP
+            id: 7aOFj1yM42sm2gzmlPidPP
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f3686323bf737cb7ba3de792
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f3686323bf737cb7ba3de792
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f3686323bf737cb7ba3de792
+            is_playable: true
+            name: The Studio Album Collection 1991 - 2011
+            release_date: '2014-12-12'
+            release_date_precision: day
+            total_tracks: 103
+            type: album
+            uri: spotify:album:7aOFj1yM42sm2gzmlPidPP
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 2
+          duration_ms: 249333
+          explicit: false
+          external_ids:
+            isrc: USWB19901559
+          external_urls:
+            spotify: https://open.spotify.com/track/5NykyykHDgj8a75eRUSOpx
+          href: https://api.spotify.com/v1/tracks/5NykyykHDgj8a75eRUSOpx
+          id: 5NykyykHDgj8a75eRUSOpx
+          is_local: false
+          is_playable: true
+          name: My Friends
+          track_number: 4
+          type: track
+          uri: spotify:track:5NykyykHDgj8a75eRUSOpx
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/7dIsfCWVbZ0cnBK0HyaP6O
+            href: https://api.spotify.com/v1/albums/7dIsfCWVbZ0cnBK0HyaP6O
+            id: 7dIsfCWVbZ0cnBK0HyaP6O
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734d25f6c694e9b96c2a1e6699
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024d25f6c694e9b96c2a1e6699
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514d25f6c694e9b96c2a1e6699
+            is_playable: true
+            name: The Uplift Mofo Party Plan
+            release_date: '1987'
+            release_date_precision: year
+            total_tracks: 12
+            type: album
+            uri: spotify:album:7dIsfCWVbZ0cnBK0HyaP6O
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 187690
+          explicit: false
+          external_ids:
+            isrc: USEM30200286
+          external_urls:
+            spotify: https://open.spotify.com/track/06Yh5moh1NiqL1SZzm74ro
+          href: https://api.spotify.com/v1/tracks/06Yh5moh1NiqL1SZzm74ro
+          id: 06Yh5moh1NiqL1SZzm74ro
+          is_local: false
+          is_playable: true
+          name: Me And My Friends - 2003 Remaster
+          track_number: 3
+          type: track
+          uri: spotify:track:06Yh5moh1NiqL1SZzm74ro
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/1wQbOBp1HBPsPOXxTgdgzf
+            href: https://api.spotify.com/v1/albums/1wQbOBp1HBPsPOXxTgdgzf
+            id: 1wQbOBp1HBPsPOXxTgdgzf
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273fe8a62aa460a54820dd2b95b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02fe8a62aa460a54820dd2b95b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851fe8a62aa460a54820dd2b95b
+            is_playable: true
+            name: The Uplift Mofo Party Plan
+            release_date: '1987-09-29'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:1wQbOBp1HBPsPOXxTgdgzf
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 187690
+          explicit: false
+          external_ids:
+            isrc: USEM30200286
+          external_urls:
+            spotify: https://open.spotify.com/track/39NI7DPSarV6OdjVLMR42m
+          href: https://api.spotify.com/v1/tracks/39NI7DPSarV6OdjVLMR42m
+          id: 39NI7DPSarV6OdjVLMR42m
+          is_local: false
+          is_playable: true
+          name: Me And My Friends - 2003 Remaster
+          track_number: 3
+          type: track
+          uri: spotify:track:39NI7DPSarV6OdjVLMR42m
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/6kLm0YrEESYq7yszohzkA1
+            href: https://api.spotify.com/v1/albums/6kLm0YrEESYq7yszohzkA1
+            id: 6kLm0YrEESYq7yszohzkA1
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d7c5d13d9e92bd1704de0a6f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d7c5d13d9e92bd1704de0a6f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d7c5d13d9e92bd1704de0a6f
+            is_playable: true
+            name: Greatest Hits
+            release_date: '2003-11-18'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:6kLm0YrEESYq7yszohzkA1
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 249333
+          explicit: false
+          external_ids:
+            isrc: USWB19901559
+          external_urls:
+            spotify: https://open.spotify.com/track/2JK0BZbnahyfTcNXqWhsTO
+          href: https://api.spotify.com/v1/tracks/2JK0BZbnahyfTcNXqWhsTO
+          id: 2JK0BZbnahyfTcNXqWhsTO
+          is_local: false
+          is_playable: true
+          name: My Friends
+          track_number: 11
+          type: track
+          uri: spotify:track:2JK0BZbnahyfTcNXqWhsTO
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/47lb4ueXtjA6nWViCebcdR
+            href: https://api.spotify.com/v1/albums/47lb4ueXtjA6nWViCebcdR
+            id: 47lb4ueXtjA6nWViCebcdR
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273bedf3e60225fd10bf148b4ef
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02bedf3e60225fd10bf148b4ef
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851bedf3e60225fd10bf148b4ef
+            is_playable: true
+            name: The Uplift Mofo Party Plan
+            release_date: '1987-09-29'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:47lb4ueXtjA6nWViCebcdR
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 189133
+          explicit: false
+          external_ids:
+            isrc: USEM38700105
+          external_urls:
+            spotify: https://open.spotify.com/track/3iim5oUmbBksFzlrxrnlxT
+          href: https://api.spotify.com/v1/tracks/3iim5oUmbBksFzlrxrnlxT
+          id: 3iim5oUmbBksFzlrxrnlxT
+          is_local: false
+          is_playable: true
+          name: Me And My Friends
+          track_number: 3
+          type: track
+          uri: spotify:track:3iim5oUmbBksFzlrxrnlxT
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/1UbVu8tfvlXyKQuY2d8gWl
+            href: https://api.spotify.com/v1/albums/1UbVu8tfvlXyKQuY2d8gWl
+            id: 1UbVu8tfvlXyKQuY2d8gWl
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d88a866d1fdf866b6073dc9f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d88a866d1fdf866b6073dc9f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d88a866d1fdf866b6073dc9f
+            is_playable: true
+            name: The Uplift Mofo Party Plan
+            release_date: '1987'
+            release_date_precision: year
+            total_tracks: 12
+            type: album
+            uri: spotify:album:1UbVu8tfvlXyKQuY2d8gWl
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 187690
+          explicit: false
+          external_ids:
+            isrc: USEM30200286
+          external_urls:
+            spotify: https://open.spotify.com/track/3EzWY1yGDB1KcVWKfqrzph
+          href: https://api.spotify.com/v1/tracks/3EzWY1yGDB1KcVWKfqrzph
+          id: 3EzWY1yGDB1KcVWKfqrzph
+          is_local: false
+          is_playable: true
+          name: Me And My Friends - 2003 Remaster
+          track_number: 3
+          type: track
+          uri: spotify:track:3EzWY1yGDB1KcVWKfqrzph
+    isrc:

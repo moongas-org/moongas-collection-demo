@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: f9c4df6c-98f0-4cd8-9211-fd5bb07ee5ed
       recordings:
-      - "6a8a9357-16e4-4c9b-af0d-b5708b8b30b0"
+      - 6a8a9357-16e4-4c9b-af0d-b5708b8b30b0
       score: 0.99963737
     status: ok
   path: /data/Music/Joomanji/Manj [2013]/Manj - 09 Free (ft Aisha Daniel and Te-Diggs).mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2013-01-22'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1FzhPaohtww86LZcYNsIvF
+    trackId: 1FzhPaohtww86LZcYNsIvF
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Free%20%28Feat.%20Aisha%20Daniel%20%26%20Te-Diggs%29%22%20artist%3A%22Joomanji%22%20album%3A%22Manj%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1TGyEDXHDYwHNB012Otfhj
+              href: https://api.spotify.com/v1/artists/1TGyEDXHDYwHNB012Otfhj
+              id: 1TGyEDXHDYwHNB012Otfhj
+              name: Joomanji
+              type: artist
+              uri: spotify:artist:1TGyEDXHDYwHNB012Otfhj
+            external_urls:
+              spotify: https://open.spotify.com/album/2QDH2m1uJk9A2BVcl1I8K3
+            href: https://api.spotify.com/v1/albums/2QDH2m1uJk9A2BVcl1I8K3
+            id: 2QDH2m1uJk9A2BVcl1I8K3
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273851467e066b7acf88f6fc05c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02851467e066b7acf88f6fc05c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851851467e066b7acf88f6fc05c
+            is_playable: true
+            name: Manj
+            release_date: '2013-02-01'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:2QDH2m1uJk9A2BVcl1I8K3
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1TGyEDXHDYwHNB012Otfhj
+            href: https://api.spotify.com/v1/artists/1TGyEDXHDYwHNB012Otfhj
+            id: 1TGyEDXHDYwHNB012Otfhj
+            name: Joomanji
+            type: artist
+            uri: spotify:artist:1TGyEDXHDYwHNB012Otfhj
+          disc_number: 1
+          duration_ms: 196115
+          explicit: true
+          external_ids:
+            isrc: uscgj1340498
+          external_urls:
+            spotify: https://open.spotify.com/track/1FzhPaohtww86LZcYNsIvF
+          href: https://api.spotify.com/v1/tracks/1FzhPaohtww86LZcYNsIvF
+          id: 1FzhPaohtww86LZcYNsIvF
+          is_local: false
+          is_playable: true
+          name: Free (feat. Te-Diggs & Aisha Daniel)
+          track_number: 10
+          type: track
+          uri: spotify:track:1FzhPaohtww86LZcYNsIvF
+    isrc:

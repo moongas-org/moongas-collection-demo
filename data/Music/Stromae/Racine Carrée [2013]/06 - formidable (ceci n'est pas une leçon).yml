@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: b8e17ada-c758-4062-b6ff-1bb78849048e
       recordings:
-      - "0f2f65be-1538-400e-83fb-40242f74decf"
+      - 0f2f65be-1538-400e-83fb-40242f74decf
       score: 0.98572654
     status: ok
   path: /data/Music/Stromae/Racine Carrée [2013]/06 - formidable (ceci n'est pas une leçon).mp3
@@ -37,3 +37,571 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2024-10-04'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/51M1w8mdv7SmFy3hD3B5kA
+    trackId: 51M1w8mdv7SmFy3hD3B5kA
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=formidable%20%28ceci%20n%27est%20pas%20une%20le%C3%A7on%29%20Stromae&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=formidable%20%28ceci%20n%27est%20pas%20une%20le%C3%A7on%29%20Stromae&type=track
+        offset: 0
+        previous:
+        total: 1000
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2qTAYfrMzXAObSyDqLbFlQ
+              href: https://api.spotify.com/v1/artists/2qTAYfrMzXAObSyDqLbFlQ
+              id: 2qTAYfrMzXAObSyDqLbFlQ
+              name: Sounds Good
+              type: artist
+              uri: spotify:artist:2qTAYfrMzXAObSyDqLbFlQ
+            external_urls:
+              spotify: https://open.spotify.com/album/7M93h9X2Ce6E3d8j1EKNGT
+            href: https://api.spotify.com/v1/albums/7M93h9X2Ce6E3d8j1EKNGT
+            id: 7M93h9X2Ce6E3d8j1EKNGT
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27375d5b920592403142cdd6e27
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0275d5b920592403142cdd6e27
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485175d5b920592403142cdd6e27
+            is_playable: true
+            name: Sing My Song Vol 14
+            release_date: '2014-03-06'
+            release_date_precision: day
+            total_tracks: 20
+            type: album
+            uri: spotify:album:7M93h9X2Ce6E3d8j1EKNGT
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2qTAYfrMzXAObSyDqLbFlQ
+            href: https://api.spotify.com/v1/artists/2qTAYfrMzXAObSyDqLbFlQ
+            id: 2qTAYfrMzXAObSyDqLbFlQ
+            name: Sounds Good
+            type: artist
+            uri: spotify:artist:2qTAYfrMzXAObSyDqLbFlQ
+          disc_number: 1
+          duration_ms: 212558
+          explicit: false
+          external_ids:
+            isrc: ITB551412738
+          external_urls:
+            spotify: https://open.spotify.com/track/51M1w8mdv7SmFy3hD3B5kA
+          href: https://api.spotify.com/v1/tracks/51M1w8mdv7SmFy3hD3B5kA
+          id: 51M1w8mdv7SmFy3hD3B5kA
+          is_local: false
+          is_playable: true
+          name: Formidable (Ceci n'est pas une leçon) - Originally Performed By Stromae, Instrumental Version
+          track_number: 9
+          type: track
+          uri: spotify:track:51M1w8mdv7SmFy3hD3B5kA
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5j4HeCoUlzhfWtjAfM1acR
+              href: https://api.spotify.com/v1/artists/5j4HeCoUlzhfWtjAfM1acR
+              id: 5j4HeCoUlzhfWtjAfM1acR
+              name: Stromae
+              type: artist
+              uri: spotify:artist:5j4HeCoUlzhfWtjAfM1acR
+            external_urls:
+              spotify: https://open.spotify.com/album/22yd3bcffqUO7Pn5nsDaoj
+            href: https://api.spotify.com/v1/albums/22yd3bcffqUO7Pn5nsDaoj
+            id: 22yd3bcffqUO7Pn5nsDaoj
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e742841accccf949d7af1b75
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e742841accccf949d7af1b75
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e742841accccf949d7af1b75
+            is_playable: true
+            name: Racine Carrée (Standard US Version)
+            release_date: '2013-01-01'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:22yd3bcffqUO7Pn5nsDaoj
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5j4HeCoUlzhfWtjAfM1acR
+            href: https://api.spotify.com/v1/artists/5j4HeCoUlzhfWtjAfM1acR
+            id: 5j4HeCoUlzhfWtjAfM1acR
+            name: Stromae
+            type: artist
+            uri: spotify:artist:5j4HeCoUlzhfWtjAfM1acR
+          disc_number: 1
+          duration_ms: 213933
+          explicit: true
+          external_ids:
+            isrc: BET671300161
+          external_urls:
+            spotify: https://open.spotify.com/track/382n05RtneO3ykQlFQrAd1
+          href: https://api.spotify.com/v1/tracks/382n05RtneO3ykQlFQrAd1
+          id: 382n05RtneO3ykQlFQrAd1
+          is_local: false
+          is_playable: true
+          name: Formidable
+          track_number: 6
+          type: track
+          uri: spotify:track:382n05RtneO3ykQlFQrAd1
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6ekcMUMZoiX2HBbQGZgNh1
+              href: https://api.spotify.com/v1/artists/6ekcMUMZoiX2HBbQGZgNh1
+              id: 6ekcMUMZoiX2HBbQGZgNh1
+              name: Souldia
+              type: artist
+              uri: spotify:artist:6ekcMUMZoiX2HBbQGZgNh1
+            external_urls:
+              spotify: https://open.spotify.com/album/1AVjkLXsyQoO61z02FJKRf
+            href: https://api.spotify.com/v1/albums/1AVjkLXsyQoO61z02FJKRf
+            id: 1AVjkLXsyQoO61z02FJKRf
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27362ce86c2a0104c971a2978a4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0262ce86c2a0104c971a2978a4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485162ce86c2a0104c971a2978a4
+            is_playable: true
+            name: Nouvelle vie
+            release_date: '2024-10-25'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:1AVjkLXsyQoO61z02FJKRf
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6ekcMUMZoiX2HBbQGZgNh1
+            href: https://api.spotify.com/v1/artists/6ekcMUMZoiX2HBbQGZgNh1
+            id: 6ekcMUMZoiX2HBbQGZgNh1
+            name: Souldia
+            type: artist
+            uri: spotify:artist:6ekcMUMZoiX2HBbQGZgNh1
+          disc_number: 1
+          duration_ms: 230320
+          explicit: true
+          external_ids:
+            isrc: CAH682400070
+          external_urls:
+            spotify: https://open.spotify.com/track/2GfZyDztuFoKWg3RPnkwsU
+          href: https://api.spotify.com/v1/tracks/2GfZyDztuFoKWg3RPnkwsU
+          id: 2GfZyDztuFoKWg3RPnkwsU
+          is_local: false
+          is_playable: true
+          name: Ceci n'est pas une chanson triste
+          track_number: 12
+          type: track
+          uri: spotify:track:2GfZyDztuFoKWg3RPnkwsU
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5ydAcIK2KdpBIbL0yGFJle
+              href: https://api.spotify.com/v1/artists/5ydAcIK2KdpBIbL0yGFJle
+              id: 5ydAcIK2KdpBIbL0yGFJle
+              name: Kery James
+              type: artist
+              uri: spotify:artist:5ydAcIK2KdpBIbL0yGFJle
+            external_urls:
+              spotify: https://open.spotify.com/album/7MgKD8DNqHdWDWJlcscMSU
+            href: https://api.spotify.com/v1/albums/7MgKD8DNqHdWDWJlcscMSU
+            id: 7MgKD8DNqHdWDWJlcscMSU
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738f75d650a005474ff701e8d5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028f75d650a005474ff701e8d5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518f75d650a005474ff701e8d5
+            is_playable: true
+            name: À l'ombre du show business
+            release_date: '2008-03-31'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:7MgKD8DNqHdWDWJlcscMSU
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5ydAcIK2KdpBIbL0yGFJle
+            href: https://api.spotify.com/v1/artists/5ydAcIK2KdpBIbL0yGFJle
+            id: 5ydAcIK2KdpBIbL0yGFJle
+            name: Kery James
+            type: artist
+            uri: spotify:artist:5ydAcIK2KdpBIbL0yGFJle
+          disc_number: 1
+          duration_ms: 469026
+          explicit: false
+          external_ids:
+            isrc: FR42W0800029
+          external_urls:
+            spotify: https://open.spotify.com/track/0yFCrb2x6KTwZjY90Z7iIP
+          href: https://api.spotify.com/v1/tracks/0yFCrb2x6KTwZjY90Z7iIP
+          id: 0yFCrb2x6KTwZjY90Z7iIP
+          is_local: false
+          is_playable: true
+          name: Banlieusards
+          track_number: 7
+          type: track
+          uri: spotify:track:0yFCrb2x6KTwZjY90Z7iIP
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6ekcMUMZoiX2HBbQGZgNh1
+              href: https://api.spotify.com/v1/artists/6ekcMUMZoiX2HBbQGZgNh1
+              id: 6ekcMUMZoiX2HBbQGZgNh1
+              name: Souldia
+              type: artist
+              uri: spotify:artist:6ekcMUMZoiX2HBbQGZgNh1
+            external_urls:
+              spotify: https://open.spotify.com/album/7oJcVkwvFeRpLXABS2FZuX
+            href: https://api.spotify.com/v1/albums/7oJcVkwvFeRpLXABS2FZuX
+            id: 7oJcVkwvFeRpLXABS2FZuX
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27324724c91ebde2d78c192fb54
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0224724c91ebde2d78c192fb54
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485124724c91ebde2d78c192fb54
+            is_playable: true
+            name: Ceci n'est pas une chanson triste
+            release_date: '2024-09-13'
+            release_date_precision: day
+            total_tracks: 3
+            type: album
+            uri: spotify:album:7oJcVkwvFeRpLXABS2FZuX
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6ekcMUMZoiX2HBbQGZgNh1
+            href: https://api.spotify.com/v1/artists/6ekcMUMZoiX2HBbQGZgNh1
+            id: 6ekcMUMZoiX2HBbQGZgNh1
+            name: Souldia
+            type: artist
+            uri: spotify:artist:6ekcMUMZoiX2HBbQGZgNh1
+          disc_number: 1
+          duration_ms: 230320
+          explicit: true
+          external_ids:
+            isrc: CAH682400070
+          external_urls:
+            spotify: https://open.spotify.com/track/4vFsK1nytpiiq0pT6m1dQ3
+          href: https://api.spotify.com/v1/tracks/4vFsK1nytpiiq0pT6m1dQ3
+          id: 4vFsK1nytpiiq0pT6m1dQ3
+          is_local: false
+          is_playable: true
+          name: Ceci n'est pas une chanson triste
+          track_number: 1
+          type: track
+          uri: spotify:track:4vFsK1nytpiiq0pT6m1dQ3
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/15h1AB4jpLCdXLZNT7glWj
+              href: https://api.spotify.com/v1/artists/15h1AB4jpLCdXLZNT7glWj
+              id: 15h1AB4jpLCdXLZNT7glWj
+              name: Linh
+              type: artist
+              uri: spotify:artist:15h1AB4jpLCdXLZNT7glWj
+            external_urls:
+              spotify: https://open.spotify.com/album/7kMC5ESC9RaLcdyPELApb3
+            href: https://api.spotify.com/v1/albums/7kMC5ESC9RaLcdyPELApb3
+            id: 7kMC5ESC9RaLcdyPELApb3
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2732adde414aaac3d465ee9d344
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e022adde414aaac3d465ee9d344
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048512adde414aaac3d465ee9d344
+            is_playable: true
+            name: Boîte à musique
+            release_date: '2025-10-10'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:7kMC5ESC9RaLcdyPELApb3
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/15h1AB4jpLCdXLZNT7glWj
+            href: https://api.spotify.com/v1/artists/15h1AB4jpLCdXLZNT7glWj
+            id: 15h1AB4jpLCdXLZNT7glWj
+            name: Linh
+            type: artist
+            uri: spotify:artist:15h1AB4jpLCdXLZNT7glWj
+          disc_number: 1
+          duration_ms: 176786
+          explicit: false
+          external_ids:
+            isrc: FR7S02500570
+          external_urls:
+            spotify: https://open.spotify.com/track/28Xm0F2pToX3MweyXj6hSS
+          href: https://api.spotify.com/v1/tracks/28Xm0F2pToX3MweyXj6hSS
+          id: 28Xm0F2pToX3MweyXj6hSS
+          is_local: false
+          is_playable: true
+          name: Merci
+          track_number: 12
+          type: track
+          uri: spotify:track:28Xm0F2pToX3MweyXj6hSS
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5j4HeCoUlzhfWtjAfM1acR
+              href: https://api.spotify.com/v1/artists/5j4HeCoUlzhfWtjAfM1acR
+              id: 5j4HeCoUlzhfWtjAfM1acR
+              name: Stromae
+              type: artist
+              uri: spotify:artist:5j4HeCoUlzhfWtjAfM1acR
+            external_urls:
+              spotify: https://open.spotify.com/album/4kEbcH3VT6NYfpv8Wkkk80
+            href: https://api.spotify.com/v1/albums/4kEbcH3VT6NYfpv8Wkkk80
+            id: 4kEbcH3VT6NYfpv8Wkkk80
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ae373174b14e3eac81554402
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ae373174b14e3eac81554402
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ae373174b14e3eac81554402
+            is_playable: true
+            name: Cheese
+            release_date: '2010-01-01'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:4kEbcH3VT6NYfpv8Wkkk80
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5j4HeCoUlzhfWtjAfM1acR
+            href: https://api.spotify.com/v1/artists/5j4HeCoUlzhfWtjAfM1acR
+            id: 5j4HeCoUlzhfWtjAfM1acR
+            name: Stromae
+            type: artist
+            uri: spotify:artist:5j4HeCoUlzhfWtjAfM1acR
+          disc_number: 1
+          duration_ms: 206066
+          explicit: false
+          external_ids:
+            isrc: FRUM70902424
+          external_urls:
+            spotify: https://open.spotify.com/track/2GYHyAoLWpkxLVa4oYTVko
+          href: https://api.spotify.com/v1/tracks/2GYHyAoLWpkxLVa4oYTVko
+          id: 2GYHyAoLWpkxLVa4oYTVko
+          is_local: false
+          is_playable: true
+          name: Alors on danse - Radio Edit
+          track_number: 5
+          type: track
+          uri: spotify:track:2GYHyAoLWpkxLVa4oYTVko
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0gGcw3tA1fZoF23qa8KFb7
+              href: https://api.spotify.com/v1/artists/0gGcw3tA1fZoF23qa8KFb7
+              id: 0gGcw3tA1fZoF23qa8KFb7
+              name: Bolémvn
+              type: artist
+              uri: spotify:artist:0gGcw3tA1fZoF23qa8KFb7
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY
+              href: https://api.spotify.com/v1/artists/6HCBnyTBSLdb3TFn2ayulY
+              id: 6HCBnyTBSLdb3TFn2ayulY
+              name: Leto
+              type: artist
+              uri: spotify:artist:6HCBnyTBSLdb3TFn2ayulY
+            external_urls:
+              spotify: https://open.spotify.com/album/7bk5Hm4M0ROgIMwn6CMZeN
+            href: https://api.spotify.com/v1/albums/7bk5Hm4M0ROgIMwn6CMZeN
+            id: 7bk5Hm4M0ROgIMwn6CMZeN
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273988e38a9e76b50fb1eb639ec
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02988e38a9e76b50fb1eb639ec
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851988e38a9e76b50fb1eb639ec
+            is_playable: true
+            name: Tellement
+            release_date: '2026-05-28'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:7bk5Hm4M0ROgIMwn6CMZeN
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0gGcw3tA1fZoF23qa8KFb7
+            href: https://api.spotify.com/v1/artists/0gGcw3tA1fZoF23qa8KFb7
+            id: 0gGcw3tA1fZoF23qa8KFb7
+            name: Bolémvn
+            type: artist
+            uri: spotify:artist:0gGcw3tA1fZoF23qa8KFb7
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6HCBnyTBSLdb3TFn2ayulY
+            href: https://api.spotify.com/v1/artists/6HCBnyTBSLdb3TFn2ayulY
+            id: 6HCBnyTBSLdb3TFn2ayulY
+            name: Leto
+            type: artist
+            uri: spotify:artist:6HCBnyTBSLdb3TFn2ayulY
+          disc_number: 1
+          duration_ms: 155476
+          explicit: true
+          external_ids:
+            isrc: FR8FB2609600
+          external_urls:
+            spotify: https://open.spotify.com/track/07x8McckfT6GnTn2V1L3Ew
+          href: https://api.spotify.com/v1/tracks/07x8McckfT6GnTn2V1L3Ew
+          id: 07x8McckfT6GnTn2V1L3Ew
+          is_local: false
+          is_playable: true
+          name: Tellement
+          track_number: 1
+          type: track
+          uri: spotify:track:07x8McckfT6GnTn2V1L3Ew
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5j4HeCoUlzhfWtjAfM1acR
+              href: https://api.spotify.com/v1/artists/5j4HeCoUlzhfWtjAfM1acR
+              id: 5j4HeCoUlzhfWtjAfM1acR
+              name: Stromae
+              type: artist
+              uri: spotify:artist:5j4HeCoUlzhfWtjAfM1acR
+            external_urls:
+              spotify: https://open.spotify.com/album/22yd3bcffqUO7Pn5nsDaoj
+            href: https://api.spotify.com/v1/albums/22yd3bcffqUO7Pn5nsDaoj
+            id: 22yd3bcffqUO7Pn5nsDaoj
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e742841accccf949d7af1b75
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e742841accccf949d7af1b75
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e742841accccf949d7af1b75
+            is_playable: true
+            name: Racine Carrée (Standard US Version)
+            release_date: '2013-01-01'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:22yd3bcffqUO7Pn5nsDaoj
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5j4HeCoUlzhfWtjAfM1acR
+            href: https://api.spotify.com/v1/artists/5j4HeCoUlzhfWtjAfM1acR
+            id: 5j4HeCoUlzhfWtjAfM1acR
+            name: Stromae
+            type: artist
+            uri: spotify:artist:5j4HeCoUlzhfWtjAfM1acR
+          disc_number: 1
+          duration_ms: 210933
+          explicit: false
+          external_ids:
+            isrc: BET671300182
+          external_urls:
+            spotify: https://open.spotify.com/track/1GC1MIaRMW3kfVK9VyD5Ii
+          href: https://api.spotify.com/v1/tracks/1GC1MIaRMW3kfVK9VyD5Ii
+          id: 1GC1MIaRMW3kfVK9VyD5Ii
+          is_local: false
+          is_playable: true
+          name: Tous les mêmes
+          track_number: 5
+          type: track
+          uri: spotify:track:1GC1MIaRMW3kfVK9VyD5Ii
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5j4HeCoUlzhfWtjAfM1acR
+              href: https://api.spotify.com/v1/artists/5j4HeCoUlzhfWtjAfM1acR
+              id: 5j4HeCoUlzhfWtjAfM1acR
+              name: Stromae
+              type: artist
+              uri: spotify:artist:5j4HeCoUlzhfWtjAfM1acR
+            external_urls:
+              spotify: https://open.spotify.com/album/22yd3bcffqUO7Pn5nsDaoj
+            href: https://api.spotify.com/v1/albums/22yd3bcffqUO7Pn5nsDaoj
+            id: 22yd3bcffqUO7Pn5nsDaoj
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e742841accccf949d7af1b75
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e742841accccf949d7af1b75
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e742841accccf949d7af1b75
+            is_playable: true
+            name: Racine Carrée (Standard US Version)
+            release_date: '2013-01-01'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:22yd3bcffqUO7Pn5nsDaoj
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5j4HeCoUlzhfWtjAfM1acR
+            href: https://api.spotify.com/v1/artists/5j4HeCoUlzhfWtjAfM1acR
+            id: 5j4HeCoUlzhfWtjAfM1acR
+            name: Stromae
+            type: artist
+            uri: spotify:artist:5j4HeCoUlzhfWtjAfM1acR
+          disc_number: 1
+          duration_ms: 232146
+          explicit: false
+          external_ids:
+            isrc: BET671300160
+          external_urls:
+            spotify: https://open.spotify.com/track/1QFw2xxyQtgKjlrMCEqsNj
+          href: https://api.spotify.com/v1/tracks/1QFw2xxyQtgKjlrMCEqsNj
+          id: 1QFw2xxyQtgKjlrMCEqsNj
+          is_local: false
+          is_playable: true
+          name: Papaoutai
+          track_number: 2
+          type: track
+          uri: spotify:track:1QFw2xxyQtgKjlrMCEqsNj
+    isrc:

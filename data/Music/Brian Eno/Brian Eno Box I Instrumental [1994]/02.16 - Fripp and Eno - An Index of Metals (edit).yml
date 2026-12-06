@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: adb5d573-e685-4e92-9182-22488b6a2fcf
       recordings:
-      - "d99aa664-0a7b-489c-a0fc-3049cc18c4f4"
+      - d99aa664-0a7b-489c-a0fc-3049cc18c4f4
       score: 0.99371356
     status: ok
   path: /data/Music/Brian Eno/Brian Eno Box I Instrumental [1994]/02.16 - Fripp and Eno - An Index of Metals (edit).mp3
@@ -37,3 +37,85 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: 1993-11
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3CXHk2j5Is3SzTAUOtvA84
+    trackId: 3CXHk2j5Is3SzTAUOtvA84
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22An%20Index%20of%20Metals%20%28edit%29%22%20artist%3A%22Fripp%20%26%20Eno%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5HKpBHDxIDNdtmEAGXGntl
+              href: https://api.spotify.com/v1/artists/5HKpBHDxIDNdtmEAGXGntl
+              id: 5HKpBHDxIDNdtmEAGXGntl
+              name: Robert Fripp
+              type: artist
+              uri: spotify:artist:5HKpBHDxIDNdtmEAGXGntl
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7MSUfLeTdDEoZiJPDSBXgi
+              href: https://api.spotify.com/v1/artists/7MSUfLeTdDEoZiJPDSBXgi
+              id: 7MSUfLeTdDEoZiJPDSBXgi
+              name: Brian Eno
+              type: artist
+              uri: spotify:artist:7MSUfLeTdDEoZiJPDSBXgi
+            external_urls:
+              spotify: https://open.spotify.com/album/1nVnbkq96iZzBMp57Xzx1V
+            href: https://api.spotify.com/v1/albums/1nVnbkq96iZzBMp57Xzx1V
+            id: 1nVnbkq96iZzBMp57Xzx1V
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27359454724c7283a19523ea016
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0259454724c7283a19523ea016
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485159454724c7283a19523ea016
+            is_playable: true
+            name: Evening Star
+            release_date: 1975-12
+            release_date_precision: month
+            total_tracks: 10
+            type: album
+            uri: spotify:album:1nVnbkq96iZzBMp57Xzx1V
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5HKpBHDxIDNdtmEAGXGntl
+            href: https://api.spotify.com/v1/artists/5HKpBHDxIDNdtmEAGXGntl
+            id: 5HKpBHDxIDNdtmEAGXGntl
+            name: Robert Fripp
+            type: artist
+            uri: spotify:artist:5HKpBHDxIDNdtmEAGXGntl
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7MSUfLeTdDEoZiJPDSBXgi
+            href: https://api.spotify.com/v1/artists/7MSUfLeTdDEoZiJPDSBXgi
+            id: 7MSUfLeTdDEoZiJPDSBXgi
+            name: Brian Eno
+            type: artist
+            uri: spotify:artist:7MSUfLeTdDEoZiJPDSBXgi
+          disc_number: 1
+          duration_ms: 432054
+          explicit: false
+          external_ids:
+            isrc: GBCTX1801087
+          external_urls:
+            spotify: https://open.spotify.com/track/3CXHk2j5Is3SzTAUOtvA84
+          href: https://api.spotify.com/v1/tracks/3CXHk2j5Is3SzTAUOtvA84
+          id: 3CXHk2j5Is3SzTAUOtvA84
+          is_local: false
+          is_playable: true
+          name: An Index Of Metals VI
+          track_number: 10
+          type: track
+          uri: spotify:track:3CXHk2j5Is3SzTAUOtvA84
+    isrc:

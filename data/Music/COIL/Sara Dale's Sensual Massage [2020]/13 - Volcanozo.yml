@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 4bea3af1-f9cc-4ecc-a430-2c0fe4b4d238
       recordings:
-      - "89164799-e087-46d0-a474-d55b8450f39c"
+      - 89164799-e087-46d0-a474-d55b8450f39c
       score: 0.9989348
     status: ok
   path: /data/Music/COIL/Sara Dale's Sensual Massage [2020]/13 - Volcanozo.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2018-11-11'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7LfeEI0jZuSeWctyp1Bi6l
+    trackId: 7LfeEI0jZuSeWctyp1Bi6l
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Volcanozo%22%20artist%3A%22COIL%22%20album%3A%22Sara%20Dale%27s%20Sensual%20Massage%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/37KB5e6cGsN1AQAB9Omm1U
+              href: https://api.spotify.com/v1/artists/37KB5e6cGsN1AQAB9Omm1U
+              id: 37KB5e6cGsN1AQAB9Omm1U
+              name: Coil
+              type: artist
+              uri: spotify:artist:37KB5e6cGsN1AQAB9Omm1U
+            external_urls:
+              spotify: https://open.spotify.com/album/4vG4SAe9PEV8gZn2xyMzSy
+            href: https://api.spotify.com/v1/albums/4vG4SAe9PEV8gZn2xyMzSy
+            id: 4vG4SAe9PEV8gZn2xyMzSy
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737405be9873de2691f3f37aec
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027405be9873de2691f3f37aec
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517405be9873de2691f3f37aec
+            is_playable: true
+            name: Sara Dale's Sensual Massage
+            release_date: '2020-06-06'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:4vG4SAe9PEV8gZn2xyMzSy
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/37KB5e6cGsN1AQAB9Omm1U
+            href: https://api.spotify.com/v1/artists/37KB5e6cGsN1AQAB9Omm1U
+            id: 37KB5e6cGsN1AQAB9Omm1U
+            name: Coil
+            type: artist
+            uri: spotify:artist:37KB5e6cGsN1AQAB9Omm1U
+          disc_number: 1
+          duration_ms: 318325
+          explicit: false
+          external_ids:
+            isrc: DEPI82209778
+          external_urls:
+            spotify: https://open.spotify.com/track/7LfeEI0jZuSeWctyp1Bi6l
+          href: https://api.spotify.com/v1/tracks/7LfeEI0jZuSeWctyp1Bi6l
+          id: 7LfeEI0jZuSeWctyp1Bi6l
+          is_local: false
+          is_playable: true
+          name: Volcanozo
+          track_number: 13
+          type: track
+          uri: spotify:track:7LfeEI0jZuSeWctyp1Bi6l
+    isrc:

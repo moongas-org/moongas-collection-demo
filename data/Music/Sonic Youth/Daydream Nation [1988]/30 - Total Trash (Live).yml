@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: fa5650e9-bf81-4346-80b1-7c0d05ce1999
       recordings:
-      - "d9427564-6a00-4208-aff8-0b7952a47ad0"
+      - d9427564-6a00-4208-aff8-0b7952a47ad0
       score: 0.96795887
     status: ok
   path: /data/Music/Sonic Youth/Daydream Nation [1988]/30 - Total Trash (Live).mp3
@@ -37,3 +37,125 @@ trackIdData:
       video: false
       disambiguation: 'live, 1988-06-09: Maxwell’s, Hoboken, NJ, USA'
       firstReleaseDate: '2007-06-12'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4uS19mkrr6FK5qKDEJYWxI
+    trackId: 4uS19mkrr6FK5qKDEJYWxI
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Total%20Trash%20%28Live%29%22%20artist%3A%22Sonic%20Youth%22%20album%3A%22Daydream%20Nation%20%28Deluxe%20Edition%29%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6
+              href: https://api.spotify.com/v1/artists/5UqTO8smerMvxHYA5xsXb6
+              id: 5UqTO8smerMvxHYA5xsXb6
+              name: Sonic Youth
+              type: artist
+              uri: spotify:artist:5UqTO8smerMvxHYA5xsXb6
+            external_urls:
+              spotify: https://open.spotify.com/album/23O4F21GDWiGd33tFN3ZgI
+            href: https://api.spotify.com/v1/albums/23O4F21GDWiGd33tFN3ZgI
+            id: 23O4F21GDWiGd33tFN3ZgI
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27320f51363b9e2cbd207f158ba
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0220f51363b9e2cbd207f158ba
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485120f51363b9e2cbd207f158ba
+            is_playable: true
+            name: Daydream Nation (Deluxe Edition)
+            release_date: '1988-10-04'
+            release_date_precision: day
+            total_tracks: 34
+            type: album
+            uri: spotify:album:23O4F21GDWiGd33tFN3ZgI
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6
+            href: https://api.spotify.com/v1/artists/5UqTO8smerMvxHYA5xsXb6
+            id: 5UqTO8smerMvxHYA5xsXb6
+            name: Sonic Youth
+            type: artist
+            uri: spotify:artist:5UqTO8smerMvxHYA5xsXb6
+          disc_number: 1
+          duration_ms: 315973
+          explicit: false
+          external_ids:
+            isrc: USUM70737356
+          external_urls:
+            spotify: https://open.spotify.com/track/4uS19mkrr6FK5qKDEJYWxI
+          href: https://api.spotify.com/v1/tracks/4uS19mkrr6FK5qKDEJYWxI
+          id: 4uS19mkrr6FK5qKDEJYWxI
+          is_local: false
+          is_playable: true
+          name: Total Trash (Live)
+          track_number: 30
+          type: track
+          uri: spotify:track:4uS19mkrr6FK5qKDEJYWxI
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6
+              href: https://api.spotify.com/v1/artists/5UqTO8smerMvxHYA5xsXb6
+              id: 5UqTO8smerMvxHYA5xsXb6
+              name: Sonic Youth
+              type: artist
+              uri: spotify:artist:5UqTO8smerMvxHYA5xsXb6
+            external_urls:
+              spotify: https://open.spotify.com/album/23O4F21GDWiGd33tFN3ZgI
+            href: https://api.spotify.com/v1/albums/23O4F21GDWiGd33tFN3ZgI
+            id: 23O4F21GDWiGd33tFN3ZgI
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27320f51363b9e2cbd207f158ba
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0220f51363b9e2cbd207f158ba
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485120f51363b9e2cbd207f158ba
+            is_playable: true
+            name: Daydream Nation (Deluxe Edition)
+            release_date: '1988-10-04'
+            release_date_precision: day
+            total_tracks: 34
+            type: album
+            uri: spotify:album:23O4F21GDWiGd33tFN3ZgI
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6
+            href: https://api.spotify.com/v1/artists/5UqTO8smerMvxHYA5xsXb6
+            id: 5UqTO8smerMvxHYA5xsXb6
+            name: Sonic Youth
+            type: artist
+            uri: spotify:artist:5UqTO8smerMvxHYA5xsXb6
+          disc_number: 1
+          duration_ms: 117013
+          explicit: false
+          external_ids:
+            isrc: USUM70737354
+          external_urls:
+            spotify: https://open.spotify.com/track/65IPsoEkMRkbbGtkaw2URl
+          href: https://api.spotify.com/v1/tracks/65IPsoEkMRkbbGtkaw2URl
+          id: 65IPsoEkMRkbbGtkaw2URl
+          is_local: false
+          is_playable: true
+          name: Totally Trashed (Live)
+          track_number: 29
+          type: track
+          uri: spotify:track:65IPsoEkMRkbbGtkaw2URl
+    isrc:

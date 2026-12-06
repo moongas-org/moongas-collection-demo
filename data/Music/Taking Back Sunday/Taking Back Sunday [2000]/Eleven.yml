@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 9a7fe01b-5756-49c0-b6e7-734a9f262f81
       recordings:
-      - "f530284e-8d0d-4b64-9198-50fbd2b4862c"
+      - f530284e-8d0d-4b64-9198-50fbd2b4862c
       score: 0.9999011
     status: ok
   path: /data/Music/Taking Back Sunday/Taking Back Sunday [2000]/Eleven.mp3
@@ -37,3 +37,620 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2001'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3mhqgCtsv3BkWXWHBKR3b0
+    trackId: 3mhqgCtsv3BkWXWHBKR3b0
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=Eleven%20Taking%20Back%20Sunday&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=Eleven%20Taking%20Back%20Sunday&type=track
+        offset: 0
+        previous:
+        total: 1000
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7gOdHgIoIKoe4i9Tta6qdD
+              href: https://api.spotify.com/v1/artists/7gOdHgIoIKoe4i9Tta6qdD
+              id: 7gOdHgIoIKoe4i9Tta6qdD
+              name: Jonas Brothers
+              type: artist
+              uri: spotify:artist:7gOdHgIoIKoe4i9Tta6qdD
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4Rxn7Im3LGfyRkY2FlHhWi
+              href: https://api.spotify.com/v1/artists/4Rxn7Im3LGfyRkY2FlHhWi
+              id: 4Rxn7Im3LGfyRkY2FlHhWi
+              name: Nick Jonas
+              type: artist
+              uri: spotify:artist:4Rxn7Im3LGfyRkY2FlHhWi
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7gbmX8SsfjEjxDMzBi1ZOL
+              href: https://api.spotify.com/v1/artists/7gbmX8SsfjEjxDMzBi1ZOL
+              id: 7gbmX8SsfjEjxDMzBi1ZOL
+              name: Joe Jonas
+              type: artist
+              uri: spotify:artist:7gbmX8SsfjEjxDMzBi1ZOL
+            - external_urls:
+                spotify: https://open.spotify.com/artist/11bdWrCwHE2gCdVARdASuu
+              href: https://api.spotify.com/v1/artists/11bdWrCwHE2gCdVARdASuu
+              id: 11bdWrCwHE2gCdVARdASuu
+              name: Kevin Jonas
+              type: artist
+              uri: spotify:artist:11bdWrCwHE2gCdVARdASuu
+            external_urls:
+              spotify: https://open.spotify.com/album/7DnLLXl3u6tEP5OacdKZO9
+            href: https://api.spotify.com/v1/albums/7DnLLXl3u6tEP5OacdKZO9
+            id: 7DnLLXl3u6tEP5OacdKZO9
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27386f492b7d0bd5755337b3bf1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0286f492b7d0bd5755337b3bf1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485186f492b7d0bd5755337b3bf1
+            is_playable: true
+            name: Listen When Sad
+            release_date: '2026-08-28'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:7DnLLXl3u6tEP5OacdKZO9
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7gOdHgIoIKoe4i9Tta6qdD
+            href: https://api.spotify.com/v1/artists/7gOdHgIoIKoe4i9Tta6qdD
+            id: 7gOdHgIoIKoe4i9Tta6qdD
+            name: Jonas Brothers
+            type: artist
+            uri: spotify:artist:7gOdHgIoIKoe4i9Tta6qdD
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4Rxn7Im3LGfyRkY2FlHhWi
+            href: https://api.spotify.com/v1/artists/4Rxn7Im3LGfyRkY2FlHhWi
+            id: 4Rxn7Im3LGfyRkY2FlHhWi
+            name: Nick Jonas
+            type: artist
+            uri: spotify:artist:4Rxn7Im3LGfyRkY2FlHhWi
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7gbmX8SsfjEjxDMzBi1ZOL
+            href: https://api.spotify.com/v1/artists/7gbmX8SsfjEjxDMzBi1ZOL
+            id: 7gbmX8SsfjEjxDMzBi1ZOL
+            name: Joe Jonas
+            type: artist
+            uri: spotify:artist:7gbmX8SsfjEjxDMzBi1ZOL
+          - external_urls:
+              spotify: https://open.spotify.com/artist/11bdWrCwHE2gCdVARdASuu
+            href: https://api.spotify.com/v1/artists/11bdWrCwHE2gCdVARdASuu
+            id: 11bdWrCwHE2gCdVARdASuu
+            name: Kevin Jonas
+            type: artist
+            uri: spotify:artist:11bdWrCwHE2gCdVARdASuu
+          disc_number: 1
+          duration_ms: 228221
+          explicit: false
+          external_ids:
+            isrc: QZPEW0868540
+          external_urls:
+            spotify: https://open.spotify.com/track/3mhqgCtsv3BkWXWHBKR3b0
+          href: https://api.spotify.com/v1/tracks/3mhqgCtsv3BkWXWHBKR3b0
+          id: 3mhqgCtsv3BkWXWHBKR3b0
+          is_local: false
+          is_playable: true
+          name: Listen When Sad
+          track_number: 1
+          type: track
+          uri: spotify:track:3mhqgCtsv3BkWXWHBKR3b0
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1
+              href: https://api.spotify.com/v1/artists/24XtlMhEMNdi822vi0MhY1
+              id: 24XtlMhEMNdi822vi0MhY1
+              name: Taking Back Sunday
+              type: artist
+              uri: spotify:artist:24XtlMhEMNdi822vi0MhY1
+            external_urls:
+              spotify: https://open.spotify.com/album/6D1rTYBev0y8ZKE5tD7OP9
+            href: https://api.spotify.com/v1/albums/6D1rTYBev0y8ZKE5tD7OP9
+            id: 6D1rTYBev0y8ZKE5tD7OP9
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b285685a56c953c1a37bf639
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b285685a56c953c1a37bf639
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b285685a56c953c1a37bf639
+            is_playable: true
+            name: Where You Want To Be
+            release_date: '2004-07-27'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:6D1rTYBev0y8ZKE5tD7OP9
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1
+            href: https://api.spotify.com/v1/artists/24XtlMhEMNdi822vi0MhY1
+            id: 24XtlMhEMNdi822vi0MhY1
+            name: Taking Back Sunday
+            type: artist
+            uri: spotify:artist:24XtlMhEMNdi822vi0MhY1
+          disc_number: 1
+          duration_ms: 247760
+          explicit: false
+          external_ids:
+            isrc: USVIC0422803
+          external_urls:
+            spotify: https://open.spotify.com/track/6um5ccNzX7k3SRsVnLupvI
+          href: https://api.spotify.com/v1/tracks/6um5ccNzX7k3SRsVnLupvI
+          id: 6um5ccNzX7k3SRsVnLupvI
+          is_local: false
+          is_playable: true
+          name: A Decade Under The Influence
+          track_number: 3
+          type: track
+          uri: spotify:track:6um5ccNzX7k3SRsVnLupvI
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1
+              href: https://api.spotify.com/v1/artists/24XtlMhEMNdi822vi0MhY1
+              id: 24XtlMhEMNdi822vi0MhY1
+              name: Taking Back Sunday
+              type: artist
+              uri: spotify:artist:24XtlMhEMNdi822vi0MhY1
+            external_urls:
+              spotify: https://open.spotify.com/album/0gBSoXYKsE3HHZNbgMPnEg
+            href: https://api.spotify.com/v1/albums/0gBSoXYKsE3HHZNbgMPnEg
+            id: 0gBSoXYKsE3HHZNbgMPnEg
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731fc8bc00af1c877377d1dcf8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021fc8bc00af1c877377d1dcf8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511fc8bc00af1c877377d1dcf8
+            is_playable: true
+            name: Tell All Your Friends (Remastered)
+            release_date: '2002-03-26'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:0gBSoXYKsE3HHZNbgMPnEg
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1
+            href: https://api.spotify.com/v1/artists/24XtlMhEMNdi822vi0MhY1
+            id: 24XtlMhEMNdi822vi0MhY1
+            name: Taking Back Sunday
+            type: artist
+            uri: spotify:artist:24XtlMhEMNdi822vi0MhY1
+          disc_number: 1
+          duration_ms: 212937
+          explicit: false
+          external_ids:
+            isrc: USC4R1901592
+          external_urls:
+            spotify: https://open.spotify.com/track/6OyKBwLzq4h15XmxeWf5n4
+          href: https://api.spotify.com/v1/tracks/6OyKBwLzq4h15XmxeWf5n4
+          id: 6OyKBwLzq4h15XmxeWf5n4
+          is_local: false
+          is_playable: true
+          name: Cute Without The 'E' (Cut From The Team) - Remastered 2019
+          track_number: 3
+          type: track
+          uri: spotify:track:6OyKBwLzq4h15XmxeWf5n4
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1
+              href: https://api.spotify.com/v1/artists/24XtlMhEMNdi822vi0MhY1
+              id: 24XtlMhEMNdi822vi0MhY1
+              name: Taking Back Sunday
+              type: artist
+              uri: spotify:artist:24XtlMhEMNdi822vi0MhY1
+            external_urls:
+              spotify: https://open.spotify.com/album/3t5ZnNa4NdyldNHZcFhETb
+            href: https://api.spotify.com/v1/albums/3t5ZnNa4NdyldNHZcFhETb
+            id: 3t5ZnNa4NdyldNHZcFhETb
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cf43956aaef45eb4b1283e5a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cf43956aaef45eb4b1283e5a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cf43956aaef45eb4b1283e5a
+            is_playable: true
+            name: Louder Now (Deluxe Edition)
+            release_date: '2006-04-25'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:3t5ZnNa4NdyldNHZcFhETb
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1
+            href: https://api.spotify.com/v1/artists/24XtlMhEMNdi822vi0MhY1
+            id: 24XtlMhEMNdi822vi0MhY1
+            name: Taking Back Sunday
+            type: artist
+            uri: spotify:artist:24XtlMhEMNdi822vi0MhY1
+          disc_number: 1
+          duration_ms: 208280
+          explicit: false
+          external_ids:
+            isrc: USWB10600586
+          external_urls:
+            spotify: https://open.spotify.com/track/6fTgbkBiMITtHUmik95ClX
+          href: https://api.spotify.com/v1/tracks/6fTgbkBiMITtHUmik95ClX
+          id: 6fTgbkBiMITtHUmik95ClX
+          is_local: false
+          is_playable: true
+          name: MakeDamnSure
+          track_number: 3
+          type: track
+          uri: spotify:track:6fTgbkBiMITtHUmik95ClX
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1
+              href: https://api.spotify.com/v1/artists/24XtlMhEMNdi822vi0MhY1
+              id: 24XtlMhEMNdi822vi0MhY1
+              name: Taking Back Sunday
+              type: artist
+              uri: spotify:artist:24XtlMhEMNdi822vi0MhY1
+            external_urls:
+              spotify: https://open.spotify.com/album/3t5ZnNa4NdyldNHZcFhETb
+            href: https://api.spotify.com/v1/albums/3t5ZnNa4NdyldNHZcFhETb
+            id: 3t5ZnNa4NdyldNHZcFhETb
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cf43956aaef45eb4b1283e5a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cf43956aaef45eb4b1283e5a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cf43956aaef45eb4b1283e5a
+            is_playable: true
+            name: Louder Now (Deluxe Edition)
+            release_date: '2006-04-25'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:3t5ZnNa4NdyldNHZcFhETb
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1
+            href: https://api.spotify.com/v1/artists/24XtlMhEMNdi822vi0MhY1
+            id: 24XtlMhEMNdi822vi0MhY1
+            name: Taking Back Sunday
+            type: artist
+            uri: spotify:artist:24XtlMhEMNdi822vi0MhY1
+          disc_number: 1
+          duration_ms: 191133
+          explicit: false
+          external_ids:
+            isrc: USWB10601461
+          external_urls:
+            spotify: https://open.spotify.com/track/5heRy6IDNiQXDJf1tZ6SUc
+          href: https://api.spotify.com/v1/tracks/5heRy6IDNiQXDJf1tZ6SUc
+          id: 5heRy6IDNiQXDJf1tZ6SUc
+          is_local: false
+          is_playable: true
+          name: Liar (It Takes One To Know One)
+          track_number: 2
+          type: track
+          uri: spotify:track:5heRy6IDNiQXDJf1tZ6SUc
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1v3tdpIdBSW14rHUfiEVOv
+              href: https://api.spotify.com/v1/artists/1v3tdpIdBSW14rHUfiEVOv
+              id: 1v3tdpIdBSW14rHUfiEVOv
+              name: Lauren Alaina
+              type: artist
+              uri: spotify:artist:1v3tdpIdBSW14rHUfiEVOv
+            external_urls:
+              spotify: https://open.spotify.com/album/2m4CrEo9yZx4g0Kgz5uv2A
+            href: https://api.spotify.com/v1/albums/2m4CrEo9yZx4g0Kgz5uv2A
+            id: 2m4CrEo9yZx4g0Kgz5uv2A
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27311371e649d88755ec47e08d8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0211371e649d88755ec47e08d8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485111371e649d88755ec47e08d8
+            is_playable: true
+            name: Getting Over Him
+            release_date: '2020-09-04'
+            release_date_precision: day
+            total_tracks: 6
+            type: album
+            uri: spotify:album:2m4CrEo9yZx4g0Kgz5uv2A
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1v3tdpIdBSW14rHUfiEVOv
+            href: https://api.spotify.com/v1/artists/1v3tdpIdBSW14rHUfiEVOv
+            id: 1v3tdpIdBSW14rHUfiEVOv
+            name: Lauren Alaina
+            type: artist
+            uri: spotify:artist:1v3tdpIdBSW14rHUfiEVOv
+          disc_number: 1
+          duration_ms: 200572
+          explicit: false
+          external_ids:
+            isrc: QMTM62000281
+          external_urls:
+            spotify: https://open.spotify.com/track/0NztSqTIuRsgbztq8g0uCA
+          href: https://api.spotify.com/v1/tracks/0NztSqTIuRsgbztq8g0uCA
+          id: 0NztSqTIuRsgbztq8g0uCA
+          is_local: false
+          is_playable: true
+          name: Bar Back
+          track_number: 3
+          type: track
+          uri: spotify:track:0NztSqTIuRsgbztq8g0uCA
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1
+              href: https://api.spotify.com/v1/artists/24XtlMhEMNdi822vi0MhY1
+              id: 24XtlMhEMNdi822vi0MhY1
+              name: Taking Back Sunday
+              type: artist
+              uri: spotify:artist:24XtlMhEMNdi822vi0MhY1
+            external_urls:
+              spotify: https://open.spotify.com/album/0gBSoXYKsE3HHZNbgMPnEg
+            href: https://api.spotify.com/v1/albums/0gBSoXYKsE3HHZNbgMPnEg
+            id: 0gBSoXYKsE3HHZNbgMPnEg
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731fc8bc00af1c877377d1dcf8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021fc8bc00af1c877377d1dcf8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511fc8bc00af1c877377d1dcf8
+            is_playable: true
+            name: Tell All Your Friends (Remastered)
+            release_date: '2002-03-26'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:0gBSoXYKsE3HHZNbgMPnEg
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/24XtlMhEMNdi822vi0MhY1
+            href: https://api.spotify.com/v1/artists/24XtlMhEMNdi822vi0MhY1
+            id: 24XtlMhEMNdi822vi0MhY1
+            name: Taking Back Sunday
+            type: artist
+            uri: spotify:artist:24XtlMhEMNdi822vi0MhY1
+          disc_number: 1
+          duration_ms: 181336
+          explicit: false
+          external_ids:
+            isrc: USC4R1901615
+          external_urls:
+            spotify: https://open.spotify.com/track/0cY6CAgB5wShSOTT3lQl2t
+          href: https://api.spotify.com/v1/tracks/0cY6CAgB5wShSOTT3lQl2t
+          id: 0cY6CAgB5wShSOTT3lQl2t
+          is_local: false
+          is_playable: true
+          name: You're So Last Summer - Remastered 2019
+          track_number: 9
+          type: track
+          uri: spotify:track:0cY6CAgB5wShSOTT3lQl2t
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2DTdvOlm8xrGEKe9JsaLeD
+              href: https://api.spotify.com/v1/artists/2DTdvOlm8xrGEKe9JsaLeD
+              id: 2DTdvOlm8xrGEKe9JsaLeD
+              name: Your Broken Hero
+              type: artist
+              uri: spotify:artist:2DTdvOlm8xrGEKe9JsaLeD
+            external_urls:
+              spotify: https://open.spotify.com/album/5W3yhFbAn8czzxL5myKjBd
+            href: https://api.spotify.com/v1/albums/5W3yhFbAn8czzxL5myKjBd
+            id: 5W3yhFbAn8czzxL5myKjBd
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b6572c1b3562cb3532051b70
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b6572c1b3562cb3532051b70
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b6572c1b3562cb3532051b70
+            is_playable: true
+            name: The End?
+            release_date: '2024-06-17'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:5W3yhFbAn8czzxL5myKjBd
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2DTdvOlm8xrGEKe9JsaLeD
+            href: https://api.spotify.com/v1/artists/2DTdvOlm8xrGEKe9JsaLeD
+            id: 2DTdvOlm8xrGEKe9JsaLeD
+            name: Your Broken Hero
+            type: artist
+            uri: spotify:artist:2DTdvOlm8xrGEKe9JsaLeD
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4ghjRm4M2vChDfTUycx0Ce
+            href: https://api.spotify.com/v1/artists/4ghjRm4M2vChDfTUycx0Ce
+            id: 4ghjRm4M2vChDfTUycx0Ce
+            name: New Found Glory
+            type: artist
+            uri: spotify:artist:4ghjRm4M2vChDfTUycx0Ce
+          disc_number: 1
+          duration_ms: 170357
+          explicit: false
+          external_ids:
+            isrc: QZQAY2335463
+          external_urls:
+            spotify: https://open.spotify.com/track/6rr0kmueQcMTiKdPYvvsrX
+          href: https://api.spotify.com/v1/tracks/6rr0kmueQcMTiKdPYvvsrX
+          id: 6rr0kmueQcMTiKdPYvvsrX
+          is_local: false
+          is_playable: true
+          name: Red Light Kisser
+          track_number: 4
+          type: track
+          uri: spotify:track:6rr0kmueQcMTiKdPYvvsrX
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1fsCfvdiomqjKJFR6xI8e4
+              href: https://api.spotify.com/v1/artists/1fsCfvdiomqjKJFR6xI8e4
+              id: 1fsCfvdiomqjKJFR6xI8e4
+              name: Cold Hart
+              type: artist
+              uri: spotify:artist:1fsCfvdiomqjKJFR6xI8e4
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7v2lRIAhCsWVstXkyATQHD
+              href: https://api.spotify.com/v1/artists/7v2lRIAhCsWVstXkyATQHD
+              id: 7v2lRIAhCsWVstXkyATQHD
+              name: YAWNS
+              type: artist
+              uri: spotify:artist:7v2lRIAhCsWVstXkyATQHD
+            external_urls:
+              spotify: https://open.spotify.com/album/1Q0q0Y0ip8luNBLgkdxlmN
+            href: https://api.spotify.com/v1/albums/1Q0q0Y0ip8luNBLgkdxlmN
+            id: 1Q0q0Y0ip8luNBLgkdxlmN
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ebc6f9b9565d55945489123a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ebc6f9b9565d55945489123a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ebc6f9b9565d55945489123a
+            is_playable: true
+            name: Good Morning Cruel World
+            release_date: '2019-07-12'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:1Q0q0Y0ip8luNBLgkdxlmN
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1fsCfvdiomqjKJFR6xI8e4
+            href: https://api.spotify.com/v1/artists/1fsCfvdiomqjKJFR6xI8e4
+            id: 1fsCfvdiomqjKJFR6xI8e4
+            name: Cold Hart
+            type: artist
+            uri: spotify:artist:1fsCfvdiomqjKJFR6xI8e4
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7v2lRIAhCsWVstXkyATQHD
+            href: https://api.spotify.com/v1/artists/7v2lRIAhCsWVstXkyATQHD
+            id: 7v2lRIAhCsWVstXkyATQHD
+            name: YAWNS
+            type: artist
+            uri: spotify:artist:7v2lRIAhCsWVstXkyATQHD
+          disc_number: 1
+          duration_ms: 204146
+          explicit: false
+          external_ids:
+            isrc: QM6N21905336
+          external_urls:
+            spotify: https://open.spotify.com/track/7HM0V2sTGUvy0UMEGGxZWm
+          href: https://api.spotify.com/v1/tracks/7HM0V2sTGUvy0UMEGGxZWm
+          id: 7HM0V2sTGUvy0UMEGGxZWm
+          is_local: false
+          is_playable: true
+          name: Hot Pink Lighter
+          track_number: 1
+          type: track
+          uri: spotify:track:7HM0V2sTGUvy0UMEGGxZWm
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3BkRu2TGd2I1uBxZKddfg1
+              href: https://api.spotify.com/v1/artists/3BkRu2TGd2I1uBxZKddfg1
+              id: 3BkRu2TGd2I1uBxZKddfg1
+              name: ARTBAT
+              type: artist
+              uri: spotify:artist:3BkRu2TGd2I1uBxZKddfg1
+            external_urls:
+              spotify: https://open.spotify.com/album/4paVM4hXl2Lq9EhngKRpWy
+            href: https://api.spotify.com/v1/albums/4paVM4hXl2Lq9EhngKRpWy
+            id: 4paVM4hXl2Lq9EhngKRpWy
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a838d4fb544a560e5b1a63e0
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a838d4fb544a560e5b1a63e0
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a838d4fb544a560e5b1a63e0
+            is_playable: true
+            name: Afterparty
+            release_date: '2025-02-28'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:4paVM4hXl2Lq9EhngKRpWy
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3BkRu2TGd2I1uBxZKddfg1
+            href: https://api.spotify.com/v1/artists/3BkRu2TGd2I1uBxZKddfg1
+            id: 3BkRu2TGd2I1uBxZKddfg1
+            name: ARTBAT
+            type: artist
+            uri: spotify:artist:3BkRu2TGd2I1uBxZKddfg1
+          disc_number: 1
+          duration_ms: 298739
+          explicit: false
+          external_ids:
+            isrc: US38Y2507040
+          external_urls:
+            spotify: https://open.spotify.com/track/72fsISRF1G1vDUVPwbTgMO
+          href: https://api.spotify.com/v1/tracks/72fsISRF1G1vDUVPwbTgMO
+          id: 72fsISRF1G1vDUVPwbTgMO
+          is_local: false
+          is_playable: true
+          name: Afterparty
+          track_number: 1
+          type: track
+          uri: spotify:track:72fsISRF1G1vDUVPwbTgMO
+    isrc:

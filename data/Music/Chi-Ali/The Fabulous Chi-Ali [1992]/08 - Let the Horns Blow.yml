@@ -15,3 +15,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '1992'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5J8iwESrLNtjwbgkx3QYg8
+    trackId: 5J8iwESrLNtjwbgkx3QYg8
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Let%20the%20Horns%20Blow%22%20artist%3A%22Chi-Ali%22%20album%3A%22The%20Fabulous%20Chi-Ali%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/79QUXH6QbjPsaLVnBhn07O
+              href: https://api.spotify.com/v1/artists/79QUXH6QbjPsaLVnBhn07O
+              id: 79QUXH6QbjPsaLVnBhn07O
+              name: Chi-Ali
+              type: artist
+              uri: spotify:artist:79QUXH6QbjPsaLVnBhn07O
+            external_urls:
+              spotify: https://open.spotify.com/album/27N8Dkgrm50oOEqytJ6yTT
+            href: https://api.spotify.com/v1/albums/27N8Dkgrm50oOEqytJ6yTT
+            id: 27N8Dkgrm50oOEqytJ6yTT
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273204012b2a55a67b48c1a62e8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02204012b2a55a67b48c1a62e8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851204012b2a55a67b48c1a62e8
+            is_playable: true
+            name: The Fabulous Chi-Ali
+            release_date: '1992-03-24'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:27N8Dkgrm50oOEqytJ6yTT
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/79QUXH6QbjPsaLVnBhn07O
+            href: https://api.spotify.com/v1/artists/79QUXH6QbjPsaLVnBhn07O
+            id: 79QUXH6QbjPsaLVnBhn07O
+            name: Chi-Ali
+            type: artist
+            uri: spotify:artist:79QUXH6QbjPsaLVnBhn07O
+          disc_number: 1
+          duration_ms: 329066
+          explicit: true
+          external_ids:
+            isrc: USSM10700823
+          external_urls:
+            spotify: https://open.spotify.com/track/5J8iwESrLNtjwbgkx3QYg8
+          href: https://api.spotify.com/v1/tracks/5J8iwESrLNtjwbgkx3QYg8
+          id: 5J8iwESrLNtjwbgkx3QYg8
+          is_local: false
+          is_playable: true
+          name: Let the Horns Blow
+          track_number: 8
+          type: track
+          uri: spotify:track:5J8iwESrLNtjwbgkx3QYg8
+    isrc:

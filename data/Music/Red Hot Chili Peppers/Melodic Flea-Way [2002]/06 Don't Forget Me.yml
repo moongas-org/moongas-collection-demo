@@ -13,9 +13,9 @@ mediaFileData:
     results:
     - id: 8cea303b-b215-4a23-99f4-80a6590aeab9
       recordings:
-      - "26da855d-feb8-4752-b20f-c934d420509f"
-      - "ce1721c6-b691-4b64-bcbf-434ade0e619b"
-      - "eab2697a-0857-4921-8305-ee9763211bea"
+      - 26da855d-feb8-4752-b20f-c934d420509f
+      - ce1721c6-b691-4b64-bcbf-434ade0e619b
+      - eab2697a-0857-4921-8305-ee9763211bea
       score: 1.0
     - id: 2716d42b-0159-42f9-b798-9245a2c781cf
       recordings: []
@@ -56,3 +56,233 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2025-07-25'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/308kjPoIVBzDNExO54sqAi
+    trackId: 308kjPoIVBzDNExO54sqAi
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Don%27t%20Forget%20Me%22%20artist%3A%22Red%20Hot%20Chili%20Peppers%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 4
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/6deiaArbeoqp1xPEGdEKp1
+            href: https://api.spotify.com/v1/albums/6deiaArbeoqp1xPEGdEKp1
+            id: 6deiaArbeoqp1xPEGdEKp1
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273de1af2785a83cc660155a0c4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02de1af2785a83cc660155a0c4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851de1af2785a83cc660155a0c4
+            is_playable: true
+            name: By the Way (Deluxe Edition)
+            release_date: '2002-07-09'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:6deiaArbeoqp1xPEGdEKp1
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 277160
+          explicit: false
+          external_ids:
+            isrc: USWB10201692
+          external_urls:
+            spotify: https://open.spotify.com/track/308kjPoIVBzDNExO54sqAi
+          href: https://api.spotify.com/v1/tracks/308kjPoIVBzDNExO54sqAi
+          id: 308kjPoIVBzDNExO54sqAi
+          is_local: false
+          is_playable: true
+          name: Don't Forget Me
+          track_number: 5
+          type: track
+          uri: spotify:track:308kjPoIVBzDNExO54sqAi
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/1jWKVgnHX8nwR551hQNx5K
+            href: https://api.spotify.com/v1/albums/1jWKVgnHX8nwR551hQNx5K
+            id: 1jWKVgnHX8nwR551hQNx5K
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273fdbcee40748537ff80a7af70
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02fdbcee40748537ff80a7af70
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851fdbcee40748537ff80a7af70
+            is_playable: true
+            name: By the Way
+            release_date: '2002-07-09'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:1jWKVgnHX8nwR551hQNx5K
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 277160
+          explicit: false
+          external_ids:
+            isrc: USWB10201692
+          external_urls:
+            spotify: https://open.spotify.com/track/0LGNCDBI88WlGMuo1w6zgS
+          href: https://api.spotify.com/v1/tracks/0LGNCDBI88WlGMuo1w6zgS
+          id: 0LGNCDBI88WlGMuo1w6zgS
+          is_local: false
+          is_playable: true
+          name: Don't Forget Me
+          track_number: 5
+          type: track
+          uri: spotify:track:0LGNCDBI88WlGMuo1w6zgS
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/1eFqV8KvuknuezeSF04kDT
+            href: https://api.spotify.com/v1/albums/1eFqV8KvuknuezeSF04kDT
+            id: 1eFqV8KvuknuezeSF04kDT
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c7fd8c99f8b305786887c9d4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c7fd8c99f8b305786887c9d4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c7fd8c99f8b305786887c9d4
+            is_playable: true
+            name: 100 from the 00's - Rock
+            release_date: '2023-11-11'
+            release_date_precision: day
+            total_tracks: 100
+            type: album
+            uri: spotify:album:1eFqV8KvuknuezeSF04kDT
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 277160
+          explicit: false
+          external_ids:
+            isrc: USWB10201692
+          external_urls:
+            spotify: https://open.spotify.com/track/6o6r0yhldVaiERBdk4mTrD
+          href: https://api.spotify.com/v1/tracks/6o6r0yhldVaiERBdk4mTrD
+          id: 6o6r0yhldVaiERBdk4mTrD
+          is_local: false
+          is_playable: true
+          name: Don't Forget Me
+          track_number: 82
+          type: track
+          uri: spotify:track:6o6r0yhldVaiERBdk4mTrD
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/7aOFj1yM42sm2gzmlPidPP
+            href: https://api.spotify.com/v1/albums/7aOFj1yM42sm2gzmlPidPP
+            id: 7aOFj1yM42sm2gzmlPidPP
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f3686323bf737cb7ba3de792
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f3686323bf737cb7ba3de792
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f3686323bf737cb7ba3de792
+            is_playable: true
+            name: The Studio Album Collection 1991 - 2011
+            release_date: '2014-12-12'
+            release_date_precision: day
+            total_tracks: 103
+            type: album
+            uri: spotify:album:7aOFj1yM42sm2gzmlPidPP
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 4
+          duration_ms: 277160
+          explicit: false
+          external_ids:
+            isrc: USWB10201692
+          external_urls:
+            spotify: https://open.spotify.com/track/3KdplbKdzKPN1Zv6PaTM0W
+          href: https://api.spotify.com/v1/tracks/3KdplbKdzKPN1Zv6PaTM0W
+          id: 3KdplbKdzKPN1Zv6PaTM0W
+          is_local: false
+          is_playable: true
+          name: Don't Forget Me
+          track_number: 5
+          type: track
+          uri: spotify:track:3KdplbKdzKPN1Zv6PaTM0W
+    isrc:

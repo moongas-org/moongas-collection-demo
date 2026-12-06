@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: fe9fdcf1-9254-4846-8327-d2a5ec745ea7
       recordings:
-      - "c457c294-ef76-4084-9c18-a3f771052de1"
+      - c457c294-ef76-4084-9c18-a3f771052de1
       score: 0.9768921
     status: ok
   path: /data/Music/The Marked Men/The Marked Men [2003]/07 - Hate Me Anyway.mp3
@@ -37,3 +37,125 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2003-05-20'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7eJr4VML4HWRCAxoBnnVH4
+    trackId: 7eJr4VML4HWRCAxoBnnVH4
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Hate%20Me%20Anyway%22%20artist%3A%22The%20Marked%20Men%22%20album%3A%22The%20Marked%20Men%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5J0D5mXrPaktE9vKqYSumr
+              href: https://api.spotify.com/v1/artists/5J0D5mXrPaktE9vKqYSumr
+              id: 5J0D5mXrPaktE9vKqYSumr
+              name: The Marked Men
+              type: artist
+              uri: spotify:artist:5J0D5mXrPaktE9vKqYSumr
+            external_urls:
+              spotify: https://open.spotify.com/album/2WnSgUqAvHsWZYRW5HC5ff
+            href: https://api.spotify.com/v1/albums/2WnSgUqAvHsWZYRW5HC5ff
+            id: 2WnSgUqAvHsWZYRW5HC5ff
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b174bd3dadc217dc809f3d4e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b174bd3dadc217dc809f3d4e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b174bd3dadc217dc809f3d4e
+            is_playable: true
+            name: The Marked Men
+            release_date: '2003-05-20'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:2WnSgUqAvHsWZYRW5HC5ff
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5J0D5mXrPaktE9vKqYSumr
+            href: https://api.spotify.com/v1/artists/5J0D5mXrPaktE9vKqYSumr
+            id: 5J0D5mXrPaktE9vKqYSumr
+            name: The Marked Men
+            type: artist
+            uri: spotify:artist:5J0D5mXrPaktE9vKqYSumr
+          disc_number: 1
+          duration_ms: 125760
+          explicit: false
+          external_ids:
+            isrc: USQY51304611
+          external_urls:
+            spotify: https://open.spotify.com/track/7eJr4VML4HWRCAxoBnnVH4
+          href: https://api.spotify.com/v1/tracks/7eJr4VML4HWRCAxoBnnVH4
+          id: 7eJr4VML4HWRCAxoBnnVH4
+          is_local: false
+          is_playable: true
+          name: Hate Me Anyway
+          track_number: 7
+          type: track
+          uri: spotify:track:7eJr4VML4HWRCAxoBnnVH4
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5J0D5mXrPaktE9vKqYSumr
+              href: https://api.spotify.com/v1/artists/5J0D5mXrPaktE9vKqYSumr
+              id: 5J0D5mXrPaktE9vKqYSumr
+              name: The Marked Men
+              type: artist
+              uri: spotify:artist:5J0D5mXrPaktE9vKqYSumr
+            external_urls:
+              spotify: https://open.spotify.com/album/4KmZeVg0mMupT3Y9jXi85O
+            href: https://api.spotify.com/v1/albums/4KmZeVg0mMupT3Y9jXi85O
+            id: 4KmZeVg0mMupT3Y9jXi85O
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27324fa12ceba80f1fa8a1de52b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0224fa12ceba80f1fa8a1de52b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485124fa12ceba80f1fa8a1de52b
+            is_playable: true
+            name: The Marked Men
+            release_date: '2008-08-05'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:4KmZeVg0mMupT3Y9jXi85O
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5J0D5mXrPaktE9vKqYSumr
+            href: https://api.spotify.com/v1/artists/5J0D5mXrPaktE9vKqYSumr
+            id: 5J0D5mXrPaktE9vKqYSumr
+            name: The Marked Men
+            type: artist
+            uri: spotify:artist:5J0D5mXrPaktE9vKqYSumr
+          disc_number: 1
+          duration_ms: 127760
+          explicit: false
+          external_ids:
+            isrc: USQZB0807507
+          external_urls:
+            spotify: https://open.spotify.com/track/4dSNTygc89pLlaCYqIu0tn
+          href: https://api.spotify.com/v1/tracks/4dSNTygc89pLlaCYqIu0tn
+          id: 4dSNTygc89pLlaCYqIu0tn
+          is_local: false
+          is_playable: true
+          name: Hate Me Anyway
+          track_number: 7
+          type: track
+          uri: spotify:track:4dSNTygc89pLlaCYqIu0tn
+    isrc:

@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: bd128f3b-5835-46c4-8fc3-51aa46c9355a
       recordings:
-      - "58778135-1d93-478a-bbca-41e83c318dbb"
+      - 58778135-1d93-478a-bbca-41e83c318dbb
       score: 0.9943961
     status: ok
   path: /data/Music/Inspiral Carpets/Dung 4 [1989]/08 - Butterfly.mp3
@@ -37,3 +37,125 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2014-04-28'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5nKqmnSJg8twiCDjyfoXul
+    trackId: 5nKqmnSJg8twiCDjyfoXul
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Butterfly%22%20artist%3A%22Inspiral%20Carpets%22%20album%3A%22Dung%204%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/66GWpx9iLxrvvfhDsG9STP
+              href: https://api.spotify.com/v1/artists/66GWpx9iLxrvvfhDsG9STP
+              id: 66GWpx9iLxrvvfhDsG9STP
+              name: Inspiral Carpets
+              type: artist
+              uri: spotify:artist:66GWpx9iLxrvvfhDsG9STP
+            external_urls:
+              spotify: https://open.spotify.com/album/2RWbHD96AE9Ok0q8XpXrgA
+            href: https://api.spotify.com/v1/albums/2RWbHD96AE9Ok0q8XpXrgA
+            id: 2RWbHD96AE9Ok0q8XpXrgA
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f2d704ea2ced872c70ea188f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f2d704ea2ced872c70ea188f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f2d704ea2ced872c70ea188f
+            is_playable: true
+            name: Dung 4
+            release_date: '2014-04-28'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:2RWbHD96AE9Ok0q8XpXrgA
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/66GWpx9iLxrvvfhDsG9STP
+            href: https://api.spotify.com/v1/artists/66GWpx9iLxrvvfhDsG9STP
+            id: 66GWpx9iLxrvvfhDsG9STP
+            name: Inspiral Carpets
+            type: artist
+            uri: spotify:artist:66GWpx9iLxrvvfhDsG9STP
+          disc_number: 1
+          duration_ms: 158960
+          explicit: false
+          external_ids:
+            isrc: GBBLY1400282
+          external_urls:
+            spotify: https://open.spotify.com/track/5nKqmnSJg8twiCDjyfoXul
+          href: https://api.spotify.com/v1/tracks/5nKqmnSJg8twiCDjyfoXul
+          id: 5nKqmnSJg8twiCDjyfoXul
+          is_local: false
+          is_playable: true
+          name: Butterfly
+          track_number: 8
+          type: track
+          uri: spotify:track:5nKqmnSJg8twiCDjyfoXul
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/66GWpx9iLxrvvfhDsG9STP
+              href: https://api.spotify.com/v1/artists/66GWpx9iLxrvvfhDsG9STP
+              id: 66GWpx9iLxrvvfhDsG9STP
+              name: Inspiral Carpets
+              type: artist
+              uri: spotify:artist:66GWpx9iLxrvvfhDsG9STP
+            external_urls:
+              spotify: https://open.spotify.com/album/0IcTcsDuRY1niFrHzWOMKx
+            href: https://api.spotify.com/v1/albums/0IcTcsDuRY1niFrHzWOMKx
+            id: 0IcTcsDuRY1niFrHzWOMKx
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d11fb7a3c1e70dc81dd19a85
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d11fb7a3c1e70dc81dd19a85
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d11fb7a3c1e70dc81dd19a85
+            is_playable: true
+            name: Dung 4
+            release_date: '2014-04-28'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:0IcTcsDuRY1niFrHzWOMKx
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/66GWpx9iLxrvvfhDsG9STP
+            href: https://api.spotify.com/v1/artists/66GWpx9iLxrvvfhDsG9STP
+            id: 66GWpx9iLxrvvfhDsG9STP
+            name: Inspiral Carpets
+            type: artist
+            uri: spotify:artist:66GWpx9iLxrvvfhDsG9STP
+          disc_number: 1
+          duration_ms: 158960
+          explicit: false
+          external_ids:
+            isrc: GBBLY1400282
+          external_urls:
+            spotify: https://open.spotify.com/track/30h3n1jV6TnolGLTU2mPin
+          href: https://api.spotify.com/v1/tracks/30h3n1jV6TnolGLTU2mPin
+          id: 30h3n1jV6TnolGLTU2mPin
+          is_local: false
+          is_playable: true
+          name: Butterfly
+          track_number: 8
+          type: track
+          uri: spotify:track:30h3n1jV6TnolGLTU2mPin
+    isrc:

@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 49d75319-916c-4f68-b9dd-bd516c679744
       recordings:
-      - "27890374-46e6-4ac3-b9c6-384e8fbd01a5"
-      - "c7afedb0-2f5d-4ac6-a255-7df14cb6374f"
+      - 27890374-46e6-4ac3-b9c6-384e8fbd01a5
+      - c7afedb0-2f5d-4ac6-a255-7df14cb6374f
       score: 0.99785733
     status: ok
   path: /data/Music/Lyle Lovett/It's Not Big It's Large [2007]/Don't Cry A Tear.mp3
@@ -45,3 +45,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2007-08-28'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/70YxA2Vko0kmi1fVKIwkAa
+    trackId: 70YxA2Vko0kmi1fVKIwkAa
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Don%27t%20Cry%20A%20Tear%22%20artist%3A%22Lyle%20Lovett%22%20album%3A%22It%27s%20Not%20Big%20It%27s%20Large%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0zlJDQgqnr9AocrH9gs1Es
+              href: https://api.spotify.com/v1/artists/0zlJDQgqnr9AocrH9gs1Es
+              id: 0zlJDQgqnr9AocrH9gs1Es
+              name: Lyle Lovett
+              type: artist
+              uri: spotify:artist:0zlJDQgqnr9AocrH9gs1Es
+            external_urls:
+              spotify: https://open.spotify.com/album/7vf0DRE0hdhBOw5PrzHOQi
+            href: https://api.spotify.com/v1/albums/7vf0DRE0hdhBOw5PrzHOQi
+            id: 7vf0DRE0hdhBOw5PrzHOQi
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739daa4545ee6184e9aff5af5c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029daa4545ee6184e9aff5af5c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519daa4545ee6184e9aff5af5c
+            is_playable: true
+            name: It's Not Big It's Large
+            release_date: '2007-10-02'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:7vf0DRE0hdhBOw5PrzHOQi
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0zlJDQgqnr9AocrH9gs1Es
+            href: https://api.spotify.com/v1/artists/0zlJDQgqnr9AocrH9gs1Es
+            id: 0zlJDQgqnr9AocrH9gs1Es
+            name: Lyle Lovett
+            type: artist
+            uri: spotify:artist:0zlJDQgqnr9AocrH9gs1Es
+          disc_number: 1
+          duration_ms: 288466
+          explicit: false
+          external_ids:
+            isrc: USM1C0700195
+          external_urls:
+            spotify: https://open.spotify.com/track/70YxA2Vko0kmi1fVKIwkAa
+          href: https://api.spotify.com/v1/tracks/70YxA2Vko0kmi1fVKIwkAa
+          id: 70YxA2Vko0kmi1fVKIwkAa
+          is_local: false
+          is_playable: true
+          name: Don't Cry A Tear
+          track_number: 4
+          type: track
+          uri: spotify:track:70YxA2Vko0kmi1fVKIwkAa
+    isrc:

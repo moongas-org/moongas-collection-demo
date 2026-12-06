@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: b539ab40-7289-4429-a77e-93defdf2ebc8
       recordings:
-      - "2f33442f-10f2-48ae-9dda-4aefbd3a88ed"
+      - 2f33442f-10f2-48ae-9dda-4aefbd3a88ed
       score: 0.9565533
     status: ok
   path: /data/Music/Thighpaulsandra/Chamber Music [2005]/01-02- A Blizzard Of Altars.mp3
@@ -37,3 +37,585 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2005-12-19'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4iykPMYOPGgIRu3G8oicHo
+    trackId: 4iykPMYOPGgIRu3G8oicHo
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=A%20Blizzard%20Of%20Altars%20%5BExplicit%5D%20Thighpaulsandra&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=A%20Blizzard%20Of%20Altars%20%5BExplicit%5D%20Thighpaulsandra&type=track
+        offset: 0
+        previous:
+        total: 18
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5gInJ5P5gQnOKPM3SUEVFt
+              href: https://api.spotify.com/v1/artists/5gInJ5P5gQnOKPM3SUEVFt
+              id: 5gInJ5P5gQnOKPM3SUEVFt
+              name: Camera Obscura
+              type: artist
+              uri: spotify:artist:5gInJ5P5gQnOKPM3SUEVFt
+            external_urls:
+              spotify: https://open.spotify.com/album/5unn4URn3OrLsgpdUJblN4
+            href: https://api.spotify.com/v1/albums/5unn4URn3OrLsgpdUJblN4
+            id: 5unn4URn3OrLsgpdUJblN4
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273524b7ffa9a39ec48519d1088
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02524b7ffa9a39ec48519d1088
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851524b7ffa9a39ec48519d1088
+            is_playable: true
+            name: The Blizzard
+            release_date: '2009-11-17'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:5unn4URn3OrLsgpdUJblN4
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5gInJ5P5gQnOKPM3SUEVFt
+            href: https://api.spotify.com/v1/artists/5gInJ5P5gQnOKPM3SUEVFt
+            id: 5gInJ5P5gQnOKPM3SUEVFt
+            name: Camera Obscura
+            type: artist
+            uri: spotify:artist:5gInJ5P5gQnOKPM3SUEVFt
+          disc_number: 1
+          duration_ms: 254057
+          explicit: false
+          external_ids:
+            isrc: GBZLK0900016
+          external_urls:
+            spotify: https://open.spotify.com/track/4iykPMYOPGgIRu3G8oicHo
+          href: https://api.spotify.com/v1/tracks/4iykPMYOPGgIRu3G8oicHo
+          id: 4iykPMYOPGgIRu3G8oicHo
+          is_local: false
+          is_playable: true
+          name: The Blizzard
+          track_number: 1
+          type: track
+          uri: spotify:track:4iykPMYOPGgIRu3G8oicHo
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/77IURH5NC56Jn09QHi76is
+              href: https://api.spotify.com/v1/artists/77IURH5NC56Jn09QHi76is
+              id: 77IURH5NC56Jn09QHi76is
+              name: Bad Meets Evil
+              type: artist
+              uri: spotify:artist:77IURH5NC56Jn09QHi76is
+            external_urls:
+              spotify: https://open.spotify.com/album/5abCMGtyHwpOr9cEbwfP1P
+            href: https://api.spotify.com/v1/albums/5abCMGtyHwpOr9cEbwfP1P
+            id: 5abCMGtyHwpOr9cEbwfP1P
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27359a1132f3cab22f80b2d2777
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0259a1132f3cab22f80b2d2777
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485159a1132f3cab22f80b2d2777
+            is_playable: true
+            name: 'Hell: The Sequel (Deluxe)'
+            release_date: '2011-01-01'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:5abCMGtyHwpOr9cEbwfP1P
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/77IURH5NC56Jn09QHi76is
+            href: https://api.spotify.com/v1/artists/77IURH5NC56Jn09QHi76is
+            id: 77IURH5NC56Jn09QHi76is
+            name: Bad Meets Evil
+            type: artist
+            uri: spotify:artist:77IURH5NC56Jn09QHi76is
+          disc_number: 1
+          duration_ms: 177720
+          explicit: true
+          external_ids:
+            isrc: USUM71107478
+          external_urls:
+            spotify: https://open.spotify.com/track/0C6TGlpffTuUdJfjB0U9mI
+          href: https://api.spotify.com/v1/tracks/0C6TGlpffTuUdJfjB0U9mI
+          id: 0C6TGlpffTuUdJfjB0U9mI
+          is_local: false
+          is_playable: true
+          name: Welcome 2 Hell
+          track_number: 1
+          type: track
+          uri: spotify:track:0C6TGlpffTuUdJfjB0U9mI
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6rlham0IXCZzaIxUR6NFLG
+              href: https://api.spotify.com/v1/artists/6rlham0IXCZzaIxUR6NFLG
+              id: 6rlham0IXCZzaIxUR6NFLG
+              name: BIG MUG GAIL
+              type: artist
+              uri: spotify:artist:6rlham0IXCZzaIxUR6NFLG
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2DghIOBeZGd2tVLn8rrmui
+              href: https://api.spotify.com/v1/artists/2DghIOBeZGd2tVLn8rrmui
+              id: 2DghIOBeZGd2tVLn8rrmui
+              name: Durnst
+              type: artist
+              uri: spotify:artist:2DghIOBeZGd2tVLn8rrmui
+            external_urls:
+              spotify: https://open.spotify.com/album/3VDm3srHs8wTxCwDKs39I8
+            href: https://api.spotify.com/v1/albums/3VDm3srHs8wTxCwDKs39I8
+            id: 3VDm3srHs8wTxCwDKs39I8
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2732192e500e17c60127cdd44df
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e022192e500e17c60127cdd44df
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048512192e500e17c60127cdd44df
+            is_playable: true
+            name: Lovelorn
+            release_date: '2022-10-31'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:3VDm3srHs8wTxCwDKs39I8
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6rlham0IXCZzaIxUR6NFLG
+            href: https://api.spotify.com/v1/artists/6rlham0IXCZzaIxUR6NFLG
+            id: 6rlham0IXCZzaIxUR6NFLG
+            name: BIG MUG GAIL
+            type: artist
+            uri: spotify:artist:6rlham0IXCZzaIxUR6NFLG
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2DghIOBeZGd2tVLn8rrmui
+            href: https://api.spotify.com/v1/artists/2DghIOBeZGd2tVLn8rrmui
+            id: 2DghIOBeZGd2tVLn8rrmui
+            name: Durnst
+            type: artist
+            uri: spotify:artist:2DghIOBeZGd2tVLn8rrmui
+          disc_number: 1
+          duration_ms: 208907
+          explicit: true
+          external_ids:
+            isrc: TCAGO2205137
+          external_urls:
+            spotify: https://open.spotify.com/track/0bVLobmbNRnpMaiRIKSHfA
+          href: https://api.spotify.com/v1/tracks/0bVLobmbNRnpMaiRIKSHfA
+          id: 0bVLobmbNRnpMaiRIKSHfA
+          is_local: false
+          is_playable: true
+          name: Lovelorn
+          track_number: 1
+          type: track
+          uri: spotify:track:0bVLobmbNRnpMaiRIKSHfA
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6rlham0IXCZzaIxUR6NFLG
+              href: https://api.spotify.com/v1/artists/6rlham0IXCZzaIxUR6NFLG
+              id: 6rlham0IXCZzaIxUR6NFLG
+              name: BIG MUG GAIL
+              type: artist
+              uri: spotify:artist:6rlham0IXCZzaIxUR6NFLG
+            external_urls:
+              spotify: https://open.spotify.com/album/2EMyLpakmMUurlOrok5op3
+            href: https://api.spotify.com/v1/albums/2EMyLpakmMUurlOrok5op3
+            id: 2EMyLpakmMUurlOrok5op3
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e2217f5a961d8adead3d7241
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e2217f5a961d8adead3d7241
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e2217f5a961d8adead3d7241
+            is_playable: true
+            name: Mental Estate
+            release_date: '2023-01-13'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:2EMyLpakmMUurlOrok5op3
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6rlham0IXCZzaIxUR6NFLG
+            href: https://api.spotify.com/v1/artists/6rlham0IXCZzaIxUR6NFLG
+            id: 6rlham0IXCZzaIxUR6NFLG
+            name: BIG MUG GAIL
+            type: artist
+            uri: spotify:artist:6rlham0IXCZzaIxUR6NFLG
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2DghIOBeZGd2tVLn8rrmui
+            href: https://api.spotify.com/v1/artists/2DghIOBeZGd2tVLn8rrmui
+            id: 2DghIOBeZGd2tVLn8rrmui
+            name: Durnst
+            type: artist
+            uri: spotify:artist:2DghIOBeZGd2tVLn8rrmui
+          disc_number: 1
+          duration_ms: 208907
+          explicit: true
+          external_ids:
+            isrc: TCAGO2205137
+          external_urls:
+            spotify: https://open.spotify.com/track/24XnNtym52Ue8v9lc9Iet2
+          href: https://api.spotify.com/v1/tracks/24XnNtym52Ue8v9lc9Iet2
+          id: 24XnNtym52Ue8v9lc9Iet2
+          is_local: false
+          is_playable: true
+          name: Lovelorn
+          track_number: 3
+          type: track
+          uri: spotify:track:24XnNtym52Ue8v9lc9Iet2
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2NJS6eb6lWOQggzZKeFDOu
+              href: https://api.spotify.com/v1/artists/2NJS6eb6lWOQggzZKeFDOu
+              id: 2NJS6eb6lWOQggzZKeFDOu
+              name: Grimey9
+              type: artist
+              uri: spotify:artist:2NJS6eb6lWOQggzZKeFDOu
+            external_urls:
+              spotify: https://open.spotify.com/album/7xXrFw3zltAPPWd7q2FYYE
+            href: https://api.spotify.com/v1/albums/7xXrFw3zltAPPWd7q2FYYE
+            id: 7xXrFw3zltAPPWd7q2FYYE
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273216ab7fc0147016e373930d8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02216ab7fc0147016e373930d8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851216ab7fc0147016e373930d8
+            is_playable: true
+            name: Help Me EP
+            release_date: '2023-06-23'
+            release_date_precision: day
+            total_tracks: 6
+            type: album
+            uri: spotify:album:7xXrFw3zltAPPWd7q2FYYE
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2NJS6eb6lWOQggzZKeFDOu
+            href: https://api.spotify.com/v1/artists/2NJS6eb6lWOQggzZKeFDOu
+            id: 2NJS6eb6lWOQggzZKeFDOu
+            name: Grimey9
+            type: artist
+            uri: spotify:artist:2NJS6eb6lWOQggzZKeFDOu
+          disc_number: 1
+          duration_ms: 183272
+          explicit: true
+          external_ids:
+            isrc: QZMEM2342955
+          external_urls:
+            spotify: https://open.spotify.com/track/1KklszK1lDzmjWy4qJCoSD
+          href: https://api.spotify.com/v1/tracks/1KklszK1lDzmjWy4qJCoSD
+          id: 1KklszK1lDzmjWy4qJCoSD
+          is_local: false
+          is_playable: true
+          name: Dearly Departed
+          track_number: 4
+          type: track
+          uri: spotify:track:1KklszK1lDzmjWy4qJCoSD
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6rlham0IXCZzaIxUR6NFLG
+              href: https://api.spotify.com/v1/artists/6rlham0IXCZzaIxUR6NFLG
+              id: 6rlham0IXCZzaIxUR6NFLG
+              name: BIG MUG GAIL
+              type: artist
+              uri: spotify:artist:6rlham0IXCZzaIxUR6NFLG
+            external_urls:
+              spotify: https://open.spotify.com/album/7jOfoCuz6irnE2L5J24wJf
+            href: https://api.spotify.com/v1/albums/7jOfoCuz6irnE2L5J24wJf
+            id: 7jOfoCuz6irnE2L5J24wJf
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e833ab095b1f64fcd8be9e9a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e833ab095b1f64fcd8be9e9a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e833ab095b1f64fcd8be9e9a
+            is_playable: true
+            name: Hive Mind
+            release_date: '2022-11-25'
+            release_date_precision: day
+            total_tracks: 2
+            type: album
+            uri: spotify:album:7jOfoCuz6irnE2L5J24wJf
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6rlham0IXCZzaIxUR6NFLG
+            href: https://api.spotify.com/v1/artists/6rlham0IXCZzaIxUR6NFLG
+            id: 6rlham0IXCZzaIxUR6NFLG
+            name: BIG MUG GAIL
+            type: artist
+            uri: spotify:artist:6rlham0IXCZzaIxUR6NFLG
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2DghIOBeZGd2tVLn8rrmui
+            href: https://api.spotify.com/v1/artists/2DghIOBeZGd2tVLn8rrmui
+            id: 2DghIOBeZGd2tVLn8rrmui
+            name: Durnst
+            type: artist
+            uri: spotify:artist:2DghIOBeZGd2tVLn8rrmui
+          disc_number: 1
+          duration_ms: 208907
+          explicit: true
+          external_ids:
+            isrc: TCAGO2205137
+          external_urls:
+            spotify: https://open.spotify.com/track/6KxdaiDP64PJLowIfKdT1O
+          href: https://api.spotify.com/v1/tracks/6KxdaiDP64PJLowIfKdT1O
+          id: 6KxdaiDP64PJLowIfKdT1O
+          is_local: false
+          is_playable: true
+          name: Lovelorn
+          track_number: 2
+          type: track
+          uri: spotify:track:6KxdaiDP64PJLowIfKdT1O
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2Iryrz8c3iKCRP6cf5r1vl
+              href: https://api.spotify.com/v1/artists/2Iryrz8c3iKCRP6cf5r1vl
+              id: 2Iryrz8c3iKCRP6cf5r1vl
+              name: Professor Creepshow
+              type: artist
+              uri: spotify:artist:2Iryrz8c3iKCRP6cf5r1vl
+            external_urls:
+              spotify: https://open.spotify.com/album/7AilX84Ts5P71QRElUwJD0
+            href: https://api.spotify.com/v1/albums/7AilX84Ts5P71QRElUwJD0
+            id: 7AilX84Ts5P71QRElUwJD0
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27354b0c8262ee21d0e2e9c4d7e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0254b0c8262ee21d0e2e9c4d7e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485154b0c8262ee21d0e2e9c4d7e
+            is_playable: true
+            name: Dreamcast
+            release_date: '2023-11-10'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:7AilX84Ts5P71QRElUwJD0
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2Iryrz8c3iKCRP6cf5r1vl
+            href: https://api.spotify.com/v1/artists/2Iryrz8c3iKCRP6cf5r1vl
+            id: 2Iryrz8c3iKCRP6cf5r1vl
+            name: Professor Creepshow
+            type: artist
+            uri: spotify:artist:2Iryrz8c3iKCRP6cf5r1vl
+          disc_number: 1
+          duration_ms: 141439
+          explicit: false
+          external_ids:
+            isrc: QZTB82311140
+          external_urls:
+            spotify: https://open.spotify.com/track/6ffTIjvvqwsclbhROJulQ6
+          href: https://api.spotify.com/v1/tracks/6ffTIjvvqwsclbhROJulQ6
+          id: 6ffTIjvvqwsclbhROJulQ6
+          is_local: false
+          is_playable: true
+          name: Blazing Sand
+          track_number: 3
+          type: track
+          uri: spotify:track:6ffTIjvvqwsclbhROJulQ6
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6GmdHyPUjtb2uCR55Rb7AY
+              href: https://api.spotify.com/v1/artists/6GmdHyPUjtb2uCR55Rb7AY
+              id: 6GmdHyPUjtb2uCR55Rb7AY
+              name: Sandra Iris
+              type: artist
+              uri: spotify:artist:6GmdHyPUjtb2uCR55Rb7AY
+            external_urls:
+              spotify: https://open.spotify.com/album/7hh6UFoCXQ5aUTBaCABiVa
+            href: https://api.spotify.com/v1/albums/7hh6UFoCXQ5aUTBaCABiVa
+            id: 7hh6UFoCXQ5aUTBaCABiVa
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c5aeb9d5c1262954dfc2cf19
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c5aeb9d5c1262954dfc2cf19
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c5aeb9d5c1262954dfc2cf19
+            is_playable: true
+            name: Dreaming Of The Sun
+            release_date: '2023-03-24'
+            release_date_precision: day
+            total_tracks: 2
+            type: album
+            uri: spotify:album:7hh6UFoCXQ5aUTBaCABiVa
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6GmdHyPUjtb2uCR55Rb7AY
+            href: https://api.spotify.com/v1/artists/6GmdHyPUjtb2uCR55Rb7AY
+            id: 6GmdHyPUjtb2uCR55Rb7AY
+            name: Sandra Iris
+            type: artist
+            uri: spotify:artist:6GmdHyPUjtb2uCR55Rb7AY
+          disc_number: 1
+          duration_ms: 235715
+          explicit: false
+          external_ids:
+            isrc: QM4TX2333924
+          external_urls:
+            spotify: https://open.spotify.com/track/6nlj33XLKWHJJVDHTdlwgH
+          href: https://api.spotify.com/v1/tracks/6nlj33XLKWHJJVDHTdlwgH
+          id: 6nlj33XLKWHJJVDHTdlwgH
+          is_local: false
+          is_playable: true
+          name: Dreaming Of The Sun
+          track_number: 1
+          type: track
+          uri: spotify:track:6nlj33XLKWHJJVDHTdlwgH
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7j74hrG1Lnw0jeRsnKaD0I
+              href: https://api.spotify.com/v1/artists/7j74hrG1Lnw0jeRsnKaD0I
+              id: 7j74hrG1Lnw0jeRsnKaD0I
+              name: Vontred
+              type: artist
+              uri: spotify:artist:7j74hrG1Lnw0jeRsnKaD0I
+            external_urls:
+              spotify: https://open.spotify.com/album/2wXpK2DSDCTEQILoIRvVBG
+            href: https://api.spotify.com/v1/albums/2wXpK2DSDCTEQILoIRvVBG
+            id: 2wXpK2DSDCTEQILoIRvVBG
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d9c959a2ede324d3f7aa43fc
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d9c959a2ede324d3f7aa43fc
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d9c959a2ede324d3f7aa43fc
+            is_playable: true
+            name: Dark Corners Of A Broken Mind
+            release_date: '2022-06-23'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:2wXpK2DSDCTEQILoIRvVBG
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7j74hrG1Lnw0jeRsnKaD0I
+            href: https://api.spotify.com/v1/artists/7j74hrG1Lnw0jeRsnKaD0I
+            id: 7j74hrG1Lnw0jeRsnKaD0I
+            name: Vontred
+            type: artist
+            uri: spotify:artist:7j74hrG1Lnw0jeRsnKaD0I
+          disc_number: 1
+          duration_ms: 218000
+          explicit: true
+          external_ids:
+            isrc: QZK6M2296792
+          external_urls:
+            spotify: https://open.spotify.com/track/1VrDxsuHJLpoH7atRQCQuD
+          href: https://api.spotify.com/v1/tracks/1VrDxsuHJLpoH7atRQCQuD
+          id: 1VrDxsuHJLpoH7atRQCQuD
+          is_local: false
+          is_playable: true
+          name: Skulls And Bones
+          track_number: 1
+          type: track
+          uri: spotify:track:1VrDxsuHJLpoH7atRQCQuD
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5TCtVMGX05BJEZ3uSDGr9h
+              href: https://api.spotify.com/v1/artists/5TCtVMGX05BJEZ3uSDGr9h
+              id: 5TCtVMGX05BJEZ3uSDGr9h
+              name: slowerlane
+              type: artist
+              uri: spotify:artist:5TCtVMGX05BJEZ3uSDGr9h
+            external_urls:
+              spotify: https://open.spotify.com/album/3orAIxRY1ZLlzTMz3TDwQo
+            href: https://api.spotify.com/v1/albums/3orAIxRY1ZLlzTMz3TDwQo
+            id: 3orAIxRY1ZLlzTMz3TDwQo
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733f5611bae472fa7aa387e41e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023f5611bae472fa7aa387e41e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513f5611bae472fa7aa387e41e
+            is_playable: true
+            name: Glowing Sand
+            release_date: '2026-11-15'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:3orAIxRY1ZLlzTMz3TDwQo
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5TCtVMGX05BJEZ3uSDGr9h
+            href: https://api.spotify.com/v1/artists/5TCtVMGX05BJEZ3uSDGr9h
+            id: 5TCtVMGX05BJEZ3uSDGr9h
+            name: slowerlane
+            type: artist
+            uri: spotify:artist:5TCtVMGX05BJEZ3uSDGr9h
+          disc_number: 1
+          duration_ms: 150036
+          explicit: false
+          external_ids:
+            isrc: QZAKB2642169
+          external_urls:
+            spotify: https://open.spotify.com/track/7IuyYYK2EfSBgjLMir3QHJ
+          href: https://api.spotify.com/v1/tracks/7IuyYYK2EfSBgjLMir3QHJ
+          id: 7IuyYYK2EfSBgjLMir3QHJ
+          is_local: false
+          is_playable: true
+          name: Glowing Sand
+          track_number: 1
+          type: track
+          uri: spotify:track:7IuyYYK2EfSBgjLMir3QHJ
+    isrc:

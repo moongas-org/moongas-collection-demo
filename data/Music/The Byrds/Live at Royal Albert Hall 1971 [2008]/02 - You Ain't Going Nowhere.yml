@@ -57,3 +57,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '1971'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5dCvKFykSdeZOVFcGU308v
+    trackId: 5dCvKFykSdeZOVFcGU308v
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22You%20Ain%27t%20Going%20Nowhere%22%20artist%3A%22The%20Byrds%22%20album%3A%22Live%20at%20Royal%20Albert%20Hall%201971%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1PCZpxHJz7WAMF8EEq8bfc
+              href: https://api.spotify.com/v1/artists/1PCZpxHJz7WAMF8EEq8bfc
+              id: 1PCZpxHJz7WAMF8EEq8bfc
+              name: The Byrds
+              type: artist
+              uri: spotify:artist:1PCZpxHJz7WAMF8EEq8bfc
+            external_urls:
+              spotify: https://open.spotify.com/album/2FjKDiNKuGFiZ5aRfxYv9X
+            href: https://api.spotify.com/v1/albums/2FjKDiNKuGFiZ5aRfxYv9X
+            id: 2FjKDiNKuGFiZ5aRfxYv9X
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736f693cdf8c9f0f09eaaf7989
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026f693cdf8c9f0f09eaaf7989
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516f693cdf8c9f0f09eaaf7989
+            is_playable: true
+            name: Live at Royal Albert Hall 1971
+            release_date: '2008-05-27'
+            release_date_precision: day
+            total_tracks: 19
+            type: album
+            uri: spotify:album:2FjKDiNKuGFiZ5aRfxYv9X
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1PCZpxHJz7WAMF8EEq8bfc
+            href: https://api.spotify.com/v1/artists/1PCZpxHJz7WAMF8EEq8bfc
+            id: 1PCZpxHJz7WAMF8EEq8bfc
+            name: The Byrds
+            type: artist
+            uri: spotify:artist:1PCZpxHJz7WAMF8EEq8bfc
+          disc_number: 1
+          duration_ms: 167653
+          explicit: false
+          external_ids:
+            isrc: USCWY0800063
+          external_urls:
+            spotify: https://open.spotify.com/track/5dCvKFykSdeZOVFcGU308v
+          href: https://api.spotify.com/v1/tracks/5dCvKFykSdeZOVFcGU308v
+          id: 5dCvKFykSdeZOVFcGU308v
+          is_local: false
+          is_playable: true
+          name: You Ain't Going Nowhere (Live)
+          track_number: 2
+          type: track
+          uri: spotify:track:5dCvKFykSdeZOVFcGU308v
+    isrc:

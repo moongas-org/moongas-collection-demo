@@ -119,3 +119,71 @@ trackIdData:
       disambiguation: 'live, 2011-01-07: The Satellite, Los Angeles, CA, USA'
       firstReleaseDate: '2011-05-31'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2PbYzANgZtpux57fPaDFft
+    trackId: 2PbYzANgZtpux57fPaDFft
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUS33X0405008&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/1qfRod8JgVuQH9uvOCWgvS
+            href: https://api.spotify.com/v1/albums/1qfRod8JgVuQH9uvOCWgvS
+            id: 1qfRod8JgVuQH9uvOCWgvS
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730b3f904a05a9dcdf419477b8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020b3f904a05a9dcdf419477b8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510b3f904a05a9dcdf419477b8
+            is_playable: true
+            name: Slaying Since 1996
+            release_date: '2006-07-25'
+            release_date_precision: day
+            total_tracks: 34
+            type: album
+            uri: spotify:album:1qfRod8JgVuQH9uvOCWgvS
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6aVjo0xHSiuW5hkasoYSR3
+            href: https://api.spotify.com/v1/artists/6aVjo0xHSiuW5hkasoYSR3
+            id: 6aVjo0xHSiuW5hkasoYSR3
+            name: Melvins
+            type: artist
+            uri: spotify:artist:6aVjo0xHSiuW5hkasoYSR3
+          disc_number: 1
+          duration_ms: 157120
+          explicit: false
+          external_ids:
+            isrc: US33X0405008
+          external_urls:
+            spotify: https://open.spotify.com/track/2PbYzANgZtpux57fPaDFft
+          href: https://api.spotify.com/v1/tracks/2PbYzANgZtpux57fPaDFft
+          id: 2PbYzANgZtpux57fPaDFft
+          is_local: false
+          is_playable: true
+          name: With Teeth (live)
+          track_number: 14
+          type: track
+          uri: spotify:track:2PbYzANgZtpux57fPaDFft
+    isrc: US33X0405008

@@ -13,13 +13,13 @@ mediaFileData:
     results:
     - id: 38c16980-e8d2-4a9e-85ab-4e8f60ca8f9d
       recordings:
-      - "0910aa23-a604-4bc1-882a-93bb709bbad2"
-      - "56ad7256-d90d-4c60-8a54-b96a85607148"
-      - "5ccccd93-c3bc-4bc1-bfb4-8b2cef022cf2"
+      - 0910aa23-a604-4bc1-882a-93bb709bbad2
+      - 56ad7256-d90d-4c60-8a54-b96a85607148
+      - 5ccccd93-c3bc-4bc1-bfb4-8b2cef022cf2
       score: 0.98595726
     - id: a1859a12-6251-46de-8888-c1006fb0b126
       recordings:
-      - "56ad7256-d90d-4c60-8a54-b96a85607148"
+      - 56ad7256-d90d-4c60-8a54-b96a85607148
       score: 0.91913897
     status: ok
   path: /data/Music/The Cramps/Songs the Lord Taught Us [1980]/06 - The Mad Daddy (Remastered).mp3
@@ -57,3 +57,125 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6eq2rNsDq6w80Ale0Rlt1v
+    trackId: 6eq2rNsDq6w80Ale0Rlt1v
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22The%20Mad%20Daddy%22%20artist%3A%22The%20Cramps%22%20album%3A%22Songs%20The%20Lord%20Taught%20Us%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4lYtGx5NZQJHsMyhHc5iz3
+              href: https://api.spotify.com/v1/artists/4lYtGx5NZQJHsMyhHc5iz3
+              id: 4lYtGx5NZQJHsMyhHc5iz3
+              name: The Cramps
+              type: artist
+              uri: spotify:artist:4lYtGx5NZQJHsMyhHc5iz3
+            external_urls:
+              spotify: https://open.spotify.com/album/6S9rbimtTmC0v6UBWqSpay
+            href: https://api.spotify.com/v1/albums/6S9rbimtTmC0v6UBWqSpay
+            id: 6S9rbimtTmC0v6UBWqSpay
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d2c32a4c277f8cd46f89f700
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d2c32a4c277f8cd46f89f700
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d2c32a4c277f8cd46f89f700
+            is_playable: true
+            name: Songs The Lord Taught Us
+            release_date: '1980'
+            release_date_precision: year
+            total_tracks: 18
+            type: album
+            uri: spotify:album:6S9rbimtTmC0v6UBWqSpay
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4lYtGx5NZQJHsMyhHc5iz3
+            href: https://api.spotify.com/v1/artists/4lYtGx5NZQJHsMyhHc5iz3
+            id: 4lYtGx5NZQJHsMyhHc5iz3
+            name: The Cramps
+            type: artist
+            uri: spotify:artist:4lYtGx5NZQJHsMyhHc5iz3
+          disc_number: 1
+          duration_ms: 228733
+          explicit: false
+          external_ids:
+            isrc: USIR38900034
+          external_urls:
+            spotify: https://open.spotify.com/track/6eq2rNsDq6w80Ale0Rlt1v
+          href: https://api.spotify.com/v1/tracks/6eq2rNsDq6w80Ale0Rlt1v
+          id: 6eq2rNsDq6w80Ale0Rlt1v
+          is_local: false
+          is_playable: true
+          name: The Mad Daddy - Remastered 1989
+          track_number: 6
+          type: track
+          uri: spotify:track:6eq2rNsDq6w80Ale0Rlt1v
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4lYtGx5NZQJHsMyhHc5iz3
+              href: https://api.spotify.com/v1/artists/4lYtGx5NZQJHsMyhHc5iz3
+              id: 4lYtGx5NZQJHsMyhHc5iz3
+              name: The Cramps
+              type: artist
+              uri: spotify:artist:4lYtGx5NZQJHsMyhHc5iz3
+            external_urls:
+              spotify: https://open.spotify.com/album/6S9rbimtTmC0v6UBWqSpay
+            href: https://api.spotify.com/v1/albums/6S9rbimtTmC0v6UBWqSpay
+            id: 6S9rbimtTmC0v6UBWqSpay
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d2c32a4c277f8cd46f89f700
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d2c32a4c277f8cd46f89f700
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d2c32a4c277f8cd46f89f700
+            is_playable: true
+            name: Songs The Lord Taught Us
+            release_date: '1980'
+            release_date_precision: year
+            total_tracks: 18
+            type: album
+            uri: spotify:album:6S9rbimtTmC0v6UBWqSpay
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4lYtGx5NZQJHsMyhHc5iz3
+            href: https://api.spotify.com/v1/artists/4lYtGx5NZQJHsMyhHc5iz3
+            id: 4lYtGx5NZQJHsMyhHc5iz3
+            name: The Cramps
+            type: artist
+            uri: spotify:artist:4lYtGx5NZQJHsMyhHc5iz3
+          disc_number: 1
+          duration_ms: 195293
+          explicit: false
+          external_ids:
+            isrc: USIR38900035
+          external_urls:
+            spotify: https://open.spotify.com/track/2fGCWvpsItPDqH1cWEnmbY
+          href: https://api.spotify.com/v1/tracks/2fGCWvpsItPDqH1cWEnmbY
+          id: 2fGCWvpsItPDqH1cWEnmbY
+          is_local: false
+          is_playable: true
+          name: The Mad Daddy - Original Mix / Remastered 1989
+          track_number: 18
+          type: track
+          uri: spotify:track:2fGCWvpsItPDqH1cWEnmbY
+    isrc:

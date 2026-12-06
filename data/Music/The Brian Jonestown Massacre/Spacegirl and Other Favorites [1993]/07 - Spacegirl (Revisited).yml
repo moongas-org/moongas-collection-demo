@@ -13,11 +13,11 @@ mediaFileData:
     results:
     - id: c86c8976-3213-4056-a047-ee56e1d61d0d
       recordings:
-      - "7518d888-92fe-4cc6-8930-709c945a53cd"
+      - 7518d888-92fe-4cc6-8930-709c945a53cd
       score: 0.98964924
     - id: 61bdd297-d428-42fa-8b2d-f84769541f85
       recordings:
-      - "7518d888-92fe-4cc6-8930-709c945a53cd"
+      - 7518d888-92fe-4cc6-8930-709c945a53cd
       score: 0.79961103
     status: ok
   path: /data/Music/The Brian Jonestown Massacre/Spacegirl and Other Favorites [1993]/07 - Spacegirl (Revisited).mp3
@@ -41,3 +41,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1995'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/46lfBKzDtygthNESjwFjFA
+    trackId: 46lfBKzDtygthNESjwFjFA
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Spacegirl%20%28Revisited%29%22%20artist%3A%22The%20Brian%20Jonestown%20Massacre%22%20album%3A%22Spacegirl%20And%20Other%20Favourites%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/30uiS1n3uIGXJEYFR1GVDy
+              href: https://api.spotify.com/v1/artists/30uiS1n3uIGXJEYFR1GVDy
+              id: 30uiS1n3uIGXJEYFR1GVDy
+              name: The Brian Jonestown Massacre
+              type: artist
+              uri: spotify:artist:30uiS1n3uIGXJEYFR1GVDy
+            external_urls:
+              spotify: https://open.spotify.com/album/26AdudCj78NKv6du72sLMM
+            href: https://api.spotify.com/v1/albums/26AdudCj78NKv6du72sLMM
+            id: 26AdudCj78NKv6du72sLMM
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2732cbdee211d01cdbb534f8c2f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e022cbdee211d01cdbb534f8c2f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048512cbdee211d01cdbb534f8c2f
+            is_playable: true
+            name: Spacegirl And Other Favourites
+            release_date: '2008-06-09'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:26AdudCj78NKv6du72sLMM
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/30uiS1n3uIGXJEYFR1GVDy
+            href: https://api.spotify.com/v1/artists/30uiS1n3uIGXJEYFR1GVDy
+            id: 30uiS1n3uIGXJEYFR1GVDy
+            name: The Brian Jonestown Massacre
+            type: artist
+            uri: spotify:artist:30uiS1n3uIGXJEYFR1GVDy
+          disc_number: 1
+          duration_ms: 320866
+          explicit: false
+          external_ids:
+            isrc: GBSLX0810117
+          external_urls:
+            spotify: https://open.spotify.com/track/46lfBKzDtygthNESjwFjFA
+          href: https://api.spotify.com/v1/tracks/46lfBKzDtygthNESjwFjFA
+          id: 46lfBKzDtygthNESjwFjFA
+          is_local: false
+          is_playable: true
+          name: Spacegirl - Revisited
+          track_number: 7
+          type: track
+          uri: spotify:track:46lfBKzDtygthNESjwFjFA
+    isrc:

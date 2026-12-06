@@ -13,10 +13,10 @@ mediaFileData:
     results:
     - id: 925f3102-1b6f-4024-a862-b16339d8f414
       recordings:
-      - "7a70ff0a-abe4-4704-86f3-d47a85856065"
-      - "8832b753-82cc-471e-83b1-fdac1bd11769"
-      - "88b89965-fc00-4013-ae0a-1a29f9f2c425"
-      - "8fdf4473-18a5-4c2b-ace6-21e7a052c14b"
+      - 7a70ff0a-abe4-4704-86f3-d47a85856065
+      - 8832b753-82cc-471e-83b1-fdac1bd11769
+      - 88b89965-fc00-4013-ae0a-1a29f9f2c425
+      - 8fdf4473-18a5-4c2b-ace6-21e7a052c14b
       score: 1.0
     status: ok
   path: /data/Music/Red Hot Chili Peppers/Live at Slane Castle [2003]/12 Right on Time.mp3
@@ -61,3 +61,179 @@ trackIdData:
       video: true
       disambiguation: 'live, 2003-08-23: Slane Castle, County Meath, Leinster, Ireland'
       firstReleaseDate: '2003-11-17'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/66wnTJJ7Vo0GW02CMP3etR
+    trackId: 66wnTJJ7Vo0GW02CMP3etR
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Right%20On%20Time%22%20artist%3A%22Red%20Hot%20Chili%20Peppers%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 3
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/2Y9IRtehByVkegoD7TcLfi
+            href: https://api.spotify.com/v1/albums/2Y9IRtehByVkegoD7TcLfi
+            id: 2Y9IRtehByVkegoD7TcLfi
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27394d08ab63e57b0cae74e8595
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0294d08ab63e57b0cae74e8595
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485194d08ab63e57b0cae74e8595
+            is_playable: true
+            name: Californication (Deluxe Edition)
+            release_date: '1999-06-08'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:2Y9IRtehByVkegoD7TcLfi
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 112533
+          explicit: false
+          external_ids:
+            isrc: USWB19900699
+          external_urls:
+            spotify: https://open.spotify.com/track/66wnTJJ7Vo0GW02CMP3etR
+          href: https://api.spotify.com/v1/tracks/66wnTJJ7Vo0GW02CMP3etR
+          id: 66wnTJJ7Vo0GW02CMP3etR
+          is_local: false
+          is_playable: true
+          name: Right on Time
+          track_number: 14
+          type: track
+          uri: spotify:track:66wnTJJ7Vo0GW02CMP3etR
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/0fLhefnjlIV3pGNF9Wo8CD
+            href: https://api.spotify.com/v1/albums/0fLhefnjlIV3pGNF9Wo8CD
+            id: 0fLhefnjlIV3pGNF9Wo8CD
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a9249ebb15ca7a5b75f16a90
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a9249ebb15ca7a5b75f16a90
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a9249ebb15ca7a5b75f16a90
+            is_playable: true
+            name: Californication
+            release_date: '1999-06-08'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:0fLhefnjlIV3pGNF9Wo8CD
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 112533
+          explicit: false
+          external_ids:
+            isrc: USWB19900699
+          external_urls:
+            spotify: https://open.spotify.com/track/2wwCGuL8lENunDvl0Bxty8
+          href: https://api.spotify.com/v1/tracks/2wwCGuL8lENunDvl0Bxty8
+          id: 2wwCGuL8lENunDvl0Bxty8
+          is_local: false
+          is_playable: true
+          name: Right on Time
+          track_number: 14
+          type: track
+          uri: spotify:track:2wwCGuL8lENunDvl0Bxty8
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/7aOFj1yM42sm2gzmlPidPP
+            href: https://api.spotify.com/v1/albums/7aOFj1yM42sm2gzmlPidPP
+            id: 7aOFj1yM42sm2gzmlPidPP
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f3686323bf737cb7ba3de792
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f3686323bf737cb7ba3de792
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f3686323bf737cb7ba3de792
+            is_playable: true
+            name: The Studio Album Collection 1991 - 2011
+            release_date: '2014-12-12'
+            release_date_precision: day
+            total_tracks: 103
+            type: album
+            uri: spotify:album:7aOFj1yM42sm2gzmlPidPP
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 3
+          duration_ms: 112533
+          explicit: false
+          external_ids:
+            isrc: USWB19900699
+          external_urls:
+            spotify: https://open.spotify.com/track/0L3cvlGzbeLWI1VHQ3YY3i
+          href: https://api.spotify.com/v1/tracks/0L3cvlGzbeLWI1VHQ3YY3i
+          id: 0L3cvlGzbeLWI1VHQ3YY3i
+          is_local: false
+          is_playable: true
+          name: Right on Time
+          track_number: 14
+          type: track
+          uri: spotify:track:0L3cvlGzbeLWI1VHQ3YY3i
+    isrc:

@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 44de1a42-8ca4-40b7-80d6-e98c36ebf49a
       recordings:
-      - "c8fbb46a-adba-493c-8c1f-24aefb21e135"
+      - c8fbb46a-adba-493c-8c1f-24aefb21e135
       score: 1.0
     status: ok
   path: /data/Music/Red Hot Chili Peppers/Live At The Madison Square Garden [1996]/07 Backwoods.mp3
@@ -37,3 +37,233 @@ trackIdData:
       video: false
       disambiguation: 'live, 1996-02-09: The Garden: Madison Square Garden, New York City, NY, USA'
       firstReleaseDate: '1996'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1MG0LQCF7GK30nkgz3HF2x
+    trackId: 1MG0LQCF7GK30nkgz3HF2x
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Backwoods%22%20artist%3A%22Red%20Hot%20Chili%20Peppers%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 4
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/47lb4ueXtjA6nWViCebcdR
+            href: https://api.spotify.com/v1/albums/47lb4ueXtjA6nWViCebcdR
+            id: 47lb4ueXtjA6nWViCebcdR
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273bedf3e60225fd10bf148b4ef
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02bedf3e60225fd10bf148b4ef
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851bedf3e60225fd10bf148b4ef
+            is_playable: true
+            name: The Uplift Mofo Party Plan
+            release_date: '1987-09-29'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:47lb4ueXtjA6nWViCebcdR
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 188226
+          explicit: true
+          external_ids:
+            isrc: USEM38700194
+          external_urls:
+            spotify: https://open.spotify.com/track/1MG0LQCF7GK30nkgz3HF2x
+          href: https://api.spotify.com/v1/tracks/1MG0LQCF7GK30nkgz3HF2x
+          id: 1MG0LQCF7GK30nkgz3HF2x
+          is_local: false
+          is_playable: true
+          name: Backwoods
+          track_number: 4
+          type: track
+          uri: spotify:track:1MG0LQCF7GK30nkgz3HF2x
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/1wQbOBp1HBPsPOXxTgdgzf
+            href: https://api.spotify.com/v1/albums/1wQbOBp1HBPsPOXxTgdgzf
+            id: 1wQbOBp1HBPsPOXxTgdgzf
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273fe8a62aa460a54820dd2b95b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02fe8a62aa460a54820dd2b95b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851fe8a62aa460a54820dd2b95b
+            is_playable: true
+            name: The Uplift Mofo Party Plan
+            release_date: '1987-09-29'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:1wQbOBp1HBPsPOXxTgdgzf
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 186628
+          explicit: false
+          external_ids:
+            isrc: USEM30200287
+          external_urls:
+            spotify: https://open.spotify.com/track/2UYYh7360zy0xHx7Ne5WP8
+          href: https://api.spotify.com/v1/tracks/2UYYh7360zy0xHx7Ne5WP8
+          id: 2UYYh7360zy0xHx7Ne5WP8
+          is_local: false
+          is_playable: true
+          name: Backwoods - 2003 Remaster
+          track_number: 4
+          type: track
+          uri: spotify:track:2UYYh7360zy0xHx7Ne5WP8
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/1UbVu8tfvlXyKQuY2d8gWl
+            href: https://api.spotify.com/v1/albums/1UbVu8tfvlXyKQuY2d8gWl
+            id: 1UbVu8tfvlXyKQuY2d8gWl
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d88a866d1fdf866b6073dc9f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d88a866d1fdf866b6073dc9f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d88a866d1fdf866b6073dc9f
+            is_playable: true
+            name: The Uplift Mofo Party Plan
+            release_date: '1987'
+            release_date_precision: year
+            total_tracks: 12
+            type: album
+            uri: spotify:album:1UbVu8tfvlXyKQuY2d8gWl
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 186628
+          explicit: false
+          external_ids:
+            isrc: USEM30200287
+          external_urls:
+            spotify: https://open.spotify.com/track/3tTuTFXcAWLZ7cCsWgYLPE
+          href: https://api.spotify.com/v1/tracks/3tTuTFXcAWLZ7cCsWgYLPE
+          id: 3tTuTFXcAWLZ7cCsWgYLPE
+          is_local: false
+          is_playable: true
+          name: Backwoods - 2003 Remaster
+          track_number: 4
+          type: track
+          uri: spotify:track:3tTuTFXcAWLZ7cCsWgYLPE
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/7dIsfCWVbZ0cnBK0HyaP6O
+            href: https://api.spotify.com/v1/albums/7dIsfCWVbZ0cnBK0HyaP6O
+            id: 7dIsfCWVbZ0cnBK0HyaP6O
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734d25f6c694e9b96c2a1e6699
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024d25f6c694e9b96c2a1e6699
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514d25f6c694e9b96c2a1e6699
+            is_playable: true
+            name: The Uplift Mofo Party Plan
+            release_date: '1987'
+            release_date_precision: year
+            total_tracks: 12
+            type: album
+            uri: spotify:album:7dIsfCWVbZ0cnBK0HyaP6O
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 186628
+          explicit: false
+          external_ids:
+            isrc: USEM30200287
+          external_urls:
+            spotify: https://open.spotify.com/track/2aNtXLruBnl9e8IrNVj7UQ
+          href: https://api.spotify.com/v1/tracks/2aNtXLruBnl9e8IrNVj7UQ
+          id: 2aNtXLruBnl9e8IrNVj7UQ
+          is_local: false
+          is_playable: true
+          name: Backwoods - 2003 Remaster
+          track_number: 4
+          type: track
+          uri: spotify:track:2aNtXLruBnl9e8IrNVj7UQ
+    isrc:

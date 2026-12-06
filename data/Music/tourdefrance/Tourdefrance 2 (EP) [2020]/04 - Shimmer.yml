@@ -23,3 +23,72 @@ mediaFileData:
   year: 2020
   duration: 201.024
   modTime: 2024-09-09 00:00:01.457906+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3MrbrCeooYdvNqDV9AlsQy
+    trackId: 3MrbrCeooYdvNqDV9AlsQy
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Shimmer%22%20artist%3A%22tourdefrance%22%20album%3A%22tourdefrance%202%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4Vjb3OJHilpgTWYYNXeJTw
+              href: https://api.spotify.com/v1/artists/4Vjb3OJHilpgTWYYNXeJTw
+              id: 4Vjb3OJHilpgTWYYNXeJTw
+              name: tourdefrance
+              type: artist
+              uri: spotify:artist:4Vjb3OJHilpgTWYYNXeJTw
+            external_urls:
+              spotify: https://open.spotify.com/album/3oJhG7gmMTljVONDS0HNdh
+            href: https://api.spotify.com/v1/albums/3oJhG7gmMTljVONDS0HNdh
+            id: 3oJhG7gmMTljVONDS0HNdh
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734d9c06b65050ef7e3d16c93e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024d9c06b65050ef7e3d16c93e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514d9c06b65050ef7e3d16c93e
+            is_playable: true
+            name: tourdefrance 2
+            release_date: '2020-11-13'
+            release_date_precision: day
+            total_tracks: 4
+            type: album
+            uri: spotify:album:3oJhG7gmMTljVONDS0HNdh
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4Vjb3OJHilpgTWYYNXeJTw
+            href: https://api.spotify.com/v1/artists/4Vjb3OJHilpgTWYYNXeJTw
+            id: 4Vjb3OJHilpgTWYYNXeJTw
+            name: tourdefrance
+            type: artist
+            uri: spotify:artist:4Vjb3OJHilpgTWYYNXeJTw
+          disc_number: 1
+          duration_ms: 201000
+          explicit: false
+          external_ids:
+            isrc: QZNWQ2045563
+          external_urls:
+            spotify: https://open.spotify.com/track/3MrbrCeooYdvNqDV9AlsQy
+          href: https://api.spotify.com/v1/tracks/3MrbrCeooYdvNqDV9AlsQy
+          id: 3MrbrCeooYdvNqDV9AlsQy
+          is_local: false
+          is_playable: true
+          name: Shimmer
+          track_number: 4
+          type: track
+          uri: spotify:track:3MrbrCeooYdvNqDV9AlsQy
+    isrc:

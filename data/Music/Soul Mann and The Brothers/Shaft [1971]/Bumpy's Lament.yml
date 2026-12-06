@@ -16,11 +16,11 @@ mediaFileData:
       score: 0.9424776
     - id: 18523403-8f00-48a8-8943-5b78381697f2
       recordings:
-      - "533117a9-b493-4856-80b7-f1947cef3b4a"
+      - 533117a9-b493-4856-80b7-f1947cef3b4a
       score: 0.9372693
     - id: 311453d8-8c58-40ea-a6ec-d62cb23bd829
       recordings:
-      - "10a0146a-638c-4396-ab37-be18ae0c64df"
+      - 10a0146a-638c-4396-ab37-be18ae0c64df
       score: 0.8763845
     - id: a51603f0-027e-4343-8ae2-2af79792805c
       recordings: []
@@ -54,3 +54,557 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2002'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3tuDCFSxG2W6XIJKhS0hcX
+    trackId: 3tuDCFSxG2W6XIJKhS0hcX
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=Bumpy%27s%20Lament%20Soul%20Mann%20%26%20The%20Brothers&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=Bumpy%27s%20Lament%20Soul%20Mann%20%26%20The%20Brothers&type=track
+        offset: 0
+        previous:
+        total: 15
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4oQ1RtRdvA4mv8UT8Ymx5s
+              href: https://api.spotify.com/v1/artists/4oQ1RtRdvA4mv8UT8Ymx5s
+              id: 4oQ1RtRdvA4mv8UT8Ymx5s
+              name: Mack Browne & The Brothers
+              type: artist
+              uri: spotify:artist:4oQ1RtRdvA4mv8UT8Ymx5s
+            external_urls:
+              spotify: https://open.spotify.com/album/4NjkEV73680bzXslRA0zPI
+            href: https://api.spotify.com/v1/albums/4NjkEV73680bzXslRA0zPI
+            id: 4NjkEV73680bzXslRA0zPI
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735fbad9f82fe84b8723526df3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025fbad9f82fe84b8723526df3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515fbad9f82fe84b8723526df3
+            is_playable: true
+            name: Shaft
+            release_date: '1971-01-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:4NjkEV73680bzXslRA0zPI
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4oQ1RtRdvA4mv8UT8Ymx5s
+            href: https://api.spotify.com/v1/artists/4oQ1RtRdvA4mv8UT8Ymx5s
+            id: 4oQ1RtRdvA4mv8UT8Ymx5s
+            name: Mack Browne & The Brothers
+            type: artist
+            uri: spotify:artist:4oQ1RtRdvA4mv8UT8Ymx5s
+          disc_number: 1
+          duration_ms: 166174
+          explicit: false
+          external_ids:
+            isrc: GBLGL1219825
+          external_urls:
+            spotify: https://open.spotify.com/track/3tuDCFSxG2W6XIJKhS0hcX
+          href: https://api.spotify.com/v1/tracks/3tuDCFSxG2W6XIJKhS0hcX
+          id: 3tuDCFSxG2W6XIJKhS0hcX
+          is_local: false
+          is_playable: true
+          name: Bumpy's Lament
+          track_number: 7
+          type: track
+          uri: spotify:track:3tuDCFSxG2W6XIJKhS0hcX
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4T9YhqIJKX0kD5jXsVqf6i
+              href: https://api.spotify.com/v1/artists/4T9YhqIJKX0kD5jXsVqf6i
+              id: 4T9YhqIJKX0kD5jXsVqf6i
+              name: Tears of Asteria
+              type: artist
+              uri: spotify:artist:4T9YhqIJKX0kD5jXsVqf6i
+            external_urls:
+              spotify: https://open.spotify.com/album/34JJdB3O41tLmY8OzX06Q8
+            href: https://api.spotify.com/v1/albums/34JJdB3O41tLmY8OzX06Q8
+            id: 34JJdB3O41tLmY8OzX06Q8
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735d456d3d39286e7ddf0ac19c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025d456d3d39286e7ddf0ac19c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515d456d3d39286e7ddf0ac19c
+            is_playable: true
+            name: Lament of a Rogue
+            release_date: '2026-11-30'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:34JJdB3O41tLmY8OzX06Q8
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4T9YhqIJKX0kD5jXsVqf6i
+            href: https://api.spotify.com/v1/artists/4T9YhqIJKX0kD5jXsVqf6i
+            id: 4T9YhqIJKX0kD5jXsVqf6i
+            name: Tears of Asteria
+            type: artist
+            uri: spotify:artist:4T9YhqIJKX0kD5jXsVqf6i
+          disc_number: 1
+          duration_ms: 419960
+          explicit: false
+          external_ids:
+            isrc: QTAFE2610076
+          external_urls:
+            spotify: https://open.spotify.com/track/4YJE0NZJSSaWOmebtiDodk
+          href: https://api.spotify.com/v1/tracks/4YJE0NZJSSaWOmebtiDodk
+          id: 4YJE0NZJSSaWOmebtiDodk
+          is_local: false
+          is_playable: true
+          name: Lament of a Rogue
+          track_number: 1
+          type: track
+          uri: spotify:track:4YJE0NZJSSaWOmebtiDodk
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2hexq3VeApqigJuTOeCmHh
+              href: https://api.spotify.com/v1/artists/2hexq3VeApqigJuTOeCmHh
+              id: 2hexq3VeApqigJuTOeCmHh
+              name: Richie Phoe
+              type: artist
+              uri: spotify:artist:2hexq3VeApqigJuTOeCmHh
+            external_urls:
+              spotify: https://open.spotify.com/album/0kQWBlN8Km5Bzk1WtGQYTd
+            href: https://api.spotify.com/v1/albums/0kQWBlN8Km5Bzk1WtGQYTd
+            id: 0kQWBlN8Km5Bzk1WtGQYTd
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738aedff6e19ee9f1b6719a5e1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028aedff6e19ee9f1b6719a5e1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518aedff6e19ee9f1b6719a5e1
+            is_playable: true
+            name: Echo Outernational
+            release_date: '2012-07-24'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:0kQWBlN8Km5Bzk1WtGQYTd
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2hexq3VeApqigJuTOeCmHh
+            href: https://api.spotify.com/v1/artists/2hexq3VeApqigJuTOeCmHh
+            id: 2hexq3VeApqigJuTOeCmHh
+            name: Richie Phoe
+            type: artist
+            uri: spotify:artist:2hexq3VeApqigJuTOeCmHh
+          disc_number: 1
+          duration_ms: 261333
+          explicit: false
+          external_ids:
+            isrc: CABD21200306
+          external_urls:
+            spotify: https://open.spotify.com/track/7m2IzFGxTuGo9ZURt0gvE1
+          href: https://api.spotify.com/v1/tracks/7m2IzFGxTuGo9ZURt0gvE1
+          id: 7m2IzFGxTuGo9ZURt0gvE1
+          is_local: false
+          is_playable: true
+          name: Bumpy's Lament
+          track_number: 6
+          type: track
+          uri: spotify:track:7m2IzFGxTuGo9ZURt0gvE1
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0CAIXfMqCgceTo7geK2LxQ
+              href: https://api.spotify.com/v1/artists/0CAIXfMqCgceTo7geK2LxQ
+              id: 0CAIXfMqCgceTo7geK2LxQ
+              name: Archangel
+              type: artist
+              uri: spotify:artist:0CAIXfMqCgceTo7geK2LxQ
+            external_urls:
+              spotify: https://open.spotify.com/album/1hjnCUUcK5C8hnasoljiWJ
+            href: https://api.spotify.com/v1/albums/1hjnCUUcK5C8hnasoljiWJ
+            id: 1hjnCUUcK5C8hnasoljiWJ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273fa6df71caf1b0a8396b9af76
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02fa6df71caf1b0a8396b9af76
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851fa6df71caf1b0a8396b9af76
+            is_playable: true
+            name: The Dreamer
+            release_date: '2025-04-22'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:1hjnCUUcK5C8hnasoljiWJ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0CAIXfMqCgceTo7geK2LxQ
+            href: https://api.spotify.com/v1/artists/0CAIXfMqCgceTo7geK2LxQ
+            id: 0CAIXfMqCgceTo7geK2LxQ
+            name: Archangel
+            type: artist
+            uri: spotify:artist:0CAIXfMqCgceTo7geK2LxQ
+          disc_number: 1
+          duration_ms: 316999
+          explicit: false
+          external_ids:
+            isrc: CAENV2575339
+          external_urls:
+            spotify: https://open.spotify.com/track/2SfQpW53huAVivrbJQ5uKn
+          href: https://api.spotify.com/v1/tracks/2SfQpW53huAVivrbJQ5uKn
+          id: 2SfQpW53huAVivrbJQ5uKn
+          is_local: false
+          is_playable: true
+          name: Lament
+          track_number: 2
+          type: track
+          uri: spotify:track:2SfQpW53huAVivrbJQ5uKn
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2wjWgyrpWbWmd077lMg04d
+              href: https://api.spotify.com/v1/artists/2wjWgyrpWbWmd077lMg04d
+              id: 2wjWgyrpWbWmd077lMg04d
+              name: The Newcomers
+              type: artist
+              uri: spotify:artist:2wjWgyrpWbWmd077lMg04d
+            external_urls:
+              spotify: https://open.spotify.com/album/26nWevdGjzm5Y0lqb7WoZd
+            href: https://api.spotify.com/v1/albums/26nWevdGjzm5Y0lqb7WoZd
+            id: 26nWevdGjzm5Y0lqb7WoZd
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b3be62daef645bf116e8701a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b3be62daef645bf116e8701a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b3be62daef645bf116e8701a
+            is_playable: true
+            name: Soul Legends
+            release_date: '2011-07-01'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:26nWevdGjzm5Y0lqb7WoZd
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2wjWgyrpWbWmd077lMg04d
+            href: https://api.spotify.com/v1/artists/2wjWgyrpWbWmd077lMg04d
+            id: 2wjWgyrpWbWmd077lMg04d
+            name: The Newcomers
+            type: artist
+            uri: spotify:artist:2wjWgyrpWbWmd077lMg04d
+          disc_number: 1
+          duration_ms: 182560
+          explicit: false
+          external_ids:
+            isrc: USA371387075
+          external_urls:
+            spotify: https://open.spotify.com/track/3yEL5GoSRImaih1HEBw1jS
+          href: https://api.spotify.com/v1/tracks/3yEL5GoSRImaih1HEBw1jS
+          id: 3yEL5GoSRImaih1HEBw1jS
+          is_local: false
+          is_playable: true
+          name: Mannish Boy
+          track_number: 8
+          type: track
+          uri: spotify:track:3yEL5GoSRImaih1HEBw1jS
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3q8mvyfTTnblqTqug0imG0
+              href: https://api.spotify.com/v1/artists/3q8mvyfTTnblqTqug0imG0
+              id: 3q8mvyfTTnblqTqug0imG0
+              name: Colorless
+              type: artist
+              uri: spotify:artist:3q8mvyfTTnblqTqug0imG0
+            external_urls:
+              spotify: https://open.spotify.com/album/5mNoRO7Z1GdWyKLFD0Q6xj
+            href: https://api.spotify.com/v1/albums/5mNoRO7Z1GdWyKLFD0Q6xj
+            id: 5mNoRO7Z1GdWyKLFD0Q6xj
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e0da7beb9dde1a7fa4ea62e1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e0da7beb9dde1a7fa4ea62e1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e0da7beb9dde1a7fa4ea62e1
+            is_playable: true
+            name: Odin Owns You All
+            release_date: '2020-12-03'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:5mNoRO7Z1GdWyKLFD0Q6xj
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3q8mvyfTTnblqTqug0imG0
+            href: https://api.spotify.com/v1/artists/3q8mvyfTTnblqTqug0imG0
+            id: 3q8mvyfTTnblqTqug0imG0
+            name: Colorless
+            type: artist
+            uri: spotify:artist:3q8mvyfTTnblqTqug0imG0
+          disc_number: 1
+          duration_ms: 275610
+          explicit: false
+          external_ids:
+            isrc: QZNWU2037391
+          external_urls:
+            spotify: https://open.spotify.com/track/29pdioeezMLogCg7ENDA6i
+          href: https://api.spotify.com/v1/tracks/29pdioeezMLogCg7ENDA6i
+          id: 29pdioeezMLogCg7ENDA6i
+          is_local: false
+          is_playable: true
+          name: Odin Owns You All
+          track_number: 1
+          type: track
+          uri: spotify:track:29pdioeezMLogCg7ENDA6i
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0CAIXfMqCgceTo7geK2LxQ
+              href: https://api.spotify.com/v1/artists/0CAIXfMqCgceTo7geK2LxQ
+              id: 0CAIXfMqCgceTo7geK2LxQ
+              name: Archangel
+              type: artist
+              uri: spotify:artist:0CAIXfMqCgceTo7geK2LxQ
+            external_urls:
+              spotify: https://open.spotify.com/album/1AiV8F9hJyFhHLW0nNsBEt
+            href: https://api.spotify.com/v1/albums/1AiV8F9hJyFhHLW0nNsBEt
+            id: 1AiV8F9hJyFhHLW0nNsBEt
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731c08c15ef5b9f20d228aff2a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021c08c15ef5b9f20d228aff2a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511c08c15ef5b9f20d228aff2a
+            is_playable: true
+            name: In the Beginning
+            release_date: '2025-02-05'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:1AiV8F9hJyFhHLW0nNsBEt
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0CAIXfMqCgceTo7geK2LxQ
+            href: https://api.spotify.com/v1/artists/0CAIXfMqCgceTo7geK2LxQ
+            id: 0CAIXfMqCgceTo7geK2LxQ
+            name: Archangel
+            type: artist
+            uri: spotify:artist:0CAIXfMqCgceTo7geK2LxQ
+          disc_number: 1
+          duration_ms: 312799
+          explicit: false
+          external_ids:
+            isrc: CAHQJ2584893
+          external_urls:
+            spotify: https://open.spotify.com/track/6TY3RMbP4ln0ipCs7V2WZJ
+          href: https://api.spotify.com/v1/tracks/6TY3RMbP4ln0ipCs7V2WZJ
+          id: 6TY3RMbP4ln0ipCs7V2WZJ
+          is_local: false
+          is_playable: true
+          name: Wanderer
+          track_number: 4
+          type: track
+          uri: spotify:track:6TY3RMbP4ln0ipCs7V2WZJ
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/05NpWSPvu2Mx4c537x7ZSD
+              href: https://api.spotify.com/v1/artists/05NpWSPvu2Mx4c537x7ZSD
+              id: 05NpWSPvu2Mx4c537x7ZSD
+              name: Thamnos
+              type: artist
+              uri: spotify:artist:05NpWSPvu2Mx4c537x7ZSD
+            external_urls:
+              spotify: https://open.spotify.com/album/0e9bChtsvnURx1hdTCll9w
+            href: https://api.spotify.com/v1/albums/0e9bChtsvnURx1hdTCll9w
+            id: 0e9bChtsvnURx1hdTCll9w
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a45f1aa574c45c61f3796c9f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a45f1aa574c45c61f3796c9f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a45f1aa574c45c61f3796c9f
+            is_playable: true
+            name: Night of the Raven
+            release_date: '2017-06-27'
+            release_date_precision: day
+            total_tracks: 3
+            type: album
+            uri: spotify:album:0e9bChtsvnURx1hdTCll9w
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/05NpWSPvu2Mx4c537x7ZSD
+            href: https://api.spotify.com/v1/artists/05NpWSPvu2Mx4c537x7ZSD
+            id: 05NpWSPvu2Mx4c537x7ZSD
+            name: Thamnos
+            type: artist
+            uri: spotify:artist:05NpWSPvu2Mx4c537x7ZSD
+          disc_number: 1
+          duration_ms: 212190
+          explicit: false
+          external_ids:
+            isrc: QZAPG1763932
+          external_urls:
+            spotify: https://open.spotify.com/track/7fVocH5dwJAyO2tn22UMsr
+          href: https://api.spotify.com/v1/tracks/7fVocH5dwJAyO2tn22UMsr
+          id: 7fVocH5dwJAyO2tn22UMsr
+          is_local: false
+          is_playable: true
+          name: 'Chpt. II: Falling Leaves'
+          track_number: 2
+          type: track
+          uri: spotify:track:7fVocH5dwJAyO2tn22UMsr
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6q2r1jwxd8vJ9Tu59zZcld
+              href: https://api.spotify.com/v1/artists/6q2r1jwxd8vJ9Tu59zZcld
+              id: 6q2r1jwxd8vJ9Tu59zZcld
+              name: Old Firm
+              type: artist
+              uri: spotify:artist:6q2r1jwxd8vJ9Tu59zZcld
+            external_urls:
+              spotify: https://open.spotify.com/album/2rSD8JrU5jbSeA6AaeFRZ0
+            href: https://api.spotify.com/v1/albums/2rSD8JrU5jbSeA6AaeFRZ0
+            id: 2rSD8JrU5jbSeA6AaeFRZ0
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c7a1a5adc642453c0b3fe5c2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c7a1a5adc642453c0b3fe5c2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c7a1a5adc642453c0b3fe5c2
+            is_playable: true
+            name: Global Predictor
+            release_date: '2017-12-05'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:2rSD8JrU5jbSeA6AaeFRZ0
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6q2r1jwxd8vJ9Tu59zZcld
+            href: https://api.spotify.com/v1/artists/6q2r1jwxd8vJ9Tu59zZcld
+            id: 6q2r1jwxd8vJ9Tu59zZcld
+            name: Old Firm
+            type: artist
+            uri: spotify:artist:6q2r1jwxd8vJ9Tu59zZcld
+          disc_number: 1
+          duration_ms: 213133
+          explicit: false
+          external_ids:
+            isrc: QZDA81972519
+          external_urls:
+            spotify: https://open.spotify.com/track/3mq9ENgLUpKYPsOdMS3a1Q
+          href: https://api.spotify.com/v1/tracks/3mq9ENgLUpKYPsOdMS3a1Q
+          id: 3mq9ENgLUpKYPsOdMS3a1Q
+          is_local: false
+          is_playable: true
+          name: Kosovo
+          track_number: 4
+          type: track
+          uri: spotify:track:3mq9ENgLUpKYPsOdMS3a1Q
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2bXANaD98pQldiKuqCCsOw
+              href: https://api.spotify.com/v1/artists/2bXANaD98pQldiKuqCCsOw
+              id: 2bXANaD98pQldiKuqCCsOw
+              name: Vallorch
+              type: artist
+              uri: spotify:artist:2bXANaD98pQldiKuqCCsOw
+            external_urls:
+              spotify: https://open.spotify.com/album/0KSYBWU28tCwy7F2W9f6JU
+            href: https://api.spotify.com/v1/albums/0KSYBWU28tCwy7F2W9f6JU
+            id: 0KSYBWU28tCwy7F2W9f6JU
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736016e1fff1e4f3200c540edc
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026016e1fff1e4f3200c540edc
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516016e1fff1e4f3200c540edc
+            is_playable: true
+            name: Neverfade
+            release_date: '2012-12-21'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:0KSYBWU28tCwy7F2W9f6JU
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2bXANaD98pQldiKuqCCsOw
+            href: https://api.spotify.com/v1/artists/2bXANaD98pQldiKuqCCsOw
+            id: 2bXANaD98pQldiKuqCCsOw
+            name: Vallorch
+            type: artist
+            uri: spotify:artist:2bXANaD98pQldiKuqCCsOw
+          disc_number: 1
+          duration_ms: 293026
+          explicit: false
+          external_ids:
+            isrc: QZNWQ2233414
+          external_urls:
+            spotify: https://open.spotify.com/track/0vpr7MS7WrBVN0pX857ixz
+          href: https://api.spotify.com/v1/tracks/0vpr7MS7WrBVN0pX857ixz
+          id: 0vpr7MS7WrBVN0pX857ixz
+          is_local: false
+          is_playable: true
+          name: Leave a Whisper
+          track_number: 10
+          type: track
+          uri: spotify:track:0vpr7MS7WrBVN0pX857ixz
+    isrc:

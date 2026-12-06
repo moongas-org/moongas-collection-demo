@@ -33,3 +33,355 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2006'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0a7BloCiNzLDD9qSQHh5m7
+    trackId: 0a7BloCiNzLDD9qSQHh5m7
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Dance%20Dance%22%20artist%3A%22Fall%20Out%20Boy%22%20album%3A%22From%20Under%20the%20Cork%20Tree%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 6
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX
+              href: https://api.spotify.com/v1/artists/4UXqAaa6dQYAk18Lv7PEgX
+              id: 4UXqAaa6dQYAk18Lv7PEgX
+              name: Fall Out Boy
+              type: artist
+              uri: spotify:artist:4UXqAaa6dQYAk18Lv7PEgX
+            external_urls:
+              spotify: https://open.spotify.com/album/5nkUSlIhtoJZMOUlB0sNCp
+            href: https://api.spotify.com/v1/albums/5nkUSlIhtoJZMOUlB0sNCp
+            id: 5nkUSlIhtoJZMOUlB0sNCp
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27371565eda831124be86c603d5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0271565eda831124be86c603d5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485171565eda831124be86c603d5
+            is_playable: true
+            name: From Under The Cork Tree
+            release_date: '2005-05-03'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:5nkUSlIhtoJZMOUlB0sNCp
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX
+            href: https://api.spotify.com/v1/artists/4UXqAaa6dQYAk18Lv7PEgX
+            id: 4UXqAaa6dQYAk18Lv7PEgX
+            name: Fall Out Boy
+            type: artist
+            uri: spotify:artist:4UXqAaa6dQYAk18Lv7PEgX
+          disc_number: 1
+          duration_ms: 180266
+          explicit: false
+          external_ids:
+            isrc: USDJ20500174
+          external_urls:
+            spotify: https://open.spotify.com/track/0a7BloCiNzLDD9qSQHh5m7
+          href: https://api.spotify.com/v1/tracks/0a7BloCiNzLDD9qSQHh5m7
+          id: 0a7BloCiNzLDD9qSQHh5m7
+          is_local: false
+          is_playable: true
+          name: Dance, Dance
+          track_number: 3
+          type: track
+          uri: spotify:track:0a7BloCiNzLDD9qSQHh5m7
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX
+              href: https://api.spotify.com/v1/artists/4UXqAaa6dQYAk18Lv7PEgX
+              id: 4UXqAaa6dQYAk18Lv7PEgX
+              name: Fall Out Boy
+              type: artist
+              uri: spotify:artist:4UXqAaa6dQYAk18Lv7PEgX
+            external_urls:
+              spotify: https://open.spotify.com/album/3mcEMwTAA2eJUDsUgsdCbc
+            href: https://api.spotify.com/v1/albums/3mcEMwTAA2eJUDsUgsdCbc
+            id: 3mcEMwTAA2eJUDsUgsdCbc
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273221e68c325cfc3821a2a6939
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02221e68c325cfc3821a2a6939
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851221e68c325cfc3821a2a6939
+            is_playable: true
+            name: From Under The Cork Tree (20th Anniversary Deluxe)
+            release_date: '2025-10-17'
+            release_date_precision: day
+            total_tracks: 31
+            type: album
+            uri: spotify:album:3mcEMwTAA2eJUDsUgsdCbc
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX
+            href: https://api.spotify.com/v1/artists/4UXqAaa6dQYAk18Lv7PEgX
+            id: 4UXqAaa6dQYAk18Lv7PEgX
+            name: Fall Out Boy
+            type: artist
+            uri: spotify:artist:4UXqAaa6dQYAk18Lv7PEgX
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1O3ZOjqFLEnbpZexcRjocn
+            href: https://api.spotify.com/v1/artists/1O3ZOjqFLEnbpZexcRjocn
+            id: 1O3ZOjqFLEnbpZexcRjocn
+            name: RJD2
+            type: artist
+            uri: spotify:artist:1O3ZOjqFLEnbpZexcRjocn
+          disc_number: 2
+          duration_ms: 208346
+          explicit: false
+          external_ids:
+            isrc: USUM72505773
+          external_urls:
+            spotify: https://open.spotify.com/track/0P9VvPiJFy9cAFA1aNTZWd
+          href: https://api.spotify.com/v1/tracks/0P9VvPiJFy9cAFA1aNTZWd
+          id: 0P9VvPiJFy9cAFA1aNTZWd
+          is_local: false
+          is_playable: true
+          name: Dance, Dance - RJDZ Remix
+          track_number: 10
+          type: track
+          uri: spotify:track:0P9VvPiJFy9cAFA1aNTZWd
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX
+              href: https://api.spotify.com/v1/artists/4UXqAaa6dQYAk18Lv7PEgX
+              id: 4UXqAaa6dQYAk18Lv7PEgX
+              name: Fall Out Boy
+              type: artist
+              uri: spotify:artist:4UXqAaa6dQYAk18Lv7PEgX
+            external_urls:
+              spotify: https://open.spotify.com/album/3mcEMwTAA2eJUDsUgsdCbc
+            href: https://api.spotify.com/v1/albums/3mcEMwTAA2eJUDsUgsdCbc
+            id: 3mcEMwTAA2eJUDsUgsdCbc
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273221e68c325cfc3821a2a6939
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02221e68c325cfc3821a2a6939
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851221e68c325cfc3821a2a6939
+            is_playable: true
+            name: From Under The Cork Tree (20th Anniversary Deluxe)
+            release_date: '2025-10-17'
+            release_date_precision: day
+            total_tracks: 31
+            type: album
+            uri: spotify:album:3mcEMwTAA2eJUDsUgsdCbc
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX
+            href: https://api.spotify.com/v1/artists/4UXqAaa6dQYAk18Lv7PEgX
+            id: 4UXqAaa6dQYAk18Lv7PEgX
+            name: Fall Out Boy
+            type: artist
+            uri: spotify:artist:4UXqAaa6dQYAk18Lv7PEgX
+          disc_number: 1
+          duration_ms: 180213
+          explicit: false
+          external_ids:
+            isrc: USDJ20500174
+          external_urls:
+            spotify: https://open.spotify.com/track/1fFMtdpipgBC3sixLNZGkt
+          href: https://api.spotify.com/v1/tracks/1fFMtdpipgBC3sixLNZGkt
+          id: 1fFMtdpipgBC3sixLNZGkt
+          is_local: false
+          is_playable: true
+          name: Dance, Dance
+          track_number: 3
+          type: track
+          uri: spotify:track:1fFMtdpipgBC3sixLNZGkt
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX
+              href: https://api.spotify.com/v1/artists/4UXqAaa6dQYAk18Lv7PEgX
+              id: 4UXqAaa6dQYAk18Lv7PEgX
+              name: Fall Out Boy
+              type: artist
+              uri: spotify:artist:4UXqAaa6dQYAk18Lv7PEgX
+            external_urls:
+              spotify: https://open.spotify.com/album/3mcEMwTAA2eJUDsUgsdCbc
+            href: https://api.spotify.com/v1/albums/3mcEMwTAA2eJUDsUgsdCbc
+            id: 3mcEMwTAA2eJUDsUgsdCbc
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273221e68c325cfc3821a2a6939
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02221e68c325cfc3821a2a6939
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851221e68c325cfc3821a2a6939
+            is_playable: true
+            name: From Under The Cork Tree (20th Anniversary Deluxe)
+            release_date: '2025-10-17'
+            release_date_precision: day
+            total_tracks: 31
+            type: album
+            uri: spotify:album:3mcEMwTAA2eJUDsUgsdCbc
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX
+            href: https://api.spotify.com/v1/artists/4UXqAaa6dQYAk18Lv7PEgX
+            id: 4UXqAaa6dQYAk18Lv7PEgX
+            name: Fall Out Boy
+            type: artist
+            uri: spotify:artist:4UXqAaa6dQYAk18Lv7PEgX
+          disc_number: 2
+          duration_ms: 178680
+          explicit: false
+          external_ids:
+            isrc: GBCAD2500635
+          external_urls:
+            spotify: https://open.spotify.com/track/3r70h7SgP3EBzgiatMGz6A
+          href: https://api.spotify.com/v1/tracks/3r70h7SgP3EBzgiatMGz6A
+          id: 3r70h7SgP3EBzgiatMGz6A
+          is_local: false
+          is_playable: true
+          name: Dance, Dance - Live On BBC Radio / 2005
+          track_number: 4
+          type: track
+          uri: spotify:track:3r70h7SgP3EBzgiatMGz6A
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX
+              href: https://api.spotify.com/v1/artists/4UXqAaa6dQYAk18Lv7PEgX
+              id: 4UXqAaa6dQYAk18Lv7PEgX
+              name: Fall Out Boy
+              type: artist
+              uri: spotify:artist:4UXqAaa6dQYAk18Lv7PEgX
+            external_urls:
+              spotify: https://open.spotify.com/album/3mcEMwTAA2eJUDsUgsdCbc
+            href: https://api.spotify.com/v1/albums/3mcEMwTAA2eJUDsUgsdCbc
+            id: 3mcEMwTAA2eJUDsUgsdCbc
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273221e68c325cfc3821a2a6939
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02221e68c325cfc3821a2a6939
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851221e68c325cfc3821a2a6939
+            is_playable: true
+            name: From Under The Cork Tree (20th Anniversary Deluxe)
+            release_date: '2025-10-17'
+            release_date_precision: day
+            total_tracks: 31
+            type: album
+            uri: spotify:album:3mcEMwTAA2eJUDsUgsdCbc
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX
+            href: https://api.spotify.com/v1/artists/4UXqAaa6dQYAk18Lv7PEgX
+            id: 4UXqAaa6dQYAk18Lv7PEgX
+            name: Fall Out Boy
+            type: artist
+            uri: spotify:artist:4UXqAaa6dQYAk18Lv7PEgX
+          disc_number: 2
+          duration_ms: 208906
+          explicit: false
+          external_ids:
+            isrc: USUM70507262
+          external_urls:
+            spotify: https://open.spotify.com/track/6dRPFF20LPG0XzfR2Pxp8z
+          href: https://api.spotify.com/v1/tracks/6dRPFF20LPG0XzfR2Pxp8z
+          id: 6dRPFF20LPG0XzfR2Pxp8z
+          is_local: false
+          is_playable: true
+          name: Dance, Dance - The Lindbergh Palace Remix
+          track_number: 18
+          type: track
+          uri: spotify:track:6dRPFF20LPG0XzfR2Pxp8z
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX
+              href: https://api.spotify.com/v1/artists/4UXqAaa6dQYAk18Lv7PEgX
+              id: 4UXqAaa6dQYAk18Lv7PEgX
+              name: Fall Out Boy
+              type: artist
+              uri: spotify:artist:4UXqAaa6dQYAk18Lv7PEgX
+            external_urls:
+              spotify: https://open.spotify.com/album/3mcEMwTAA2eJUDsUgsdCbc
+            href: https://api.spotify.com/v1/albums/3mcEMwTAA2eJUDsUgsdCbc
+            id: 3mcEMwTAA2eJUDsUgsdCbc
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273221e68c325cfc3821a2a6939
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02221e68c325cfc3821a2a6939
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851221e68c325cfc3821a2a6939
+            is_playable: true
+            name: From Under The Cork Tree (20th Anniversary Deluxe)
+            release_date: '2025-10-17'
+            release_date_precision: day
+            total_tracks: 31
+            type: album
+            uri: spotify:album:3mcEMwTAA2eJUDsUgsdCbc
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4UXqAaa6dQYAk18Lv7PEgX
+            href: https://api.spotify.com/v1/artists/4UXqAaa6dQYAk18Lv7PEgX
+            id: 4UXqAaa6dQYAk18Lv7PEgX
+            name: Fall Out Boy
+            type: artist
+            uri: spotify:artist:4UXqAaa6dQYAk18Lv7PEgX
+          - external_urls:
+              spotify: https://open.spotify.com/artist/42tlZWSz1V6Rsqds29GcRo
+            href: https://api.spotify.com/v1/artists/42tlZWSz1V6Rsqds29GcRo
+            id: 42tlZWSz1V6Rsqds29GcRo
+            name: Tommie Sunshine
+            type: artist
+            uri: spotify:artist:42tlZWSz1V6Rsqds29GcRo
+          disc_number: 2
+          duration_ms: 404666
+          explicit: false
+          external_ids:
+            isrc: USUM72505772
+          external_urls:
+            spotify: https://open.spotify.com/track/51PItJVa9t8vP4GfvLxcPZ
+          href: https://api.spotify.com/v1/tracks/51PItJVa9t8vP4GfvLxcPZ
+          id: 51PItJVa9t8vP4GfvLxcPZ
+          is_local: false
+          is_playable: true
+          name: Dance, Dance - Tommie Sunshine Fire N Brimstone Remix
+          track_number: 7
+          type: track
+          uri: spotify:track:51PItJVa9t8vP4GfvLxcPZ
+    isrc:

@@ -384,3 +384,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '1995'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1B5qrP4nm0670NfhXZYFdW
+    trackId: 1B5qrP4nm0670NfhXZYFdW
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSUM71806960&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2ftebux5zF4XL3lPHcAoSw
+              href: https://api.spotify.com/v1/artists/2ftebux5zF4XL3lPHcAoSw
+              id: 2ftebux5zF4XL3lPHcAoSw
+              name: Sly Fox
+              type: artist
+              uri: spotify:artist:2ftebux5zF4XL3lPHcAoSw
+            external_urls:
+              spotify: https://open.spotify.com/album/7IHazS340MUJ78sDY5tO2P
+            href: https://api.spotify.com/v1/albums/7IHazS340MUJ78sDY5tO2P
+            id: 7IHazS340MUJ78sDY5tO2P
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27315829e16e5bf808322242655
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0215829e16e5bf808322242655
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485115829e16e5bf808322242655
+            is_playable: true
+            name: Let's Go All The Way
+            release_date: '1985-10-15'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:7IHazS340MUJ78sDY5tO2P
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2ftebux5zF4XL3lPHcAoSw
+            href: https://api.spotify.com/v1/artists/2ftebux5zF4XL3lPHcAoSw
+            id: 2ftebux5zF4XL3lPHcAoSw
+            name: Sly Fox
+            type: artist
+            uri: spotify:artist:2ftebux5zF4XL3lPHcAoSw
+          disc_number: 1
+          duration_ms: 309013
+          explicit: false
+          external_ids:
+            isrc: USUM71806960
+          external_urls:
+            spotify: https://open.spotify.com/track/1B5qrP4nm0670NfhXZYFdW
+          href: https://api.spotify.com/v1/tracks/1B5qrP4nm0670NfhXZYFdW
+          id: 1B5qrP4nm0670NfhXZYFdW
+          is_local: false
+          is_playable: true
+          name: Let's Go All The Way
+          track_number: 1
+          type: track
+          uri: spotify:track:1B5qrP4nm0670NfhXZYFdW
+    isrc: USUM71806960

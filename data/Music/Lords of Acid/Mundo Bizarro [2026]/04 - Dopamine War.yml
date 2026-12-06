@@ -23,3 +23,71 @@ trackIdData:
       firstReleaseDate: '2026-10-16'
       isrcs:
       - US57M2646006
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0bCMh2BzPwgx3J2Yu4bUBk
+    trackId: 0bCMh2BzPwgx3J2Yu4bUBk
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUS57M2646006&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3O3qPC1hmSp7442HYefx5w
+              href: https://api.spotify.com/v1/artists/3O3qPC1hmSp7442HYefx5w
+              id: 3O3qPC1hmSp7442HYefx5w
+              name: Lords Of Acid
+              type: artist
+              uri: spotify:artist:3O3qPC1hmSp7442HYefx5w
+            external_urls:
+              spotify: https://open.spotify.com/album/7ERavV7JRPK02uzszVnACT
+            href: https://api.spotify.com/v1/albums/7ERavV7JRPK02uzszVnACT
+            id: 7ERavV7JRPK02uzszVnACT
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cdabacd304f6e65052ac8e02
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cdabacd304f6e65052ac8e02
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cdabacd304f6e65052ac8e02
+            is_playable: true
+            name: Mundo Bizarro
+            release_date: '2026-10-16'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:7ERavV7JRPK02uzszVnACT
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3O3qPC1hmSp7442HYefx5w
+            href: https://api.spotify.com/v1/artists/3O3qPC1hmSp7442HYefx5w
+            id: 3O3qPC1hmSp7442HYefx5w
+            name: Lords Of Acid
+            type: artist
+            uri: spotify:artist:3O3qPC1hmSp7442HYefx5w
+          disc_number: 1
+          duration_ms: 194904
+          explicit: false
+          external_ids:
+            isrc: US57M2646006
+          external_urls:
+            spotify: https://open.spotify.com/track/0bCMh2BzPwgx3J2Yu4bUBk
+          href: https://api.spotify.com/v1/tracks/0bCMh2BzPwgx3J2Yu4bUBk
+          id: 0bCMh2BzPwgx3J2Yu4bUBk
+          is_local: false
+          is_playable: true
+          name: Dopamine War
+          track_number: 4
+          type: track
+          uri: spotify:track:0bCMh2BzPwgx3J2Yu4bUBk
+    isrc: US57M2646006

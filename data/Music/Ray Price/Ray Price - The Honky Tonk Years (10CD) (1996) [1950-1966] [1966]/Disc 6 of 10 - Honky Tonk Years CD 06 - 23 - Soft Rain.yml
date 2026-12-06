@@ -13,19 +13,19 @@ mediaFileData:
     results:
     - id: db74ad03-a805-409e-ba57-ce1602f2ec8c
       recordings:
-      - "11838179-d1a6-4205-bf4f-84b40802efa9"
-      - "23501e30-a760-4b10-8902-a82fc9e55b68"
-      - "ccd3938d-664a-42cc-ad14-7eae07578a02"
+      - 11838179-d1a6-4205-bf4f-84b40802efa9
+      - 23501e30-a760-4b10-8902-a82fc9e55b68
+      - ccd3938d-664a-42cc-ad14-7eae07578a02
       score: 0.96423393
     - id: 1bb394ec-d93f-4c69-b736-774d2648b1fd
       recordings:
-      - "11838179-d1a6-4205-bf4f-84b40802efa9"
-      - "1c19bac5-2bae-4951-ac4d-8629be4306ae"
-      - "23501e30-a760-4b10-8902-a82fc9e55b68"
+      - 11838179-d1a6-4205-bf4f-84b40802efa9
+      - 1c19bac5-2bae-4951-ac4d-8629be4306ae
+      - 23501e30-a760-4b10-8902-a82fc9e55b68
       score: 0.83636606
     - id: 21a4c0f3-a272-4229-99a5-e8f52fc6f0a8
       recordings:
-      - "23501e30-a760-4b10-8902-a82fc9e55b68"
+      - 23501e30-a760-4b10-8902-a82fc9e55b68
       score: 0.81797206
     status: ok
   path: /data/Music/Ray Price/Ray Price - The Honky Tonk Years (10CD) (1996) [1950-1966] [1966]/Disc 6 of 10 - Honky Tonk Years CD 06 - 23 - Soft Rain.mp3
@@ -70,3 +70,463 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2007'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/57vkv0N51IJDbFbQY2MblB
+    trackId: 57vkv0N51IJDbFbQY2MblB
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Soft%20Rain%22%20artist%3A%22Ray%20Price%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 8
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/0menjprjsUXBN3jKjGk1XD
+            href: https://api.spotify.com/v1/albums/0menjprjsUXBN3jKjGk1XD
+            id: 0menjprjsUXBN3jKjGk1XD
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738c0c3f713f5e2bc6f99ad202
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028c0c3f713f5e2bc6f99ad202
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518c0c3f713f5e2bc6f99ad202
+            is_playable: true
+            name: Burning Memories
+            release_date: '1964-12-17'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:0menjprjsUXBN3jKjGk1XD
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 172960
+          explicit: false
+          external_ids:
+            isrc: USSM16401557
+          external_urls:
+            spotify: https://open.spotify.com/track/57vkv0N51IJDbFbQY2MblB
+          href: https://api.spotify.com/v1/tracks/57vkv0N51IJDbFbQY2MblB
+          id: 57vkv0N51IJDbFbQY2MblB
+          is_local: false
+          is_playable: true
+          name: Soft Rain
+          track_number: 5
+          type: track
+          uri: spotify:track:57vkv0N51IJDbFbQY2MblB
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/5ficfpIRTeXi6BRePNGQCQ
+            href: https://api.spotify.com/v1/albums/5ficfpIRTeXi6BRePNGQCQ
+            id: 5ficfpIRTeXi6BRePNGQCQ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733bc085a67c575d2b790dcea1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023bc085a67c575d2b790dcea1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513bc085a67c575d2b790dcea1
+            is_playable: true
+            name: The Essential Ray Price
+            release_date: '2007-05-29'
+            release_date_precision: day
+            total_tracks: 40
+            type: album
+            uri: spotify:album:5ficfpIRTeXi6BRePNGQCQ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 165760
+          explicit: false
+          external_ids:
+            isrc: USSM16401557
+          external_urls:
+            spotify: https://open.spotify.com/track/2o1JjXHu4HgQnFNZBJY12N
+          href: https://api.spotify.com/v1/tracks/2o1JjXHu4HgQnFNZBJY12N
+          id: 2o1JjXHu4HgQnFNZBJY12N
+          is_local: false
+          is_playable: true
+          name: Soft Rain
+          track_number: 20
+          type: track
+          uri: spotify:track:2o1JjXHu4HgQnFNZBJY12N
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/0MAsSgYNm5Umg5E0ePGnkJ
+            href: https://api.spotify.com/v1/albums/0MAsSgYNm5Umg5E0ePGnkJ
+            id: 0MAsSgYNm5Umg5E0ePGnkJ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e915232636907fc50d7dd59d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e915232636907fc50d7dd59d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e915232636907fc50d7dd59d
+            is_playable: true
+            name: Help Me Make It Through The Night
+            release_date: '2005'
+            release_date_precision: year
+            total_tracks: 10
+            type: album
+            uri: spotify:album:0MAsSgYNm5Umg5E0ePGnkJ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 198960
+          explicit: false
+          external_ids:
+            isrc: USACU0503876
+          external_urls:
+            spotify: https://open.spotify.com/track/6nGWUxFm7JXjfo4WVYuGgR
+          href: https://api.spotify.com/v1/tracks/6nGWUxFm7JXjfo4WVYuGgR
+          id: 6nGWUxFm7JXjfo4WVYuGgR
+          is_local: false
+          is_playable: true
+          name: Soft Rain
+          track_number: 7
+          type: track
+          uri: spotify:track:6nGWUxFm7JXjfo4WVYuGgR
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/0PkBYy7xYPEKmPwfu1xZZd
+            href: https://api.spotify.com/v1/albums/0PkBYy7xYPEKmPwfu1xZZd
+            id: 0PkBYy7xYPEKmPwfu1xZZd
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a6d680a6d87a30c47017849e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a6d680a6d87a30c47017849e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a6d680a6d87a30c47017849e
+            is_playable: true
+            name: Danny Boy
+            release_date: '1967'
+            release_date_precision: year
+            total_tracks: 10
+            type: album
+            uri: spotify:album:0PkBYy7xYPEKmPwfu1xZZd
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 245315
+          explicit: false
+          external_ids:
+            isrc: USG4X1600086
+          external_urls:
+            spotify: https://open.spotify.com/track/54hV6mdS64uhHitXTEODRN
+          href: https://api.spotify.com/v1/tracks/54hV6mdS64uhHitXTEODRN
+          id: 54hV6mdS64uhHitXTEODRN
+          is_local: false
+          is_playable: true
+          name: Soft Rain
+          track_number: 4
+          type: track
+          uri: spotify:track:54hV6mdS64uhHitXTEODRN
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/3ffUYa0zYekcJoJsslaYAq
+            href: https://api.spotify.com/v1/albums/3ffUYa0zYekcJoJsslaYAq
+            id: 3ffUYa0zYekcJoJsslaYAq
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ffda8eec3aa4163daad02018
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ffda8eec3aa4163daad02018
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ffda8eec3aa4163daad02018
+            is_playable: true
+            name: Prisoner Of Love
+            release_date: '2000'
+            release_date_precision: year
+            total_tracks: 12
+            type: album
+            uri: spotify:album:3ffUYa0zYekcJoJsslaYAq
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 214773
+          explicit: false
+          external_ids:
+            isrc: USZRF0700088
+          external_urls:
+            spotify: https://open.spotify.com/track/3EBXNpGMk11GmQHcdVzeTb
+          href: https://api.spotify.com/v1/tracks/3EBXNpGMk11GmQHcdVzeTb
+          id: 3EBXNpGMk11GmQHcdVzeTb
+          is_local: false
+          is_playable: true
+          name: Soft Rain
+          track_number: 3
+          type: track
+          uri: spotify:track:3EBXNpGMk11GmQHcdVzeTb
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5W5bDNCqJ1jbCgTxDD0Cb3
+              href: https://api.spotify.com/v1/artists/5W5bDNCqJ1jbCgTxDD0Cb3
+              id: 5W5bDNCqJ1jbCgTxDD0Cb3
+              name: Willie Nelson
+              type: artist
+              uri: spotify:artist:5W5bDNCqJ1jbCgTxDD0Cb3
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/1lzLqwFEtaTvhPh7LJmtUB
+            href: https://api.spotify.com/v1/albums/1lzLqwFEtaTvhPh7LJmtUB
+            id: 1lzLqwFEtaTvhPh7LJmtUB
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731c7d1b6f82b24b4ac3933390
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021c7d1b6f82b24b4ac3933390
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511c7d1b6f82b24b4ac3933390
+            is_playable: true
+            name: Run That By Me One More Time
+            release_date: '2003-01-01'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:1lzLqwFEtaTvhPh7LJmtUB
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5W5bDNCqJ1jbCgTxDD0Cb3
+            href: https://api.spotify.com/v1/artists/5W5bDNCqJ1jbCgTxDD0Cb3
+            id: 5W5bDNCqJ1jbCgTxDD0Cb3
+            name: Willie Nelson
+            type: artist
+            uri: spotify:artist:5W5bDNCqJ1jbCgTxDD0Cb3
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 211693
+          explicit: false
+          external_ids:
+            isrc: USMR10300114
+          external_urls:
+            spotify: https://open.spotify.com/track/2jBmmA0i5QYwgKOguZYvqp
+          href: https://api.spotify.com/v1/tracks/2jBmmA0i5QYwgKOguZYvqp
+          id: 2jBmmA0i5QYwgKOguZYvqp
+          is_local: false
+          is_playable: true
+          name: Soft Rain
+          track_number: 9
+          type: track
+          uri: spotify:track:2jBmmA0i5QYwgKOguZYvqp
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/6woYVxNHLJkHAtivP14A2d
+            href: https://api.spotify.com/v1/albums/6woYVxNHLJkHAtivP14A2d
+            id: 6woYVxNHLJkHAtivP14A2d
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c5813f5909ccd2392f0577da
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c5813f5909ccd2392f0577da
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c5813f5909ccd2392f0577da
+            is_playable: true
+            name: Super Hits
+            release_date: '2011'
+            release_date_precision: year
+            total_tracks: 10
+            type: album
+            uri: spotify:album:6woYVxNHLJkHAtivP14A2d
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 198280
+          explicit: false
+          external_ids:
+            isrc: USACU0503876
+          external_urls:
+            spotify: https://open.spotify.com/track/5BzD9LjbOGahK0I1hyoqM4
+          href: https://api.spotify.com/v1/tracks/5BzD9LjbOGahK0I1hyoqM4
+          id: 5BzD9LjbOGahK0I1hyoqM4
+          is_local: false
+          is_playable: true
+          name: Soft Rain
+          track_number: 4
+          type: track
+          uri: spotify:track:5BzD9LjbOGahK0I1hyoqM4
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/3FeDsWlohGpsyGyznnRjGz
+            href: https://api.spotify.com/v1/albums/3FeDsWlohGpsyGyznnRjGz
+            id: 3FeDsWlohGpsyGyznnRjGz
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273276accb9b531ca13a878a009
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02276accb9b531ca13a878a009
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851276accb9b531ca13a878a009
+            is_playable: true
+            name: Golden Hits
+            release_date: '2009-07-03'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:3FeDsWlohGpsyGyznnRjGz
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 198533
+          explicit: false
+          external_ids:
+            isrc: USACU0503876
+          external_urls:
+            spotify: https://open.spotify.com/track/2OdhejxlhKZc0pBLyDsiYJ
+          href: https://api.spotify.com/v1/tracks/2OdhejxlhKZc0pBLyDsiYJ
+          id: 2OdhejxlhKZc0pBLyDsiYJ
+          is_local: false
+          is_playable: true
+          name: Soft Rain
+          track_number: 8
+          type: track
+          uri: spotify:track:2OdhejxlhKZc0pBLyDsiYJ
+    isrc:

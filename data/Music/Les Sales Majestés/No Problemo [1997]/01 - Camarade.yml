@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 42d0c22b-d892-414c-9e4b-b86876ffe6b7
       recordings:
-      - "b52e9e96-dadc-4f76-bba6-0eadc4848414"
+      - b52e9e96-dadc-4f76-bba6-0eadc4848414
       score: 0.9296875
     status: ok
   path: /data/Music/Les Sales Majestés/No Problemo [1997]/01 - Camarade.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2002-09-30'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7mRzS0uQBQsw6uy50jtjzp
+    trackId: 7mRzS0uQBQsw6uy50jtjzp
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Camarade%22%20artist%3A%22Les%20Sales%20Majest%C3%A9s%22%20album%3A%22No%20Problemo%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1qMwG3Gg5RJkSMXS8dFWYw
+              href: https://api.spotify.com/v1/artists/1qMwG3Gg5RJkSMXS8dFWYw
+              id: 1qMwG3Gg5RJkSMXS8dFWYw
+              name: Les Sales Majestés
+              type: artist
+              uri: spotify:artist:1qMwG3Gg5RJkSMXS8dFWYw
+            external_urls:
+              spotify: https://open.spotify.com/album/41nn0ZsTxWbbL8uUo9KJzx
+            href: https://api.spotify.com/v1/albums/41nn0ZsTxWbbL8uUo9KJzx
+            id: 41nn0ZsTxWbbL8uUo9KJzx
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273577cc8600062da2d01deaac6
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02577cc8600062da2d01deaac6
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851577cc8600062da2d01deaac6
+            is_playable: true
+            name: No problemo
+            release_date: '1997-01-01'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:41nn0ZsTxWbbL8uUo9KJzx
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1qMwG3Gg5RJkSMXS8dFWYw
+            href: https://api.spotify.com/v1/artists/1qMwG3Gg5RJkSMXS8dFWYw
+            id: 1qMwG3Gg5RJkSMXS8dFWYw
+            name: Les Sales Majestés
+            type: artist
+            uri: spotify:artist:1qMwG3Gg5RJkSMXS8dFWYw
+          disc_number: 1
+          duration_ms: 177026
+          explicit: false
+          external_ids:
+            isrc: FR0U91100726
+          external_urls:
+            spotify: https://open.spotify.com/track/7mRzS0uQBQsw6uy50jtjzp
+          href: https://api.spotify.com/v1/tracks/7mRzS0uQBQsw6uy50jtjzp
+          id: 7mRzS0uQBQsw6uy50jtjzp
+          is_local: false
+          is_playable: true
+          name: Camarade
+          track_number: 1
+          type: track
+          uri: spotify:track:7mRzS0uQBQsw6uy50jtjzp
+    isrc:

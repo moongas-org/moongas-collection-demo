@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 3abe692c-021b-4464-a6a5-8cc0e59cc5d5
       recordings:
-      - "44e70c3c-5727-4206-8207-3cc669103294"
+      - 44e70c3c-5727-4206-8207-3cc669103294
       score: 0.9720794
     status: ok
   path: /data/Music/Primal Scream/Velocity Girl (Single) [1986]/Velocity Girl.mp3
@@ -37,3 +37,179 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2023-07-28'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/10yxz6nWJdusn6mvIzzjSE
+    trackId: 10yxz6nWJdusn6mvIzzjSE
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Velocity%20Girl%22%20artist%3A%22Primal%20Scream%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 3
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3wury2nd8idV4GecUg5xze
+              href: https://api.spotify.com/v1/artists/3wury2nd8idV4GecUg5xze
+              id: 3wury2nd8idV4GecUg5xze
+              name: Primal Scream
+              type: artist
+              uri: spotify:artist:3wury2nd8idV4GecUg5xze
+            external_urls:
+              spotify: https://open.spotify.com/album/6unGWORH49lVCpfiBQdTAR
+            href: https://api.spotify.com/v1/albums/6unGWORH49lVCpfiBQdTAR
+            id: 6unGWORH49lVCpfiBQdTAR
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27386190e7849bc55ed133f49ad
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0286190e7849bc55ed133f49ad
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485186190e7849bc55ed133f49ad
+            is_playable: true
+            name: Reverberations (Travelling In Time)
+            release_date: '2023-09-29'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:6unGWORH49lVCpfiBQdTAR
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3wury2nd8idV4GecUg5xze
+            href: https://api.spotify.com/v1/artists/3wury2nd8idV4GecUg5xze
+            id: 3wury2nd8idV4GecUg5xze
+            name: Primal Scream
+            type: artist
+            uri: spotify:artist:3wury2nd8idV4GecUg5xze
+          disc_number: 1
+          duration_ms: 85293
+          explicit: false
+          external_ids:
+            isrc: GBARL1900105
+          external_urls:
+            spotify: https://open.spotify.com/track/10yxz6nWJdusn6mvIzzjSE
+          href: https://api.spotify.com/v1/tracks/10yxz6nWJdusn6mvIzzjSE
+          id: 10yxz6nWJdusn6mvIzzjSE
+          is_local: false
+          is_playable: true
+          name: Velocity Girl
+          track_number: 15
+          type: track
+          uri: spotify:track:10yxz6nWJdusn6mvIzzjSE
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/7rbSGx1JBT8pglptcILVNB
+            href: https://api.spotify.com/v1/albums/7rbSGx1JBT8pglptcILVNB
+            id: 7rbSGx1JBT8pglptcILVNB
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731a53ac98bd4c084970edbdb3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021a53ac98bd4c084970edbdb3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511a53ac98bd4c084970edbdb3
+            is_playable: true
+            name: Park Lane Archives
+            release_date: '2009-11-16'
+            release_date_precision: day
+            total_tracks: 22
+            type: album
+            uri: spotify:album:7rbSGx1JBT8pglptcILVNB
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3wury2nd8idV4GecUg5xze
+            href: https://api.spotify.com/v1/artists/3wury2nd8idV4GecUg5xze
+            id: 3wury2nd8idV4GecUg5xze
+            name: Primal Scream
+            type: artist
+            uri: spotify:artist:3wury2nd8idV4GecUg5xze
+          disc_number: 1
+          duration_ms: 81933
+          explicit: false
+          external_ids:
+            isrc: GBCST0929005
+          external_urls:
+            spotify: https://open.spotify.com/track/0MjKOMvaI2TlbIYkgfwuhp
+          href: https://api.spotify.com/v1/tracks/0MjKOMvaI2TlbIYkgfwuhp
+          id: 0MjKOMvaI2TlbIYkgfwuhp
+          is_local: false
+          is_playable: true
+          name: Velocity Girl - Alt. Mix
+          track_number: 5
+          type: track
+          uri: spotify:track:0MjKOMvaI2TlbIYkgfwuhp
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3wury2nd8idV4GecUg5xze
+              href: https://api.spotify.com/v1/artists/3wury2nd8idV4GecUg5xze
+              id: 3wury2nd8idV4GecUg5xze
+              name: Primal Scream
+              type: artist
+              uri: spotify:artist:3wury2nd8idV4GecUg5xze
+            external_urls:
+              spotify: https://open.spotify.com/album/6unGWORH49lVCpfiBQdTAR
+            href: https://api.spotify.com/v1/albums/6unGWORH49lVCpfiBQdTAR
+            id: 6unGWORH49lVCpfiBQdTAR
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27386190e7849bc55ed133f49ad
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0286190e7849bc55ed133f49ad
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485186190e7849bc55ed133f49ad
+            is_playable: true
+            name: Reverberations (Travelling In Time)
+            release_date: '2023-09-29'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:6unGWORH49lVCpfiBQdTAR
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3wury2nd8idV4GecUg5xze
+            href: https://api.spotify.com/v1/artists/3wury2nd8idV4GecUg5xze
+            id: 3wury2nd8idV4GecUg5xze
+            name: Primal Scream
+            type: artist
+            uri: spotify:artist:3wury2nd8idV4GecUg5xze
+          disc_number: 1
+          duration_ms: 128240
+          explicit: false
+          external_ids:
+            isrc: GBCAD2201811
+          external_urls:
+            spotify: https://open.spotify.com/track/7mbfmpfUwbAEVOYRD8oHlP
+          href: https://api.spotify.com/v1/tracks/7mbfmpfUwbAEVOYRD8oHlP
+          id: 7mbfmpfUwbAEVOYRD8oHlP
+          is_local: false
+          is_playable: true
+          name: Velocity Girl - Janice Long BBC Radio 1 Session July 1986
+          track_number: 2
+          type: track
+          uri: spotify:track:7mbfmpfUwbAEVOYRD8oHlP
+    isrc:
