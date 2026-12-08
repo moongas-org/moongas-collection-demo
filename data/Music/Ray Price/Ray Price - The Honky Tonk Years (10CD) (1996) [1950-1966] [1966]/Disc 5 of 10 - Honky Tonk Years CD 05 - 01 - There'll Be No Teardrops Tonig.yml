@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 991c9018-18c6-4401-af87-c502122e93c5
       recordings:
-      - "1d9f5ff7-1506-4476-9355-c38fbb8fa3ff"
+      - 1d9f5ff7-1506-4476-9355-c38fbb8fa3ff
       score: 0.9556303
     status: ok
   path: /data/Music/Ray Price/Ray Price - The Honky Tonk Years (10CD) (1996) [1950-1966] [1966]/Disc 5 of 10 - Honky Tonk Years CD 05 - 01 - There'll Be No Teardrops Tonig.mp3
@@ -37,3 +37,125 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1995-11-08'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2pcvQGzKrwSYZLSZFxIGHC
+    trackId: 2pcvQGzKrwSYZLSZFxIGHC
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22There%27ll%20Be%20No%20Teardrops%20Tonig%22%20artist%3A%22Ray%20Price%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/7BMZEL7a2b0k4a3MvVzDNt
+            href: https://api.spotify.com/v1/albums/7BMZEL7a2b0k4a3MvVzDNt
+            id: 7BMZEL7a2b0k4a3MvVzDNt
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e82d18f7c068333311d21470
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e82d18f7c068333311d21470
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e82d18f7c068333311d21470
+            is_playable: true
+            name: Talk to Your Heart
+            release_date: '1958'
+            release_date_precision: year
+            total_tracks: 12
+            type: album
+            uri: spotify:album:7BMZEL7a2b0k4a3MvVzDNt
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 168857
+          explicit: false
+          external_ids:
+            isrc: USG4X1600408
+          external_urls:
+            spotify: https://open.spotify.com/track/2pcvQGzKrwSYZLSZFxIGHC
+          href: https://api.spotify.com/v1/tracks/2pcvQGzKrwSYZLSZFxIGHC
+          id: 2pcvQGzKrwSYZLSZFxIGHC
+          is_local: false
+          is_playable: true
+          name: There'll Be No Teardrops Tonight
+          track_number: 9
+          type: track
+          uri: spotify:track:2pcvQGzKrwSYZLSZFxIGHC
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/7fJldbdSGdIzurBfkg11WL
+            href: https://api.spotify.com/v1/albums/7fJldbdSGdIzurBfkg11WL
+            id: 7fJldbdSGdIzurBfkg11WL
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27375c1095abad6e8b4c0d5c4f5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0275c1095abad6e8b4c0d5c4f5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485175c1095abad6e8b4c0d5c4f5
+            is_playable: true
+            name: Talk To Your Heart
+            release_date: '2011-09-30'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:7fJldbdSGdIzurBfkg11WL
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 169029
+          explicit: false
+          external_ids:
+            isrc: GBLGL1204130
+          external_urls:
+            spotify: https://open.spotify.com/track/59WFP3rhBos3QkKoJu8kXR
+          href: https://api.spotify.com/v1/tracks/59WFP3rhBos3QkKoJu8kXR
+          id: 59WFP3rhBos3QkKoJu8kXR
+          is_local: false
+          is_playable: true
+          name: There'll Be No Teardrops Tonight
+          track_number: 9
+          type: track
+          uri: spotify:track:59WFP3rhBos3QkKoJu8kXR
+    isrc:

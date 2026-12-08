@@ -15,3 +15,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2008'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0Zi1PeMxVX1GipmK49fmkU
+    trackId: 0Zi1PeMxVX1GipmK49fmkU
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Random%20Conflict%22%20artist%3A%22Random%20Conflict%22%20album%3A%22Invisible%20City%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6hvoAg6HGdcS3Y3OxItAXK
+              href: https://api.spotify.com/v1/artists/6hvoAg6HGdcS3Y3OxItAXK
+              id: 6hvoAg6HGdcS3Y3OxItAXK
+              name: Random Conflict
+              type: artist
+              uri: spotify:artist:6hvoAg6HGdcS3Y3OxItAXK
+            external_urls:
+              spotify: https://open.spotify.com/album/0YYedm9C4XJZY2vTwV5hVJ
+            href: https://api.spotify.com/v1/albums/0YYedm9C4XJZY2vTwV5hVJ
+            id: 0YYedm9C4XJZY2vTwV5hVJ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733fc67aa579f7ee4c43de9de1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023fc67aa579f7ee4c43de9de1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513fc67aa579f7ee4c43de9de1
+            is_playable: true
+            name: Invisible City
+            release_date: '2008-11-10'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:0YYedm9C4XJZY2vTwV5hVJ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6hvoAg6HGdcS3Y3OxItAXK
+            href: https://api.spotify.com/v1/artists/6hvoAg6HGdcS3Y3OxItAXK
+            id: 6hvoAg6HGdcS3Y3OxItAXK
+            name: Random Conflict
+            type: artist
+            uri: spotify:artist:6hvoAg6HGdcS3Y3OxItAXK
+          disc_number: 1
+          duration_ms: 325748
+          explicit: false
+          external_ids:
+            isrc: ushm21347769
+          external_urls:
+            spotify: https://open.spotify.com/track/0Zi1PeMxVX1GipmK49fmkU
+          href: https://api.spotify.com/v1/tracks/0Zi1PeMxVX1GipmK49fmkU
+          id: 0Zi1PeMxVX1GipmK49fmkU
+          is_local: false
+          is_playable: true
+          name: Random Conflict
+          track_number: 12
+          type: track
+          uri: spotify:track:0Zi1PeMxVX1GipmK49fmkU
+    isrc:

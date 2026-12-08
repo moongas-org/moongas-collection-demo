@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: abf969ef-3848-4587-96ef-7e0c25482c48
       recordings:
-      - "fceb2bce-4e34-4062-9d60-a8cc4f971461"
+      - fceb2bce-4e34-4062-9d60-a8cc4f971461
       score: 0.9788642
     status: ok
   path: /data/Music/Der Dritte Raum/D3R-25 EINS [2018]/D3R-25 EINS - 05 Klubraum (D3R-25 Remix).mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2017-12-08'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1yijciHE0oZmdZuzMNHqwH
+    trackId: 1yijciHE0oZmdZuzMNHqwH
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Klubraum%20%28D3R-25%20Remix%29%22%20artist%3A%22Der%20Dritte%20Raum%22%20album%3A%22D3R-25%20EINS%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5RZGHff3PE1rPUKOpDIqaO
+              href: https://api.spotify.com/v1/artists/5RZGHff3PE1rPUKOpDIqaO
+              id: 5RZGHff3PE1rPUKOpDIqaO
+              name: Der Dritte Raum
+              type: artist
+              uri: spotify:artist:5RZGHff3PE1rPUKOpDIqaO
+            external_urls:
+              spotify: https://open.spotify.com/album/77rn7AXG1dA6hL2kY6cJRn
+            href: https://api.spotify.com/v1/albums/77rn7AXG1dA6hL2kY6cJRn
+            id: 77rn7AXG1dA6hL2kY6cJRn
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b04d7771497a866f6e5bd6ff
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b04d7771497a866f6e5bd6ff
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b04d7771497a866f6e5bd6ff
+            is_playable: true
+            name: D3R-25 EINS
+            release_date: '2017-12-08'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:77rn7AXG1dA6hL2kY6cJRn
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5RZGHff3PE1rPUKOpDIqaO
+            href: https://api.spotify.com/v1/artists/5RZGHff3PE1rPUKOpDIqaO
+            id: 5RZGHff3PE1rPUKOpDIqaO
+            name: Der Dritte Raum
+            type: artist
+            uri: spotify:artist:5RZGHff3PE1rPUKOpDIqaO
+          disc_number: 1
+          duration_ms: 395714
+          explicit: false
+          external_ids:
+            isrc: DEAZ31705918
+          external_urls:
+            spotify: https://open.spotify.com/track/1yijciHE0oZmdZuzMNHqwH
+          href: https://api.spotify.com/v1/tracks/1yijciHE0oZmdZuzMNHqwH
+          id: 1yijciHE0oZmdZuzMNHqwH
+          is_local: false
+          is_playable: true
+          name: Klubraum - D3R-25 Remix
+          track_number: 5
+          type: track
+          uri: spotify:track:1yijciHE0oZmdZuzMNHqwH
+    isrc:

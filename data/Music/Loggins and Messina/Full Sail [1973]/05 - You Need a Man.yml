@@ -22,3 +22,599 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2007'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1dgK6r1n2JQ4mzIREkhGzW
+    trackId: 1dgK6r1n2JQ4mzIREkhGzW
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=You%20Need%20a%20Man%20Loggins%20and%20Messina&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=You%20Need%20a%20Man%20Loggins%20and%20Messina&type=track
+        offset: 0
+        previous:
+        total: 1000
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7emRV8AluG3d4e5T0DZiK9
+              href: https://api.spotify.com/v1/artists/7emRV8AluG3d4e5T0DZiK9
+              id: 7emRV8AluG3d4e5T0DZiK9
+              name: Loggins & Messina
+              type: artist
+              uri: spotify:artist:7emRV8AluG3d4e5T0DZiK9
+            external_urls:
+              spotify: https://open.spotify.com/album/4xkaaV6x2Sr4Cnfe8kWNde
+            href: https://api.spotify.com/v1/albums/4xkaaV6x2Sr4Cnfe8kWNde
+            id: 4xkaaV6x2Sr4Cnfe8kWNde
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735dad64e3d94fa0398bb55fe3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025dad64e3d94fa0398bb55fe3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515dad64e3d94fa0398bb55fe3
+            is_playable: true
+            name: Finale
+            release_date: '1975-07-05'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:4xkaaV6x2Sr4Cnfe8kWNde
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7emRV8AluG3d4e5T0DZiK9
+            href: https://api.spotify.com/v1/artists/7emRV8AluG3d4e5T0DZiK9
+            id: 7emRV8AluG3d4e5T0DZiK9
+            name: Loggins & Messina
+            type: artist
+            uri: spotify:artist:7emRV8AluG3d4e5T0DZiK9
+          disc_number: 1
+          duration_ms: 561066
+          explicit: false
+          external_ids:
+            isrc: USSM17701162
+          external_urls:
+            spotify: https://open.spotify.com/track/1dgK6r1n2JQ4mzIREkhGzW
+          href: https://api.spotify.com/v1/tracks/1dgK6r1n2JQ4mzIREkhGzW
+          id: 1dgK6r1n2JQ4mzIREkhGzW
+          is_local: false
+          is_playable: true
+          name: You Need a Man - Live Version
+          track_number: 14
+          type: track
+          uri: spotify:track:1dgK6r1n2JQ4mzIREkhGzW
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7emRV8AluG3d4e5T0DZiK9
+              href: https://api.spotify.com/v1/artists/7emRV8AluG3d4e5T0DZiK9
+              id: 7emRV8AluG3d4e5T0DZiK9
+              name: Loggins & Messina
+              type: artist
+              uri: spotify:artist:7emRV8AluG3d4e5T0DZiK9
+            external_urls:
+              spotify: https://open.spotify.com/album/0ri2ueNTm5vThj5qHhmD3t
+            href: https://api.spotify.com/v1/albums/0ri2ueNTm5vThj5qHhmD3t
+            id: 0ri2ueNTm5vThj5qHhmD3t
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737e5bd45d8d5ef69e5a9e1903
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027e5bd45d8d5ef69e5a9e1903
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517e5bd45d8d5ef69e5a9e1903
+            is_playable: true
+            name: Full Sail
+            release_date: '1973'
+            release_date_precision: year
+            total_tracks: 9
+            type: album
+            uri: spotify:album:0ri2ueNTm5vThj5qHhmD3t
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7emRV8AluG3d4e5T0DZiK9
+            href: https://api.spotify.com/v1/artists/7emRV8AluG3d4e5T0DZiK9
+            id: 7emRV8AluG3d4e5T0DZiK9
+            name: Loggins & Messina
+            type: artist
+            uri: spotify:artist:7emRV8AluG3d4e5T0DZiK9
+          disc_number: 1
+          duration_ms: 551973
+          explicit: false
+          external_ids:
+            isrc: USSM19914411
+          external_urls:
+            spotify: https://open.spotify.com/track/3hkkB2nu3cKLv6SPRKLqRt
+          href: https://api.spotify.com/v1/tracks/3hkkB2nu3cKLv6SPRKLqRt
+          id: 3hkkB2nu3cKLv6SPRKLqRt
+          is_local: false
+          is_playable: true
+          name: You Need A Man/ Coming To You
+          track_number: 5
+          type: track
+          uri: spotify:track:3hkkB2nu3cKLv6SPRKLqRt
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/73E6GkhXR5Zzj2zbdIWnfm
+              href: https://api.spotify.com/v1/artists/73E6GkhXR5Zzj2zbdIWnfm
+              id: 73E6GkhXR5Zzj2zbdIWnfm
+              name: Lil Donald
+              type: artist
+              uri: spotify:artist:73E6GkhXR5Zzj2zbdIWnfm
+            external_urls:
+              spotify: https://open.spotify.com/album/3o1Cbs0K6d4bLiNKJJ2baY
+            href: https://api.spotify.com/v1/albums/3o1Cbs0K6d4bLiNKJJ2baY
+            id: 3o1Cbs0K6d4bLiNKJJ2baY
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734071496d78cbb4c9e54ffbe9
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024071496d78cbb4c9e54ffbe9
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514071496d78cbb4c9e54ffbe9
+            is_playable: true
+            name: Do Better 2
+            release_date: '2023-04-25'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:3o1Cbs0K6d4bLiNKJJ2baY
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/73E6GkhXR5Zzj2zbdIWnfm
+            href: https://api.spotify.com/v1/artists/73E6GkhXR5Zzj2zbdIWnfm
+            id: 73E6GkhXR5Zzj2zbdIWnfm
+            name: Lil Donald
+            type: artist
+            uri: spotify:artist:73E6GkhXR5Zzj2zbdIWnfm
+          disc_number: 1
+          duration_ms: 206557
+          explicit: true
+          external_ids:
+            isrc: QM24S2302551
+          external_urls:
+            spotify: https://open.spotify.com/track/5oMJ50Ty89LkEa6FXIWv71
+          href: https://api.spotify.com/v1/tracks/5oMJ50Ty89LkEa6FXIWv71
+          id: 5oMJ50Ty89LkEa6FXIWv71
+          is_local: false
+          is_playable: true
+          name: Do Better 2
+          track_number: 1
+          type: track
+          uri: spotify:track:5oMJ50Ty89LkEa6FXIWv71
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7zliF6Q946WznVk3ZMYhZX
+              href: https://api.spotify.com/v1/artists/7zliF6Q946WznVk3ZMYhZX
+              id: 7zliF6Q946WznVk3ZMYhZX
+              name: The Sugarhill Gang
+              type: artist
+              uri: spotify:artist:7zliF6Q946WznVk3ZMYhZX
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1JfnADNz5yYEq3hrzlZHLk
+              href: https://api.spotify.com/v1/artists/1JfnADNz5yYEq3hrzlZHLk
+              id: 1JfnADNz5yYEq3hrzlZHLk
+              name: Grandmaster Flash
+              type: artist
+              uri: spotify:artist:1JfnADNz5yYEq3hrzlZHLk
+            - external_urls:
+                spotify: https://open.spotify.com/artist/77iR4WkkEWMrhAw8lFFL2v
+              href: https://api.spotify.com/v1/artists/77iR4WkkEWMrhAw8lFFL2v
+              id: 77iR4WkkEWMrhAw8lFFL2v
+              name: The Furious Five
+              type: artist
+              uri: spotify:artist:77iR4WkkEWMrhAw8lFFL2v
+            external_urls:
+              spotify: https://open.spotify.com/album/0sux0KNu520ssuQT8dtSzi
+            href: https://api.spotify.com/v1/albums/0sux0KNu520ssuQT8dtSzi
+            id: 0sux0KNu520ssuQT8dtSzi
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a779a63c3f466d45b4fb2059
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a779a63c3f466d45b4fb2059
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a779a63c3f466d45b4fb2059
+            is_playable: true
+            name: 'The Showdown: The Sugarhill Gang vs. Grandmaster Flash & The Furious Five'
+            release_date: '1999-01-24'
+            release_date_precision: day
+            total_tracks: 19
+            type: album
+            uri: spotify:album:0sux0KNu520ssuQT8dtSzi
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7zliF6Q946WznVk3ZMYhZX
+            href: https://api.spotify.com/v1/artists/7zliF6Q946WznVk3ZMYhZX
+            id: 7zliF6Q946WznVk3ZMYhZX
+            name: The Sugarhill Gang
+            type: artist
+            uri: spotify:artist:7zliF6Q946WznVk3ZMYhZX
+          disc_number: 1
+          duration_ms: 427360
+          explicit: false
+          external_ids:
+            isrc: USRH10403145
+          external_urls:
+            spotify: https://open.spotify.com/track/7sZDbHZiuHEzS00vzCuhqS
+          href: https://api.spotify.com/v1/tracks/7sZDbHZiuHEzS00vzCuhqS
+          id: 7sZDbHZiuHEzS00vzCuhqS
+          is_local: false
+          is_playable: true
+          name: Rapper's Delight
+          track_number: 2
+          type: track
+          uri: spotify:track:7sZDbHZiuHEzS00vzCuhqS
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/5n47Dui0H3pGpZSOxITmoq
+            href: https://api.spotify.com/v1/albums/5n47Dui0H3pGpZSOxITmoq
+            id: 5n47Dui0H3pGpZSOxITmoq
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b68df485f3304211904548a8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b68df485f3304211904548a8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b68df485f3304211904548a8
+            is_playable: true
+            name: Grease (The Original Motion Picture Soundtrack)
+            release_date: '1978-04-04'
+            release_date_precision: day
+            total_tracks: 24
+            type: album
+            uri: spotify:album:5n47Dui0H3pGpZSOxITmoq
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4hKkEHkaqCsyxNxXEsszVH
+            href: https://api.spotify.com/v1/artists/4hKkEHkaqCsyxNxXEsszVH
+            id: 4hKkEHkaqCsyxNxXEsszVH
+            name: John Travolta
+            type: artist
+            uri: spotify:artist:4hKkEHkaqCsyxNxXEsszVH
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4BoRxUdrcgbbq1rxJvvhg9
+            href: https://api.spotify.com/v1/artists/4BoRxUdrcgbbq1rxJvvhg9
+            id: 4BoRxUdrcgbbq1rxJvvhg9
+            name: Olivia Newton-John
+            type: artist
+            uri: spotify:artist:4BoRxUdrcgbbq1rxJvvhg9
+          disc_number: 1
+          duration_ms: 169840
+          explicit: false
+          external_ids:
+            isrc: NLF057890004
+          external_urls:
+            spotify: https://open.spotify.com/track/0B9x2BRHqj3Qer7biM3pU3
+          href: https://api.spotify.com/v1/tracks/0B9x2BRHqj3Qer7biM3pU3
+          id: 0B9x2BRHqj3Qer7biM3pU3
+          is_local: false
+          is_playable: true
+          name: You're The One That I Want - From “Grease”
+          track_number: 4
+          type: track
+          uri: spotify:track:0B9x2BRHqj3Qer7biM3pU3
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/70ro2NOrdi2XlFSLumYMTs
+              href: https://api.spotify.com/v1/artists/70ro2NOrdi2XlFSLumYMTs
+              id: 70ro2NOrdi2XlFSLumYMTs
+              name: JD Clayton
+              type: artist
+              uri: spotify:artist:70ro2NOrdi2XlFSLumYMTs
+            external_urls:
+              spotify: https://open.spotify.com/album/0pa2ZbAzGYnm9himSIcwne
+            href: https://api.spotify.com/v1/albums/0pa2ZbAzGYnm9himSIcwne
+            id: 0pa2ZbAzGYnm9himSIcwne
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733084afff29a770d2161eaab1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023084afff29a770d2161eaab1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513084afff29a770d2161eaab1
+            is_playable: true
+            name: Brown Haired Blue Eyed Baby
+            release_date: '2018-10-26'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:0pa2ZbAzGYnm9himSIcwne
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/70ro2NOrdi2XlFSLumYMTs
+            href: https://api.spotify.com/v1/artists/70ro2NOrdi2XlFSLumYMTs
+            id: 70ro2NOrdi2XlFSLumYMTs
+            name: JD Clayton
+            type: artist
+            uri: spotify:artist:70ro2NOrdi2XlFSLumYMTs
+          disc_number: 1
+          duration_ms: 172360
+          explicit: false
+          external_ids:
+            isrc: TCADX1814719
+          external_urls:
+            spotify: https://open.spotify.com/track/76H7cWSrOCpLiWzPiDrXbm
+          href: https://api.spotify.com/v1/tracks/76H7cWSrOCpLiWzPiDrXbm
+          id: 76H7cWSrOCpLiWzPiDrXbm
+          is_local: false
+          is_playable: true
+          name: Brown Haired Blue Eyed Baby
+          track_number: 1
+          type: track
+          uri: spotify:track:76H7cWSrOCpLiWzPiDrXbm
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/62MaT134frQwZdcvQcjcSY
+              href: https://api.spotify.com/v1/artists/62MaT134frQwZdcvQcjcSY
+              id: 62MaT134frQwZdcvQcjcSY
+              name: Jim Messina
+              type: artist
+              uri: spotify:artist:62MaT134frQwZdcvQcjcSY
+            external_urls:
+              spotify: https://open.spotify.com/album/3e6BfipMQalBlfEDa1P6Hs
+            href: https://api.spotify.com/v1/albums/3e6BfipMQalBlfEDa1P6Hs
+            id: 3e6BfipMQalBlfEDa1P6Hs
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b9301fa531558afe2422470a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b9301fa531558afe2422470a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b9301fa531558afe2422470a
+            is_playable: true
+            name: In The Groove (Live)
+            release_date: '2021-03-05'
+            release_date_precision: day
+            total_tracks: 21
+            type: album
+            uri: spotify:album:3e6BfipMQalBlfEDa1P6Hs
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/62MaT134frQwZdcvQcjcSY
+            href: https://api.spotify.com/v1/artists/62MaT134frQwZdcvQcjcSY
+            id: 62MaT134frQwZdcvQcjcSY
+            name: Jim Messina
+            type: artist
+            uri: spotify:artist:62MaT134frQwZdcvQcjcSY
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7emRV8AluG3d4e5T0DZiK9
+            href: https://api.spotify.com/v1/artists/7emRV8AluG3d4e5T0DZiK9
+            id: 7emRV8AluG3d4e5T0DZiK9
+            name: Loggins & Messina
+            type: artist
+            uri: spotify:artist:7emRV8AluG3d4e5T0DZiK9
+          disc_number: 1
+          duration_ms: 1023320
+          explicit: false
+          external_ids:
+            isrc: NLK072000221
+          external_urls:
+            spotify: https://open.spotify.com/track/7d0IU43MJdhHVZfdSH7Ayj
+          href: https://api.spotify.com/v1/tracks/7d0IU43MJdhHVZfdSH7Ayj
+          id: 7d0IU43MJdhHVZfdSH7Ayj
+          is_local: false
+          is_playable: true
+          name: You Need A Man - Live
+          track_number: 20
+          type: track
+          uri: spotify:track:7d0IU43MJdhHVZfdSH7Ayj
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2BPwxhCvvcb8xDl8GWIjbh
+              href: https://api.spotify.com/v1/artists/2BPwxhCvvcb8xDl8GWIjbh
+              id: 2BPwxhCvvcb8xDl8GWIjbh
+              name: Odeal
+              type: artist
+              uri: spotify:artist:2BPwxhCvvcb8xDl8GWIjbh
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5qdXUxsjbP0UAig0CtqO5b
+              href: https://api.spotify.com/v1/artists/5qdXUxsjbP0UAig0CtqO5b
+              id: 5qdXUxsjbP0UAig0CtqO5b
+              name: brazy
+              type: artist
+              uri: spotify:artist:5qdXUxsjbP0UAig0CtqO5b
+            external_urls:
+              spotify: https://open.spotify.com/album/5colQfMZet7a2Myxiz0XYl
+            href: https://api.spotify.com/v1/albums/5colQfMZet7a2Myxiz0XYl
+            id: 5colQfMZet7a2Myxiz0XYl
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27386e9c844ad6d63ddbe5929c7
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0286e9c844ad6d63ddbe5929c7
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485186e9c844ad6d63ddbe5929c7
+            is_playable: true
+            name: Be Easy
+            release_date: '2023-05-26'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:5colQfMZet7a2Myxiz0XYl
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2BPwxhCvvcb8xDl8GWIjbh
+            href: https://api.spotify.com/v1/artists/2BPwxhCvvcb8xDl8GWIjbh
+            id: 2BPwxhCvvcb8xDl8GWIjbh
+            name: Odeal
+            type: artist
+            uri: spotify:artist:2BPwxhCvvcb8xDl8GWIjbh
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5qdXUxsjbP0UAig0CtqO5b
+            href: https://api.spotify.com/v1/artists/5qdXUxsjbP0UAig0CtqO5b
+            id: 5qdXUxsjbP0UAig0CtqO5b
+            name: brazy
+            type: artist
+            uri: spotify:artist:5qdXUxsjbP0UAig0CtqO5b
+          disc_number: 1
+          duration_ms: 132052
+          explicit: false
+          external_ids:
+            isrc: GBLFP2319478
+          external_urls:
+            spotify: https://open.spotify.com/track/3w2PO4US2zMxFDxEjWT9yB
+          href: https://api.spotify.com/v1/tracks/3w2PO4US2zMxFDxEjWT9yB
+          id: 3w2PO4US2zMxFDxEjWT9yB
+          is_local: false
+          is_playable: true
+          name: Be Easy
+          track_number: 1
+          type: track
+          uri: spotify:track:3w2PO4US2zMxFDxEjWT9yB
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7emRV8AluG3d4e5T0DZiK9
+              href: https://api.spotify.com/v1/artists/7emRV8AluG3d4e5T0DZiK9
+              id: 7emRV8AluG3d4e5T0DZiK9
+              name: Loggins & Messina
+              type: artist
+              uri: spotify:artist:7emRV8AluG3d4e5T0DZiK9
+            external_urls:
+              spotify: https://open.spotify.com/album/5BWgJaesMjpJWCTU9sgUPf
+            href: https://api.spotify.com/v1/albums/5BWgJaesMjpJWCTU9sgUPf
+            id: 5BWgJaesMjpJWCTU9sgUPf
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738ae223aff822ae06e8345f96
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028ae223aff822ae06e8345f96
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518ae223aff822ae06e8345f96
+            is_playable: true
+            name: "The Best: Loggins & Messina Sittin' In Again"
+            release_date: '1971'
+            release_date_precision: year
+            total_tracks: 18
+            type: album
+            uri: spotify:album:5BWgJaesMjpJWCTU9sgUPf
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7emRV8AluG3d4e5T0DZiK9
+            href: https://api.spotify.com/v1/artists/7emRV8AluG3d4e5T0DZiK9
+            id: 7emRV8AluG3d4e5T0DZiK9
+            name: Loggins & Messina
+            type: artist
+            uri: spotify:artist:7emRV8AluG3d4e5T0DZiK9
+          disc_number: 1
+          duration_ms: 167520
+          explicit: false
+          external_ids:
+            isrc: USSM17200208
+          external_urls:
+            spotify: https://open.spotify.com/track/6rxUq1D3nrvJnipbtb1oMG
+          href: https://api.spotify.com/v1/tracks/6rxUq1D3nrvJnipbtb1oMG
+          id: 6rxUq1D3nrvJnipbtb1oMG
+          is_local: false
+          is_playable: true
+          name: Your Mama Don't Dance
+          track_number: 3
+          type: track
+          uri: spotify:track:6rxUq1D3nrvJnipbtb1oMG
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7emRV8AluG3d4e5T0DZiK9
+              href: https://api.spotify.com/v1/artists/7emRV8AluG3d4e5T0DZiK9
+              id: 7emRV8AluG3d4e5T0DZiK9
+              name: Loggins & Messina
+              type: artist
+              uri: spotify:artist:7emRV8AluG3d4e5T0DZiK9
+            external_urls:
+              spotify: https://open.spotify.com/album/5BWgJaesMjpJWCTU9sgUPf
+            href: https://api.spotify.com/v1/albums/5BWgJaesMjpJWCTU9sgUPf
+            id: 5BWgJaesMjpJWCTU9sgUPf
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738ae223aff822ae06e8345f96
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028ae223aff822ae06e8345f96
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518ae223aff822ae06e8345f96
+            is_playable: true
+            name: "The Best: Loggins & Messina Sittin' In Again"
+            release_date: '1971'
+            release_date_precision: year
+            total_tracks: 18
+            type: album
+            uri: spotify:album:5BWgJaesMjpJWCTU9sgUPf
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7emRV8AluG3d4e5T0DZiK9
+            href: https://api.spotify.com/v1/artists/7emRV8AluG3d4e5T0DZiK9
+            id: 7emRV8AluG3d4e5T0DZiK9
+            name: Loggins & Messina
+            type: artist
+            uri: spotify:artist:7emRV8AluG3d4e5T0DZiK9
+          disc_number: 1
+          duration_ms: 254653
+          explicit: false
+          external_ids:
+            isrc: USSM17100303
+          external_urls:
+            spotify: https://open.spotify.com/track/0ju1jP0cSPJ8tmojYBEI89
+          href: https://api.spotify.com/v1/tracks/0ju1jP0cSPJ8tmojYBEI89
+          id: 0ju1jP0cSPJ8tmojYBEI89
+          is_local: false
+          is_playable: true
+          name: Danny's Song
+          track_number: 9
+          type: track
+          uri: spotify:track:0ju1jP0cSPJ8tmojYBEI89
+    isrc:

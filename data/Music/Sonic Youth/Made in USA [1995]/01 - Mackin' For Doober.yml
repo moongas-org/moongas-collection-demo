@@ -13,15 +13,15 @@ mediaFileData:
     results:
     - id: 3bdb148a-d215-42f4-a722-ff6c9e8e930a
       recordings:
-      - "0ca63352-eb39-4207-87ee-0fd5b32ec22d"
+      - 0ca63352-eb39-4207-87ee-0fd5b32ec22d
       score: 0.9824268
     - id: 95101957-a942-4daa-8305-5f544935e72b
       recordings:
-      - "0ca63352-eb39-4207-87ee-0fd5b32ec22d"
+      - 0ca63352-eb39-4207-87ee-0fd5b32ec22d
       score: 0.9688283
     - id: 71682af1-cc7b-469b-a4e4-1d98f1c7f367
       recordings:
-      - "0ca63352-eb39-4207-87ee-0fd5b32ec22d"
+      - 0ca63352-eb39-4207-87ee-0fd5b32ec22d
       score: 0.9119977
     status: ok
   path: /data/Music/Sonic Youth/Made in USA [1995]/01 - Mackin' For Doober.mp3
@@ -45,3 +45,571 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: 1995-02
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3ZSBXMcdSXbTnsivHfkb1e
+    trackId: 3ZSBXMcdSXbTnsivHfkb1e
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=Sonic%20Youth%20-%20Mackin%27%20For%20Doober%20Sonic%20Youth&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=Sonic%20Youth%20-%20Mackin%27%20For%20Doober%20Sonic%20Youth&type=track
+        offset: 0
+        previous:
+        total: 356
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6
+              href: https://api.spotify.com/v1/artists/5UqTO8smerMvxHYA5xsXb6
+              id: 5UqTO8smerMvxHYA5xsXb6
+              name: Sonic Youth
+              type: artist
+              uri: spotify:artist:5UqTO8smerMvxHYA5xsXb6
+            external_urls:
+              spotify: https://open.spotify.com/album/6fwu8z9Mv84h7rHdqNGCjb
+            href: https://api.spotify.com/v1/albums/6fwu8z9Mv84h7rHdqNGCjb
+            id: 6fwu8z9Mv84h7rHdqNGCjb
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27326983d97e1e27a35a4abe98a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0226983d97e1e27a35a4abe98a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485126983d97e1e27a35a4abe98a
+            is_playable: true
+            name: Sonic Youth
+            release_date: '1981-03-14'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:6fwu8z9Mv84h7rHdqNGCjb
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6
+            href: https://api.spotify.com/v1/artists/5UqTO8smerMvxHYA5xsXb6
+            id: 5UqTO8smerMvxHYA5xsXb6
+            name: Sonic Youth
+            type: artist
+            uri: spotify:artist:5UqTO8smerMvxHYA5xsXb6
+          disc_number: 1
+          duration_ms: 314040
+          explicit: false
+          external_ids:
+            isrc: USGF19970817
+          external_urls:
+            spotify: https://open.spotify.com/track/3ZSBXMcdSXbTnsivHfkb1e
+          href: https://api.spotify.com/v1/tracks/3ZSBXMcdSXbTnsivHfkb1e
+          id: 3ZSBXMcdSXbTnsivHfkb1e
+          is_local: false
+          is_playable: true
+          name: I Dreamed I Dream
+          track_number: 2
+          type: track
+          uri: spotify:track:3ZSBXMcdSXbTnsivHfkb1e
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6
+              href: https://api.spotify.com/v1/artists/5UqTO8smerMvxHYA5xsXb6
+              id: 5UqTO8smerMvxHYA5xsXb6
+              name: Sonic Youth
+              type: artist
+              uri: spotify:artist:5UqTO8smerMvxHYA5xsXb6
+            external_urls:
+              spotify: https://open.spotify.com/album/23O4F21GDWiGd33tFN3ZgI
+            href: https://api.spotify.com/v1/albums/23O4F21GDWiGd33tFN3ZgI
+            id: 23O4F21GDWiGd33tFN3ZgI
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27320f51363b9e2cbd207f158ba
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0220f51363b9e2cbd207f158ba
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485120f51363b9e2cbd207f158ba
+            is_playable: true
+            name: Daydream Nation (Deluxe Edition)
+            release_date: '1988-10-04'
+            release_date_precision: day
+            total_tracks: 34
+            type: album
+            uri: spotify:album:23O4F21GDWiGd33tFN3ZgI
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6
+            href: https://api.spotify.com/v1/artists/5UqTO8smerMvxHYA5xsXb6
+            id: 5UqTO8smerMvxHYA5xsXb6
+            name: Sonic Youth
+            type: artist
+            uri: spotify:artist:5UqTO8smerMvxHYA5xsXb6
+          disc_number: 1
+          duration_ms: 417800
+          explicit: false
+          external_ids:
+            isrc: USGF18351501
+          external_urls:
+            spotify: https://open.spotify.com/track/0WIbzDVEpmOyBnqqdtqIL9
+          href: https://api.spotify.com/v1/tracks/0WIbzDVEpmOyBnqqdtqIL9
+          id: 0WIbzDVEpmOyBnqqdtqIL9
+          is_local: false
+          is_playable: true
+          name: Teen Age Riot (Album Version)
+          track_number: 1
+          type: track
+          uri: spotify:track:0WIbzDVEpmOyBnqqdtqIL9
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6
+              href: https://api.spotify.com/v1/artists/5UqTO8smerMvxHYA5xsXb6
+              id: 5UqTO8smerMvxHYA5xsXb6
+              name: Sonic Youth
+              type: artist
+              uri: spotify:artist:5UqTO8smerMvxHYA5xsXb6
+            external_urls:
+              spotify: https://open.spotify.com/album/5iYYQwB0oH9FVyVlaOXZdr
+            href: https://api.spotify.com/v1/albums/5iYYQwB0oH9FVyVlaOXZdr
+            id: 5iYYQwB0oH9FVyVlaOXZdr
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b690940b6544fb39bf3653d2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b690940b6544fb39bf3653d2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b690940b6544fb39bf3653d2
+            is_playable: true
+            name: Goo
+            release_date: '1990-01-01'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:5iYYQwB0oH9FVyVlaOXZdr
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6
+            href: https://api.spotify.com/v1/artists/5UqTO8smerMvxHYA5xsXb6
+            id: 5UqTO8smerMvxHYA5xsXb6
+            name: Sonic Youth
+            type: artist
+            uri: spotify:artist:5UqTO8smerMvxHYA5xsXb6
+          disc_number: 1
+          duration_ms: 246333
+          explicit: false
+          external_ids:
+            isrc: USGF19029704
+          external_urls:
+            spotify: https://open.spotify.com/track/1ZozGivTAYsOwhy6LVHsPX
+          href: https://api.spotify.com/v1/tracks/1ZozGivTAYsOwhy6LVHsPX
+          id: 1ZozGivTAYsOwhy6LVHsPX
+          is_local: false
+          is_playable: true
+          name: Kool Thing
+          track_number: 4
+          type: track
+          uri: spotify:track:1ZozGivTAYsOwhy6LVHsPX
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6
+              href: https://api.spotify.com/v1/artists/5UqTO8smerMvxHYA5xsXb6
+              id: 5UqTO8smerMvxHYA5xsXb6
+              name: Sonic Youth
+              type: artist
+              uri: spotify:artist:5UqTO8smerMvxHYA5xsXb6
+            external_urls:
+              spotify: https://open.spotify.com/album/2SDi8NTSiq6qQ2WTkrp9X4
+            href: https://api.spotify.com/v1/albums/2SDi8NTSiq6qQ2WTkrp9X4
+            id: 2SDi8NTSiq6qQ2WTkrp9X4
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f993fc172e5bc3998f55c98f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f993fc172e5bc3998f55c98f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f993fc172e5bc3998f55c98f
+            is_playable: true
+            name: A Thousand Leaves
+            release_date: '1998-01-01'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:2SDi8NTSiq6qQ2WTkrp9X4
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6
+            href: https://api.spotify.com/v1/artists/5UqTO8smerMvxHYA5xsXb6
+            id: 5UqTO8smerMvxHYA5xsXb6
+            name: Sonic Youth
+            type: artist
+            uri: spotify:artist:5UqTO8smerMvxHYA5xsXb6
+          disc_number: 1
+          duration_ms: 291333
+          explicit: false
+          external_ids:
+            isrc: USGF19820307
+          external_urls:
+            spotify: https://open.spotify.com/track/5ZNdRdZ2inm4ksA8keadDs
+          href: https://api.spotify.com/v1/tracks/5ZNdRdZ2inm4ksA8keadDs
+          id: 5ZNdRdZ2inm4ksA8keadDs
+          is_local: false
+          is_playable: true
+          name: Sunday
+          track_number: 2
+          type: track
+          uri: spotify:track:5ZNdRdZ2inm4ksA8keadDs
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6SZXiHJt5lhwBQ4OVTGC6S
+              href: https://api.spotify.com/v1/artists/6SZXiHJt5lhwBQ4OVTGC6S
+              id: 6SZXiHJt5lhwBQ4OVTGC6S
+              name: Vasco Brondi
+              type: artist
+              uri: spotify:artist:6SZXiHJt5lhwBQ4OVTGC6S
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6lnSL91XbQXZJZw60GyyAi
+              href: https://api.spotify.com/v1/artists/6lnSL91XbQXZJZw60GyyAi
+              id: 6lnSL91XbQXZJZw60GyyAi
+              name: Le Luci Della Centrale Elettrica
+              type: artist
+              uri: spotify:artist:6lnSL91XbQXZJZw60GyyAi
+            external_urls:
+              spotify: https://open.spotify.com/album/6NkWD9vHhGV60KdEKAY0Xu
+            href: https://api.spotify.com/v1/albums/6NkWD9vHhGV60KdEKAY0Xu
+            id: 6NkWD9vHhGV60KdEKAY0Xu
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27338c5f6e16545e227c9023629
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0238c5f6e16545e227c9023629
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485138c5f6e16545e227c9023629
+            is_playable: true
+            name: Costellazioni
+            release_date: '2014-03-11'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:6NkWD9vHhGV60KdEKAY0Xu
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6SZXiHJt5lhwBQ4OVTGC6S
+            href: https://api.spotify.com/v1/artists/6SZXiHJt5lhwBQ4OVTGC6S
+            id: 6SZXiHJt5lhwBQ4OVTGC6S
+            name: Vasco Brondi
+            type: artist
+            uri: spotify:artist:6SZXiHJt5lhwBQ4OVTGC6S
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6lnSL91XbQXZJZw60GyyAi
+            href: https://api.spotify.com/v1/artists/6lnSL91XbQXZJZw60GyyAi
+            id: 6lnSL91XbQXZJZw60GyyAi
+            name: Le Luci Della Centrale Elettrica
+            type: artist
+            uri: spotify:artist:6lnSL91XbQXZJZw60GyyAi
+          disc_number: 1
+          duration_ms: 186093
+          explicit: false
+          external_ids:
+            isrc: ITP841400004
+          external_urls:
+            spotify: https://open.spotify.com/track/0ZFZkuKNVQnZC4CAp4Kg26
+          href: https://api.spotify.com/v1/tracks/0ZFZkuKNVQnZC4CAp4Kg26
+          id: 0ZFZkuKNVQnZC4CAp4Kg26
+          is_local: false
+          is_playable: true
+          name: I Sonic Youth
+          track_number: 5
+          type: track
+          uri: spotify:track:0ZFZkuKNVQnZC4CAp4Kg26
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6
+              href: https://api.spotify.com/v1/artists/5UqTO8smerMvxHYA5xsXb6
+              id: 5UqTO8smerMvxHYA5xsXb6
+              name: Sonic Youth
+              type: artist
+              uri: spotify:artist:5UqTO8smerMvxHYA5xsXb6
+            external_urls:
+              spotify: https://open.spotify.com/album/3O8NuSnjHy8wiBqbG6N4yO
+            href: https://api.spotify.com/v1/albums/3O8NuSnjHy8wiBqbG6N4yO
+            id: 3O8NuSnjHy8wiBqbG6N4yO
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f14a81ecf5c04d1cf6a55343
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f14a81ecf5c04d1cf6a55343
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f14a81ecf5c04d1cf6a55343
+            is_playable: true
+            name: Experimental Jet Set, Trash And No Star
+            release_date: '1994-01-01'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:3O8NuSnjHy8wiBqbG6N4yO
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6
+            href: https://api.spotify.com/v1/artists/5UqTO8smerMvxHYA5xsXb6
+            id: 5UqTO8smerMvxHYA5xsXb6
+            name: Sonic Youth
+            type: artist
+            uri: spotify:artist:5UqTO8smerMvxHYA5xsXb6
+          disc_number: 1
+          duration_ms: 184866
+          explicit: false
+          external_ids:
+            isrc: USGF19963202
+          external_urls:
+            spotify: https://open.spotify.com/track/6px1KhTqAfxdcF6A1JGSpx
+          href: https://api.spotify.com/v1/tracks/6px1KhTqAfxdcF6A1JGSpx
+          id: 6px1KhTqAfxdcF6A1JGSpx
+          is_local: false
+          is_playable: true
+          name: Bull In The Heather
+          track_number: 2
+          type: track
+          uri: spotify:track:6px1KhTqAfxdcF6A1JGSpx
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6bUJpbekaIlq2fT5FMV2mQ
+              href: https://api.spotify.com/v1/artists/6bUJpbekaIlq2fT5FMV2mQ
+              id: 6bUJpbekaIlq2fT5FMV2mQ
+              name: Wavves
+              type: artist
+              uri: spotify:artist:6bUJpbekaIlq2fT5FMV2mQ
+            external_urls:
+              spotify: https://open.spotify.com/album/0YIPzDAdVK7HUd21Oqn176
+            href: https://api.spotify.com/v1/albums/0YIPzDAdVK7HUd21Oqn176
+            id: 0YIPzDAdVK7HUd21Oqn176
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273723daa6d173110fc8d7ceff4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02723daa6d173110fc8d7ceff4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851723daa6d173110fc8d7ceff4
+            is_playable: true
+            name: Cherry Soda
+            release_date: '2026-11-13'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:0YIPzDAdVK7HUd21Oqn176
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6bUJpbekaIlq2fT5FMV2mQ
+            href: https://api.spotify.com/v1/artists/6bUJpbekaIlq2fT5FMV2mQ
+            id: 6bUJpbekaIlq2fT5FMV2mQ
+            name: Wavves
+            type: artist
+            uri: spotify:artist:6bUJpbekaIlq2fT5FMV2mQ
+          disc_number: 1
+          duration_ms: 167734
+          explicit: false
+          external_ids:
+            isrc: USBAL2600045
+          external_urls:
+            spotify: https://open.spotify.com/track/37mA606OK0OY65zTTcorxn
+          href: https://api.spotify.com/v1/tracks/37mA606OK0OY65zTTcorxn
+          id: 37mA606OK0OY65zTTcorxn
+          is_local: false
+          is_playable: true
+          name: Cherry Soda
+          track_number: 7
+          type: track
+          uri: spotify:track:37mA606OK0OY65zTTcorxn
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2S9e1hAGqLqWcjanufgFcn
+              href: https://api.spotify.com/v1/artists/2S9e1hAGqLqWcjanufgFcn
+              id: 2S9e1hAGqLqWcjanufgFcn
+              name: Marta Sui Tubi
+              type: artist
+              uri: spotify:artist:2S9e1hAGqLqWcjanufgFcn
+            external_urls:
+              spotify: https://open.spotify.com/album/5OQHYqjAHWonA3yOZYycpC
+            href: https://api.spotify.com/v1/albums/5OQHYqjAHWonA3yOZYycpC
+            id: 5OQHYqjAHWonA3yOZYycpC
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273af2574146a92a79a2eeb6c21
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02af2574146a92a79a2eeb6c21
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851af2574146a92a79a2eeb6c21
+            is_playable: true
+            name: Salva Gente
+            release_date: '2014-06-17'
+            release_date_precision: day
+            total_tracks: 19
+            type: album
+            uri: spotify:album:5OQHYqjAHWonA3yOZYycpC
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2S9e1hAGqLqWcjanufgFcn
+            href: https://api.spotify.com/v1/artists/2S9e1hAGqLqWcjanufgFcn
+            id: 2S9e1hAGqLqWcjanufgFcn
+            name: Marta Sui Tubi
+            type: artist
+            uri: spotify:artist:2S9e1hAGqLqWcjanufgFcn
+          disc_number: 1
+          duration_ms: 221320
+          explicit: false
+          external_ids:
+            isrc: ITB071400013
+          external_urls:
+            spotify: https://open.spotify.com/track/4kPatIfYXE8Ka07un6dWne
+          href: https://api.spotify.com/v1/tracks/4kPatIfYXE8Ka07un6dWne
+          id: 4kPatIfYXE8Ka07un6dWne
+          is_local: false
+          is_playable: true
+          name: Dispari
+          track_number: 13
+          type: track
+          uri: spotify:track:4kPatIfYXE8Ka07un6dWne
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3iW3xACztLZanYgwCXSYAx
+              href: https://api.spotify.com/v1/artists/3iW3xACztLZanYgwCXSYAx
+              id: 3iW3xACztLZanYgwCXSYAx
+              name: Heartsrevolution
+              type: artist
+              uri: spotify:artist:3iW3xACztLZanYgwCXSYAx
+            external_urls:
+              spotify: https://open.spotify.com/album/2274zhTkatBpOdxLk2RE9A
+            href: https://api.spotify.com/v1/albums/2274zhTkatBpOdxLk2RE9A
+            id: 2274zhTkatBpOdxLk2RE9A
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27376ca1e63d39923610b95c2a4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0276ca1e63d39923610b95c2a4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485176ca1e63d39923610b95c2a4
+            is_playable: true
+            name: Ride or Die
+            release_date: '2014-04-14'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:2274zhTkatBpOdxLk2RE9A
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3iW3xACztLZanYgwCXSYAx
+            href: https://api.spotify.com/v1/artists/3iW3xACztLZanYgwCXSYAx
+            id: 3iW3xACztLZanYgwCXSYAx
+            name: Heartsrevolution
+            type: artist
+            uri: spotify:artist:3iW3xACztLZanYgwCXSYAx
+          disc_number: 1
+          duration_ms: 241280
+          explicit: true
+          external_ids:
+            isrc: FRU701400011
+          external_urls:
+            spotify: https://open.spotify.com/track/1LsWL37tqaZeGXdqcVbRQl
+          href: https://api.spotify.com/v1/tracks/1LsWL37tqaZeGXdqcVbRQl
+          id: 1LsWL37tqaZeGXdqcVbRQl
+          is_local: false
+          is_playable: true
+          name: Digital Suicide
+          track_number: 6
+          type: track
+          uri: spotify:track:1LsWL37tqaZeGXdqcVbRQl
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3Ed5mxWV908VkLCADsgqeh
+              href: https://api.spotify.com/v1/artists/3Ed5mxWV908VkLCADsgqeh
+              id: 3Ed5mxWV908VkLCADsgqeh
+              name: Nicolás y los Fumadores
+              type: artist
+              uri: spotify:artist:3Ed5mxWV908VkLCADsgqeh
+            external_urls:
+              spotify: https://open.spotify.com/album/76uJbkDxeW6MijEVDPz2Xa
+            href: https://api.spotify.com/v1/albums/76uJbkDxeW6MijEVDPz2Xa
+            id: 76uJbkDxeW6MijEVDPz2Xa
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e1c116af34efc22aab27ec22
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e1c116af34efc22aab27ec22
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e1c116af34efc22aab27ec22
+            is_playable: true
+            name: Como Pez en el Hielo
+            release_date: '2018-03-09'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:76uJbkDxeW6MijEVDPz2Xa
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3Ed5mxWV908VkLCADsgqeh
+            href: https://api.spotify.com/v1/artists/3Ed5mxWV908VkLCADsgqeh
+            id: 3Ed5mxWV908VkLCADsgqeh
+            name: Nicolás y los Fumadores
+            type: artist
+            uri: spotify:artist:3Ed5mxWV908VkLCADsgqeh
+          disc_number: 1
+          duration_ms: 491210
+          explicit: false
+          external_ids:
+            isrc: QZ5AB1890582
+          external_urls:
+            spotify: https://open.spotify.com/track/179jyckYx9hC7ObdaYqzRH
+          href: https://api.spotify.com/v1/tracks/179jyckYx9hC7ObdaYqzRH
+          id: 179jyckYx9hC7ObdaYqzRH
+          is_local: false
+          is_playable: true
+          name: Brisa
+          track_number: 5
+          type: track
+          uri: spotify:track:179jyckYx9hC7ObdaYqzRH
+    isrc:

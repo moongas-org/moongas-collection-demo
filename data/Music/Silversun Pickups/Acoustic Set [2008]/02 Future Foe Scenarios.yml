@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 8f07bfb6-ae93-4206-97d8-94b9e041103c
       recordings:
-      - "a6fff75e-d6cf-480e-a024-20199ed89d09"
+      - a6fff75e-d6cf-480e-a024-20199ed89d09
       score: 0.99996704
     status: ok
   path: /data/Music/Silversun Pickups/Acoustic Set [2008]/02 Future Foe Scenarios.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2008-01-01'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1fJyas4owmMv7WIC2UMq8J
+    trackId: 1fJyas4owmMv7WIC2UMq8J
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Future%20Foe%20Scenarios%22%20artist%3A%22Silversun%20Pickups%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6qyi8X6MdP1lu6B1K6yh3h
+              href: https://api.spotify.com/v1/artists/6qyi8X6MdP1lu6B1K6yh3h
+              id: 6qyi8X6MdP1lu6B1K6yh3h
+              name: Silversun Pickups
+              type: artist
+              uri: spotify:artist:6qyi8X6MdP1lu6B1K6yh3h
+            external_urls:
+              spotify: https://open.spotify.com/album/7EGRR4WHgazThugwrMg2Y9
+            href: https://api.spotify.com/v1/albums/7EGRR4WHgazThugwrMg2Y9
+            id: 7EGRR4WHgazThugwrMg2Y9
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273061f4b0b3db2d0569fa9d81a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02061f4b0b3db2d0569fa9d81a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851061f4b0b3db2d0569fa9d81a
+            is_playable: true
+            name: Carnavas
+            release_date: '2006-07-25'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:7EGRR4WHgazThugwrMg2Y9
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6qyi8X6MdP1lu6B1K6yh3h
+            href: https://api.spotify.com/v1/artists/6qyi8X6MdP1lu6B1K6yh3h
+            id: 6qyi8X6MdP1lu6B1K6yh3h
+            name: Silversun Pickups
+            type: artist
+            uri: spotify:artist:6qyi8X6MdP1lu6B1K6yh3h
+          disc_number: 1
+          duration_ms: 320600
+          explicit: false
+          external_ids:
+            isrc: US3R20600205
+          external_urls:
+            spotify: https://open.spotify.com/track/1fJyas4owmMv7WIC2UMq8J
+          href: https://api.spotify.com/v1/tracks/1fJyas4owmMv7WIC2UMq8J
+          id: 1fJyas4owmMv7WIC2UMq8J
+          is_local: false
+          is_playable: true
+          name: Future Foe Scenarios
+          track_number: 5
+          type: track
+          uri: spotify:track:1fJyas4owmMv7WIC2UMq8J
+    isrc:

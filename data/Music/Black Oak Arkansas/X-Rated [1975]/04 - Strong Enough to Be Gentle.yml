@@ -13,12 +13,12 @@ mediaFileData:
     results:
     - id: 5daa0017-5cd5-427d-8607-3887f59a30d1
       recordings:
-      - "81ea9f17-7346-4b9b-a541-fcd470e2c198"
-      - "b599f342-68fe-43bc-885b-01c40aebbf03"
+      - 81ea9f17-7346-4b9b-a541-fcd470e2c198
+      - b599f342-68fe-43bc-885b-01c40aebbf03
       score: 0.9927479
     - id: 7e4f792f-05f9-4a47-8b28-93c45291e196
       recordings:
-      - "b599f342-68fe-43bc-885b-01c40aebbf03"
+      - b599f342-68fe-43bc-885b-01c40aebbf03
       score: 0.83036655
     status: ok
   path: /data/Music/Black Oak Arkansas/X-Rated [1975]/04 - Strong Enough to Be Gentle.mp3
@@ -49,3 +49,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1975-08-01'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2zG81fF0JLeakJBPQPDdNw
+    trackId: 2zG81fF0JLeakJBPQPDdNw
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Strong%20Enough%20to%20Be%20Gentle%22%20artist%3A%22Black%20Oak%20Arkansas%22%20album%3A%22X-Rated%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/07xwCifj3iE7F6fYHin4TU
+              href: https://api.spotify.com/v1/artists/07xwCifj3iE7F6fYHin4TU
+              id: 07xwCifj3iE7F6fYHin4TU
+              name: Black Oak Arkansas
+              type: artist
+              uri: spotify:artist:07xwCifj3iE7F6fYHin4TU
+            external_urls:
+              spotify: https://open.spotify.com/album/2ihtxPVN914dBSFV5dWmh5
+            href: https://api.spotify.com/v1/albums/2ihtxPVN914dBSFV5dWmh5
+            id: 2ihtxPVN914dBSFV5dWmh5
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738ddd862ba5d32c482472b937
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028ddd862ba5d32c482472b937
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518ddd862ba5d32c482472b937
+            is_playable: true
+            name: X Rated
+            release_date: '1975-08-01'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:2ihtxPVN914dBSFV5dWmh5
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/07xwCifj3iE7F6fYHin4TU
+            href: https://api.spotify.com/v1/artists/07xwCifj3iE7F6fYHin4TU
+            id: 07xwCifj3iE7F6fYHin4TU
+            name: Black Oak Arkansas
+            type: artist
+            uri: spotify:artist:07xwCifj3iE7F6fYHin4TU
+          disc_number: 1
+          duration_ms: 327560
+          explicit: false
+          external_ids:
+            isrc: QM6XS2001383
+          external_urls:
+            spotify: https://open.spotify.com/track/2zG81fF0JLeakJBPQPDdNw
+          href: https://api.spotify.com/v1/tracks/2zG81fF0JLeakJBPQPDdNw
+          id: 2zG81fF0JLeakJBPQPDdNw
+          is_local: false
+          is_playable: true
+          name: Strong Enough to Be Gentle
+          track_number: 4
+          type: track
+          uri: spotify:track:2zG81fF0JLeakJBPQPDdNw
+    isrc:

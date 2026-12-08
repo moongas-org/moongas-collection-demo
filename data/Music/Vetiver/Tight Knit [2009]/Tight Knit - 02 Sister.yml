@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 9954af1d-5dd3-4f16-864c-09efbe68eb52
       recordings:
-      - "c4aaf535-a738-4b73-948b-29f826c7f980"
+      - c4aaf535-a738-4b73-948b-29f826c7f980
       score: 0.98269385
     status: ok
   path: /data/Music/Vetiver/Tight Knit [2009]/Tight Knit - 02 Sister.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2009-02-17'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7MAKZwP41z6vNboI0R6OSb
+    trackId: 7MAKZwP41z6vNboI0R6OSb
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Sister%22%20artist%3A%22Vetiver%22%20album%3A%22Tight%20Knit%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7ACSlU8kTcQIbvpwLWze8E
+              href: https://api.spotify.com/v1/artists/7ACSlU8kTcQIbvpwLWze8E
+              id: 7ACSlU8kTcQIbvpwLWze8E
+              name: Vetiver
+              type: artist
+              uri: spotify:artist:7ACSlU8kTcQIbvpwLWze8E
+            external_urls:
+              spotify: https://open.spotify.com/album/4vS4ELlf7HddnAg5mactkC
+            href: https://api.spotify.com/v1/albums/4vS4ELlf7HddnAg5mactkC
+            id: 4vS4ELlf7HddnAg5mactkC
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734352800189c1c2560aa26495
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024352800189c1c2560aa26495
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514352800189c1c2560aa26495
+            is_playable: true
+            name: Tight Knit
+            release_date: '2009-02-17'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:4vS4ELlf7HddnAg5mactkC
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7ACSlU8kTcQIbvpwLWze8E
+            href: https://api.spotify.com/v1/artists/7ACSlU8kTcQIbvpwLWze8E
+            id: 7ACSlU8kTcQIbvpwLWze8E
+            name: Vetiver
+            type: artist
+            uri: spotify:artist:7ACSlU8kTcQIbvpwLWze8E
+          disc_number: 1
+          duration_ms: 223213
+          explicit: false
+          external_ids:
+            isrc: USSUB0979502
+          external_urls:
+            spotify: https://open.spotify.com/track/7MAKZwP41z6vNboI0R6OSb
+          href: https://api.spotify.com/v1/tracks/7MAKZwP41z6vNboI0R6OSb
+          id: 7MAKZwP41z6vNboI0R6OSb
+          is_local: false
+          is_playable: true
+          name: Sister
+          track_number: 2
+          type: track
+          uri: spotify:track:7MAKZwP41z6vNboI0R6OSb
+    isrc:

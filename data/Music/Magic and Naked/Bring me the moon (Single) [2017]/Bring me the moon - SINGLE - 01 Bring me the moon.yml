@@ -26,3 +26,126 @@ mediaFileData:
   year: 2017
   duration: 180.56
   modTime: 2023-08-13 21:28:40+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/57ptk1WlJBUqxnBmuS0vv2
+    trackId: 57ptk1WlJBUqxnBmuS0vv2
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Bring%20me%20the%20moon%22%20artist%3A%22Magic%20%26%20Naked%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3lZJcvwpzpBRHN7ZalVwkX
+              href: https://api.spotify.com/v1/artists/3lZJcvwpzpBRHN7ZalVwkX
+              id: 3lZJcvwpzpBRHN7ZalVwkX
+              name: Magic & Naked
+              type: artist
+              uri: spotify:artist:3lZJcvwpzpBRHN7ZalVwkX
+            external_urls:
+              spotify: https://open.spotify.com/album/7jTOyT7YInaWQaHHAEfgqz
+            href: https://api.spotify.com/v1/albums/7jTOyT7YInaWQaHHAEfgqz
+            id: 7jTOyT7YInaWQaHHAEfgqz
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733d1a080bdab03a3b61afdf5e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023d1a080bdab03a3b61afdf5e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513d1a080bdab03a3b61afdf5e
+            is_playable: true
+            name: Human Expression
+            release_date: '2017-09-08'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:7jTOyT7YInaWQaHHAEfgqz
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3lZJcvwpzpBRHN7ZalVwkX
+            href: https://api.spotify.com/v1/artists/3lZJcvwpzpBRHN7ZalVwkX
+            id: 3lZJcvwpzpBRHN7ZalVwkX
+            name: Magic & Naked
+            type: artist
+            uri: spotify:artist:3lZJcvwpzpBRHN7ZalVwkX
+          disc_number: 1
+          duration_ms: 180560
+          explicit: false
+          external_ids:
+            isrc: FR00R1700005
+          external_urls:
+            spotify: https://open.spotify.com/track/57ptk1WlJBUqxnBmuS0vv2
+          href: https://api.spotify.com/v1/tracks/57ptk1WlJBUqxnBmuS0vv2
+          id: 57ptk1WlJBUqxnBmuS0vv2
+          is_local: false
+          is_playable: true
+          name: Bring Me the Moon
+          track_number: 5
+          type: track
+          uri: spotify:track:57ptk1WlJBUqxnBmuS0vv2
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3lZJcvwpzpBRHN7ZalVwkX
+              href: https://api.spotify.com/v1/artists/3lZJcvwpzpBRHN7ZalVwkX
+              id: 3lZJcvwpzpBRHN7ZalVwkX
+              name: Magic & Naked
+              type: artist
+              uri: spotify:artist:3lZJcvwpzpBRHN7ZalVwkX
+            external_urls:
+              spotify: https://open.spotify.com/album/6j6oKmMcmzfJOgOu8zDcKt
+            href: https://api.spotify.com/v1/albums/6j6oKmMcmzfJOgOu8zDcKt
+            id: 6j6oKmMcmzfJOgOu8zDcKt
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a8eae2eeddb9711102e81151
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a8eae2eeddb9711102e81151
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a8eae2eeddb9711102e81151
+            is_playable: true
+            name: Bring Me the Moon
+            release_date: '2017-06-23'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:6j6oKmMcmzfJOgOu8zDcKt
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3lZJcvwpzpBRHN7ZalVwkX
+            href: https://api.spotify.com/v1/artists/3lZJcvwpzpBRHN7ZalVwkX
+            id: 3lZJcvwpzpBRHN7ZalVwkX
+            name: Magic & Naked
+            type: artist
+            uri: spotify:artist:3lZJcvwpzpBRHN7ZalVwkX
+          disc_number: 1
+          duration_ms: 180560
+          explicit: false
+          external_ids:
+            isrc: FR59R1766432
+          external_urls:
+            spotify: https://open.spotify.com/track/39jiFAlHEdxTfE3YrQx7td
+          href: https://api.spotify.com/v1/tracks/39jiFAlHEdxTfE3YrQx7td
+          id: 39jiFAlHEdxTfE3YrQx7td
+          is_local: false
+          is_playable: true
+          name: Bring Me the Moon
+          track_number: 1
+          type: track
+          uri: spotify:track:39jiFAlHEdxTfE3YrQx7td
+    isrc:

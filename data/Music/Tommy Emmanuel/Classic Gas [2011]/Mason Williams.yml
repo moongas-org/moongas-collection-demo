@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: e1a6ba6d-ed8c-4ead-83b8-5a8eb7ca4f68
       recordings:
-      - "7a30cf92-6ee8-4785-9862-79c563284db5"
+      - 7a30cf92-6ee8-4785-9862-79c563284db5
       score: 0.9741891
     status: ok
   path: /data/Music/Tommy Emmanuel/Classic Gas [2011]/Mason Williams.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1999-03-23'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4PGrQH5eUSlo8CxdUHRDx3
+    trackId: 4PGrQH5eUSlo8CxdUHRDx3
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Classical%20Gas%22%20artist%3A%22Tommy%20Emmanuel%22%20album%3A%22Classical%20Gas%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6HjfVflhYjbu6PSIsFOjwM
+              href: https://api.spotify.com/v1/artists/6HjfVflhYjbu6PSIsFOjwM
+              id: 6HjfVflhYjbu6PSIsFOjwM
+              name: Tommy Emmanuel
+              type: artist
+              uri: spotify:artist:6HjfVflhYjbu6PSIsFOjwM
+            external_urls:
+              spotify: https://open.spotify.com/album/6w0RnH6NBW7GmGqT18SUgX
+            href: https://api.spotify.com/v1/albums/6w0RnH6NBW7GmGqT18SUgX
+            id: 6w0RnH6NBW7GmGqT18SUgX
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273187abcc1004f4b5c889eeebc
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02187abcc1004f4b5c889eeebc
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851187abcc1004f4b5c889eeebc
+            is_playable: true
+            name: Classical Gas
+            release_date: '1996-02-09'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:6w0RnH6NBW7GmGqT18SUgX
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6HjfVflhYjbu6PSIsFOjwM
+            href: https://api.spotify.com/v1/artists/6HjfVflhYjbu6PSIsFOjwM
+            id: 6HjfVflhYjbu6PSIsFOjwM
+            name: Tommy Emmanuel
+            type: artist
+            uri: spotify:artist:6HjfVflhYjbu6PSIsFOjwM
+          disc_number: 1
+          duration_ms: 303266
+          explicit: false
+          external_ids:
+            isrc: AUSM09500107
+          external_urls:
+            spotify: https://open.spotify.com/track/4PGrQH5eUSlo8CxdUHRDx3
+          href: https://api.spotify.com/v1/tracks/4PGrQH5eUSlo8CxdUHRDx3
+          id: 4PGrQH5eUSlo8CxdUHRDx3
+          is_local: false
+          is_playable: true
+          name: Classical Gas - Live
+          track_number: 1
+          type: track
+          uri: spotify:track:4PGrQH5eUSlo8CxdUHRDx3
+    isrc:

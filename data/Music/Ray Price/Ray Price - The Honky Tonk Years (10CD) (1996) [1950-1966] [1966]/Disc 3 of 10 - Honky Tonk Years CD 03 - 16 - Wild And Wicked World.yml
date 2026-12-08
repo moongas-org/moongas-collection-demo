@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 1e7b6123-3574-4075-9d84-259fa3844ab8
       recordings:
-      - "c26a5b30-0cc1-473b-a4f8-b960af75f1ac"
+      - c26a5b30-0cc1-473b-a4f8-b960af75f1ac
       score: 0.9827598
     status: ok
   path: /data/Music/Ray Price/Ray Price - The Honky Tonk Years (10CD) (1996) [1950-1966] [1966]/Disc 3 of 10 - Honky Tonk Years CD 03 - 16 - Wild And Wicked World.mp3
@@ -37,3 +37,557 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1995-11-08'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1mea3bSkSGXuIRvnydlB5b
+    trackId: 1mea3bSkSGXuIRvnydlB5b
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=Wild%20And%20Wicked%20World%20Ray%20Price&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=Wild%20And%20Wicked%20World%20Ray%20Price&type=track
+        offset: 0
+        previous:
+        total: 19
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU
+              href: https://api.spotify.com/v1/artists/4gzpq5DPGxSnKTe4SA8HAU
+              id: 4gzpq5DPGxSnKTe4SA8HAU
+              name: Coldplay
+              type: artist
+              uri: spotify:artist:4gzpq5DPGxSnKTe4SA8HAU
+            external_urls:
+              spotify: https://open.spotify.com/album/1CEODgTmTwLyabvwd7HBty
+            href: https://api.spotify.com/v1/albums/1CEODgTmTwLyabvwd7HBty
+            id: 1CEODgTmTwLyabvwd7HBty
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e21cc1db05580b6f2d2a3b6e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e21cc1db05580b6f2d2a3b6e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e21cc1db05580b6f2d2a3b6e
+            is_playable: true
+            name: Viva La Vida or Death and All His Friends
+            release_date: '2008-06-06'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:1CEODgTmTwLyabvwd7HBty
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU
+            href: https://api.spotify.com/v1/artists/4gzpq5DPGxSnKTe4SA8HAU
+            id: 4gzpq5DPGxSnKTe4SA8HAU
+            name: Coldplay
+            type: artist
+            uri: spotify:artist:4gzpq5DPGxSnKTe4SA8HAU
+          disc_number: 1
+          duration_ms: 242373
+          explicit: false
+          external_ids:
+            isrc: GBAYE0800265
+          external_urls:
+            spotify: https://open.spotify.com/track/1mea3bSkSGXuIRvnydlB5b
+          href: https://api.spotify.com/v1/tracks/1mea3bSkSGXuIRvnydlB5b
+          id: 1mea3bSkSGXuIRvnydlB5b
+          is_local: false
+          is_playable: true
+          name: Viva La Vida
+          track_number: 7
+          type: track
+          uri: spotify:track:1mea3bSkSGXuIRvnydlB5b
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/5GLHqUNFNdQu5GLnaUEnrn
+            href: https://api.spotify.com/v1/albums/5GLHqUNFNdQu5GLnaUEnrn
+            id: 5GLHqUNFNdQu5GLnaUEnrn
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27308161bba383ed76810694f82
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0208161bba383ed76810694f82
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485108161bba383ed76810694f82
+            is_playable: true
+            name: 2000–2026 HITS
+            release_date: '2026-12-04'
+            release_date_precision: day
+            total_tracks: 30
+            type: album
+            uri: spotify:album:5GLHqUNFNdQu5GLnaUEnrn
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU
+            href: https://api.spotify.com/v1/artists/4gzpq5DPGxSnKTe4SA8HAU
+            id: 4gzpq5DPGxSnKTe4SA8HAU
+            name: Coldplay
+            type: artist
+            uri: spotify:artist:4gzpq5DPGxSnKTe4SA8HAU
+          disc_number: 1
+          duration_ms: 242373
+          explicit: false
+          external_ids:
+            isrc: GBAYE0800265
+          external_urls:
+            spotify: https://open.spotify.com/track/5c1raYREJW8n6ev2343jXF
+          href: https://api.spotify.com/v1/tracks/5c1raYREJW8n6ev2343jXF
+          id: 5c1raYREJW8n6ev2343jXF
+          is_local: false
+          is_playable: true
+          name: Viva La Vida
+          track_number: 7
+          type: track
+          uri: spotify:track:5c1raYREJW8n6ev2343jXF
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/775ypBJOIfTDOae9Iqqz1z
+            href: https://api.spotify.com/v1/albums/775ypBJOIfTDOae9Iqqz1z
+            id: 775ypBJOIfTDOae9Iqqz1z
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cfd4655ddcc348b001e1c3f3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cfd4655ddcc348b001e1c3f3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cfd4655ddcc348b001e1c3f3
+            is_playable: true
+            name: 'Colombia: Puro Hit'
+            release_date: '2026-12-06'
+            release_date_precision: day
+            total_tracks: 30
+            type: album
+            uri: spotify:album:775ypBJOIfTDOae9Iqqz1z
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU
+            href: https://api.spotify.com/v1/artists/4gzpq5DPGxSnKTe4SA8HAU
+            id: 4gzpq5DPGxSnKTe4SA8HAU
+            name: Coldplay
+            type: artist
+            uri: spotify:artist:4gzpq5DPGxSnKTe4SA8HAU
+          disc_number: 1
+          duration_ms: 242373
+          explicit: false
+          external_ids:
+            isrc: GBAYE0800265
+          external_urls:
+            spotify: https://open.spotify.com/track/3AcXJnfYoUBFGWStxLYYRK
+          href: https://api.spotify.com/v1/tracks/3AcXJnfYoUBFGWStxLYYRK
+          id: 3AcXJnfYoUBFGWStxLYYRK
+          is_local: false
+          is_playable: true
+          name: Viva La Vida
+          track_number: 27
+          type: track
+          uri: spotify:track:3AcXJnfYoUBFGWStxLYYRK
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/7nOef5Qx46pUi6X417FgwB
+            href: https://api.spotify.com/v1/albums/7nOef5Qx46pUi6X417FgwB
+            id: 7nOef5Qx46pUi6X417FgwB
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730dbc3028b1fc573efc26cd95
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020dbc3028b1fc573efc26cd95
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510dbc3028b1fc573efc26cd95
+            is_playable: true
+            name: Réveillon Top Hits
+            release_date: '2026-11-28'
+            release_date_precision: day
+            total_tracks: 81
+            type: album
+            uri: spotify:album:7nOef5Qx46pUi6X417FgwB
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU
+            href: https://api.spotify.com/v1/artists/4gzpq5DPGxSnKTe4SA8HAU
+            id: 4gzpq5DPGxSnKTe4SA8HAU
+            name: Coldplay
+            type: artist
+            uri: spotify:artist:4gzpq5DPGxSnKTe4SA8HAU
+          disc_number: 1
+          duration_ms: 242373
+          explicit: false
+          external_ids:
+            isrc: GBAYE0800265
+          external_urls:
+            spotify: https://open.spotify.com/track/0NvJWB8m6nERw3g52vF6hJ
+          href: https://api.spotify.com/v1/tracks/0NvJWB8m6nERw3g52vF6hJ
+          id: 0NvJWB8m6nERw3g52vF6hJ
+          is_local: false
+          is_playable: true
+          name: Viva La Vida
+          track_number: 1
+          type: track
+          uri: spotify:track:0NvJWB8m6nERw3g52vF6hJ
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/1iIdCS3AKg1XSovy1KsfXX
+            href: https://api.spotify.com/v1/albums/1iIdCS3AKg1XSovy1KsfXX
+            id: 1iIdCS3AKg1XSovy1KsfXX
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736b3ff291369cd9bd6c2258cd
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026b3ff291369cd9bd6c2258cd
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516b3ff291369cd9bd6c2258cd
+            is_playable: true
+            name: Greatest Hits
+            release_date: '1987-04-07'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:1iIdCS3AKg1XSovy1KsfXX
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 179600
+          explicit: false
+          external_ids:
+            isrc: USSM19913559
+          external_urls:
+            spotify: https://open.spotify.com/track/62RfCZpT2zfBHRXD8yp2WV
+          href: https://api.spotify.com/v1/tracks/62RfCZpT2zfBHRXD8yp2WV
+          id: 62RfCZpT2zfBHRXD8yp2WV
+          is_local: false
+          is_playable: true
+          name: City Lights
+          track_number: 3
+          type: track
+          uri: spotify:track:62RfCZpT2zfBHRXD8yp2WV
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/5ficfpIRTeXi6BRePNGQCQ
+            href: https://api.spotify.com/v1/albums/5ficfpIRTeXi6BRePNGQCQ
+            id: 5ficfpIRTeXi6BRePNGQCQ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733bc085a67c575d2b790dcea1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023bc085a67c575d2b790dcea1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513bc085a67c575d2b790dcea1
+            is_playable: true
+            name: The Essential Ray Price
+            release_date: '2007-05-29'
+            release_date_precision: day
+            total_tracks: 40
+            type: album
+            uri: spotify:album:5ficfpIRTeXi6BRePNGQCQ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 2
+          duration_ms: 227786
+          explicit: false
+          external_ids:
+            isrc: USSM19932245
+          external_urls:
+            spotify: https://open.spotify.com/track/4cIGNFaKpoVuJfVvixS0mU
+          href: https://api.spotify.com/v1/tracks/4cIGNFaKpoVuJfVvixS0mU
+          id: 4cIGNFaKpoVuJfVvixS0mU
+          is_local: false
+          is_playable: true
+          name: For the Good Times
+          track_number: 16
+          type: track
+          uri: spotify:track:4cIGNFaKpoVuJfVvixS0mU
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/7mEtgKGAomvDKRq4bS1HyW
+            href: https://api.spotify.com/v1/albums/7mEtgKGAomvDKRq4bS1HyW
+            id: 7mEtgKGAomvDKRq4bS1HyW
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739367b91e123865213e1e1003
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029367b91e123865213e1e1003
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519367b91e123865213e1e1003
+            is_playable: true
+            name: Gen Z Anthems
+            release_date: '2026-12-06'
+            release_date_precision: day
+            total_tracks: 57
+            type: album
+            uri: spotify:album:7mEtgKGAomvDKRq4bS1HyW
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU
+            href: https://api.spotify.com/v1/artists/4gzpq5DPGxSnKTe4SA8HAU
+            id: 4gzpq5DPGxSnKTe4SA8HAU
+            name: Coldplay
+            type: artist
+            uri: spotify:artist:4gzpq5DPGxSnKTe4SA8HAU
+          disc_number: 1
+          duration_ms: 242373
+          explicit: false
+          external_ids:
+            isrc: GBAYE0800265
+          external_urls:
+            spotify: https://open.spotify.com/track/02DbBPIuUNkI5e0rbQRlnU
+          href: https://api.spotify.com/v1/tracks/02DbBPIuUNkI5e0rbQRlnU
+          id: 02DbBPIuUNkI5e0rbQRlnU
+          is_local: false
+          is_playable: true
+          name: Viva La Vida
+          track_number: 8
+          type: track
+          uri: spotify:track:02DbBPIuUNkI5e0rbQRlnU
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/2YOYGLsiPp5ktNAjV0uR5A
+            href: https://api.spotify.com/v1/albums/2YOYGLsiPp5ktNAjV0uR5A
+            id: 2YOYGLsiPp5ktNAjV0uR5A
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273767c57cd800d2775d36d5799
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02767c57cd800d2775d36d5799
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851767c57cd800d2775d36d5799
+            is_playable: true
+            name: For the Good Times
+            release_date: '1970'
+            release_date_precision: year
+            total_tracks: 11
+            type: album
+            uri: spotify:album:2YOYGLsiPp5ktNAjV0uR5A
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 232204
+          explicit: false
+          external_ids:
+            isrc: USSM16500096
+          external_urls:
+            spotify: https://open.spotify.com/track/1XuwkiH87JdwKw3UlJY07E
+          href: https://api.spotify.com/v1/tracks/1XuwkiH87JdwKw3UlJY07E
+          id: 1XuwkiH87JdwKw3UlJY07E
+          is_local: false
+          is_playable: true
+          name: For the Good Times
+          track_number: 1
+          type: track
+          uri: spotify:track:1XuwkiH87JdwKw3UlJY07E
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2JT7QlwjpmkwBUneI86Iov
+              href: https://api.spotify.com/v1/artists/2JT7QlwjpmkwBUneI86Iov
+              id: 2JT7QlwjpmkwBUneI86Iov
+              name: Ray Sterling
+              type: artist
+              uri: spotify:artist:2JT7QlwjpmkwBUneI86Iov
+            external_urls:
+              spotify: https://open.spotify.com/album/1I0xkTi2PsNHTqHBYU8C5Y
+            href: https://api.spotify.com/v1/albums/1I0xkTi2PsNHTqHBYU8C5Y
+            id: 1I0xkTi2PsNHTqHBYU8C5Y
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f988b95fd010516d7f4abe5f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f988b95fd010516d7f4abe5f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f988b95fd010516d7f4abe5f
+            is_playable: true
+            name: The Hour Between
+            release_date: '1969-06-01'
+            release_date_precision: day
+            total_tracks: 7
+            type: album
+            uri: spotify:album:1I0xkTi2PsNHTqHBYU8C5Y
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2JT7QlwjpmkwBUneI86Iov
+            href: https://api.spotify.com/v1/artists/2JT7QlwjpmkwBUneI86Iov
+            id: 2JT7QlwjpmkwBUneI86Iov
+            name: Ray Sterling
+            type: artist
+            uri: spotify:artist:2JT7QlwjpmkwBUneI86Iov
+          disc_number: 1
+          duration_ms: 181959
+          explicit: false
+          external_ids:
+            isrc: QT3F62627681
+          external_urls:
+            spotify: https://open.spotify.com/track/3eZaDefhiDOseo6ObK2Kyu
+          href: https://api.spotify.com/v1/tracks/3eZaDefhiDOseo6ObK2Kyu
+          id: 3eZaDefhiDOseo6ObK2Kyu
+          is_local: false
+          is_playable: true
+          name: Midnight in her eyes
+          track_number: 5
+          type: track
+          uri: spotify:track:3eZaDefhiDOseo6ObK2Kyu
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2JT7QlwjpmkwBUneI86Iov
+              href: https://api.spotify.com/v1/artists/2JT7QlwjpmkwBUneI86Iov
+              id: 2JT7QlwjpmkwBUneI86Iov
+              name: Ray Sterling
+              type: artist
+              uri: spotify:artist:2JT7QlwjpmkwBUneI86Iov
+            external_urls:
+              spotify: https://open.spotify.com/album/1I0xkTi2PsNHTqHBYU8C5Y
+            href: https://api.spotify.com/v1/albums/1I0xkTi2PsNHTqHBYU8C5Y
+            id: 1I0xkTi2PsNHTqHBYU8C5Y
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f988b95fd010516d7f4abe5f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f988b95fd010516d7f4abe5f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f988b95fd010516d7f4abe5f
+            is_playable: true
+            name: The Hour Between
+            release_date: '1969-06-01'
+            release_date_precision: day
+            total_tracks: 7
+            type: album
+            uri: spotify:album:1I0xkTi2PsNHTqHBYU8C5Y
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2JT7QlwjpmkwBUneI86Iov
+            href: https://api.spotify.com/v1/artists/2JT7QlwjpmkwBUneI86Iov
+            id: 2JT7QlwjpmkwBUneI86Iov
+            name: Ray Sterling
+            type: artist
+            uri: spotify:artist:2JT7QlwjpmkwBUneI86Iov
+          disc_number: 1
+          duration_ms: 186519
+          explicit: false
+          external_ids:
+            isrc: QT3F62627678
+          external_urls:
+            spotify: https://open.spotify.com/track/2RWbUXI2B5ADBS7mbRp0KM
+          href: https://api.spotify.com/v1/tracks/2RWbUXI2B5ADBS7mbRp0KM
+          id: 2RWbUXI2B5ADBS7mbRp0KM
+          is_local: false
+          is_playable: true
+          name: A velvet ride
+          track_number: 2
+          type: track
+          uri: spotify:track:2RWbUXI2B5ADBS7mbRp0KM
+    isrc:

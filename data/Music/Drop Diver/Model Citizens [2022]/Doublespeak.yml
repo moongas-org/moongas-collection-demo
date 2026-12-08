@@ -26,3 +26,72 @@ mediaFileData:
   year: 2022
   duration: 203.72897959183675
   modTime: 2023-09-18 01:01:42+00:00
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7dXhQb6e2PVpbLB31hTl2L
+    trackId: 7dXhQb6e2PVpbLB31hTl2L
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Doublespeak%22%20artist%3A%22Drop%20Diver%22%20album%3A%22Model%20Citizens%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6u2OjiKcH2rvXfszl4gVyj
+              href: https://api.spotify.com/v1/artists/6u2OjiKcH2rvXfszl4gVyj
+              id: 6u2OjiKcH2rvXfszl4gVyj
+              name: Drop Diver
+              type: artist
+              uri: spotify:artist:6u2OjiKcH2rvXfszl4gVyj
+            external_urls:
+              spotify: https://open.spotify.com/album/2Th8hF8PAALqTyttflOcyL
+            href: https://api.spotify.com/v1/albums/2Th8hF8PAALqTyttflOcyL
+            id: 2Th8hF8PAALqTyttflOcyL
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733039cf9688c06b2de3410012
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023039cf9688c06b2de3410012
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513039cf9688c06b2de3410012
+            is_playable: true
+            name: Model Citizens
+            release_date: '2022-03-04'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:2Th8hF8PAALqTyttflOcyL
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6u2OjiKcH2rvXfszl4gVyj
+            href: https://api.spotify.com/v1/artists/6u2OjiKcH2rvXfszl4gVyj
+            id: 6u2OjiKcH2rvXfszl4gVyj
+            name: Drop Diver
+            type: artist
+            uri: spotify:artist:6u2OjiKcH2rvXfszl4gVyj
+          disc_number: 1
+          duration_ms: 203697
+          explicit: false
+          external_ids:
+            isrc: QZFZ62236165
+          external_urls:
+            spotify: https://open.spotify.com/track/7dXhQb6e2PVpbLB31hTl2L
+          href: https://api.spotify.com/v1/tracks/7dXhQb6e2PVpbLB31hTl2L
+          id: 7dXhQb6e2PVpbLB31hTl2L
+          is_local: false
+          is_playable: true
+          name: Doublespeak
+          track_number: 1
+          type: track
+          uri: spotify:track:7dXhQb6e2PVpbLB31hTl2L
+    isrc:

@@ -13,11 +13,11 @@ mediaFileData:
     results:
     - id: 87af5276-1239-47a9-a5ce-3ea25c1459a8
       recordings:
-      - "7bf3b81b-ad06-4925-ace9-f83ca2ae7bd4"
+      - 7bf3b81b-ad06-4925-ace9-f83ca2ae7bd4
       score: 0.99648654
     - id: ff0dd3f8-9b20-4c1c-918f-9b86044c2762
       recordings:
-      - "7bf3b81b-ad06-4925-ace9-f83ca2ae7bd4"
+      - 7bf3b81b-ad06-4925-ace9-f83ca2ae7bd4
       score: 0.91076106
     status: ok
   path: /data/Music/Roots Radics/Radically Radics [1996]/13 - Siddung Deh.mp3
@@ -41,3 +41,585 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1996-11-11'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5IAatWoY6QKFZeSojr0FKj
+    trackId: 5IAatWoY6QKFZeSojr0FKj
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=Siddung%20Deh%20Roots%20Radics&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=Siddung%20Deh%20Roots%20Radics&type=track
+        offset: 0
+        previous:
+        total: 250
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6w387TobMdF5dHlj36PJUv
+              href: https://api.spotify.com/v1/artists/6w387TobMdF5dHlj36PJUv
+              id: 6w387TobMdF5dHlj36PJUv
+              name: Acidic Lattice
+              type: artist
+              uri: spotify:artist:6w387TobMdF5dHlj36PJUv
+            external_urls:
+              spotify: https://open.spotify.com/album/528iP8oqcsrullX3lcZTd5
+            href: https://api.spotify.com/v1/albums/528iP8oqcsrullX3lcZTd5
+            id: 528iP8oqcsrullX3lcZTd5
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739f9e88eff5188ba9a2209277
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029f9e88eff5188ba9a2209277
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519f9e88eff5188ba9a2209277
+            is_playable: true
+            name: Roots Algorithm
+            release_date: '2026-10-04'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:528iP8oqcsrullX3lcZTd5
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6w387TobMdF5dHlj36PJUv
+            href: https://api.spotify.com/v1/artists/6w387TobMdF5dHlj36PJUv
+            id: 6w387TobMdF5dHlj36PJUv
+            name: Acidic Lattice
+            type: artist
+            uri: spotify:artist:6w387TobMdF5dHlj36PJUv
+          disc_number: 1
+          duration_ms: 122175
+          explicit: false
+          external_ids:
+            isrc: GXLF22634989
+          external_urls:
+            spotify: https://open.spotify.com/track/5IAatWoY6QKFZeSojr0FKj
+          href: https://api.spotify.com/v1/tracks/5IAatWoY6QKFZeSojr0FKj
+          id: 5IAatWoY6QKFZeSojr0FKj
+          is_local: false
+          is_playable: true
+          name: Roots Algorithm
+          track_number: 1
+          type: track
+          uri: spotify:track:5IAatWoY6QKFZeSojr0FKj
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/54IPFA0TsmdCvx7fsUCQ4P
+              href: https://api.spotify.com/v1/artists/54IPFA0TsmdCvx7fsUCQ4P
+              id: 54IPFA0TsmdCvx7fsUCQ4P
+              name: Amici Flare
+              type: artist
+              uri: spotify:artist:54IPFA0TsmdCvx7fsUCQ4P
+            external_urls:
+              spotify: https://open.spotify.com/album/4eCHClBwUm3R78xKkjsUEq
+            href: https://api.spotify.com/v1/albums/4eCHClBwUm3R78xKkjsUEq
+            id: 4eCHClBwUm3R78xKkjsUEq
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c486abe211c0990b2ca79a01
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c486abe211c0990b2ca79a01
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c486abe211c0990b2ca79a01
+            is_playable: true
+            name: Through the Years
+            release_date: '2024-12-07'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:4eCHClBwUm3R78xKkjsUEq
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/54IPFA0TsmdCvx7fsUCQ4P
+            href: https://api.spotify.com/v1/artists/54IPFA0TsmdCvx7fsUCQ4P
+            id: 54IPFA0TsmdCvx7fsUCQ4P
+            name: Amici Flare
+            type: artist
+            uri: spotify:artist:54IPFA0TsmdCvx7fsUCQ4P
+          disc_number: 1
+          duration_ms: 133837
+          explicit: false
+          external_ids:
+            isrc: BK4DA2461594
+          external_urls:
+            spotify: https://open.spotify.com/track/1f9ejxok5iztgHKqBnFK0l
+          href: https://api.spotify.com/v1/tracks/1f9ejxok5iztgHKqBnFK0l
+          id: 1f9ejxok5iztgHKqBnFK0l
+          is_local: false
+          is_playable: true
+          name: Roots and Branches
+          track_number: 1
+          type: track
+          uri: spotify:track:1f9ejxok5iztgHKqBnFK0l
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1dNJvEGHHgzCsXqfXuMxYy
+              href: https://api.spotify.com/v1/artists/1dNJvEGHHgzCsXqfXuMxYy
+              id: 1dNJvEGHHgzCsXqfXuMxYy
+              name: Northside
+              type: artist
+              uri: spotify:artist:1dNJvEGHHgzCsXqfXuMxYy
+            external_urls:
+              spotify: https://open.spotify.com/album/6GMVDceVf7mJJdHiNWsm29
+            href: https://api.spotify.com/v1/albums/6GMVDceVf7mJJdHiNWsm29
+            id: 6GMVDceVf7mJJdHiNWsm29
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d0c3c88e33721385ff8cd74e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d0c3c88e33721385ff8cd74e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d0c3c88e33721385ff8cd74e
+            is_playable: true
+            name: Roots
+            release_date: '2025-11-20'
+            release_date_precision: day
+            total_tracks: 3
+            type: album
+            uri: spotify:album:6GMVDceVf7mJJdHiNWsm29
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1dNJvEGHHgzCsXqfXuMxYy
+            href: https://api.spotify.com/v1/artists/1dNJvEGHHgzCsXqfXuMxYy
+            id: 1dNJvEGHHgzCsXqfXuMxYy
+            name: Northside
+            type: artist
+            uri: spotify:artist:1dNJvEGHHgzCsXqfXuMxYy
+          disc_number: 1
+          duration_ms: 162476
+          explicit: false
+          external_ids:
+            isrc: SE5Q52502894
+          external_urls:
+            spotify: https://open.spotify.com/track/6CLUeulwGmLXQUOTpaOC6k
+          href: https://api.spotify.com/v1/tracks/6CLUeulwGmLXQUOTpaOC6k
+          id: 6CLUeulwGmLXQUOTpaOC6k
+          is_local: false
+          is_playable: true
+          name: Roots
+          track_number: 1
+          type: track
+          uri: spotify:track:6CLUeulwGmLXQUOTpaOC6k
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4L3GTE04bW5N7azA9QPhjA
+              href: https://api.spotify.com/v1/artists/4L3GTE04bW5N7azA9QPhjA
+              id: 4L3GTE04bW5N7azA9QPhjA
+              name: Beenie Man
+              type: artist
+              uri: spotify:artist:4L3GTE04bW5N7azA9QPhjA
+            external_urls:
+              spotify: https://open.spotify.com/album/1pWxuTWeKFg6FeeexU2e2s
+            href: https://api.spotify.com/v1/albums/1pWxuTWeKFg6FeeexU2e2s
+            id: 1pWxuTWeKFg6FeeexU2e2s
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27313eb52f0b713ef65ab322d1d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0213eb52f0b713ef65ab322d1d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485113eb52f0b713ef65ab322d1d
+            is_playable: true
+            name: Undisputed
+            release_date: '2006-01-01'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:1pWxuTWeKFg6FeeexU2e2s
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4L3GTE04bW5N7azA9QPhjA
+            href: https://api.spotify.com/v1/artists/4L3GTE04bW5N7azA9QPhjA
+            id: 4L3GTE04bW5N7azA9QPhjA
+            name: Beenie Man
+            type: artist
+            uri: spotify:artist:4L3GTE04bW5N7azA9QPhjA
+          disc_number: 1
+          duration_ms: 215173
+          explicit: true
+          external_ids:
+            isrc: USVI20600066
+          external_urls:
+            spotify: https://open.spotify.com/track/34pDin4wokyMQoAriHGDMW
+          href: https://api.spotify.com/v1/tracks/34pDin4wokyMQoAriHGDMW
+          id: 34pDin4wokyMQoAriHGDMW
+          is_local: false
+          is_playable: true
+          name: Hmm Hmm
+          track_number: 3
+          type: track
+          uri: spotify:track:34pDin4wokyMQoAriHGDMW
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2HhHusDoCRr9pgb30XX7q2
+              href: https://api.spotify.com/v1/artists/2HhHusDoCRr9pgb30XX7q2
+              id: 2HhHusDoCRr9pgb30XX7q2
+              name: CØNTRA
+              type: artist
+              uri: spotify:artist:2HhHusDoCRr9pgb30XX7q2
+            - external_urls:
+                spotify: https://open.spotify.com/artist/00qKBesewdWy5l0bpMdosp
+              href: https://api.spotify.com/v1/artists/00qKBesewdWy5l0bpMdosp
+              id: 00qKBesewdWy5l0bpMdosp
+              name: Abstrakt Sonance
+              type: artist
+              uri: spotify:artist:00qKBesewdWy5l0bpMdosp
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0Sclq3c13du0AJMrihvEx2
+              href: https://api.spotify.com/v1/artists/0Sclq3c13du0AJMrihvEx2
+              id: 0Sclq3c13du0AJMrihvEx2
+              name: Specialist Moss
+              type: artist
+              uri: spotify:artist:0Sclq3c13du0AJMrihvEx2
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5Sbyn27Dwdsp9XtsFICpRu
+              href: https://api.spotify.com/v1/artists/5Sbyn27Dwdsp9XtsFICpRu
+              id: 5Sbyn27Dwdsp9XtsFICpRu
+              name: ILLAMAN
+              type: artist
+              uri: spotify:artist:5Sbyn27Dwdsp9XtsFICpRu
+            external_urls:
+              spotify: https://open.spotify.com/album/2ezT53nZvCl55g4CQPFjsd
+            href: https://api.spotify.com/v1/albums/2ezT53nZvCl55g4CQPFjsd
+            id: 2ezT53nZvCl55g4CQPFjsd
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736f174aa63f7b24ebdd208646
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026f174aa63f7b24ebdd208646
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516f174aa63f7b24ebdd208646
+            is_playable: true
+            name: Roots Revival
+            release_date: '2026-03-26'
+            release_date_precision: day
+            total_tracks: 5
+            type: album
+            uri: spotify:album:2ezT53nZvCl55g4CQPFjsd
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2HhHusDoCRr9pgb30XX7q2
+            href: https://api.spotify.com/v1/artists/2HhHusDoCRr9pgb30XX7q2
+            id: 2HhHusDoCRr9pgb30XX7q2
+            name: CØNTRA
+            type: artist
+            uri: spotify:artist:2HhHusDoCRr9pgb30XX7q2
+          - external_urls:
+              spotify: https://open.spotify.com/artist/00qKBesewdWy5l0bpMdosp
+            href: https://api.spotify.com/v1/artists/00qKBesewdWy5l0bpMdosp
+            id: 00qKBesewdWy5l0bpMdosp
+            name: Abstrakt Sonance
+            type: artist
+            uri: spotify:artist:00qKBesewdWy5l0bpMdosp
+          disc_number: 1
+          duration_ms: 224231
+          explicit: false
+          external_ids:
+            isrc: USLZJ2636363
+          external_urls:
+            spotify: https://open.spotify.com/track/0lWC2fNW1MpLMxjwBpTU4F
+          href: https://api.spotify.com/v1/tracks/0lWC2fNW1MpLMxjwBpTU4F
+          id: 0lWC2fNW1MpLMxjwBpTU4F
+          is_local: false
+          is_playable: true
+          name: Roots Revival
+          track_number: 2
+          type: track
+          uri: spotify:track:0lWC2fNW1MpLMxjwBpTU4F
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4L3GTE04bW5N7azA9QPhjA
+              href: https://api.spotify.com/v1/artists/4L3GTE04bW5N7azA9QPhjA
+              id: 4L3GTE04bW5N7azA9QPhjA
+              name: Beenie Man
+              type: artist
+              uri: spotify:artist:4L3GTE04bW5N7azA9QPhjA
+            external_urls:
+              spotify: https://open.spotify.com/album/5esUkq0QEFshcetv3Bn1Pb
+            href: https://api.spotify.com/v1/albums/5esUkq0QEFshcetv3Bn1Pb
+            id: 5esUkq0QEFshcetv3Bn1Pb
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273890b61bed60afa4c25d12a52
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02890b61bed60afa4c25d12a52
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851890b61bed60afa4c25d12a52
+            is_playable: true
+            name: Undisputed
+            release_date: '2006-01-01'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:5esUkq0QEFshcetv3Bn1Pb
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4L3GTE04bW5N7azA9QPhjA
+            href: https://api.spotify.com/v1/artists/4L3GTE04bW5N7azA9QPhjA
+            id: 4L3GTE04bW5N7azA9QPhjA
+            name: Beenie Man
+            type: artist
+            uri: spotify:artist:4L3GTE04bW5N7azA9QPhjA
+          disc_number: 1
+          duration_ms: 213373
+          explicit: false
+          external_ids:
+            isrc: USVI20600064
+          external_urls:
+            spotify: https://open.spotify.com/track/0nqi6Kns2u3fJw0aPEC5Yp
+          href: https://api.spotify.com/v1/tracks/0nqi6Kns2u3fJw0aPEC5Yp
+          id: 0nqi6Kns2u3fJw0aPEC5Yp
+          is_local: false
+          is_playable: true
+          name: Hmm Hmm
+          track_number: 3
+          type: track
+          uri: spotify:track:0nqi6Kns2u3fJw0aPEC5Yp
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/77KXnukxHnKegVgGr8SvOM
+              href: https://api.spotify.com/v1/artists/77KXnukxHnKegVgGr8SvOM
+              id: 77KXnukxHnKegVgGr8SvOM
+              name: Signe Dawn
+              type: artist
+              uri: spotify:artist:77KXnukxHnKegVgGr8SvOM
+            external_urls:
+              spotify: https://open.spotify.com/album/5qh3cSjsTQuQqODo9hfVfY
+            href: https://api.spotify.com/v1/albums/5qh3cSjsTQuQqODo9hfVfY
+            id: 5qh3cSjsTQuQqODo9hfVfY
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273fd1fd7528f5f761515cea942
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02fd1fd7528f5f761515cea942
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851fd1fd7528f5f761515cea942
+            is_playable: true
+            name: Starlight Over Asgard
+            release_date: '2026-09-22'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:5qh3cSjsTQuQqODo9hfVfY
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/77KXnukxHnKegVgGr8SvOM
+            href: https://api.spotify.com/v1/artists/77KXnukxHnKegVgGr8SvOM
+            id: 77KXnukxHnKegVgGr8SvOM
+            name: Signe Dawn
+            type: artist
+            uri: spotify:artist:77KXnukxHnKegVgGr8SvOM
+          disc_number: 1
+          duration_ms: 119960
+          explicit: false
+          external_ids:
+            isrc: QZAKB2582912
+          external_urls:
+            spotify: https://open.spotify.com/track/7qbGW90TO5IwxnOpmTLWJo
+          href: https://api.spotify.com/v1/tracks/7qbGW90TO5IwxnOpmTLWJo
+          id: 7qbGW90TO5IwxnOpmTLWJo
+          is_local: false
+          is_playable: true
+          name: Roots of the World Tree
+          track_number: 8
+          type: track
+          uri: spotify:track:7qbGW90TO5IwxnOpmTLWJo
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6NjVgE12RKrH5MjW9Tgd0o
+              href: https://api.spotify.com/v1/artists/6NjVgE12RKrH5MjW9Tgd0o
+              id: 6NjVgE12RKrH5MjW9Tgd0o
+              name: Ptr.
+              type: artist
+              uri: spotify:artist:6NjVgE12RKrH5MjW9Tgd0o
+            external_urls:
+              spotify: https://open.spotify.com/album/3O54dMAezB6VzwCn6ZloER
+            href: https://api.spotify.com/v1/albums/3O54dMAezB6VzwCn6ZloER
+            id: 3O54dMAezB6VzwCn6ZloER
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273bdc1dd805fcdcaefab039aea
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02bdc1dd805fcdcaefab039aea
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851bdc1dd805fcdcaefab039aea
+            is_playable: true
+            name: Roots
+            release_date: '2025-01-31'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:3O54dMAezB6VzwCn6ZloER
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6NjVgE12RKrH5MjW9Tgd0o
+            href: https://api.spotify.com/v1/artists/6NjVgE12RKrH5MjW9Tgd0o
+            id: 6NjVgE12RKrH5MjW9Tgd0o
+            name: Ptr.
+            type: artist
+            uri: spotify:artist:6NjVgE12RKrH5MjW9Tgd0o
+          disc_number: 1
+          duration_ms: 231272
+          explicit: false
+          external_ids:
+            isrc: QZDA42547882
+          external_urls:
+            spotify: https://open.spotify.com/track/2puKQ2WQoMrVcEf4LyvX2z
+          href: https://api.spotify.com/v1/tracks/2puKQ2WQoMrVcEf4LyvX2z
+          id: 2puKQ2WQoMrVcEf4LyvX2z
+          is_local: false
+          is_playable: true
+          name: Roots
+          track_number: 1
+          type: track
+          uri: spotify:track:2puKQ2WQoMrVcEf4LyvX2z
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/727KipfQ7pj2ccgK3cF7kf
+              href: https://api.spotify.com/v1/artists/727KipfQ7pj2ccgK3cF7kf
+              id: 727KipfQ7pj2ccgK3cF7kf
+              name: Flowstate
+              type: artist
+              uri: spotify:artist:727KipfQ7pj2ccgK3cF7kf
+            external_urls:
+              spotify: https://open.spotify.com/album/5NQP9TluVxAKlGxryeuIe8
+            href: https://api.spotify.com/v1/albums/5NQP9TluVxAKlGxryeuIe8
+            id: 5NQP9TluVxAKlGxryeuIe8
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730c5c08e23e24d0f3a00e68d2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020c5c08e23e24d0f3a00e68d2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510c5c08e23e24d0f3a00e68d2
+            is_playable: true
+            name: Sanctuary of Signs (The Complete Zodiac Anthology)
+            release_date: '2026-10-05'
+            release_date_precision: day
+            total_tracks: 92
+            type: album
+            uri: spotify:album:5NQP9TluVxAKlGxryeuIe8
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/727KipfQ7pj2ccgK3cF7kf
+            href: https://api.spotify.com/v1/artists/727KipfQ7pj2ccgK3cF7kf
+            id: 727KipfQ7pj2ccgK3cF7kf
+            name: Flowstate
+            type: artist
+            uri: spotify:artist:727KipfQ7pj2ccgK3cF7kf
+          disc_number: 1
+          duration_ms: 99208
+          explicit: false
+          external_ids:
+            isrc: ZZA0Z2672678
+          external_urls:
+            spotify: https://open.spotify.com/track/00VUoZxXO89AL8dCvqcxDF
+          href: https://api.spotify.com/v1/tracks/00VUoZxXO89AL8dCvqcxDF
+          id: 00VUoZxXO89AL8dCvqcxDF
+          is_local: false
+          is_playable: true
+          name: Deep Roots
+          track_number: 20
+          type: track
+          uri: spotify:track:00VUoZxXO89AL8dCvqcxDF
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/77KXnukxHnKegVgGr8SvOM
+              href: https://api.spotify.com/v1/artists/77KXnukxHnKegVgGr8SvOM
+              id: 77KXnukxHnKegVgGr8SvOM
+              name: Signe Dawn
+              type: artist
+              uri: spotify:artist:77KXnukxHnKegVgGr8SvOM
+            external_urls:
+              spotify: https://open.spotify.com/album/48TLqLNkpbMepNaQmogJmr
+            href: https://api.spotify.com/v1/albums/48TLqLNkpbMepNaQmogJmr
+            id: 48TLqLNkpbMepNaQmogJmr
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27369f2ac9ee75547ac17beeb09
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0269f2ac9ee75547ac17beeb09
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485169f2ac9ee75547ac17beeb09
+            is_playable: true
+            name: Wolf Moon Hollow
+            release_date: '2026-09-22'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:48TLqLNkpbMepNaQmogJmr
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/77KXnukxHnKegVgGr8SvOM
+            href: https://api.spotify.com/v1/artists/77KXnukxHnKegVgGr8SvOM
+            id: 77KXnukxHnKegVgGr8SvOM
+            name: Signe Dawn
+            type: artist
+            uri: spotify:artist:77KXnukxHnKegVgGr8SvOM
+          disc_number: 1
+          duration_ms: 119520
+          explicit: false
+          external_ids:
+            isrc: QZAKB2582944
+          external_urls:
+            spotify: https://open.spotify.com/track/7kEQnKI3nD61jOJ3RnTRr3
+          href: https://api.spotify.com/v1/tracks/7kEQnKI3nD61jOJ3RnTRr3
+          id: 7kEQnKI3nD61jOJ3RnTRr3
+          is_local: false
+          is_playable: true
+          name: Shimmering Veil
+          track_number: 7
+          type: track
+          uri: spotify:track:7kEQnKI3nD61jOJ3RnTRr3
+    isrc:

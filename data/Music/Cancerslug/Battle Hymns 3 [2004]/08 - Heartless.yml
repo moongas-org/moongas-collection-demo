@@ -61,3 +61,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2015'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6X4thwx3uWovOHX5AkAW1m
+    trackId: 6X4thwx3uWovOHX5AkAW1m
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Heartless%22%20artist%3A%22Cancerslug%22%20album%3A%22Battle%20Hymns%20III%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/62WnJEeYpuoCHAnKtoV3Q0
+              href: https://api.spotify.com/v1/artists/62WnJEeYpuoCHAnKtoV3Q0
+              id: 62WnJEeYpuoCHAnKtoV3Q0
+              name: Cancerslug
+              type: artist
+              uri: spotify:artist:62WnJEeYpuoCHAnKtoV3Q0
+            external_urls:
+              spotify: https://open.spotify.com/album/3EwXG4NQ3A7hHl2Vo0MHab
+            href: https://api.spotify.com/v1/albums/3EwXG4NQ3A7hHl2Vo0MHab
+            id: 3EwXG4NQ3A7hHl2Vo0MHab
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d20ac21a6f7b29038cd56637
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d20ac21a6f7b29038cd56637
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d20ac21a6f7b29038cd56637
+            is_playable: true
+            name: Battle Hymns III
+            release_date: '2004-12-16'
+            release_date_precision: day
+            total_tracks: 27
+            type: album
+            uri: spotify:album:3EwXG4NQ3A7hHl2Vo0MHab
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/62WnJEeYpuoCHAnKtoV3Q0
+            href: https://api.spotify.com/v1/artists/62WnJEeYpuoCHAnKtoV3Q0
+            id: 62WnJEeYpuoCHAnKtoV3Q0
+            name: Cancerslug
+            type: artist
+            uri: spotify:artist:62WnJEeYpuoCHAnKtoV3Q0
+          disc_number: 1
+          duration_ms: 118200
+          explicit: true
+          external_ids:
+            isrc: QZNWY2037570
+          external_urls:
+            spotify: https://open.spotify.com/track/6X4thwx3uWovOHX5AkAW1m
+          href: https://api.spotify.com/v1/tracks/6X4thwx3uWovOHX5AkAW1m
+          id: 6X4thwx3uWovOHX5AkAW1m
+          is_local: false
+          is_playable: true
+          name: Heartless
+          track_number: 8
+          type: track
+          uri: spotify:track:6X4thwx3uWovOHX5AkAW1m
+    isrc:

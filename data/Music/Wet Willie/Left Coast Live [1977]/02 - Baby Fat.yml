@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 81e231b2-c9fd-4f99-96fc-4dbaebd5d3c6
       recordings:
-      - "3bcf8bf9-1e6d-4acc-ad80-cab4f4b418ae"
+      - 3bcf8bf9-1e6d-4acc-ad80-cab4f4b418ae
       score: 0.99037445
     status: ok
   path: /data/Music/Wet Willie/Left Coast Live [1977]/02 - Baby Fat.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1999-06-22'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1JZHAB1zKQf88LkhFApjXh
+    trackId: 1JZHAB1zKQf88LkhFApjXh
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Baby%20Fat%22%20artist%3A%22Wet%20Willie%22%20album%3A%22Left%20Coast%20Live%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6fzgnTv8gVkfFhA6V8Qdsh
+              href: https://api.spotify.com/v1/artists/6fzgnTv8gVkfFhA6V8Qdsh
+              id: 6fzgnTv8gVkfFhA6V8Qdsh
+              name: Wet Willie
+              type: artist
+              uri: spotify:artist:6fzgnTv8gVkfFhA6V8Qdsh
+            external_urls:
+              spotify: https://open.spotify.com/album/7fmkFwaHXYYWM1G7lwrqel
+            href: https://api.spotify.com/v1/albums/7fmkFwaHXYYWM1G7lwrqel
+            id: 7fmkFwaHXYYWM1G7lwrqel
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27342769092a165ed43ef60e3f4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0242769092a165ed43ef60e3f4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485142769092a165ed43ef60e3f4
+            is_playable: true
+            name: Left Coast Live
+            release_date: '1999-01-01'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:7fmkFwaHXYYWM1G7lwrqel
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6fzgnTv8gVkfFhA6V8Qdsh
+            href: https://api.spotify.com/v1/artists/6fzgnTv8gVkfFhA6V8Qdsh
+            id: 6fzgnTv8gVkfFhA6V8Qdsh
+            name: Wet Willie
+            type: artist
+            uri: spotify:artist:6fzgnTv8gVkfFhA6V8Qdsh
+          disc_number: 1
+          duration_ms: 221200
+          explicit: false
+          external_ids:
+            isrc: USPR39889208
+          external_urls:
+            spotify: https://open.spotify.com/track/1JZHAB1zKQf88LkhFApjXh
+          href: https://api.spotify.com/v1/tracks/1JZHAB1zKQf88LkhFApjXh
+          id: 1JZHAB1zKQf88LkhFApjXh
+          is_local: false
+          is_playable: true
+          name: Baby Fat
+          track_number: 2
+          type: track
+          uri: spotify:track:1JZHAB1zKQf88LkhFApjXh
+    isrc:

@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 92313310-769c-44c3-929e-024409bd1ca7
       recordings:
-      - "93856fc7-d6b1-4afa-9215-4d4912d3f8ae"
+      - 93856fc7-d6b1-4afa-9215-4d4912d3f8ae
       score: 0.98533094
     status: ok
   path: /data/Music/The Brian Jonestown Massacre/Take It from the Man_ [1996]/05 - Straight Up And Down.mp3
@@ -37,3 +37,125 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1996-06-10'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/56SxqElq0FVTDhMMsNGI11
+    trackId: 56SxqElq0FVTDhMMsNGI11
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Straight%20Up%20And%20Down%22%20artist%3A%22The%20Brian%20Jonestown%20Massacre%22%20album%3A%22Take%20It%20From%20The%20Man%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/30uiS1n3uIGXJEYFR1GVDy
+              href: https://api.spotify.com/v1/artists/30uiS1n3uIGXJEYFR1GVDy
+              id: 30uiS1n3uIGXJEYFR1GVDy
+              name: The Brian Jonestown Massacre
+              type: artist
+              uri: spotify:artist:30uiS1n3uIGXJEYFR1GVDy
+            external_urls:
+              spotify: https://open.spotify.com/album/6pIjvPGKYXRswZXK78TeIN
+            href: https://api.spotify.com/v1/albums/6pIjvPGKYXRswZXK78TeIN
+            id: 6pIjvPGKYXRswZXK78TeIN
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27398e121a3b4da8786274de928
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0298e121a3b4da8786274de928
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485198e121a3b4da8786274de928
+            is_playable: true
+            name: Take It From The Man
+            release_date: '2008-06-09'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:6pIjvPGKYXRswZXK78TeIN
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/30uiS1n3uIGXJEYFR1GVDy
+            href: https://api.spotify.com/v1/artists/30uiS1n3uIGXJEYFR1GVDy
+            id: 30uiS1n3uIGXJEYFR1GVDy
+            name: The Brian Jonestown Massacre
+            type: artist
+            uri: spotify:artist:30uiS1n3uIGXJEYFR1GVDy
+          disc_number: 1
+          duration_ms: 270000
+          explicit: false
+          external_ids:
+            isrc: GBSLX0810130
+          external_urls:
+            spotify: https://open.spotify.com/track/56SxqElq0FVTDhMMsNGI11
+          href: https://api.spotify.com/v1/tracks/56SxqElq0FVTDhMMsNGI11
+          id: 56SxqElq0FVTDhMMsNGI11
+          is_local: false
+          is_playable: true
+          name: Straight Up And Down
+          track_number: 5
+          type: track
+          uri: spotify:track:56SxqElq0FVTDhMMsNGI11
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/30uiS1n3uIGXJEYFR1GVDy
+              href: https://api.spotify.com/v1/artists/30uiS1n3uIGXJEYFR1GVDy
+              id: 30uiS1n3uIGXJEYFR1GVDy
+              name: The Brian Jonestown Massacre
+              type: artist
+              uri: spotify:artist:30uiS1n3uIGXJEYFR1GVDy
+            external_urls:
+              spotify: https://open.spotify.com/album/6pIjvPGKYXRswZXK78TeIN
+            href: https://api.spotify.com/v1/albums/6pIjvPGKYXRswZXK78TeIN
+            id: 6pIjvPGKYXRswZXK78TeIN
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27398e121a3b4da8786274de928
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0298e121a3b4da8786274de928
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485198e121a3b4da8786274de928
+            is_playable: true
+            name: Take It From The Man
+            release_date: '2008-06-09'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:6pIjvPGKYXRswZXK78TeIN
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/30uiS1n3uIGXJEYFR1GVDy
+            href: https://api.spotify.com/v1/artists/30uiS1n3uIGXJEYFR1GVDy
+            id: 30uiS1n3uIGXJEYFR1GVDy
+            name: The Brian Jonestown Massacre
+            type: artist
+            uri: spotify:artist:30uiS1n3uIGXJEYFR1GVDy
+          disc_number: 1
+          duration_ms: 660560
+          explicit: false
+          external_ids:
+            isrc: GBSLX0810142
+          external_urls:
+            spotify: https://open.spotify.com/track/30BGguxEdwvRfltvn5Xet3
+          href: https://api.spotify.com/v1/tracks/30BGguxEdwvRfltvn5Xet3
+          id: 30BGguxEdwvRfltvn5Xet3
+          is_local: false
+          is_playable: true
+          name: Straight Up And Down - Long Version
+          track_number: 17
+          type: track
+          uri: spotify:track:30BGguxEdwvRfltvn5Xet3
+    isrc:

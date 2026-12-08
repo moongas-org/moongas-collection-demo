@@ -13,9 +13,9 @@ mediaFileData:
     results:
     - id: ca2e4dcf-05e9-4fe7-a951-cd4a054483f7
       recordings:
-      - "1039c61b-5026-4930-89aa-22384054c074"
-      - "c50407e1-e1a4-4f69-a756-8f41ef5e0e9d"
-      - "d4a097ce-2bb7-4aa3-8964-cbf5214d172c"
+      - 1039c61b-5026-4930-89aa-22384054c074
+      - c50407e1-e1a4-4f69-a756-8f41ef5e0e9d
+      - d4a097ce-2bb7-4aa3-8964-cbf5214d172c
       score: 0.9740902
     status: ok
   path: /data/Music/Muddy Waters/Live in Chicago [1979]/07 - Everything's gonna be alright.mp3
@@ -53,3 +53,186 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1995'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/59ylzUlqTMJYEnagtDCl4P
+    trackId: 59ylzUlqTMJYEnagtDCl4P
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Everything%27s%20gonna%20be%20alright%22%20artist%3A%22Muddy%20Waters%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 3
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4y6J8jwRAwO4dssiSmN91R
+              href: https://api.spotify.com/v1/artists/4y6J8jwRAwO4dssiSmN91R
+              id: 4y6J8jwRAwO4dssiSmN91R
+              name: Muddy Waters
+              type: artist
+              uri: spotify:artist:4y6J8jwRAwO4dssiSmN91R
+            external_urls:
+              spotify: https://open.spotify.com/album/4Izjb82QPRvIu9BFBcAvuW
+            href: https://api.spotify.com/v1/albums/4Izjb82QPRvIu9BFBcAvuW
+            id: 4Izjb82QPRvIu9BFBcAvuW
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738bcfd1a5ddb17937c9bc83e9
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028bcfd1a5ddb17937c9bc83e9
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518bcfd1a5ddb17937c9bc83e9
+            is_playable: true
+            name: Unk In Funk
+            release_date: '1974'
+            release_date_precision: year
+            total_tracks: 9
+            type: album
+            uri: spotify:album:4Izjb82QPRvIu9BFBcAvuW
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4y6J8jwRAwO4dssiSmN91R
+            href: https://api.spotify.com/v1/artists/4y6J8jwRAwO4dssiSmN91R
+            id: 4y6J8jwRAwO4dssiSmN91R
+            name: Muddy Waters
+            type: artist
+            uri: spotify:artist:4y6J8jwRAwO4dssiSmN91R
+          disc_number: 1
+          duration_ms: 215600
+          explicit: false
+          external_ids:
+            isrc: USMC17403362
+          external_urls:
+            spotify: https://open.spotify.com/track/59ylzUlqTMJYEnagtDCl4P
+          href: https://api.spotify.com/v1/tracks/59ylzUlqTMJYEnagtDCl4P
+          id: 59ylzUlqTMJYEnagtDCl4P
+          is_local: false
+          is_playable: true
+          name: Everything's Gonna Be Alright
+          track_number: 9
+          type: track
+          uri: spotify:track:59ylzUlqTMJYEnagtDCl4P
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4y6J8jwRAwO4dssiSmN91R
+              href: https://api.spotify.com/v1/artists/4y6J8jwRAwO4dssiSmN91R
+              id: 4y6J8jwRAwO4dssiSmN91R
+              name: Muddy Waters
+              type: artist
+              uri: spotify:artist:4y6J8jwRAwO4dssiSmN91R
+            external_urls:
+              spotify: https://open.spotify.com/album/7Dy6z1nWHNIF2IKCARP9QN
+            href: https://api.spotify.com/v1/albums/7Dy6z1nWHNIF2IKCARP9QN
+            id: 7Dy6z1nWHNIF2IKCARP9QN
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733a7f8c024f61a135eae3f219
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023a7f8c024f61a135eae3f219
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513a7f8c024f61a135eae3f219
+            is_playable: true
+            name: Muddy "Mississippi" Waters Live (Legacy Edition)
+            release_date: '2003-09-02'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:7Dy6z1nWHNIF2IKCARP9QN
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4y6J8jwRAwO4dssiSmN91R
+            href: https://api.spotify.com/v1/artists/4y6J8jwRAwO4dssiSmN91R
+            id: 4y6J8jwRAwO4dssiSmN91R
+            name: Muddy Waters
+            type: artist
+            uri: spotify:artist:4y6J8jwRAwO4dssiSmN91R
+          disc_number: 2
+          duration_ms: 320733
+          explicit: false
+          external_ids:
+            isrc: USSM10308633
+          external_urls:
+            spotify: https://open.spotify.com/track/0CvMe4J6azCw80SJkqfvXx
+          href: https://api.spotify.com/v1/tracks/0CvMe4J6azCw80SJkqfvXx
+          id: 0CvMe4J6azCw80SJkqfvXx
+          is_local: false
+          is_playable: true
+          name: Everything's Gonna Be Alright - Live
+          track_number: 10
+          type: track
+          uri: spotify:track:0CvMe4J6azCw80SJkqfvXx
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0xeI9Z0Uhs8bYGBRpqq88X
+              href: https://api.spotify.com/v1/artists/0xeI9Z0Uhs8bYGBRpqq88X
+              id: 0xeI9Z0Uhs8bYGBRpqq88X
+              name: Otis Spann
+              type: artist
+              uri: spotify:artist:0xeI9Z0Uhs8bYGBRpqq88X
+            external_urls:
+              spotify: https://open.spotify.com/album/4v2BR0AnMIw7mf6JHV61uZ
+            href: https://api.spotify.com/v1/albums/4v2BR0AnMIw7mf6JHV61uZ
+            id: 4v2BR0AnMIw7mf6JHV61uZ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b5b22281e705c2426f1bd9a4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b5b22281e705c2426f1bd9a4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b5b22281e705c2426f1bd9a4
+            is_playable: true
+            name: Live The Life
+            release_date: '1997-06-10'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:4v2BR0AnMIw7mf6JHV61uZ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0xeI9Z0Uhs8bYGBRpqq88X
+            href: https://api.spotify.com/v1/artists/0xeI9Z0Uhs8bYGBRpqq88X
+            id: 0xeI9Z0Uhs8bYGBRpqq88X
+            name: Otis Spann
+            type: artist
+            uri: spotify:artist:0xeI9Z0Uhs8bYGBRpqq88X
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4y6J8jwRAwO4dssiSmN91R
+            href: https://api.spotify.com/v1/artists/4y6J8jwRAwO4dssiSmN91R
+            id: 4y6J8jwRAwO4dssiSmN91R
+            name: Muddy Waters
+            type: artist
+            uri: spotify:artist:4y6J8jwRAwO4dssiSmN91R
+          disc_number: 1
+          duration_ms: 129773
+          explicit: false
+          external_ids:
+            isrc: US2AH0400926
+          external_urls:
+            spotify: https://open.spotify.com/track/4d1SsXa2GNbqdOuOUADLN1
+          href: https://api.spotify.com/v1/tracks/4d1SsXa2GNbqdOuOUADLN1
+          id: 4d1SsXa2GNbqdOuOUADLN1
+          is_local: false
+          is_playable: true
+          name: Everything's Gonna Be Alright
+          track_number: 13
+          type: track
+          uri: spotify:track:4d1SsXa2GNbqdOuOUADLN1
+    isrc:

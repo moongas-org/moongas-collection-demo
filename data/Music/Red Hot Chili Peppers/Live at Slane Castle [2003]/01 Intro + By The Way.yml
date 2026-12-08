@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 29d3e81b-15f5-4c95-b773-0aa8ca8a9a50
       recordings:
-      - "070d391f-e1ac-42e6-8265-4d5b3d1e8b50"
-      - "bfccc81f-2d6b-4915-a2a2-65986ea2347e"
+      - 070d391f-e1ac-42e6-8265-4d5b3d1e8b50
+      - bfccc81f-2d6b-4915-a2a2-65986ea2347e
       score: 0.99996704
     status: ok
   path: /data/Music/Red Hot Chili Peppers/Live at Slane Castle [2003]/01 Intro + By The Way.mp3
@@ -45,3 +45,564 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2003-11-17'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1f2V8U1BiWaC9aJWmpOARe
+    trackId: 1f2V8U1BiWaC9aJWmpOARe
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=Intro%20%2B%20By%20The%20Way%20Red%20Hot%20Chili%20Peppers&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=Intro%20%2B%20By%20The%20Way%20Red%20Hot%20Chili%20Peppers&type=track
+        offset: 0
+        previous:
+        total: 19
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/6deiaArbeoqp1xPEGdEKp1
+            href: https://api.spotify.com/v1/albums/6deiaArbeoqp1xPEGdEKp1
+            id: 6deiaArbeoqp1xPEGdEKp1
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273de1af2785a83cc660155a0c4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02de1af2785a83cc660155a0c4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851de1af2785a83cc660155a0c4
+            is_playable: true
+            name: By the Way (Deluxe Edition)
+            release_date: '2002-07-09'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:6deiaArbeoqp1xPEGdEKp1
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 216933
+          explicit: false
+          external_ids:
+            isrc: USWB10201688
+          external_urls:
+            spotify: https://open.spotify.com/track/1f2V8U1BiWaC9aJWmpOARe
+          href: https://api.spotify.com/v1/tracks/1f2V8U1BiWaC9aJWmpOARe
+          id: 1f2V8U1BiWaC9aJWmpOARe
+          is_local: false
+          is_playable: true
+          name: By the Way
+          track_number: 1
+          type: track
+          uri: spotify:track:1f2V8U1BiWaC9aJWmpOARe
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/1jWKVgnHX8nwR551hQNx5K
+            href: https://api.spotify.com/v1/albums/1jWKVgnHX8nwR551hQNx5K
+            id: 1jWKVgnHX8nwR551hQNx5K
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273fdbcee40748537ff80a7af70
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02fdbcee40748537ff80a7af70
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851fdbcee40748537ff80a7af70
+            is_playable: true
+            name: By the Way
+            release_date: '2002-07-09'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:1jWKVgnHX8nwR551hQNx5K
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 216973
+          explicit: false
+          external_ids:
+            isrc: USWB10201688
+          external_urls:
+            spotify: https://open.spotify.com/track/2t0ZYmVXMR36fchq1Egs2d
+          href: https://api.spotify.com/v1/tracks/2t0ZYmVXMR36fchq1Egs2d
+          id: 2t0ZYmVXMR36fchq1Egs2d
+          is_local: false
+          is_playable: true
+          name: By the Way
+          track_number: 1
+          type: track
+          uri: spotify:track:2t0ZYmVXMR36fchq1Egs2d
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/30Perjew8HyGkdSmqguYyg
+            href: https://api.spotify.com/v1/albums/30Perjew8HyGkdSmqguYyg
+            id: 30Perjew8HyGkdSmqguYyg
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273153d79816d853f2694b2cc70
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02153d79816d853f2694b2cc70
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851153d79816d853f2694b2cc70
+            is_playable: true
+            name: Blood Sugar Sex Magik (Deluxe Edition)
+            release_date: '1991-09-24'
+            release_date_precision: day
+            total_tracks: 19
+            type: album
+            uri: spotify:album:30Perjew8HyGkdSmqguYyg
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 264306
+          explicit: false
+          external_ids:
+            isrc: USWB19901576
+          external_urls:
+            spotify: https://open.spotify.com/track/3d9DChrdc6BOeFsbrZ3Is0
+          href: https://api.spotify.com/v1/tracks/3d9DChrdc6BOeFsbrZ3Is0
+          id: 3d9DChrdc6BOeFsbrZ3Is0
+          is_local: false
+          is_playable: true
+          name: Under the Bridge
+          track_number: 11
+          type: track
+          uri: spotify:track:3d9DChrdc6BOeFsbrZ3Is0
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1SIocsqdEefUTE6XKGUiVS
+              href: https://api.spotify.com/v1/artists/1SIocsqdEefUTE6XKGUiVS
+              id: 1SIocsqdEefUTE6XKGUiVS
+              name: BABYMONSTER
+              type: artist
+              uri: spotify:artist:1SIocsqdEefUTE6XKGUiVS
+            external_urls:
+              spotify: https://open.spotify.com/album/5kTDyVVuvyPJZX1MlXiBvW
+            href: https://api.spotify.com/v1/albums/5kTDyVVuvyPJZX1MlXiBvW
+            id: 5kTDyVVuvyPJZX1MlXiBvW
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d7b5a82f0fd5d67ddea78193
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d7b5a82f0fd5d67ddea78193
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d7b5a82f0fd5d67ddea78193
+            is_playable: true
+            name: HOT SAUCE
+            release_date: '2025-07-01'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:5kTDyVVuvyPJZX1MlXiBvW
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1SIocsqdEefUTE6XKGUiVS
+            href: https://api.spotify.com/v1/artists/1SIocsqdEefUTE6XKGUiVS
+            id: 1SIocsqdEefUTE6XKGUiVS
+            name: BABYMONSTER
+            type: artist
+            uri: spotify:artist:1SIocsqdEefUTE6XKGUiVS
+          disc_number: 1
+          duration_ms: 147807
+          explicit: false
+          external_ids:
+            isrc: KRA402400090
+          external_urls:
+            spotify: https://open.spotify.com/track/3AjfuVk6olyesS7cVfofBE
+          href: https://api.spotify.com/v1/tracks/3AjfuVk6olyesS7cVfofBE
+          id: 3AjfuVk6olyesS7cVfofBE
+          is_local: false
+          is_playable: true
+          name: HOT SAUCE
+          track_number: 1
+          type: track
+          uri: spotify:track:3AjfuVk6olyesS7cVfofBE
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/30Perjew8HyGkdSmqguYyg
+            href: https://api.spotify.com/v1/albums/30Perjew8HyGkdSmqguYyg
+            id: 30Perjew8HyGkdSmqguYyg
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273153d79816d853f2694b2cc70
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02153d79816d853f2694b2cc70
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851153d79816d853f2694b2cc70
+            is_playable: true
+            name: Blood Sugar Sex Magik (Deluxe Edition)
+            release_date: '1991-09-24'
+            release_date_precision: day
+            total_tracks: 19
+            type: album
+            uri: spotify:album:30Perjew8HyGkdSmqguYyg
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 282906
+          explicit: false
+          external_ids:
+            isrc: USWB19901574
+          external_urls:
+            spotify: https://open.spotify.com/track/0uppYCG86ajpV2hSR3dJJ0
+          href: https://api.spotify.com/v1/tracks/0uppYCG86ajpV2hSR3dJJ0
+          id: 0uppYCG86ajpV2hSR3dJJ0
+          is_local: false
+          is_playable: true
+          name: Give It Away
+          track_number: 9
+          type: track
+          uri: spotify:track:0uppYCG86ajpV2hSR3dJJ0
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1vaQ6v3pOFxAIrFoPrAcom
+              href: https://api.spotify.com/v1/artists/1vaQ6v3pOFxAIrFoPrAcom
+              id: 1vaQ6v3pOFxAIrFoPrAcom
+              name: Ari Lennox
+              type: artist
+              uri: spotify:artist:1vaQ6v3pOFxAIrFoPrAcom
+            external_urls:
+              spotify: https://open.spotify.com/album/3RKdtH2LKTaayLJOaFZUn2
+            href: https://api.spotify.com/v1/albums/3RKdtH2LKTaayLJOaFZUn2
+            id: 3RKdtH2LKTaayLJOaFZUn2
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731196b5766157402c52126e9f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021196b5766157402c52126e9f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511196b5766157402c52126e9f
+            is_playable: true
+            name: Pedigree
+            release_date: '2018-11-13'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:3RKdtH2LKTaayLJOaFZUn2
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1vaQ6v3pOFxAIrFoPrAcom
+            href: https://api.spotify.com/v1/artists/1vaQ6v3pOFxAIrFoPrAcom
+            id: 1vaQ6v3pOFxAIrFoPrAcom
+            name: Ari Lennox
+            type: artist
+            uri: spotify:artist:1vaQ6v3pOFxAIrFoPrAcom
+          disc_number: 1
+          duration_ms: 116765
+          explicit: true
+          external_ids:
+            isrc: USUM71819355
+          external_urls:
+            spotify: https://open.spotify.com/track/4dzbGvxqQ1DsF6m6RUlPwg
+          href: https://api.spotify.com/v1/tracks/4dzbGvxqQ1DsF6m6RUlPwg
+          id: 4dzbGvxqQ1DsF6m6RUlPwg
+          is_local: false
+          is_playable: true
+          name: Pedigree
+          track_number: 1
+          type: track
+          uri: spotify:track:4dzbGvxqQ1DsF6m6RUlPwg
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6vdMPayKk8YJxxeNP5oMCb
+              href: https://api.spotify.com/v1/artists/6vdMPayKk8YJxxeNP5oMCb
+              id: 6vdMPayKk8YJxxeNP5oMCb
+              name: Chamillionaire
+              type: artist
+              uri: spotify:artist:6vdMPayKk8YJxxeNP5oMCb
+            external_urls:
+              spotify: https://open.spotify.com/album/1kqFUWqRNLcb1YyTcAG58N
+            href: https://api.spotify.com/v1/albums/1kqFUWqRNLcb1YyTcAG58N
+            id: 1kqFUWqRNLcb1YyTcAG58N
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27395e5aa5590d1108e364d12d5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0295e5aa5590d1108e364d12d5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485195e5aa5590d1108e364d12d5
+            is_playable: true
+            name: Ultimate Victory
+            release_date: '2007-01-01'
+            release_date_precision: day
+            total_tracks: 19
+            type: album
+            uri: spotify:album:1kqFUWqRNLcb1YyTcAG58N
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6vdMPayKk8YJxxeNP5oMCb
+            href: https://api.spotify.com/v1/artists/6vdMPayKk8YJxxeNP5oMCb
+            id: 6vdMPayKk8YJxxeNP5oMCb
+            name: Chamillionaire
+            type: artist
+            uri: spotify:artist:6vdMPayKk8YJxxeNP5oMCb
+          - external_urls:
+              spotify: https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865
+            href: https://api.spotify.com/v1/artists/55Aa2cqylxrFIXC767Z865
+            id: 55Aa2cqylxrFIXC767Z865
+            name: Lil Wayne
+            type: artist
+            uri: spotify:artist:55Aa2cqylxrFIXC767Z865
+          disc_number: 1
+          duration_ms: 300813
+          explicit: false
+          external_ids:
+            isrc: USUM70749209
+          external_urls:
+            spotify: https://open.spotify.com/track/4wXviBFaVtY9eW3pei9DNC
+          href: https://api.spotify.com/v1/tracks/4wXviBFaVtY9eW3pei9DNC
+          id: 4wXviBFaVtY9eW3pei9DNC
+          is_local: false
+          is_playable: true
+          name: Rock Star
+          track_number: 7
+          type: track
+          uri: spotify:track:4wXviBFaVtY9eW3pei9DNC
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4xRYI6VqpkE3UwrDrAZL8L
+              href: https://api.spotify.com/v1/artists/4xRYI6VqpkE3UwrDrAZL8L
+              id: 4xRYI6VqpkE3UwrDrAZL8L
+              name: Logic
+              type: artist
+              uri: spotify:artist:4xRYI6VqpkE3UwrDrAZL8L
+            external_urls:
+              spotify: https://open.spotify.com/album/1Mk7Lei0Ra3hawezqmad5V
+            href: https://api.spotify.com/v1/albums/1Mk7Lei0Ra3hawezqmad5V
+            id: 1Mk7Lei0Ra3hawezqmad5V
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a4c35326f6fe6676c10e31ac
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a4c35326f6fe6676c10e31ac
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a4c35326f6fe6676c10e31ac
+            is_playable: true
+            name: Under Pressure (Deluxe)
+            release_date: '2014-10-21'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:1Mk7Lei0Ra3hawezqmad5V
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4xRYI6VqpkE3UwrDrAZL8L
+            href: https://api.spotify.com/v1/artists/4xRYI6VqpkE3UwrDrAZL8L
+            id: 4xRYI6VqpkE3UwrDrAZL8L
+            name: Logic
+            type: artist
+            uri: spotify:artist:4xRYI6VqpkE3UwrDrAZL8L
+          disc_number: 1
+          duration_ms: 337746
+          explicit: true
+          external_ids:
+            isrc: USUM71414218
+          external_urls:
+            spotify: https://open.spotify.com/track/0Kojfmpnf0A2yC1zyv39Zx
+          href: https://api.spotify.com/v1/tracks/0Kojfmpnf0A2yC1zyv39Zx
+          id: 0Kojfmpnf0A2yC1zyv39Zx
+          is_local: false
+          is_playable: true
+          name: Buried Alive
+          track_number: 5
+          type: track
+          uri: spotify:track:0Kojfmpnf0A2yC1zyv39Zx
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/48rpE75ZIsnfNFyojfYene
+              href: https://api.spotify.com/v1/artists/48rpE75ZIsnfNFyojfYene
+              id: 48rpE75ZIsnfNFyojfYene
+              name: Julia Cole
+              type: artist
+              uri: spotify:artist:48rpE75ZIsnfNFyojfYene
+            external_urls:
+              spotify: https://open.spotify.com/album/1nRbkE6Ftsl7YpPA5b9tr2
+            href: https://api.spotify.com/v1/albums/1nRbkE6Ftsl7YpPA5b9tr2
+            id: 1nRbkE6Ftsl7YpPA5b9tr2
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273dbd7939953035426a20dc721
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02dbd7939953035426a20dc721
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851dbd7939953035426a20dc721
+            is_playable: true
+            name: Love You To Death
+            release_date: '2026-05-22'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:1nRbkE6Ftsl7YpPA5b9tr2
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/48rpE75ZIsnfNFyojfYene
+            href: https://api.spotify.com/v1/artists/48rpE75ZIsnfNFyojfYene
+            id: 48rpE75ZIsnfNFyojfYene
+            name: Julia Cole
+            type: artist
+            uri: spotify:artist:48rpE75ZIsnfNFyojfYene
+          disc_number: 1
+          duration_ms: 163943
+          explicit: false
+          external_ids:
+            isrc: QZX632300030
+          external_urls:
+            spotify: https://open.spotify.com/track/4RBqgFzEG4RDCxFmJwfX7m
+          href: https://api.spotify.com/v1/tracks/4RBqgFzEG4RDCxFmJwfX7m
+          id: 4RBqgFzEG4RDCxFmJwfX7m
+          is_local: false
+          is_playable: true
+          name: Spicy
+          track_number: 14
+          type: track
+          uri: spotify:track:4RBqgFzEG4RDCxFmJwfX7m
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/43otFXrY0bgaq5fB3GrZj6
+            href: https://api.spotify.com/v1/albums/43otFXrY0bgaq5fB3GrZj6
+            id: 43otFXrY0bgaq5fB3GrZj6
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27358406b3f1ac3ceaff7a64fef
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0258406b3f1ac3ceaff7a64fef
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485158406b3f1ac3ceaff7a64fef
+            is_playable: true
+            name: The Getaway
+            release_date: '2016-06-17'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:43otFXrY0bgaq5fB3GrZj6
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 221440
+          explicit: false
+          external_ids:
+            isrc: USWB11600621
+          external_urls:
+            spotify: https://open.spotify.com/track/6GsP3uMCd0Dn5T37C93waZ
+          href: https://api.spotify.com/v1/tracks/6GsP3uMCd0Dn5T37C93waZ
+          id: 6GsP3uMCd0Dn5T37C93waZ
+          is_local: false
+          is_playable: true
+          name: Sick Love
+          track_number: 6
+          type: track
+          uri: spotify:track:6GsP3uMCd0Dn5T37C93waZ
+    isrc:

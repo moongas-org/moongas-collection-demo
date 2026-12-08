@@ -22,3 +22,571 @@ trackIdData:
       disambiguation: 'live, 2013-12-14: Arena VFG, Guadalajara, Jalisco, Mexico'
       firstReleaseDate: '2014-09-05'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/35fC3Wq3slX4OBfyvBVmHm
+    trackId: 35fC3Wq3slX4OBfyvBVmHm
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Samba%20pa%27%20ti%22%20artist%3A%22Santana%22&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=track%3A%22Samba%20pa%27%20ti%22%20artist%3A%22Santana%22&type=track
+        offset: 0
+        previous:
+        total: 27
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6GI52t8N5F02MxU0g5U69P
+              href: https://api.spotify.com/v1/artists/6GI52t8N5F02MxU0g5U69P
+              id: 6GI52t8N5F02MxU0g5U69P
+              name: Santana
+              type: artist
+              uri: spotify:artist:6GI52t8N5F02MxU0g5U69P
+            external_urls:
+              spotify: https://open.spotify.com/album/1CHUXwuge9A7L2KiA3vnR6
+            href: https://api.spotify.com/v1/albums/1CHUXwuge9A7L2KiA3vnR6
+            id: 1CHUXwuge9A7L2KiA3vnR6
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273283cccda1ee115b8f44f1c8b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02283cccda1ee115b8f44f1c8b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851283cccda1ee115b8f44f1c8b
+            is_playable: true
+            name: Abraxas
+            release_date: '1970-09-23'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:1CHUXwuge9A7L2KiA3vnR6
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6GI52t8N5F02MxU0g5U69P
+            href: https://api.spotify.com/v1/artists/6GI52t8N5F02MxU0g5U69P
+            id: 6GI52t8N5F02MxU0g5U69P
+            name: Santana
+            type: artist
+            uri: spotify:artist:6GI52t8N5F02MxU0g5U69P
+          disc_number: 1
+          duration_ms: 289963
+          explicit: false
+          external_ids:
+            isrc: USSM17000297
+          external_urls:
+            spotify: https://open.spotify.com/track/35fC3Wq3slX4OBfyvBVmHm
+          href: https://api.spotify.com/v1/tracks/35fC3Wq3slX4OBfyvBVmHm
+          id: 35fC3Wq3slX4OBfyvBVmHm
+          is_local: false
+          is_playable: true
+          name: Samba Pa Ti
+          track_number: 7
+          type: track
+          uri: spotify:track:35fC3Wq3slX4OBfyvBVmHm
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6GI52t8N5F02MxU0g5U69P
+              href: https://api.spotify.com/v1/artists/6GI52t8N5F02MxU0g5U69P
+              id: 6GI52t8N5F02MxU0g5U69P
+              name: Santana
+              type: artist
+              uri: spotify:artist:6GI52t8N5F02MxU0g5U69P
+            external_urls:
+              spotify: https://open.spotify.com/album/6FbFvnlSfEoNhwz5MdK0Dx
+            href: https://api.spotify.com/v1/albums/6FbFvnlSfEoNhwz5MdK0Dx
+            id: 6FbFvnlSfEoNhwz5MdK0Dx
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735ffffefb4343759b63f72598
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025ffffefb4343759b63f72598
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515ffffefb4343759b63f72598
+            is_playable: true
+            name: Ultimate Santana
+            release_date: '2007-09-25'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:6FbFvnlSfEoNhwz5MdK0Dx
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6GI52t8N5F02MxU0g5U69P
+            href: https://api.spotify.com/v1/artists/6GI52t8N5F02MxU0g5U69P
+            id: 6GI52t8N5F02MxU0g5U69P
+            name: Santana
+            type: artist
+            uri: spotify:artist:6GI52t8N5F02MxU0g5U69P
+          disc_number: 1
+          duration_ms: 285346
+          explicit: false
+          external_ids:
+            isrc: USSM17000309
+          external_urls:
+            spotify: https://open.spotify.com/track/5e0I1c38TYRjilm22OiWDo
+          href: https://api.spotify.com/v1/tracks/5e0I1c38TYRjilm22OiWDo
+          id: 5e0I1c38TYRjilm22OiWDo
+          is_local: false
+          is_playable: true
+          name: Samba Pa Ti
+          track_number: 15
+          type: track
+          uri: spotify:track:5e0I1c38TYRjilm22OiWDo
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6GI52t8N5F02MxU0g5U69P
+              href: https://api.spotify.com/v1/artists/6GI52t8N5F02MxU0g5U69P
+              id: 6GI52t8N5F02MxU0g5U69P
+              name: Santana
+              type: artist
+              uri: spotify:artist:6GI52t8N5F02MxU0g5U69P
+            external_urls:
+              spotify: https://open.spotify.com/album/1YrdGK2y2Edq2R5gFja2ai
+            href: https://api.spotify.com/v1/albums/1YrdGK2y2Edq2R5gFja2ai
+            id: 1YrdGK2y2Edq2R5gFja2ai
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c6abdd4f54d7dcef9f4bd649
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c6abdd4f54d7dcef9f4bd649
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c6abdd4f54d7dcef9f4bd649
+            is_playable: true
+            name: Santana's Greatest Hits
+            release_date: '1994-07-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:1YrdGK2y2Edq2R5gFja2ai
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6GI52t8N5F02MxU0g5U69P
+            href: https://api.spotify.com/v1/artists/6GI52t8N5F02MxU0g5U69P
+            id: 6GI52t8N5F02MxU0g5U69P
+            name: Santana
+            type: artist
+            uri: spotify:artist:6GI52t8N5F02MxU0g5U69P
+          disc_number: 1
+          duration_ms: 288280
+          explicit: false
+          external_ids:
+            isrc: USSM17000811
+          external_urls:
+            spotify: https://open.spotify.com/track/5dMXqZfyUOB1XlAYBivRQd
+          href: https://api.spotify.com/v1/tracks/5dMXqZfyUOB1XlAYBivRQd
+          id: 5dMXqZfyUOB1XlAYBivRQd
+          is_local: false
+          is_playable: true
+          name: Samba Pa Ti
+          track_number: 4
+          type: track
+          uri: spotify:track:5dMXqZfyUOB1XlAYBivRQd
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2EZtpQoE2woRpkaRhzmpj6
+              href: https://api.spotify.com/v1/artists/2EZtpQoE2woRpkaRhzmpj6
+              id: 2EZtpQoE2woRpkaRhzmpj6
+              name: Søren Bødker Madsen
+              type: artist
+              uri: spotify:artist:2EZtpQoE2woRpkaRhzmpj6
+            external_urls:
+              spotify: https://open.spotify.com/album/6C49JQjN6Z9Cy62y7X5MIN
+            href: https://api.spotify.com/v1/albums/6C49JQjN6Z9Cy62y7X5MIN
+            id: 6C49JQjN6Z9Cy62y7X5MIN
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273690831178e2a6e5efae98cb7
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02690831178e2a6e5efae98cb7
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851690831178e2a6e5efae98cb7
+            is_playable: true
+            name: Miniatures for Acoustic Guitar
+            release_date: '2019-04-28'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:6C49JQjN6Z9Cy62y7X5MIN
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0MsXN56oNCyqorqEPViWgQ
+            href: https://api.spotify.com/v1/artists/0MsXN56oNCyqorqEPViWgQ
+            id: 0MsXN56oNCyqorqEPViWgQ
+            name: Carlos Santana
+            type: artist
+            uri: spotify:artist:0MsXN56oNCyqorqEPViWgQ
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2EZtpQoE2woRpkaRhzmpj6
+            href: https://api.spotify.com/v1/artists/2EZtpQoE2woRpkaRhzmpj6
+            id: 2EZtpQoE2woRpkaRhzmpj6
+            name: Søren Bødker Madsen
+            type: artist
+            uri: spotify:artist:2EZtpQoE2woRpkaRhzmpj6
+          disc_number: 1
+          duration_ms: 222440
+          explicit: false
+          external_ids:
+            isrc: DKFR91900111
+          external_urls:
+            spotify: https://open.spotify.com/track/4vx68HKqufVAdhdvZFlAch
+          href: https://api.spotify.com/v1/tracks/4vx68HKqufVAdhdvZFlAch
+          id: 4vx68HKqufVAdhdvZFlAch
+          is_local: false
+          is_playable: true
+          name: Samba Pa Ti
+          track_number: 11
+          type: track
+          uri: spotify:track:4vx68HKqufVAdhdvZFlAch
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6GI52t8N5F02MxU0g5U69P
+              href: https://api.spotify.com/v1/artists/6GI52t8N5F02MxU0g5U69P
+              id: 6GI52t8N5F02MxU0g5U69P
+              name: Santana
+              type: artist
+              uri: spotify:artist:6GI52t8N5F02MxU0g5U69P
+            external_urls:
+              spotify: https://open.spotify.com/album/0R6oZ3WCT7wcA1xlAmlaMk
+            href: https://api.spotify.com/v1/albums/0R6oZ3WCT7wcA1xlAmlaMk
+            id: 0R6oZ3WCT7wcA1xlAmlaMk
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273df6f4108c0236a08496bfebc
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02df6f4108c0236a08496bfebc
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851df6f4108c0236a08496bfebc
+            is_playable: true
+            name: The Essential Santana
+            release_date: '2013-09-16'
+            release_date_precision: day
+            total_tracks: 28
+            type: album
+            uri: spotify:album:0R6oZ3WCT7wcA1xlAmlaMk
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6GI52t8N5F02MxU0g5U69P
+            href: https://api.spotify.com/v1/artists/6GI52t8N5F02MxU0g5U69P
+            id: 6GI52t8N5F02MxU0g5U69P
+            name: Santana
+            type: artist
+            uri: spotify:artist:6GI52t8N5F02MxU0g5U69P
+          disc_number: 1
+          duration_ms: 285613
+          explicit: false
+          external_ids:
+            isrc: USSM10016452
+          external_urls:
+            spotify: https://open.spotify.com/track/0BycZFHYvkOVA4Loj4MRjr
+          href: https://api.spotify.com/v1/tracks/0BycZFHYvkOVA4Loj4MRjr
+          id: 0BycZFHYvkOVA4Loj4MRjr
+          is_local: false
+          is_playable: true
+          name: Samba Pa Ti
+          track_number: 5
+          type: track
+          uri: spotify:track:0BycZFHYvkOVA4Loj4MRjr
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6GI52t8N5F02MxU0g5U69P
+              href: https://api.spotify.com/v1/artists/6GI52t8N5F02MxU0g5U69P
+              id: 6GI52t8N5F02MxU0g5U69P
+              name: Santana
+              type: artist
+              uri: spotify:artist:6GI52t8N5F02MxU0g5U69P
+            external_urls:
+              spotify: https://open.spotify.com/album/2UtJL4fgNAM1gNOYHMvV9y
+            href: https://api.spotify.com/v1/albums/2UtJL4fgNAM1gNOYHMvV9y
+            id: 2UtJL4fgNAM1gNOYHMvV9y
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273eb71d5fe9a83869cad523e71
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02eb71d5fe9a83869cad523e71
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851eb71d5fe9a83869cad523e71
+            is_playable: true
+            name: Dance Of The Rainbow Serpent
+            release_date: '1995'
+            release_date_precision: year
+            total_tracks: 34
+            type: album
+            uri: spotify:album:2UtJL4fgNAM1gNOYHMvV9y
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6GI52t8N5F02MxU0g5U69P
+            href: https://api.spotify.com/v1/artists/6GI52t8N5F02MxU0g5U69P
+            id: 6GI52t8N5F02MxU0g5U69P
+            name: Santana
+            type: artist
+            uri: spotify:artist:6GI52t8N5F02MxU0g5U69P
+          disc_number: 1
+          duration_ms: 283000
+          explicit: false
+          external_ids:
+            isrc: USSM17000014
+          external_urls:
+            spotify: https://open.spotify.com/track/35ACt9Ijd6jvhJMhxzUrLo
+          href: https://api.spotify.com/v1/tracks/35ACt9Ijd6jvhJMhxzUrLo
+          id: 35ACt9Ijd6jvhJMhxzUrLo
+          is_local: false
+          is_playable: true
+          name: Samba Pa Ti
+          track_number: 5
+          type: track
+          uri: spotify:track:35ACt9Ijd6jvhJMhxzUrLo
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6GI52t8N5F02MxU0g5U69P
+              href: https://api.spotify.com/v1/artists/6GI52t8N5F02MxU0g5U69P
+              id: 6GI52t8N5F02MxU0g5U69P
+              name: Santana
+              type: artist
+              uri: spotify:artist:6GI52t8N5F02MxU0g5U69P
+            external_urls:
+              spotify: https://open.spotify.com/album/1w68j0b4xpnz0PDRXraBG0
+            href: https://api.spotify.com/v1/albums/1w68j0b4xpnz0PDRXraBG0
+            id: 1w68j0b4xpnz0PDRXraBG0
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273af4ae126f7756a043be587ce
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02af4ae126f7756a043be587ce
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851af4ae126f7756a043be587ce
+            is_playable: true
+            name: Lotus
+            release_date: '1974-05-01'
+            release_date_precision: day
+            total_tracks: 22
+            type: album
+            uri: spotify:album:1w68j0b4xpnz0PDRXraBG0
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6GI52t8N5F02MxU0g5U69P
+            href: https://api.spotify.com/v1/artists/6GI52t8N5F02MxU0g5U69P
+            id: 6GI52t8N5F02MxU0g5U69P
+            name: Santana
+            type: artist
+            uri: spotify:artist:6GI52t8N5F02MxU0g5U69P
+          disc_number: 2
+          duration_ms: 535826
+          explicit: false
+          external_ids:
+            isrc: USSM17300694
+          external_urls:
+            spotify: https://open.spotify.com/track/1lXNHJLMZ1Z1yFhkyk639I
+          href: https://api.spotify.com/v1/tracks/1lXNHJLMZ1Z1yFhkyk639I
+          id: 1lXNHJLMZ1Z1yFhkyk639I
+          is_local: false
+          is_playable: true
+          name: Samba Pa Ti - Live at Osaka Kosei Nenkin Kaikan, Osaka, Japan - July 1973
+          track_number: 6
+          type: track
+          uri: spotify:track:1lXNHJLMZ1Z1yFhkyk639I
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6GI52t8N5F02MxU0g5U69P
+              href: https://api.spotify.com/v1/artists/6GI52t8N5F02MxU0g5U69P
+              id: 6GI52t8N5F02MxU0g5U69P
+              name: Santana
+              type: artist
+              uri: spotify:artist:6GI52t8N5F02MxU0g5U69P
+            external_urls:
+              spotify: https://open.spotify.com/album/4hGCMXt4KeynuQlGPmhZc0
+            href: https://api.spotify.com/v1/albums/4hGCMXt4KeynuQlGPmhZc0
+            id: 4hGCMXt4KeynuQlGPmhZc0
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cd3da30c5057222bb3b70586
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cd3da30c5057222bb3b70586
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cd3da30c5057222bb3b70586
+            is_playable: true
+            name: 'Sacred Fire: Santana Live In South America'
+            release_date: '1993-01-01'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:4hGCMXt4KeynuQlGPmhZc0
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6GI52t8N5F02MxU0g5U69P
+            href: https://api.spotify.com/v1/artists/6GI52t8N5F02MxU0g5U69P
+            id: 6GI52t8N5F02MxU0g5U69P
+            name: Santana
+            type: artist
+            uri: spotify:artist:6GI52t8N5F02MxU0g5U69P
+          disc_number: 1
+          duration_ms: 402560
+          explicit: false
+          external_ids:
+            isrc: USIR20000244
+          external_urls:
+            spotify: https://open.spotify.com/track/4467dtvgVpeQzFmFQczXzv
+          href: https://api.spotify.com/v1/tracks/4467dtvgVpeQzFmFQczXzv
+          id: 4467dtvgVpeQzFmFQczXzv
+          is_local: false
+          is_playable: true
+          name: "Medley: Samba Pa Ti/El Manisero/Forest Flower Sunset/Brazil/Breezin' - Live In South America"
+          track_number: 7
+          type: track
+          uri: spotify:track:4467dtvgVpeQzFmFQczXzv
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7FTZVzzH32nUZkBO9DFsPr
+              href: https://api.spotify.com/v1/artists/7FTZVzzH32nUZkBO9DFsPr
+              id: 7FTZVzzH32nUZkBO9DFsPr
+              name: Josep Manzano
+              type: artist
+              uri: spotify:artist:7FTZVzzH32nUZkBO9DFsPr
+            external_urls:
+              spotify: https://open.spotify.com/album/1LRuyK8KpUmRPqcx6T4dWY
+            href: https://api.spotify.com/v1/albums/1LRuyK8KpUmRPqcx6T4dWY
+            id: 1LRuyK8KpUmRPqcx6T4dWY
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27390c7d69f3e760547db6beec8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0290c7d69f3e760547db6beec8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485190c7d69f3e760547db6beec8
+            is_playable: true
+            name: Recital íntim
+            release_date: '2014-08-09'
+            release_date_precision: day
+            total_tracks: 20
+            type: album
+            uri: spotify:album:1LRuyK8KpUmRPqcx6T4dWY
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0MsXN56oNCyqorqEPViWgQ
+            href: https://api.spotify.com/v1/artists/0MsXN56oNCyqorqEPViWgQ
+            id: 0MsXN56oNCyqorqEPViWgQ
+            name: Carlos Santana
+            type: artist
+            uri: spotify:artist:0MsXN56oNCyqorqEPViWgQ
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7FTZVzzH32nUZkBO9DFsPr
+            href: https://api.spotify.com/v1/artists/7FTZVzzH32nUZkBO9DFsPr
+            id: 7FTZVzzH32nUZkBO9DFsPr
+            name: Josep Manzano
+            type: artist
+            uri: spotify:artist:7FTZVzzH32nUZkBO9DFsPr
+          disc_number: 1
+          duration_ms: 172106
+          explicit: false
+          external_ids:
+            isrc: ES5881400058
+          external_urls:
+            spotify: https://open.spotify.com/track/20dOKJh2FECZa2aONx3l5K
+          href: https://api.spotify.com/v1/tracks/20dOKJh2FECZa2aONx3l5K
+          id: 20dOKJh2FECZa2aONx3l5K
+          is_local: false
+          is_playable: true
+          name: Samba pa ti
+          track_number: 18
+          type: track
+          uri: spotify:track:20dOKJh2FECZa2aONx3l5K
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/46Jal50MkQSkvYmwi2Zf97
+            href: https://api.spotify.com/v1/albums/46Jal50MkQSkvYmwi2Zf97
+            id: 46Jal50MkQSkvYmwi2Zf97
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731451f1b8a6a926663c884f5b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021451f1b8a6a926663c884f5b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511451f1b8a6a926663c884f5b
+            is_playable: true
+            name: Lo Esencial De La Música Instrumental Más Hermosa Del Mundo
+            release_date: '2011-02-15'
+            release_date_precision: day
+            total_tracks: 78
+            type: album
+            uri: spotify:album:46Jal50MkQSkvYmwi2Zf97
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6GI52t8N5F02MxU0g5U69P
+            href: https://api.spotify.com/v1/artists/6GI52t8N5F02MxU0g5U69P
+            id: 6GI52t8N5F02MxU0g5U69P
+            name: Santana
+            type: artist
+            uri: spotify:artist:6GI52t8N5F02MxU0g5U69P
+          disc_number: 4
+          duration_ms: 283200
+          explicit: false
+          external_ids:
+            isrc: USSM17000309
+          external_urls:
+            spotify: https://open.spotify.com/track/1DqqePWvANu3VdVcIT6loo
+          href: https://api.spotify.com/v1/tracks/1DqqePWvANu3VdVcIT6loo
+          id: 1DqqePWvANu3VdVcIT6loo
+          is_local: false
+          is_playable: true
+          name: Samba Pa Ti
+          track_number: 5
+          type: track
+          uri: spotify:track:1DqqePWvANu3VdVcIT6loo
+    isrc:

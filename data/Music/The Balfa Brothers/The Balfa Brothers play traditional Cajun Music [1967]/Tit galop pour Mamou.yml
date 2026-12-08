@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 958aec3d-bbae-4caf-9912-09dbed500ca5
       recordings:
-      - "bf513895-9e9c-4ad9-a296-06b9c44fad5d"
+      - bf513895-9e9c-4ad9-a296-06b9c44fad5d
       score: 0.9793974
     status: ok
   path: /data/Music/The Balfa Brothers/The Balfa Brothers play traditional Cajun Music [1967]/Tit galop pour Mamou.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1974'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4EfHctg16tcdBydu4CYbCr
+    trackId: 4EfHctg16tcdBydu4CYbCr
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Tit%20galop%20pour%20Mamou%22%20artist%3A%22The%20Balfa%20Brothers%22%20album%3A%22The%20Balfa%20Brothers%20play%20traditional%20Cajun%20Music%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3oXyi8Qg1omMK96jXg8Wic
+              href: https://api.spotify.com/v1/artists/3oXyi8Qg1omMK96jXg8Wic
+              id: 3oXyi8Qg1omMK96jXg8Wic
+              name: The Balfa Brothers
+              type: artist
+              uri: spotify:artist:3oXyi8Qg1omMK96jXg8Wic
+            external_urls:
+              spotify: https://open.spotify.com/album/3xAvsvhKfJ5uikyxwwNC37
+            href: https://api.spotify.com/v1/albums/3xAvsvhKfJ5uikyxwwNC37
+            id: 3xAvsvhKfJ5uikyxwwNC37
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ab32778db8e9af697d8a99c3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ab32778db8e9af697d8a99c3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ab32778db8e9af697d8a99c3
+            is_playable: true
+            name: The Balfa Brothers Play Traditional Cajun Music, Vol. 1 & 2
+            release_date: '1990-07-18'
+            release_date_precision: day
+            total_tracks: 24
+            type: album
+            uri: spotify:album:3xAvsvhKfJ5uikyxwwNC37
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3oXyi8Qg1omMK96jXg8Wic
+            href: https://api.spotify.com/v1/artists/3oXyi8Qg1omMK96jXg8Wic
+            id: 3oXyi8Qg1omMK96jXg8Wic
+            name: The Balfa Brothers
+            type: artist
+            uri: spotify:artist:3oXyi8Qg1omMK96jXg8Wic
+          disc_number: 1
+          duration_ms: 125240
+          explicit: false
+          external_ids:
+            isrc: US9390500217
+          external_urls:
+            spotify: https://open.spotify.com/track/4EfHctg16tcdBydu4CYbCr
+          href: https://api.spotify.com/v1/tracks/4EfHctg16tcdBydu4CYbCr
+          id: 4EfHctg16tcdBydu4CYbCr
+          is_local: false
+          is_playable: true
+          name: Tit galop pour Mamou
+          track_number: 1
+          type: track
+          uri: spotify:track:4EfHctg16tcdBydu4CYbCr
+    isrc:

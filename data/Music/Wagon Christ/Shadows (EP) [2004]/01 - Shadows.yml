@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 4160ccbe-48a9-48e2-bc00-c67fd048ca71
       recordings:
-      - "356d95bf-3d76-42eb-bdac-271abb54488d"
+      - 356d95bf-3d76-42eb-bdac-271abb54488d
       score: 0.8754615
     status: ok
   path: /data/Music/Wagon Christ/Shadows (EP) [2004]/01 - Shadows.mp3
@@ -37,3 +37,125 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: 2004-09
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3QPwOGIY2s6Ky6zh5UX0NT
+    trackId: 3QPwOGIY2s6Ky6zh5UX0NT
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Shadows%22%20artist%3A%22Wagon%20Christ%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3INW2gvv9ZcgPGL0oqkOXy
+              href: https://api.spotify.com/v1/artists/3INW2gvv9ZcgPGL0oqkOXy
+              id: 3INW2gvv9ZcgPGL0oqkOXy
+              name: Wagon Christ
+              type: artist
+              uri: spotify:artist:3INW2gvv9ZcgPGL0oqkOXy
+            external_urls:
+              spotify: https://open.spotify.com/album/2fxOZi4VkImgPWuf6my6nR
+            href: https://api.spotify.com/v1/albums/2fxOZi4VkImgPWuf6my6nR
+            id: 2fxOZi4VkImgPWuf6my6nR
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273905f9d89a648476f4d20ac00
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02905f9d89a648476f4d20ac00
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851905f9d89a648476f4d20ac00
+            is_playable: true
+            name: Sorry I Make You Lush
+            release_date: '2004-06-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:2fxOZi4VkImgPWuf6my6nR
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3INW2gvv9ZcgPGL0oqkOXy
+            href: https://api.spotify.com/v1/artists/3INW2gvv9ZcgPGL0oqkOXy
+            id: 3INW2gvv9ZcgPGL0oqkOXy
+            name: Wagon Christ
+            type: artist
+            uri: spotify:artist:3INW2gvv9ZcgPGL0oqkOXy
+          disc_number: 1
+          duration_ms: 266640
+          explicit: false
+          external_ids:
+            isrc: GBCFB0400373
+          external_urls:
+            spotify: https://open.spotify.com/track/3QPwOGIY2s6Ky6zh5UX0NT
+          href: https://api.spotify.com/v1/tracks/3QPwOGIY2s6Ky6zh5UX0NT
+          id: 3QPwOGIY2s6Ky6zh5UX0NT
+          is_local: false
+          is_playable: true
+          name: Shadows
+          track_number: 4
+          type: track
+          uri: spotify:track:3QPwOGIY2s6Ky6zh5UX0NT
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3INW2gvv9ZcgPGL0oqkOXy
+              href: https://api.spotify.com/v1/artists/3INW2gvv9ZcgPGL0oqkOXy
+              id: 3INW2gvv9ZcgPGL0oqkOXy
+              name: Wagon Christ
+              type: artist
+              uri: spotify:artist:3INW2gvv9ZcgPGL0oqkOXy
+            external_urls:
+              spotify: https://open.spotify.com/album/0NgfbAJdRzn92lyTneIo6T
+            href: https://api.spotify.com/v1/albums/0NgfbAJdRzn92lyTneIo6T
+            id: 0NgfbAJdRzn92lyTneIo6T
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273dad5e7c993764af461c43a63
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02dad5e7c993764af461c43a63
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851dad5e7c993764af461c43a63
+            is_playable: true
+            name: Shadows
+            release_date: '2004-09-27'
+            release_date_precision: day
+            total_tracks: 4
+            type: album
+            uri: spotify:album:0NgfbAJdRzn92lyTneIo6T
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3INW2gvv9ZcgPGL0oqkOXy
+            href: https://api.spotify.com/v1/artists/3INW2gvv9ZcgPGL0oqkOXy
+            id: 3INW2gvv9ZcgPGL0oqkOXy
+            name: Wagon Christ
+            type: artist
+            uri: spotify:artist:3INW2gvv9ZcgPGL0oqkOXy
+          disc_number: 1
+          duration_ms: 266640
+          explicit: false
+          external_ids:
+            isrc: GBCFB0400373
+          external_urls:
+            spotify: https://open.spotify.com/track/5Dlmyk2iwA9eOxA1ilDaBF
+          href: https://api.spotify.com/v1/tracks/5Dlmyk2iwA9eOxA1ilDaBF
+          id: 5Dlmyk2iwA9eOxA1ilDaBF
+          is_local: false
+          is_playable: true
+          name: Shadows
+          track_number: 1
+          type: track
+          uri: spotify:track:5Dlmyk2iwA9eOxA1ilDaBF
+    isrc:

@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 3d89cce1-119c-4114-a852-a6a93b055a33
       recordings:
-      - "558f8e87-2464-4105-8950-f41c0d37c20d"
-      - "5ef1aa9b-2bdb-4cc0-b1e6-53b438211350"
+      - 558f8e87-2464-4105-8950-f41c0d37c20d
+      - 5ef1aa9b-2bdb-4cc0-b1e6-53b438211350
       score: 0.96659017
     status: ok
   path: /data/Music/Pavement/Slanted and Enchanted[1992]/21 Circa 1762.mp3
@@ -45,3 +45,125 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2002-10-22'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5L3r1gPKeT8380QzaVb8F5
+    trackId: 5L3r1gPKeT8380QzaVb8F5
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Circa%201762%22%20artist%3A%22Pavement%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3inCNiUr4R6XQ3W43s9Aqi
+              href: https://api.spotify.com/v1/artists/3inCNiUr4R6XQ3W43s9Aqi
+              id: 3inCNiUr4R6XQ3W43s9Aqi
+              name: Pavement
+              type: artist
+              uri: spotify:artist:3inCNiUr4R6XQ3W43s9Aqi
+            external_urls:
+              spotify: https://open.spotify.com/album/4qV3ueP3Bau6i4kdWQZm2U
+            href: https://api.spotify.com/v1/albums/4qV3ueP3Bau6i4kdWQZm2U
+            id: 4qV3ueP3Bau6i4kdWQZm2U
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ef23abc106b6c87fdb61902c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ef23abc106b6c87fdb61902c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ef23abc106b6c87fdb61902c
+            is_playable: true
+            name: 'Slanted & Enchanted: Luxe & Reduxe'
+            release_date: '2002-10-22'
+            release_date_precision: day
+            total_tracks: 48
+            type: album
+            uri: spotify:album:4qV3ueP3Bau6i4kdWQZm2U
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3inCNiUr4R6XQ3W43s9Aqi
+            href: https://api.spotify.com/v1/artists/3inCNiUr4R6XQ3W43s9Aqi
+            id: 3inCNiUr4R6XQ3W43s9Aqi
+            name: Pavement
+            type: artist
+            uri: spotify:artist:3inCNiUr4R6XQ3W43s9Aqi
+          disc_number: 1
+          duration_ms: 206933
+          explicit: false
+          external_ids:
+            isrc: USMTD0255721
+          external_urls:
+            spotify: https://open.spotify.com/track/5L3r1gPKeT8380QzaVb8F5
+          href: https://api.spotify.com/v1/tracks/5L3r1gPKeT8380QzaVb8F5
+          id: 5L3r1gPKeT8380QzaVb8F5
+          is_local: false
+          is_playable: true
+          name: 'Circa 1762 - John Peel Session #1'
+          track_number: 21
+          type: track
+          uri: spotify:track:5L3r1gPKeT8380QzaVb8F5
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3inCNiUr4R6XQ3W43s9Aqi
+              href: https://api.spotify.com/v1/artists/3inCNiUr4R6XQ3W43s9Aqi
+              id: 3inCNiUr4R6XQ3W43s9Aqi
+              name: Pavement
+              type: artist
+              uri: spotify:artist:3inCNiUr4R6XQ3W43s9Aqi
+            external_urls:
+              spotify: https://open.spotify.com/album/4kJQd3cPlfhNt3fHbWjCxX
+            href: https://api.spotify.com/v1/albums/4kJQd3cPlfhNt3fHbWjCxX
+            id: 4kJQd3cPlfhNt3fHbWjCxX
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734ad94ba29e17ce4273d8f39d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024ad94ba29e17ce4273d8f39d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514ad94ba29e17ce4273d8f39d
+            is_playable: true
+            name: Pavements (Original Motion Picture Soundtrack)
+            release_date: '2025-05-30'
+            release_date_precision: day
+            total_tracks: 41
+            type: album
+            uri: spotify:album:4kJQd3cPlfhNt3fHbWjCxX
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3inCNiUr4R6XQ3W43s9Aqi
+            href: https://api.spotify.com/v1/artists/3inCNiUr4R6XQ3W43s9Aqi
+            id: 3inCNiUr4R6XQ3W43s9Aqi
+            name: Pavement
+            type: artist
+            uri: spotify:artist:3inCNiUr4R6XQ3W43s9Aqi
+          disc_number: 1
+          duration_ms: 206526
+          explicit: false
+          external_ids:
+            isrc: USMTD2500026
+          external_urls:
+            spotify: https://open.spotify.com/track/1xRPfh1Q7nz4wXjtG9mTdZ
+          href: https://api.spotify.com/v1/tracks/1xRPfh1Q7nz4wXjtG9mTdZ
+          id: 1xRPfh1Q7nz4wXjtG9mTdZ
+          is_local: false
+          is_playable: true
+          name: Circa 1762 - John Peel Session
+          track_number: 23
+          type: track
+          uri: spotify:track:1xRPfh1Q7nz4wXjtG9mTdZ
+    isrc:

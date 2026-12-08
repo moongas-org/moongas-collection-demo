@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 5cbfb965-e308-49e2-96aa-5eecf39382b6
       recordings:
-      - "f43f6a08-dcbd-4482-8642-3a43fa22965b"
+      - f43f6a08-dcbd-4482-8642-3a43fa22965b
       score: 1.0
     - id: 6e0afc1b-a363-4e94-8a15-7a86dbc53fda
       recordings: []
@@ -40,3 +40,233 @@ trackIdData:
       video: false
       disambiguation: 'live, 1996-02-09: The Garden: Madison Square Garden, New York City, NY, USA'
       firstReleaseDate: '1996'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5K9kCwY1e68H7JxU6893Uv
+    trackId: 5K9kCwY1e68H7JxU6893Uv
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Walkabout%22%20artist%3A%22Red%20Hot%20Chili%20Peppers%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 4
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/2rQ135imvelvp89D8eEZOi
+            href: https://api.spotify.com/v1/albums/2rQ135imvelvp89D8eEZOi
+            id: 2rQ135imvelvp89D8eEZOi
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737f3dcf99224570b053294ccf
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027f3dcf99224570b053294ccf
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517f3dcf99224570b053294ccf
+            is_playable: true
+            name: One Hot Minute (Deluxe Edition)
+            release_date: '1995-09-12'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:2rQ135imvelvp89D8eEZOi
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 307093
+          explicit: false
+          external_ids:
+            isrc: USWB19500372
+          external_urls:
+            spotify: https://open.spotify.com/track/5K9kCwY1e68H7JxU6893Uv
+          href: https://api.spotify.com/v1/tracks/5K9kCwY1e68H7JxU6893Uv
+          id: 5K9kCwY1e68H7JxU6893Uv
+          is_local: false
+          is_playable: true
+          name: Walkabout
+          track_number: 8
+          type: track
+          uri: spotify:track:5K9kCwY1e68H7JxU6893Uv
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/74cQBDmkkzRBntR064f0SD
+            href: https://api.spotify.com/v1/albums/74cQBDmkkzRBntR064f0SD
+            id: 74cQBDmkkzRBntR064f0SD
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27384b9d450917fbae37b2e3d91
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0284b9d450917fbae37b2e3d91
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485184b9d450917fbae37b2e3d91
+            is_playable: true
+            name: One Hot Minute
+            release_date: '1995-09-12'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:74cQBDmkkzRBntR064f0SD
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 307093
+          explicit: false
+          external_ids:
+            isrc: USWB19500372
+          external_urls:
+            spotify: https://open.spotify.com/track/6ey9DngHoganCA8WABEsLa
+          href: https://api.spotify.com/v1/tracks/6ey9DngHoganCA8WABEsLa
+          id: 6ey9DngHoganCA8WABEsLa
+          is_local: false
+          is_playable: true
+          name: Walkabout
+          track_number: 8
+          type: track
+          uri: spotify:track:6ey9DngHoganCA8WABEsLa
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/7aOFj1yM42sm2gzmlPidPP
+            href: https://api.spotify.com/v1/albums/7aOFj1yM42sm2gzmlPidPP
+            id: 7aOFj1yM42sm2gzmlPidPP
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f3686323bf737cb7ba3de792
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f3686323bf737cb7ba3de792
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f3686323bf737cb7ba3de792
+            is_playable: true
+            name: The Studio Album Collection 1991 - 2011
+            release_date: '2014-12-12'
+            release_date_precision: day
+            total_tracks: 103
+            type: album
+            uri: spotify:album:7aOFj1yM42sm2gzmlPidPP
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 2
+          duration_ms: 307093
+          explicit: false
+          external_ids:
+            isrc: USWB19500372
+          external_urls:
+            spotify: https://open.spotify.com/track/17pZkzLQEYOLofQRfWaAtA
+          href: https://api.spotify.com/v1/tracks/17pZkzLQEYOLofQRfWaAtA
+          id: 17pZkzLQEYOLofQRfWaAtA
+          is_local: false
+          is_playable: true
+          name: Walkabout
+          track_number: 8
+          type: track
+          uri: spotify:track:17pZkzLQEYOLofQRfWaAtA
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/15TJpzJYeAg48K8pCk5fqS
+            href: https://api.spotify.com/v1/albums/15TJpzJYeAg48K8pCk5fqS
+            id: 15TJpzJYeAg48K8pCk5fqS
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273732380d5883cf81e52cf4040
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02732380d5883cf81e52cf4040
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851732380d5883cf81e52cf4040
+            is_playable: true
+            name: American Rock Anthems
+            release_date: '2024-02-15'
+            release_date_precision: day
+            total_tracks: 50
+            type: album
+            uri: spotify:album:15TJpzJYeAg48K8pCk5fqS
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 307093
+          explicit: false
+          external_ids:
+            isrc: USWB19500372
+          external_urls:
+            spotify: https://open.spotify.com/track/2ciH1cJFPR1aRsUIilJeJN
+          href: https://api.spotify.com/v1/tracks/2ciH1cJFPR1aRsUIilJeJN
+          id: 2ciH1cJFPR1aRsUIilJeJN
+          is_local: false
+          is_playable: true
+          name: Walkabout
+          track_number: 19
+          type: track
+          uri: spotify:track:2ciH1cJFPR1aRsUIilJeJN
+    isrc:

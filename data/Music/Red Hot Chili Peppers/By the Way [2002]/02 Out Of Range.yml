@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 3d1a5d26-ccf4-467d-acf3-7019beeae344
       recordings:
-      - "30439bdd-4c22-4ee6-ab03-b57e2a09905d"
+      - 30439bdd-4c22-4ee6-ab03-b57e2a09905d
       score: 0.9694093
     status: ok
   path: /data/Music/Red Hot Chili Peppers/By the Way [2002]/02 Out Of Range.mp3
@@ -37,3 +37,599 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2002'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2Ri0436JKFUsd3B3xa2jCe
+    trackId: 2Ri0436JKFUsd3B3xa2jCe
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=Out%20Of%20Range%20Red%20Hot%20Chili%20Peppers&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=Out%20Of%20Range%20Red%20Hot%20Chili%20Peppers&type=track
+        offset: 0
+        previous:
+        total: 1000
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0jdNdfi4vAuVi7a6cPDFBM
+              href: https://api.spotify.com/v1/artists/0jdNdfi4vAuVi7a6cPDFBM
+              id: 0jdNdfi4vAuVi7a6cPDFBM
+              name: Lazza
+              type: artist
+              uri: spotify:artist:0jdNdfi4vAuVi7a6cPDFBM
+            external_urls:
+              spotify: https://open.spotify.com/album/4OEhFBWot75bQO4s9K2gGk
+            href: https://api.spotify.com/v1/albums/4OEhFBWot75bQO4s9K2gGk
+            id: 4OEhFBWot75bQO4s9K2gGk
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e78ad82957b3fb3282f1276c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e78ad82957b3fb3282f1276c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e78ad82957b3fb3282f1276c
+            is_playable: true
+            name: Re Mida
+            release_date: '2019-03-01'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:4OEhFBWot75bQO4s9K2gGk
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0jdNdfi4vAuVi7a6cPDFBM
+            href: https://api.spotify.com/v1/artists/0jdNdfi4vAuVi7a6cPDFBM
+            id: 0jdNdfi4vAuVi7a6cPDFBM
+            name: Lazza
+            type: artist
+            uri: spotify:artist:0jdNdfi4vAuVi7a6cPDFBM
+          disc_number: 1
+          duration_ms: 145640
+          explicit: true
+          external_ids:
+            isrc: ITCVA1900004
+          external_urls:
+            spotify: https://open.spotify.com/track/2Ri0436JKFUsd3B3xa2jCe
+          href: https://api.spotify.com/v1/tracks/2Ri0436JKFUsd3B3xa2jCe
+          id: 2Ri0436JKFUsd3B3xa2jCe
+          is_local: false
+          is_playable: true
+          name: Morto Mai
+          track_number: 4
+          type: track
+          uri: spotify:track:2Ri0436JKFUsd3B3xa2jCe
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/0fLhefnjlIV3pGNF9Wo8CD
+            href: https://api.spotify.com/v1/albums/0fLhefnjlIV3pGNF9Wo8CD
+            id: 0fLhefnjlIV3pGNF9Wo8CD
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a9249ebb15ca7a5b75f16a90
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a9249ebb15ca7a5b75f16a90
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a9249ebb15ca7a5b75f16a90
+            is_playable: true
+            name: Californication
+            release_date: '1999-06-08'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:0fLhefnjlIV3pGNF9Wo8CD
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 255373
+          explicit: false
+          external_ids:
+            isrc: USWB19900693
+          external_urls:
+            spotify: https://open.spotify.com/track/3CeYdUfGPCjKMDYyI1PpCh
+          href: https://api.spotify.com/v1/tracks/3CeYdUfGPCjKMDYyI1PpCh
+          id: 3CeYdUfGPCjKMDYyI1PpCh
+          is_local: false
+          is_playable: true
+          name: Otherside
+          track_number: 4
+          type: track
+          uri: spotify:track:3CeYdUfGPCjKMDYyI1PpCh
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3ngyvGpyrDmilKf31VnT7z
+              href: https://api.spotify.com/v1/artists/3ngyvGpyrDmilKf31VnT7z
+              id: 3ngyvGpyrDmilKf31VnT7z
+              name: Daniel Safron
+              type: artist
+              uri: spotify:artist:3ngyvGpyrDmilKf31VnT7z
+            external_urls:
+              spotify: https://open.spotify.com/album/6FYjYD29BZcao4biesAAKa
+            href: https://api.spotify.com/v1/albums/6FYjYD29BZcao4biesAAKa
+            id: 6FYjYD29BZcao4biesAAKa
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27303af45030f982d15e56611ad
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0203af45030f982d15e56611ad
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485103af45030f982d15e56611ad
+            is_playable: true
+            name: Out of Range
+            release_date: '2023-06-01'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:6FYjYD29BZcao4biesAAKa
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3ngyvGpyrDmilKf31VnT7z
+            href: https://api.spotify.com/v1/artists/3ngyvGpyrDmilKf31VnT7z
+            id: 3ngyvGpyrDmilKf31VnT7z
+            name: Daniel Safron
+            type: artist
+            uri: spotify:artist:3ngyvGpyrDmilKf31VnT7z
+          disc_number: 1
+          duration_ms: 213600
+          explicit: false
+          external_ids:
+            isrc: TCAHC2376869
+          external_urls:
+            spotify: https://open.spotify.com/track/6KthislUokDt1pGwHkL9ZJ
+          href: https://api.spotify.com/v1/tracks/6KthislUokDt1pGwHkL9ZJ
+          id: 6KthislUokDt1pGwHkL9ZJ
+          is_local: false
+          is_playable: true
+          name: Out of Range
+          track_number: 1
+          type: track
+          uri: spotify:track:6KthislUokDt1pGwHkL9ZJ
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6SZQlj3zcSmJk5uBaMiwGM
+              href: https://api.spotify.com/v1/artists/6SZQlj3zcSmJk5uBaMiwGM
+              id: 6SZQlj3zcSmJk5uBaMiwGM
+              name: Jotapê
+              type: artist
+              uri: spotify:artist:6SZQlj3zcSmJk5uBaMiwGM
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0iZz25uH5PLaShpqq84uYv
+              href: https://api.spotify.com/v1/artists/0iZz25uH5PLaShpqq84uYv
+              id: 0iZz25uH5PLaShpqq84uYv
+              name: Papatinho
+              type: artist
+              uri: spotify:artist:0iZz25uH5PLaShpqq84uYv
+            external_urls:
+              spotify: https://open.spotify.com/album/0q7BnzgfpF9TiaYAN01K3E
+            href: https://api.spotify.com/v1/albums/0q7BnzgfpF9TiaYAN01K3E
+            id: 0q7BnzgfpF9TiaYAN01K3E
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a4b42a2a9bf7df4c7033f9c0
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a4b42a2a9bf7df4c7033f9c0
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a4b42a2a9bf7df4c7033f9c0
+            is_playable: true
+            name: Até A Última Rima
+            release_date: '2026-09-02'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:0q7BnzgfpF9TiaYAN01K3E
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6SZQlj3zcSmJk5uBaMiwGM
+            href: https://api.spotify.com/v1/artists/6SZQlj3zcSmJk5uBaMiwGM
+            id: 6SZQlj3zcSmJk5uBaMiwGM
+            name: Jotapê
+            type: artist
+            uri: spotify:artist:6SZQlj3zcSmJk5uBaMiwGM
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0iZz25uH5PLaShpqq84uYv
+            href: https://api.spotify.com/v1/artists/0iZz25uH5PLaShpqq84uYv
+            id: 0iZz25uH5PLaShpqq84uYv
+            name: Papatinho
+            type: artist
+            uri: spotify:artist:0iZz25uH5PLaShpqq84uYv
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0ycYlmEYkF0bruyr6vWKWM
+            href: https://api.spotify.com/v1/artists/0ycYlmEYkF0bruyr6vWKWM
+            id: 0ycYlmEYkF0bruyr6vWKWM
+            name: GNÃO
+            type: artist
+            uri: spotify:artist:0ycYlmEYkF0bruyr6vWKWM
+          disc_number: 1
+          duration_ms: 212210
+          explicit: false
+          external_ids:
+            isrc: BXJK02500049
+          external_urls:
+            spotify: https://open.spotify.com/track/6hJgtVG4N4yqn8crt8C5iW
+          href: https://api.spotify.com/v1/tracks/6hJgtVG4N4yqn8crt8C5iW
+          id: 6hJgtVG4N4yqn8crt8C5iW
+          is_local: false
+          is_playable: true
+          name: Virgil
+          track_number: 12
+          type: track
+          uri: spotify:track:6hJgtVG4N4yqn8crt8C5iW
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4cJD9t5QBFTUQcd3xfbOb2
+              href: https://api.spotify.com/v1/artists/4cJD9t5QBFTUQcd3xfbOb2
+              id: 4cJD9t5QBFTUQcd3xfbOb2
+              name: Dillom
+              type: artist
+              uri: spotify:artist:4cJD9t5QBFTUQcd3xfbOb2
+            external_urls:
+              spotify: https://open.spotify.com/album/39g3CsFBc9YK9Z6AbvvkgF
+            href: https://api.spotify.com/v1/albums/39g3CsFBc9YK9Z6AbvvkgF
+            id: 39g3CsFBc9YK9Z6AbvvkgF
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730f9f5a5e9ed058b856ac42ab
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020f9f5a5e9ed058b856ac42ab
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510f9f5a5e9ed058b856ac42ab
+            is_playable: true
+            name: POST MORTEM
+            release_date: '2021-12-01'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:39g3CsFBc9YK9Z6AbvvkgF
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4cJD9t5QBFTUQcd3xfbOb2
+            href: https://api.spotify.com/v1/artists/4cJD9t5QBFTUQcd3xfbOb2
+            id: 4cJD9t5QBFTUQcd3xfbOb2
+            name: Dillom
+            type: artist
+            uri: spotify:artist:4cJD9t5QBFTUQcd3xfbOb2
+          disc_number: 1
+          duration_ms: 119136
+          explicit: true
+          external_ids:
+            isrc: FRX452182843
+          external_urls:
+            spotify: https://open.spotify.com/track/4thWXXJQxP4g18cup6ltFO
+          href: https://api.spotify.com/v1/tracks/4thWXXJQxP4g18cup6ltFO
+          id: 4thWXXJQxP4g18cup6ltFO
+          is_local: false
+          is_playable: true
+          name: PISO 13
+          track_number: 8
+          type: track
+          uri: spotify:track:4thWXXJQxP4g18cup6ltFO
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5YwzDz4RJfTiMHS4tdR5Lf
+              href: https://api.spotify.com/v1/artists/5YwzDz4RJfTiMHS4tdR5Lf
+              id: 5YwzDz4RJfTiMHS4tdR5Lf
+              name: Xamã
+              type: artist
+              uri: spotify:artist:5YwzDz4RJfTiMHS4tdR5Lf
+            external_urls:
+              spotify: https://open.spotify.com/album/5PP4dIofBUIsPc1M6Mws9c
+            href: https://api.spotify.com/v1/albums/5PP4dIofBUIsPc1M6Mws9c
+            id: 5PP4dIofBUIsPc1M6Mws9c
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737bc99a7b8dfaf6f7471bf9eb
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027bc99a7b8dfaf6f7471bf9eb
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517bc99a7b8dfaf6f7471bf9eb
+            is_playable: true
+            name: FRAGMENTADO
+            release_date: '2025-05-29'
+            release_date_precision: day
+            total_tracks: 25
+            type: album
+            uri: spotify:album:5PP4dIofBUIsPc1M6Mws9c
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5YwzDz4RJfTiMHS4tdR5Lf
+            href: https://api.spotify.com/v1/artists/5YwzDz4RJfTiMHS4tdR5Lf
+            id: 5YwzDz4RJfTiMHS4tdR5Lf
+            name: Xamã
+            type: artist
+            uri: spotify:artist:5YwzDz4RJfTiMHS4tdR5Lf
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2O6q06oNcmOIPg1qidSU3C
+            href: https://api.spotify.com/v1/artists/2O6q06oNcmOIPg1qidSU3C
+            id: 2O6q06oNcmOIPg1qidSU3C
+            name: Liniker
+            type: artist
+            uri: spotify:artist:2O6q06oNcmOIPg1qidSU3C
+          - external_urls:
+              spotify: https://open.spotify.com/artist/76hYPcWML9NGEh8LashwT5
+            href: https://api.spotify.com/v1/artists/76hYPcWML9NGEh8LashwT5
+            id: 76hYPcWML9NGEh8LashwT5
+            name: Major RD
+            type: artist
+            uri: spotify:artist:76hYPcWML9NGEh8LashwT5
+          - external_urls:
+              spotify: https://open.spotify.com/artist/57LISFynxucEx3WF6Iqxq8
+            href: https://api.spotify.com/v1/artists/57LISFynxucEx3WF6Iqxq8
+            id: 57LISFynxucEx3WF6Iqxq8
+            name: Ramon Calixto
+            type: artist
+            uri: spotify:artist:57LISFynxucEx3WF6Iqxq8
+          disc_number: 1
+          duration_ms: 177185
+          explicit: true
+          external_ids:
+            isrc: BKXXP2500020
+          external_urls:
+            spotify: https://open.spotify.com/track/57H8L9Zg39lryajfMYUMci
+          href: https://api.spotify.com/v1/tracks/57H8L9Zg39lryajfMYUMci
+          id: 57H8L9Zg39lryajfMYUMci
+          is_local: false
+          is_playable: true
+          name: LINIKER
+          track_number: 6
+          type: track
+          uri: spotify:track:57H8L9Zg39lryajfMYUMci
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/7xl50xr9NDkd3i2kBbzsNZ
+            href: https://api.spotify.com/v1/albums/7xl50xr9NDkd3i2kBbzsNZ
+            id: 7xl50xr9NDkd3i2kBbzsNZ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27309fd83d32aee93dceba78517
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0209fd83d32aee93dceba78517
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485109fd83d32aee93dceba78517
+            is_playable: true
+            name: Stadium Arcadium
+            release_date: '2006-05-09'
+            release_date_precision: day
+            total_tracks: 29
+            type: album
+            uri: spotify:album:7xl50xr9NDkd3i2kBbzsNZ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 2
+          duration_ms: 247666
+          explicit: false
+          external_ids:
+            isrc: USWB10601605
+          external_urls:
+            spotify: https://open.spotify.com/track/0itNMuBHye9fu392b4e9oa
+          href: https://api.spotify.com/v1/tracks/0itNMuBHye9fu392b4e9oa
+          id: 0itNMuBHye9fu392b4e9oa
+          is_local: false
+          is_playable: true
+          name: Tell Me Baby
+          track_number: 2
+          type: track
+          uri: spotify:track:0itNMuBHye9fu392b4e9oa
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/7xl50xr9NDkd3i2kBbzsNZ
+            href: https://api.spotify.com/v1/albums/7xl50xr9NDkd3i2kBbzsNZ
+            id: 7xl50xr9NDkd3i2kBbzsNZ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27309fd83d32aee93dceba78517
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0209fd83d32aee93dceba78517
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485109fd83d32aee93dceba78517
+            is_playable: true
+            name: Stadium Arcadium
+            release_date: '2006-05-09'
+            release_date_precision: day
+            total_tracks: 29
+            type: album
+            uri: spotify:album:7xl50xr9NDkd3i2kBbzsNZ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 259333
+          explicit: false
+          external_ids:
+            isrc: USWB10601598
+          external_urls:
+            spotify: https://open.spotify.com/track/0J3ytriezGZ3KCREfHKDOI
+          href: https://api.spotify.com/v1/tracks/0J3ytriezGZ3KCREfHKDOI
+          id: 0J3ytriezGZ3KCREfHKDOI
+          is_local: false
+          is_playable: true
+          name: Strip My Mind
+          track_number: 9
+          type: track
+          uri: spotify:track:0J3ytriezGZ3KCREfHKDOI
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0cc6vw3VN8YlIcvr1v7tBL
+              href: https://api.spotify.com/v1/artists/0cc6vw3VN8YlIcvr1v7tBL
+              id: 0cc6vw3VN8YlIcvr1v7tBL
+              name: Mötley Crüe
+              type: artist
+              uri: spotify:artist:0cc6vw3VN8YlIcvr1v7tBL
+            external_urls:
+              spotify: https://open.spotify.com/album/61tegsknhtO0WKmkyPqvly
+            href: https://api.spotify.com/v1/albums/61tegsknhtO0WKmkyPqvly
+            id: 61tegsknhtO0WKmkyPqvly
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27332d1c00a69d70510d18a032e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0232d1c00a69d70510d18a032e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485132d1c00a69d70510d18a032e
+            is_playable: true
+            name: Shout At The Devil
+            release_date: '1983-09-26'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:61tegsknhtO0WKmkyPqvly
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0cc6vw3VN8YlIcvr1v7tBL
+            href: https://api.spotify.com/v1/artists/0cc6vw3VN8YlIcvr1v7tBL
+            id: 0cc6vw3VN8YlIcvr1v7tBL
+            name: Mötley Crüe
+            type: artist
+            uri: spotify:artist:0cc6vw3VN8YlIcvr1v7tBL
+          disc_number: 1
+          duration_ms: 201400
+          explicit: false
+          external_ids:
+            isrc: USBY29900164
+          external_urls:
+            spotify: https://open.spotify.com/track/5yWybsW4uPLHC3P0xTgk21
+          href: https://api.spotify.com/v1/tracks/5yWybsW4uPLHC3P0xTgk21
+          id: 5yWybsW4uPLHC3P0xTgk21
+          is_local: false
+          is_playable: true
+          name: Red Hot
+          track_number: 7
+          type: track
+          uri: spotify:track:5yWybsW4uPLHC3P0xTgk21
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1h55q74xRwwl1VQpQ59rOO
+              href: https://api.spotify.com/v1/artists/1h55q74xRwwl1VQpQ59rOO
+              id: 1h55q74xRwwl1VQpQ59rOO
+              name: wysh
+              type: artist
+              uri: spotify:artist:1h55q74xRwwl1VQpQ59rOO
+            external_urls:
+              spotify: https://open.spotify.com/album/5AygEnhXuTE145pFtnykXk
+            href: https://api.spotify.com/v1/albums/5AygEnhXuTE145pFtnykXk
+            id: 5AygEnhXuTE145pFtnykXk
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731c6fa59ad50c774c8c0eccc4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021c6fa59ad50c774c8c0eccc4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511c6fa59ad50c774c8c0eccc4
+            is_playable: true
+            name: swag different
+            release_date: '2026-03-02'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:5AygEnhXuTE145pFtnykXk
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1h55q74xRwwl1VQpQ59rOO
+            href: https://api.spotify.com/v1/artists/1h55q74xRwwl1VQpQ59rOO
+            id: 1h55q74xRwwl1VQpQ59rOO
+            name: wysh
+            type: artist
+            uri: spotify:artist:1h55q74xRwwl1VQpQ59rOO
+          disc_number: 1
+          duration_ms: 118700
+          explicit: true
+          external_ids:
+            isrc: QZNWQ2653441
+          external_urls:
+            spotify: https://open.spotify.com/track/2wu6vVI556EXbUiTKSEt3w
+          href: https://api.spotify.com/v1/tracks/2wu6vVI556EXbUiTKSEt3w
+          id: 2wu6vVI556EXbUiTKSEt3w
+          is_local: false
+          is_playable: true
+          name: swag different
+          track_number: 1
+          type: track
+          uri: spotify:track:2wu6vVI556EXbUiTKSEt3w
+    isrc:

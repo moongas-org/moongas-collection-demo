@@ -15,3 +15,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2014-06-14'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0jotlCZG8fPyI3T5Nh2eK5
+    trackId: 0jotlCZG8fPyI3T5Nh2eK5
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Far%20Away%22%20artist%3A%22Lost%20Radiance%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/6Yg3S5L05wsKd5PBsritD8
+            href: https://api.spotify.com/v1/albums/6Yg3S5L05wsKd5PBsritD8
+            id: 6Yg3S5L05wsKd5PBsritD8
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738c6358bebc5c3c500a58aef8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028c6358bebc5c3c500a58aef8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518c6358bebc5c3c500a58aef8
+            is_playable: true
+            name: The Light Side Of The Blue
+            release_date: '2015-01-31'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:6Yg3S5L05wsKd5PBsritD8
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1x4BUnCawdzTxYvdPgmbf2
+            href: https://api.spotify.com/v1/artists/1x4BUnCawdzTxYvdPgmbf2
+            id: 1x4BUnCawdzTxYvdPgmbf2
+            name: Lost Radiance
+            type: artist
+            uri: spotify:artist:1x4BUnCawdzTxYvdPgmbf2
+          disc_number: 1
+          duration_ms: 642663
+          explicit: false
+          external_ids:
+            isrc: GB-SMU-19-32140
+          external_urls:
+            spotify: https://open.spotify.com/track/0jotlCZG8fPyI3T5Nh2eK5
+          href: https://api.spotify.com/v1/tracks/0jotlCZG8fPyI3T5Nh2eK5
+          id: 0jotlCZG8fPyI3T5Nh2eK5
+          is_local: false
+          is_playable: true
+          name: Far Away
+          track_number: 3
+          type: track
+          uri: spotify:track:0jotlCZG8fPyI3T5Nh2eK5
+    isrc:

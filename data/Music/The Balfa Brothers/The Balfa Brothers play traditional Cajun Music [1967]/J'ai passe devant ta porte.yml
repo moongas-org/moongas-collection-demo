@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 571f5edf-c76c-4435-8c4c-984cba11cbad
       recordings:
-      - "d6d031bc-91c1-47d3-a918-eb5cbf57b1a0"
+      - d6d031bc-91c1-47d3-a918-eb5cbf57b1a0
       score: 0.9844409
     - id: 6273683c-a2a1-4e8d-99ee-ff7217e12799
       recordings: []
@@ -40,3 +40,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1974'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7HXOGLStZmENihFDi4eB7f
+    trackId: 7HXOGLStZmENihFDi4eB7f
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22J%27ai%20passe%20devant%20ta%20porte%22%20artist%3A%22The%20Balfa%20Brothers%22%20album%3A%22The%20Balfa%20Brothers%20play%20traditional%20Cajun%20Music%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3oXyi8Qg1omMK96jXg8Wic
+              href: https://api.spotify.com/v1/artists/3oXyi8Qg1omMK96jXg8Wic
+              id: 3oXyi8Qg1omMK96jXg8Wic
+              name: The Balfa Brothers
+              type: artist
+              uri: spotify:artist:3oXyi8Qg1omMK96jXg8Wic
+            external_urls:
+              spotify: https://open.spotify.com/album/3xAvsvhKfJ5uikyxwwNC37
+            href: https://api.spotify.com/v1/albums/3xAvsvhKfJ5uikyxwwNC37
+            id: 3xAvsvhKfJ5uikyxwwNC37
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ab32778db8e9af697d8a99c3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ab32778db8e9af697d8a99c3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ab32778db8e9af697d8a99c3
+            is_playable: true
+            name: The Balfa Brothers Play Traditional Cajun Music, Vol. 1 & 2
+            release_date: '1990-07-18'
+            release_date_precision: day
+            total_tracks: 24
+            type: album
+            uri: spotify:album:3xAvsvhKfJ5uikyxwwNC37
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3oXyi8Qg1omMK96jXg8Wic
+            href: https://api.spotify.com/v1/artists/3oXyi8Qg1omMK96jXg8Wic
+            id: 3oXyi8Qg1omMK96jXg8Wic
+            name: The Balfa Brothers
+            type: artist
+            uri: spotify:artist:3oXyi8Qg1omMK96jXg8Wic
+          disc_number: 1
+          duration_ms: 186600
+          explicit: false
+          external_ids:
+            isrc: US9390500226
+          external_urls:
+            spotify: https://open.spotify.com/track/7HXOGLStZmENihFDi4eB7f
+          href: https://api.spotify.com/v1/tracks/7HXOGLStZmENihFDi4eB7f
+          id: 7HXOGLStZmENihFDi4eB7f
+          is_local: false
+          is_playable: true
+          name: J'ai passe devant ta porte
+          track_number: 10
+          type: track
+          uri: spotify:track:7HXOGLStZmENihFDi4eB7f
+    isrc:

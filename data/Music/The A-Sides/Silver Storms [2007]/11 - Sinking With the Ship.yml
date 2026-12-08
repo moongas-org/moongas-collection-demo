@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 9ba2edd1-6c9f-4eaf-a715-e022f456624e
       recordings:
-      - "68fdcc70-92c1-4d6b-bc0d-4f76655121b9"
+      - 68fdcc70-92c1-4d6b-bc0d-4f76655121b9
       score: 0.97613394
     status: ok
   path: /data/Music/The A-Sides/Silver Storms [2007]/11 - Sinking With the Ship.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2007-09-18'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0Jmjxmpn9DgY1YBqhgNR1t
+    trackId: 0Jmjxmpn9DgY1YBqhgNR1t
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Sinking%20With%20the%20Ship%22%20artist%3A%22The%20A-Sides%22%20album%3A%22Silver%20Storms%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/02mT6P1v66bhBigeioLHwu
+              href: https://api.spotify.com/v1/artists/02mT6P1v66bhBigeioLHwu
+              id: 02mT6P1v66bhBigeioLHwu
+              name: The A-Sides
+              type: artist
+              uri: spotify:artist:02mT6P1v66bhBigeioLHwu
+            external_urls:
+              spotify: https://open.spotify.com/album/084NwascvfMpqW3fT7P7mC
+            href: https://api.spotify.com/v1/albums/084NwascvfMpqW3fT7P7mC
+            id: 084NwascvfMpqW3fT7P7mC
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27390ece41560d075726e9fe910
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0290ece41560d075726e9fe910
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485190ece41560d075726e9fe910
+            is_playable: true
+            name: Silver Storms
+            release_date: '2007-09-18'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:084NwascvfMpqW3fT7P7mC
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/02mT6P1v66bhBigeioLHwu
+            href: https://api.spotify.com/v1/artists/02mT6P1v66bhBigeioLHwu
+            id: 02mT6P1v66bhBigeioLHwu
+            name: The A-Sides
+            type: artist
+            uri: spotify:artist:02mT6P1v66bhBigeioLHwu
+          disc_number: 1
+          duration_ms: 282240
+          explicit: false
+          external_ids:
+            isrc: USVR90746511
+          external_urls:
+            spotify: https://open.spotify.com/track/0Jmjxmpn9DgY1YBqhgNR1t
+          href: https://api.spotify.com/v1/tracks/0Jmjxmpn9DgY1YBqhgNR1t
+          id: 0Jmjxmpn9DgY1YBqhgNR1t
+          is_local: false
+          is_playable: true
+          name: Sinking with the Ship
+          track_number: 11
+          type: track
+          uri: spotify:track:0Jmjxmpn9DgY1YBqhgNR1t
+    isrc:

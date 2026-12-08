@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: df73c861-ad6c-4cfa-9abe-2ae10e03a16b
       recordings:
-      - "c7f22a7e-597a-410c-9c31-0b66dc6319d3"
+      - c7f22a7e-597a-410c-9c31-0b66dc6319d3
       score: 0.9502641
     status: ok
   path: /data/Music/COIL/Love's Secret Domain [1991]/02 Teenage Lightning 1.m4a
@@ -37,3 +37,125 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: 1991-07
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1HHIUOjtxXDORbxgoSWZQu
+    trackId: 1HHIUOjtxXDORbxgoSWZQu
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Teenage%20Lightning%201%22%20artist%3A%22COIL%22%20album%3A%22Love%27s%20Secret%20Domain%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/37KB5e6cGsN1AQAB9Omm1U
+              href: https://api.spotify.com/v1/artists/37KB5e6cGsN1AQAB9Omm1U
+              id: 37KB5e6cGsN1AQAB9Omm1U
+              name: Coil
+              type: artist
+              uri: spotify:artist:37KB5e6cGsN1AQAB9Omm1U
+            external_urls:
+              spotify: https://open.spotify.com/album/7MQvigPEEdUah55iR4QiJs
+            href: https://api.spotify.com/v1/albums/7MQvigPEEdUah55iR4QiJs
+            id: 7MQvigPEEdUah55iR4QiJs
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27382eb57d3f0ed5671b0d8715e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0282eb57d3f0ed5671b0d8715e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485182eb57d3f0ed5671b0d8715e
+            is_playable: true
+            name: Love's Secret Domain (30th Anniversary 2021 Remaster) [Bonati]
+            release_date: '1991-05-21'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:7MQvigPEEdUah55iR4QiJs
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/37KB5e6cGsN1AQAB9Omm1U
+            href: https://api.spotify.com/v1/artists/37KB5e6cGsN1AQAB9Omm1U
+            id: 37KB5e6cGsN1AQAB9Omm1U
+            name: Coil
+            type: artist
+            uri: spotify:artist:37KB5e6cGsN1AQAB9Omm1U
+          disc_number: 1
+          duration_ms: 110227
+          explicit: false
+          external_ids:
+            isrc: TCAFI2153444
+          external_urls:
+            spotify: https://open.spotify.com/track/1HHIUOjtxXDORbxgoSWZQu
+          href: https://api.spotify.com/v1/tracks/1HHIUOjtxXDORbxgoSWZQu
+          id: 1HHIUOjtxXDORbxgoSWZQu
+          is_local: false
+          is_playable: true
+          name: Teenage Lightning, Pt. 1
+          track_number: 2
+          type: track
+          uri: spotify:track:1HHIUOjtxXDORbxgoSWZQu
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/37KB5e6cGsN1AQAB9Omm1U
+              href: https://api.spotify.com/v1/artists/37KB5e6cGsN1AQAB9Omm1U
+              id: 37KB5e6cGsN1AQAB9Omm1U
+              name: Coil
+              type: artist
+              uri: spotify:artist:37KB5e6cGsN1AQAB9Omm1U
+            external_urls:
+              spotify: https://open.spotify.com/album/4eLTxsU1q6mhTypfJSyLB0
+            href: https://api.spotify.com/v1/albums/4eLTxsU1q6mhTypfJSyLB0
+            id: 4eLTxsU1q6mhTypfJSyLB0
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733ae33b86999e291ed15acc3a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023ae33b86999e291ed15acc3a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513ae33b86999e291ed15acc3a
+            is_playable: true
+            name: Love's Secret Domain (30th-Anniversary Edition)
+            release_date: '2021-03-31'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:4eLTxsU1q6mhTypfJSyLB0
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/37KB5e6cGsN1AQAB9Omm1U
+            href: https://api.spotify.com/v1/artists/37KB5e6cGsN1AQAB9Omm1U
+            id: 37KB5e6cGsN1AQAB9Omm1U
+            name: Coil
+            type: artist
+            uri: spotify:artist:37KB5e6cGsN1AQAB9Omm1U
+          disc_number: 1
+          duration_ms: 109738
+          explicit: false
+          external_ids:
+            isrc: DEPI82101664
+          external_urls:
+            spotify: https://open.spotify.com/track/5ibMhCxQZDlxyzdSk2SbIi
+          href: https://api.spotify.com/v1/tracks/5ibMhCxQZDlxyzdSk2SbIi
+          id: 5ibMhCxQZDlxyzdSk2SbIi
+          is_local: false
+          is_playable: true
+          name: Teenage Lightning 1 - Remastered
+          track_number: 2
+          type: track
+          uri: spotify:track:5ibMhCxQZDlxyzdSk2SbIi
+    isrc:

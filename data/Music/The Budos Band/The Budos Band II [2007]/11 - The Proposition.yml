@@ -13,12 +13,12 @@ mediaFileData:
     results:
     - id: c4daaa17-8eb7-441d-a260-77b305f25696
       recordings:
-      - "163d8f28-24a8-4fee-86cf-bdde07b2946c"
-      - "6cd6cd48-8dbb-4a20-8862-909d062eb241"
+      - 163d8f28-24a8-4fee-86cf-bdde07b2946c
+      - 6cd6cd48-8dbb-4a20-8862-909d062eb241
       score: 0.9709586
     - id: b15c3f6a-440c-4c09-b1ff-d420baab35ad
       recordings:
-      - "163d8f28-24a8-4fee-86cf-bdde07b2946c"
+      - 163d8f28-24a8-4fee-86cf-bdde07b2946c
       score: 0.88788897
     status: ok
   path: /data/Music/The Budos Band/The Budos Band II [2007]/11 - The Proposition.mp3
@@ -49,3 +49,179 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2019-02-01'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1VzVwMRPO31JQnEkTU1rZ1
+    trackId: 1VzVwMRPO31JQnEkTU1rZ1
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22The%20Proposition%22%20artist%3A%22The%20Budos%20Band%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 3
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5q4eLKmqFVP0xII8087PHz
+              href: https://api.spotify.com/v1/artists/5q4eLKmqFVP0xII8087PHz
+              id: 5q4eLKmqFVP0xII8087PHz
+              name: The Budos Band
+              type: artist
+              uri: spotify:artist:5q4eLKmqFVP0xII8087PHz
+            external_urls:
+              spotify: https://open.spotify.com/album/5qxaJ3jAYq68bRSL8OwsDq
+            href: https://api.spotify.com/v1/albums/5qxaJ3jAYq68bRSL8OwsDq
+            id: 5qxaJ3jAYq68bRSL8OwsDq
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c8a61d23ff442c397a192c58
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c8a61d23ff442c397a192c58
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c8a61d23ff442c397a192c58
+            is_playable: true
+            name: The Budos Band EP
+            release_date: '2009-06-16'
+            release_date_precision: day
+            total_tracks: 7
+            type: album
+            uri: spotify:album:5qxaJ3jAYq68bRSL8OwsDq
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5q4eLKmqFVP0xII8087PHz
+            href: https://api.spotify.com/v1/artists/5q4eLKmqFVP0xII8087PHz
+            id: 5q4eLKmqFVP0xII8087PHz
+            name: The Budos Band
+            type: artist
+            uri: spotify:artist:5q4eLKmqFVP0xII8087PHz
+          disc_number: 1
+          duration_ms: 173746
+          explicit: false
+          external_ids:
+            isrc: US4GZ0912023
+          external_urls:
+            spotify: https://open.spotify.com/track/1VzVwMRPO31JQnEkTU1rZ1
+          href: https://api.spotify.com/v1/tracks/1VzVwMRPO31JQnEkTU1rZ1
+          id: 1VzVwMRPO31JQnEkTU1rZ1
+          is_local: false
+          is_playable: true
+          name: The Proposition
+          track_number: 3
+          type: track
+          uri: spotify:track:1VzVwMRPO31JQnEkTU1rZ1
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/4WSFd3ZZmDHNRtoQ5DdwUx
+            href: https://api.spotify.com/v1/albums/4WSFd3ZZmDHNRtoQ5DdwUx
+            id: 4WSFd3ZZmDHNRtoQ5DdwUx
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27315315f14cba722021476e078
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0215315f14cba722021476e078
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485115315f14cba722021476e078
+            is_playable: true
+            name: 'Daptone Records Singles Collection: Volume 2'
+            release_date: '2019-02-01'
+            release_date_precision: day
+            total_tracks: 32
+            type: album
+            uri: spotify:album:4WSFd3ZZmDHNRtoQ5DdwUx
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5q4eLKmqFVP0xII8087PHz
+            href: https://api.spotify.com/v1/artists/5q4eLKmqFVP0xII8087PHz
+            id: 5q4eLKmqFVP0xII8087PHz
+            name: The Budos Band
+            type: artist
+            uri: spotify:artist:5q4eLKmqFVP0xII8087PHz
+          disc_number: 1
+          duration_ms: 173746
+          explicit: false
+          external_ids:
+            isrc: US4GZ0912023
+          external_urls:
+            spotify: https://open.spotify.com/track/0yVMgiwvkBd7Y3C21pAAMU
+          href: https://api.spotify.com/v1/tracks/0yVMgiwvkBd7Y3C21pAAMU
+          id: 0yVMgiwvkBd7Y3C21pAAMU
+          is_local: false
+          is_playable: true
+          name: The Proposition
+          track_number: 19
+          type: track
+          uri: spotify:track:0yVMgiwvkBd7Y3C21pAAMU
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/22yX07dhOKQfuBSHbfmZvG
+            href: https://api.spotify.com/v1/albums/22yX07dhOKQfuBSHbfmZvG
+            id: 22yX07dhOKQfuBSHbfmZvG
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27378173c8f714d21654f737dd6
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0278173c8f714d21654f737dd6
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485178173c8f714d21654f737dd6
+            is_playable: true
+            name: Daptone Records' Rhythm Showcase
+            release_date: '2020-02-07'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:22yX07dhOKQfuBSHbfmZvG
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5q4eLKmqFVP0xII8087PHz
+            href: https://api.spotify.com/v1/artists/5q4eLKmqFVP0xII8087PHz
+            id: 5q4eLKmqFVP0xII8087PHz
+            name: The Budos Band
+            type: artist
+            uri: spotify:artist:5q4eLKmqFVP0xII8087PHz
+          disc_number: 1
+          duration_ms: 126373
+          explicit: false
+          external_ids:
+            isrc: USA2B2011545
+          external_urls:
+            spotify: https://open.spotify.com/track/4Ztpmg8IawyKItFuOIGZ7u
+          href: https://api.spotify.com/v1/tracks/4Ztpmg8IawyKItFuOIGZ7u
+          id: 4Ztpmg8IawyKItFuOIGZ7u
+          is_local: false
+          is_playable: true
+          name: The Proposition
+          track_number: 10
+          type: track
+          uri: spotify:track:4Ztpmg8IawyKItFuOIGZ7u
+    isrc:

@@ -15,3 +15,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '1985'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2GbJ4fuTXw1eJaYkQmxQC7
+    trackId: 2GbJ4fuTXw1eJaYkQmxQC7
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Guide%20These%20Hands%22%20artist%3A%22Zircon%20Lounge%22%20album%3A%22Class%20Acts%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/3ij3OzOImq2weOYQmRpif3
+            href: https://api.spotify.com/v1/albums/3ij3OzOImq2weOYQmRpif3
+            id: 3ij3OzOImq2weOYQmRpif3
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c129eb00efe9020b16d4c735
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c129eb00efe9020b16d4c735
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c129eb00efe9020b16d4c735
+            is_playable: true
+            name: Class Acts (2016 Remastered Version)
+            release_date: '2016-05-13'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:3ij3OzOImq2weOYQmRpif3
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5aZ00we6NIgRPV62LFO4PK
+            href: https://api.spotify.com/v1/artists/5aZ00we6NIgRPV62LFO4PK
+            id: 5aZ00we6NIgRPV62LFO4PK
+            name: Zircon Lounge
+            type: artist
+            uri: spotify:artist:5aZ00we6NIgRPV62LFO4PK
+          disc_number: 1
+          duration_ms: 298637
+          explicit: false
+          external_ids:
+            isrc: SGA051600066
+          external_urls:
+            spotify: https://open.spotify.com/track/2GbJ4fuTXw1eJaYkQmxQC7
+          href: https://api.spotify.com/v1/tracks/2GbJ4fuTXw1eJaYkQmxQC7
+          id: 2GbJ4fuTXw1eJaYkQmxQC7
+          is_local: false
+          is_playable: true
+          name: Guide These Hands - 2016 Remastered Version
+          track_number: 6
+          type: track
+          uri: spotify:track:2GbJ4fuTXw1eJaYkQmxQC7
+    isrc:

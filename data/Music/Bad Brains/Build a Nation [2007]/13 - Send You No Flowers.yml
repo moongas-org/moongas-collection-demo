@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 49caeca2-706b-4c51-884a-7208689f50bf
       recordings:
-      - "1fff7acc-67bc-4838-b0b9-5a8c101c6e0d"
+      - 1fff7acc-67bc-4838-b0b9-5a8c101c6e0d
       score: 0.9762988
     status: ok
   path: /data/Music/Bad Brains/Build a Nation [2007]/13 - Send You No Flowers.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2007-06-20'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0dlTGQmIoC3TF1N3MJtON2
+    trackId: 0dlTGQmIoC3TF1N3MJtON2
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Send%20You%20No%20Flowers%22%20artist%3A%22Bad%20Brains%22%20album%3A%22Build%20a%20Nation%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1oVj9JmPUPg4SQ2uerV2xc
+              href: https://api.spotify.com/v1/artists/1oVj9JmPUPg4SQ2uerV2xc
+              id: 1oVj9JmPUPg4SQ2uerV2xc
+              name: Bad Brains
+              type: artist
+              uri: spotify:artist:1oVj9JmPUPg4SQ2uerV2xc
+            external_urls:
+              spotify: https://open.spotify.com/album/04sgvHy46dtGFDQiUXFGyS
+            href: https://api.spotify.com/v1/albums/04sgvHy46dtGFDQiUXFGyS
+            id: 04sgvHy46dtGFDQiUXFGyS
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273631baf938fabc088a8538eaf
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02631baf938fabc088a8538eaf
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851631baf938fabc088a8538eaf
+            is_playable: true
+            name: Build a Nation
+            release_date: '2007-06-26'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:04sgvHy46dtGFDQiUXFGyS
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1oVj9JmPUPg4SQ2uerV2xc
+            href: https://api.spotify.com/v1/artists/1oVj9JmPUPg4SQ2uerV2xc
+            id: 1oVj9JmPUPg4SQ2uerV2xc
+            name: Bad Brains
+            type: artist
+            uri: spotify:artist:1oVj9JmPUPg4SQ2uerV2xc
+          disc_number: 1
+          duration_ms: 152013
+          explicit: false
+          external_ids:
+            isrc: QMDA72183713
+          external_urls:
+            spotify: https://open.spotify.com/track/0dlTGQmIoC3TF1N3MJtON2
+          href: https://api.spotify.com/v1/tracks/0dlTGQmIoC3TF1N3MJtON2
+          id: 0dlTGQmIoC3TF1N3MJtON2
+          is_local: false
+          is_playable: true
+          name: Send You No Flowers
+          track_number: 13
+          type: track
+          uri: spotify:track:0dlTGQmIoC3TF1N3MJtON2
+    isrc:

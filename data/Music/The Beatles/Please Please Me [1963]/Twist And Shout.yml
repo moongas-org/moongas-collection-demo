@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 8b2cf180-7cee-406c-bcde-6b5edc663d54
       recordings:
-      - "ce82053f-a3b2-4e51-8101-479addaf0cb3"
-      - "e257c8e3-41c7-4733-9b9c-28d6fb576830"
+      - ce82053f-a3b2-4e51-8101-479addaf0cb3
+      - e257c8e3-41c7-4733-9b9c-28d6fb576830
       score: 0.98223233
     status: ok
   path: /data/Music/The Beatles/Please Please Me [1963]/Twist And Shout.mp3
@@ -45,3 +45,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5ZBeML7Lf3FMEVviTyvi8l
+    trackId: 5ZBeML7Lf3FMEVviTyvi8l
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Twist%20And%20Shout%22%20artist%3A%22The%20Beatles%22%20album%3A%22Please%20Please%20Me%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3WrFJ7ztbogyGnTHbHJFl2
+              href: https://api.spotify.com/v1/artists/3WrFJ7ztbogyGnTHbHJFl2
+              id: 3WrFJ7ztbogyGnTHbHJFl2
+              name: The Beatles
+              type: artist
+              uri: spotify:artist:3WrFJ7ztbogyGnTHbHJFl2
+            external_urls:
+              spotify: https://open.spotify.com/album/3KzAvEXcqJKBF97HrXwlgf
+            href: https://api.spotify.com/v1/albums/3KzAvEXcqJKBF97HrXwlgf
+            id: 3KzAvEXcqJKBF97HrXwlgf
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273dbeec63ad914c973e75c24df
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02dbeec63ad914c973e75c24df
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851dbeec63ad914c973e75c24df
+            is_playable: true
+            name: Please Please Me (Remastered 2009)
+            release_date: '1963-03-22'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:3KzAvEXcqJKBF97HrXwlgf
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3WrFJ7ztbogyGnTHbHJFl2
+            href: https://api.spotify.com/v1/artists/3WrFJ7ztbogyGnTHbHJFl2
+            id: 3WrFJ7ztbogyGnTHbHJFl2
+            name: The Beatles
+            type: artist
+            uri: spotify:artist:3WrFJ7ztbogyGnTHbHJFl2
+          disc_number: 1
+          duration_ms: 155226
+          explicit: false
+          external_ids:
+            isrc: GBAYE0601423
+          external_urls:
+            spotify: https://open.spotify.com/track/5ZBeML7Lf3FMEVviTyvi8l
+          href: https://api.spotify.com/v1/tracks/5ZBeML7Lf3FMEVviTyvi8l
+          id: 5ZBeML7Lf3FMEVviTyvi8l
+          is_local: false
+          is_playable: true
+          name: Twist And Shout - Remastered 2009
+          track_number: 14
+          type: track
+          uri: spotify:track:5ZBeML7Lf3FMEVviTyvi8l
+    isrc:

@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 1c80cf9d-efca-45a1-b956-b6f4fc1eaa68
       recordings:
-      - "94caad7f-c029-4a58-977c-892253229a8e"
+      - 94caad7f-c029-4a58-977c-892253229a8e
       score: 0.9658162
     status: ok
   path: /data/Music/Smokey Robinson/Why You Wanna See My Bad Side [1978]/01 - Why You Wanna See My Bad Side.mp3
@@ -37,3 +37,125 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1978'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/78c6JEkwxL5JusMZzIuRbf
+    trackId: 78c6JEkwxL5JusMZzIuRbf
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Why%20You%20Wanna%20See%20My%20Bad%20Side%22%20artist%3A%22Smokey%20Robinson%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0h9smro0z3HqUbD94jotU8
+              href: https://api.spotify.com/v1/artists/0h9smro0z3HqUbD94jotU8
+              id: 0h9smro0z3HqUbD94jotU8
+              name: Smokey Robinson
+              type: artist
+              uri: spotify:artist:0h9smro0z3HqUbD94jotU8
+            external_urls:
+              spotify: https://open.spotify.com/album/2XvK5IhPigUwqEPk3yDVeY
+            href: https://api.spotify.com/v1/albums/2XvK5IhPigUwqEPk3yDVeY
+            id: 2XvK5IhPigUwqEPk3yDVeY
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f1d66bc9a07ce04d86c8997a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f1d66bc9a07ce04d86c8997a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f1d66bc9a07ce04d86c8997a
+            is_playable: true
+            name: Love Breeze
+            release_date: '1978-02-21'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:2XvK5IhPigUwqEPk3yDVeY
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0h9smro0z3HqUbD94jotU8
+            href: https://api.spotify.com/v1/artists/0h9smro0z3HqUbD94jotU8
+            id: 0h9smro0z3HqUbD94jotU8
+            name: Smokey Robinson
+            type: artist
+            uri: spotify:artist:0h9smro0z3HqUbD94jotU8
+          disc_number: 1
+          duration_ms: 226773
+          explicit: false
+          external_ids:
+            isrc: USUM71029941
+          external_urls:
+            spotify: https://open.spotify.com/track/78c6JEkwxL5JusMZzIuRbf
+          href: https://api.spotify.com/v1/tracks/78c6JEkwxL5JusMZzIuRbf
+          id: 78c6JEkwxL5JusMZzIuRbf
+          is_local: false
+          is_playable: true
+          name: Why You Wanna See My Bad Side
+          track_number: 1
+          type: track
+          uri: spotify:track:78c6JEkwxL5JusMZzIuRbf
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0h9smro0z3HqUbD94jotU8
+              href: https://api.spotify.com/v1/artists/0h9smro0z3HqUbD94jotU8
+              id: 0h9smro0z3HqUbD94jotU8
+              name: Smokey Robinson
+              type: artist
+              uri: spotify:artist:0h9smro0z3HqUbD94jotU8
+            external_urls:
+              spotify: https://open.spotify.com/album/5glsyAROYcRUwNNgtu6nw3
+            href: https://api.spotify.com/v1/albums/5glsyAROYcRUwNNgtu6nw3
+            id: 5glsyAROYcRUwNNgtu6nw3
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a8d84abdae50b5a4086d9597
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a8d84abdae50b5a4086d9597
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a8d84abdae50b5a4086d9597
+            is_playable: true
+            name: Smokin’
+            release_date: '1978-10-31'
+            release_date_precision: day
+            total_tracks: 20
+            type: album
+            uri: spotify:album:5glsyAROYcRUwNNgtu6nw3
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0h9smro0z3HqUbD94jotU8
+            href: https://api.spotify.com/v1/artists/0h9smro0z3HqUbD94jotU8
+            id: 0h9smro0z3HqUbD94jotU8
+            name: Smokey Robinson
+            type: artist
+            uri: spotify:artist:0h9smro0z3HqUbD94jotU8
+          disc_number: 1
+          duration_ms: 232640
+          explicit: false
+          external_ids:
+            isrc: USUM71105717
+          external_urls:
+            spotify: https://open.spotify.com/track/1HAeJs3nP0hOopU0Ufxhuo
+          href: https://api.spotify.com/v1/tracks/1HAeJs3nP0hOopU0Ufxhuo
+          id: 1HAeJs3nP0hOopU0Ufxhuo
+          is_local: false
+          is_playable: true
+          name: Why You Wanna See My Bad Side - Live
+          track_number: 7
+          type: track
+          uri: spotify:track:1HAeJs3nP0hOopU0Ufxhuo
+    isrc:

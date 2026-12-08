@@ -13,9 +13,9 @@ mediaFileData:
     results:
     - id: 21028bb7-a41b-49e1-b314-8ccd1bd8c3f9
       recordings:
-      - "70ec69c9-c796-43fc-9835-2b138a74634d"
-      - "e8c28e8a-1299-4aa6-b1ce-54bee5b5d8da"
-      - "f1cce4cc-8b13-4b27-878c-e6f7213ce677"
+      - 70ec69c9-c796-43fc-9835-2b138a74634d
+      - e8c28e8a-1299-4aa6-b1ce-54bee5b5d8da
+      - f1cce4cc-8b13-4b27-878c-e6f7213ce677
       score: 0.9991759
     status: ok
   path: /data/Music/Circles Around The Sun/Interludes For The Dead (ft Neal Casal) [2015]/(Disc 2) 06 - Mountains of the Moon (ft Neal Casal).mp3
@@ -53,3 +53,78 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2015-11-20'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0ypbDad3TsMRONLYRjzHj0
+    trackId: 0ypbDad3TsMRONLYRjzHj0
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Mountains%20of%20the%20Moon%20%28feat.%20Neal%20Casal%29%22%20artist%3A%22Circles%20Around%20The%20Sun%22%20album%3A%22Interludes%20For%20The%20Dead%20%28feat.%20Neal%20Casal%29%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4Aixcj6XBhqbdEHDKS7QcH
+              href: https://api.spotify.com/v1/artists/4Aixcj6XBhqbdEHDKS7QcH
+              id: 4Aixcj6XBhqbdEHDKS7QcH
+              name: Circles Around The Sun
+              type: artist
+              uri: spotify:artist:4Aixcj6XBhqbdEHDKS7QcH
+            external_urls:
+              spotify: https://open.spotify.com/album/2BsLSSEQrjxOBCdNLyqzfh
+            href: https://api.spotify.com/v1/albums/2BsLSSEQrjxOBCdNLyqzfh
+            id: 2BsLSSEQrjxOBCdNLyqzfh
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736cf0a9859406187adbf0c779
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026cf0a9859406187adbf0c779
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516cf0a9859406187adbf0c779
+            is_playable: true
+            name: Interludes For The Dead (feat. Neal Casal)
+            release_date: '2015-11-27'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:2BsLSSEQrjxOBCdNLyqzfh
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4Aixcj6XBhqbdEHDKS7QcH
+            href: https://api.spotify.com/v1/artists/4Aixcj6XBhqbdEHDKS7QcH
+            id: 4Aixcj6XBhqbdEHDKS7QcH
+            name: Circles Around The Sun
+            type: artist
+            uri: spotify:artist:4Aixcj6XBhqbdEHDKS7QcH
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0rZpNCCYOe06am554MyKRu
+            href: https://api.spotify.com/v1/artists/0rZpNCCYOe06am554MyKRu
+            id: 0rZpNCCYOe06am554MyKRu
+            name: Neal Casal
+            type: artist
+            uri: spotify:artist:0rZpNCCYOe06am554MyKRu
+          disc_number: 2
+          duration_ms: 317346
+          explicit: false
+          external_ids:
+            isrc: USRH11508062
+          external_urls:
+            spotify: https://open.spotify.com/track/0ypbDad3TsMRONLYRjzHj0
+          href: https://api.spotify.com/v1/tracks/0ypbDad3TsMRONLYRjzHj0
+          id: 0ypbDad3TsMRONLYRjzHj0
+          is_local: false
+          is_playable: true
+          name: Mountains of the Moon (feat. Neal Casal)
+          track_number: 6
+          type: track
+          uri: spotify:track:0ypbDad3TsMRONLYRjzHj0
+    isrc:

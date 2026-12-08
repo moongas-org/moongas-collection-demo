@@ -23,3 +23,125 @@ trackIdData:
       firstReleaseDate: '1998-06-19'
       isrcs:
       - USMC13850014
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4ehEGxjjmJXmKthCUOLhGe
+    trackId: 4ehEGxjjmJXmKthCUOLhGe
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSMC13850014&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2NCGI6dLTxLdI9XHdv7QfM
+              href: https://api.spotify.com/v1/artists/2NCGI6dLTxLdI9XHdv7QfM
+              id: 2NCGI6dLTxLdI9XHdv7QfM
+              name: The Andrews Sisters
+              type: artist
+              uri: spotify:artist:2NCGI6dLTxLdI9XHdv7QfM
+            external_urls:
+              spotify: https://open.spotify.com/album/4ro3pENrSK5JrlsTr1RS7L
+            href: https://api.spotify.com/v1/albums/4ro3pENrSK5JrlsTr1RS7L
+            id: 4ro3pENrSK5JrlsTr1RS7L
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27369ab7cefcac9dfde0373fa42
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0269ab7cefcac9dfde0373fa42
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485169ab7cefcac9dfde0373fa42
+            is_playable: true
+            name: 50th Anniversary Collection (Vol. 2)
+            release_date: '1990-02-03'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:4ro3pENrSK5JrlsTr1RS7L
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2NCGI6dLTxLdI9XHdv7QfM
+            href: https://api.spotify.com/v1/artists/2NCGI6dLTxLdI9XHdv7QfM
+            id: 2NCGI6dLTxLdI9XHdv7QfM
+            name: The Andrews Sisters
+            type: artist
+            uri: spotify:artist:2NCGI6dLTxLdI9XHdv7QfM
+          disc_number: 1
+          duration_ms: 171693
+          explicit: false
+          external_ids:
+            isrc: USMC13850014
+          external_urls:
+            spotify: https://open.spotify.com/track/4ehEGxjjmJXmKthCUOLhGe
+          href: https://api.spotify.com/v1/tracks/4ehEGxjjmJXmKthCUOLhGe
+          id: 4ehEGxjjmJXmKthCUOLhGe
+          is_local: false
+          is_playable: true
+          name: Shortenin' Bread - 1938 Single Version
+          track_number: 5
+          type: track
+          uri: spotify:track:4ehEGxjjmJXmKthCUOLhGe
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2NCGI6dLTxLdI9XHdv7QfM
+              href: https://api.spotify.com/v1/artists/2NCGI6dLTxLdI9XHdv7QfM
+              id: 2NCGI6dLTxLdI9XHdv7QfM
+              name: The Andrews Sisters
+              type: artist
+              uri: spotify:artist:2NCGI6dLTxLdI9XHdv7QfM
+            external_urls:
+              spotify: https://open.spotify.com/album/6GR2W3tnVYeVTMuRtgDxwc
+            href: https://api.spotify.com/v1/albums/6GR2W3tnVYeVTMuRtgDxwc
+            id: 6GR2W3tnVYeVTMuRtgDxwc
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a24acb74c29b5f63baa97d5c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a24acb74c29b5f63baa97d5c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a24acb74c29b5f63baa97d5c
+            is_playable: true
+            name: The Very Best Of The Andrews Sisters
+            release_date: '1998-06-19'
+            release_date_precision: day
+            total_tracks: 24
+            type: album
+            uri: spotify:album:6GR2W3tnVYeVTMuRtgDxwc
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2NCGI6dLTxLdI9XHdv7QfM
+            href: https://api.spotify.com/v1/artists/2NCGI6dLTxLdI9XHdv7QfM
+            id: 2NCGI6dLTxLdI9XHdv7QfM
+            name: The Andrews Sisters
+            type: artist
+            uri: spotify:artist:2NCGI6dLTxLdI9XHdv7QfM
+          disc_number: 1
+          duration_ms: 163333
+          explicit: false
+          external_ids:
+            isrc: USMC13850014
+          external_urls:
+            spotify: https://open.spotify.com/track/0hWODdoSnTGryEDcc9flOc
+          href: https://api.spotify.com/v1/tracks/0hWODdoSnTGryEDcc9flOc
+          id: 0hWODdoSnTGryEDcc9flOc
+          is_local: false
+          is_playable: true
+          name: Shortenin' Bread - 1938 Single Version
+          track_number: 4
+          type: track
+          uri: spotify:track:0hWODdoSnTGryEDcc9flOc
+    isrc: USMC13850014

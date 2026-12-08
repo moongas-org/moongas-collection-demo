@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 6cf39adf-c12c-4d21-a20d-fdcf8d6bc61d
       recordings:
-      - "ed8f7923-d697-4be2-a788-ae1bcb7e34f4"
+      - ed8f7923-d697-4be2-a788-ae1bcb7e34f4
       score: 0.97929853
     status: ok
   path: /data/Music/John Scofield/Groove Elation [1995]/02 Peculiar.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1995-10-24'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2CBGaz279grEFYCkszQGSv
+    trackId: 2CBGaz279grEFYCkszQGSv
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Peculiar%22%20artist%3A%22John%20Scofield%22%20album%3A%22Groove%20Elation%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/14RXohtx6NiBGFTW8IdmAK
+              href: https://api.spotify.com/v1/artists/14RXohtx6NiBGFTW8IdmAK
+              id: 14RXohtx6NiBGFTW8IdmAK
+              name: John Scofield
+              type: artist
+              uri: spotify:artist:14RXohtx6NiBGFTW8IdmAK
+            external_urls:
+              spotify: https://open.spotify.com/album/7hpNAWhATFPdrkDrOm9Trz
+            href: https://api.spotify.com/v1/albums/7hpNAWhATFPdrkDrOm9Trz
+            id: 7hpNAWhATFPdrkDrOm9Trz
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c60c7741cf1c773ba1a924c3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c60c7741cf1c773ba1a924c3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c60c7741cf1c773ba1a924c3
+            is_playable: true
+            name: Groove Elation
+            release_date: '1995-01-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:7hpNAWhATFPdrkDrOm9Trz
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/14RXohtx6NiBGFTW8IdmAK
+            href: https://api.spotify.com/v1/artists/14RXohtx6NiBGFTW8IdmAK
+            id: 14RXohtx6NiBGFTW8IdmAK
+            name: John Scofield
+            type: artist
+            uri: spotify:artist:14RXohtx6NiBGFTW8IdmAK
+          disc_number: 1
+          duration_ms: 395026
+          explicit: false
+          external_ids:
+            isrc: USBN29500392
+          external_urls:
+            spotify: https://open.spotify.com/track/2CBGaz279grEFYCkszQGSv
+          href: https://api.spotify.com/v1/tracks/2CBGaz279grEFYCkszQGSv
+          id: 2CBGaz279grEFYCkszQGSv
+          is_local: false
+          is_playable: true
+          name: Peculiar
+          track_number: 2
+          type: track
+          uri: spotify:track:2CBGaz279grEFYCkszQGSv
+    isrc:

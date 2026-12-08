@@ -13,9 +13,9 @@ mediaFileData:
     results:
     - id: 73780341-b2a2-442f-800e-5b1728b08e11
       recordings:
-      - "1cff0c61-124c-425a-b9b5-8d30a78d52c4"
-      - "611645bf-7175-4306-b466-f4cee5485810"
-      - "d663591e-0c86-42b8-820d-83ea2b1f2b24"
+      - 1cff0c61-124c-425a-b9b5-8d30a78d52c4
+      - 611645bf-7175-4306-b466-f4cee5485810
+      - d663591e-0c86-42b8-820d-83ea2b1f2b24
       score: 0.99897814
     status: ok
   path: /data/Music/Circles Around The Sun/Interludes For The Dead (ft Neal Casal) [2015]/(Disc 2) 03 - Saturday's Children (ft Neal Casal).mp3
@@ -53,3 +53,78 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2015-11-27'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0l47ZhSBfu9MeKAmBXLq1y
+    trackId: 0l47ZhSBfu9MeKAmBXLq1y
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Saturday%27s%20Children%20%28feat.%20Neal%20Casal%29%22%20artist%3A%22Circles%20Around%20The%20Sun%22%20album%3A%22Interludes%20For%20The%20Dead%20%28feat.%20Neal%20Casal%29%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4Aixcj6XBhqbdEHDKS7QcH
+              href: https://api.spotify.com/v1/artists/4Aixcj6XBhqbdEHDKS7QcH
+              id: 4Aixcj6XBhqbdEHDKS7QcH
+              name: Circles Around The Sun
+              type: artist
+              uri: spotify:artist:4Aixcj6XBhqbdEHDKS7QcH
+            external_urls:
+              spotify: https://open.spotify.com/album/2BsLSSEQrjxOBCdNLyqzfh
+            href: https://api.spotify.com/v1/albums/2BsLSSEQrjxOBCdNLyqzfh
+            id: 2BsLSSEQrjxOBCdNLyqzfh
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736cf0a9859406187adbf0c779
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026cf0a9859406187adbf0c779
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516cf0a9859406187adbf0c779
+            is_playable: true
+            name: Interludes For The Dead (feat. Neal Casal)
+            release_date: '2015-11-27'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:2BsLSSEQrjxOBCdNLyqzfh
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4Aixcj6XBhqbdEHDKS7QcH
+            href: https://api.spotify.com/v1/artists/4Aixcj6XBhqbdEHDKS7QcH
+            id: 4Aixcj6XBhqbdEHDKS7QcH
+            name: Circles Around The Sun
+            type: artist
+            uri: spotify:artist:4Aixcj6XBhqbdEHDKS7QcH
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0rZpNCCYOe06am554MyKRu
+            href: https://api.spotify.com/v1/artists/0rZpNCCYOe06am554MyKRu
+            id: 0rZpNCCYOe06am554MyKRu
+            name: Neal Casal
+            type: artist
+            uri: spotify:artist:0rZpNCCYOe06am554MyKRu
+          disc_number: 2
+          duration_ms: 565240
+          explicit: false
+          external_ids:
+            isrc: USRH11508059
+          external_urls:
+            spotify: https://open.spotify.com/track/0l47ZhSBfu9MeKAmBXLq1y
+          href: https://api.spotify.com/v1/tracks/0l47ZhSBfu9MeKAmBXLq1y
+          id: 0l47ZhSBfu9MeKAmBXLq1y
+          is_local: false
+          is_playable: true
+          name: Saturday's Children (feat. Neal Casal)
+          track_number: 3
+          type: track
+          uri: spotify:track:0l47ZhSBfu9MeKAmBXLq1y
+    isrc:

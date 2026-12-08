@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 360ae045-0d90-4af8-b1c5-a40dff2694a8
       recordings:
-      - "edff5b41-4c65-4732-a633-a5b9b5699463"
-      - "effe8f4b-2b9e-4c3d-ba76-b7105d4f6425"
+      - edff5b41-4c65-4732-a633-a5b9b5699463
+      - effe8f4b-2b9e-4c3d-ba76-b7105d4f6425
       score: 0.946187
     status: ok
   path: /data/Music/Fearless Iranians from Hell/Foolish Americans [1990]/Foolish Americans.mp3
@@ -45,3 +45,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1990'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0gql41c0VDulEy6oRGtnuc
+    trackId: 0gql41c0VDulEy6oRGtnuc
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Foolish%20Americans%22%20artist%3A%22Fearless%20Iranians%20from%20Hell%22%20album%3A%22Foolish%20Americans%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1mFADMlkzouzvlHLjLhY43
+              href: https://api.spotify.com/v1/artists/1mFADMlkzouzvlHLjLhY43
+              id: 1mFADMlkzouzvlHLjLhY43
+              name: Fearless Iranians From Hell
+              type: artist
+              uri: spotify:artist:1mFADMlkzouzvlHLjLhY43
+            external_urls:
+              spotify: https://open.spotify.com/album/3U9X0WdrdtvqX5HEjdJnnr
+            href: https://api.spotify.com/v1/albums/3U9X0WdrdtvqX5HEjdJnnr
+            id: 3U9X0WdrdtvqX5HEjdJnnr
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27359521d608e9fee80f9e75598
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0259521d608e9fee80f9e75598
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485159521d608e9fee80f9e75598
+            is_playable: true
+            name: Die For Allah/Foolish Americans
+            release_date: '1994-11-09'
+            release_date_precision: day
+            total_tracks: 29
+            type: album
+            uri: spotify:album:3U9X0WdrdtvqX5HEjdJnnr
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1mFADMlkzouzvlHLjLhY43
+            href: https://api.spotify.com/v1/artists/1mFADMlkzouzvlHLjLhY43
+            id: 1mFADMlkzouzvlHLjLhY43
+            name: Fearless Iranians From Hell
+            type: artist
+            uri: spotify:artist:1mFADMlkzouzvlHLjLhY43
+          disc_number: 1
+          duration_ms: 69000
+          explicit: false
+          external_ids:
+            isrc: USA2Z0400279
+          external_urls:
+            spotify: https://open.spotify.com/track/0gql41c0VDulEy6oRGtnuc
+          href: https://api.spotify.com/v1/tracks/0gql41c0VDulEy6oRGtnuc
+          id: 0gql41c0VDulEy6oRGtnuc
+          is_local: false
+          is_playable: true
+          name: Foolish Americans
+          track_number: 7
+          type: track
+          uri: spotify:track:0gql41c0VDulEy6oRGtnuc
+    isrc:

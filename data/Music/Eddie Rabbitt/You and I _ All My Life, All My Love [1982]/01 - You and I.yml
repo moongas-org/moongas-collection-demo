@@ -15,3 +15,585 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '1983'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7sWlOFUnQShNdxgk1B0TuW
+    trackId: 7sWlOFUnQShNdxgk1B0TuW
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=You%20and%20I%20Eddie%20Rabbitt%20with%20Crystal%20Gayle&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=You%20and%20I%20Eddie%20Rabbitt%20with%20Crystal%20Gayle&type=track
+        offset: 0
+        previous:
+        total: 1000
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0jgAONnsHxrwAlhkMUVS78
+              href: https://api.spotify.com/v1/artists/0jgAONnsHxrwAlhkMUVS78
+              id: 0jgAONnsHxrwAlhkMUVS78
+              name: Eddie Rabbitt
+              type: artist
+              uri: spotify:artist:0jgAONnsHxrwAlhkMUVS78
+            external_urls:
+              spotify: https://open.spotify.com/album/532JCZV9eoJkF8fgOtwYkE
+            href: https://api.spotify.com/v1/albums/532JCZV9eoJkF8fgOtwYkE
+            id: 532JCZV9eoJkF8fgOtwYkE
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735ceda6f75177c9e931d37e4a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025ceda6f75177c9e931d37e4a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515ceda6f75177c9e931d37e4a
+            is_playable: true
+            name: Radio Romance
+            release_date: 1982-10
+            release_date_precision: month
+            total_tracks: 10
+            type: album
+            uri: spotify:album:532JCZV9eoJkF8fgOtwYkE
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0jgAONnsHxrwAlhkMUVS78
+            href: https://api.spotify.com/v1/artists/0jgAONnsHxrwAlhkMUVS78
+            id: 0jgAONnsHxrwAlhkMUVS78
+            name: Eddie Rabbitt
+            type: artist
+            uri: spotify:artist:0jgAONnsHxrwAlhkMUVS78
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6OheJTrDFGiyZ67F1BBLhc
+            href: https://api.spotify.com/v1/artists/6OheJTrDFGiyZ67F1BBLhc
+            id: 6OheJTrDFGiyZ67F1BBLhc
+            name: Crystal Gayle
+            type: artist
+            uri: spotify:artist:6OheJTrDFGiyZ67F1BBLhc
+          disc_number: 1
+          duration_ms: 241040
+          explicit: false
+          external_ids:
+            isrc: USCN19000144
+          external_urls:
+            spotify: https://open.spotify.com/track/7sWlOFUnQShNdxgk1B0TuW
+          href: https://api.spotify.com/v1/tracks/7sWlOFUnQShNdxgk1B0TuW
+          id: 7sWlOFUnQShNdxgk1B0TuW
+          is_local: false
+          is_playable: true
+          name: You And I
+          track_number: 4
+          type: track
+          uri: spotify:track:7sWlOFUnQShNdxgk1B0TuW
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0jgAONnsHxrwAlhkMUVS78
+              href: https://api.spotify.com/v1/artists/0jgAONnsHxrwAlhkMUVS78
+              id: 0jgAONnsHxrwAlhkMUVS78
+              name: Eddie Rabbitt
+              type: artist
+              uri: spotify:artist:0jgAONnsHxrwAlhkMUVS78
+            external_urls:
+              spotify: https://open.spotify.com/album/703kWFemZ2DMoUDNIryb7b
+            href: https://api.spotify.com/v1/albums/703kWFemZ2DMoUDNIryb7b
+            id: 703kWFemZ2DMoUDNIryb7b
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273742b7c9776204eda64ca7e0b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02742b7c9776204eda64ca7e0b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851742b7c9776204eda64ca7e0b
+            is_playable: true
+            name: Greatest Hits
+            release_date: '1995-01-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:703kWFemZ2DMoUDNIryb7b
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0jgAONnsHxrwAlhkMUVS78
+            href: https://api.spotify.com/v1/artists/0jgAONnsHxrwAlhkMUVS78
+            id: 0jgAONnsHxrwAlhkMUVS78
+            name: Eddie Rabbitt
+            type: artist
+            uri: spotify:artist:0jgAONnsHxrwAlhkMUVS78
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6OheJTrDFGiyZ67F1BBLhc
+            href: https://api.spotify.com/v1/artists/6OheJTrDFGiyZ67F1BBLhc
+            id: 6OheJTrDFGiyZ67F1BBLhc
+            name: Crystal Gayle
+            type: artist
+            uri: spotify:artist:6OheJTrDFGiyZ67F1BBLhc
+          disc_number: 1
+          duration_ms: 242026
+          explicit: false
+          external_ids:
+            isrc: USCN19000144
+          external_urls:
+            spotify: https://open.spotify.com/track/6kmyByOHAz0nUpaI3LBNZK
+          href: https://api.spotify.com/v1/tracks/6kmyByOHAz0nUpaI3LBNZK
+          id: 6kmyByOHAz0nUpaI3LBNZK
+          is_local: false
+          is_playable: true
+          name: You And I
+          track_number: 2
+          type: track
+          uri: spotify:track:6kmyByOHAz0nUpaI3LBNZK
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6OheJTrDFGiyZ67F1BBLhc
+              href: https://api.spotify.com/v1/artists/6OheJTrDFGiyZ67F1BBLhc
+              id: 6OheJTrDFGiyZ67F1BBLhc
+              name: Crystal Gayle
+              type: artist
+              uri: spotify:artist:6OheJTrDFGiyZ67F1BBLhc
+            external_urls:
+              spotify: https://open.spotify.com/album/5aimlnSDRmHRGfVReDwLqa
+            href: https://api.spotify.com/v1/albums/5aimlnSDRmHRGfVReDwLqa
+            id: 5aimlnSDRmHRGfVReDwLqa
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730aee56c811fe828a7572b77f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020aee56c811fe828a7572b77f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510aee56c811fe828a7572b77f
+            is_playable: true
+            name: 'Crystal Gayle: The Hits'
+            release_date: '2007-01-01'
+            release_date_precision: day
+            total_tracks: 24
+            type: album
+            uri: spotify:album:5aimlnSDRmHRGfVReDwLqa
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0jgAONnsHxrwAlhkMUVS78
+            href: https://api.spotify.com/v1/artists/0jgAONnsHxrwAlhkMUVS78
+            id: 0jgAONnsHxrwAlhkMUVS78
+            name: Eddie Rabbitt
+            type: artist
+            uri: spotify:artist:0jgAONnsHxrwAlhkMUVS78
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6OheJTrDFGiyZ67F1BBLhc
+            href: https://api.spotify.com/v1/artists/6OheJTrDFGiyZ67F1BBLhc
+            id: 6OheJTrDFGiyZ67F1BBLhc
+            name: Crystal Gayle
+            type: artist
+            uri: spotify:artist:6OheJTrDFGiyZ67F1BBLhc
+          disc_number: 1
+          duration_ms: 237066
+          explicit: false
+          external_ids:
+            isrc: USCN19000144
+          external_urls:
+            spotify: https://open.spotify.com/track/55uZJFuImJzBXLeBC3x7Co
+          href: https://api.spotify.com/v1/tracks/55uZJFuImJzBXLeBC3x7Co
+          id: 55uZJFuImJzBXLeBC3x7Co
+          is_local: false
+          is_playable: true
+          name: You And I
+          track_number: 20
+          type: track
+          uri: spotify:track:55uZJFuImJzBXLeBC3x7Co
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0GQkTwFb7D3ePIpnxwYavf
+              href: https://api.spotify.com/v1/artists/0GQkTwFb7D3ePIpnxwYavf
+              id: 0GQkTwFb7D3ePIpnxwYavf
+              name: Done Again
+              type: artist
+              uri: spotify:artist:0GQkTwFb7D3ePIpnxwYavf
+            external_urls:
+              spotify: https://open.spotify.com/album/5YlU3W5YYtXDR9jUqCmlzs
+            href: https://api.spotify.com/v1/albums/5YlU3W5YYtXDR9jUqCmlzs
+            id: 5YlU3W5YYtXDR9jUqCmlzs
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27324d34afddd13965a59757bac
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0224d34afddd13965a59757bac
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485124d34afddd13965a59757bac
+            is_playable: true
+            name: You and I (In the Style of Eddie Rabbitt & Crystal Gayle) [Performance Track with Demonstration Vocals]
+            release_date: '2011-12-25'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:5YlU3W5YYtXDR9jUqCmlzs
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0GQkTwFb7D3ePIpnxwYavf
+            href: https://api.spotify.com/v1/artists/0GQkTwFb7D3ePIpnxwYavf
+            id: 0GQkTwFb7D3ePIpnxwYavf
+            name: Done Again
+            type: artist
+            uri: spotify:artist:0GQkTwFb7D3ePIpnxwYavf
+          disc_number: 1
+          duration_ms: 235146
+          explicit: false
+          external_ids:
+            isrc: USK4W0709470
+          external_urls:
+            spotify: https://open.spotify.com/track/3s5NkKyeKlczRY596PfTN2
+          href: https://api.spotify.com/v1/tracks/3s5NkKyeKlczRY596PfTN2
+          id: 3s5NkKyeKlczRY596PfTN2
+          is_local: false
+          is_playable: true
+          name: You and I (In the Style of Eddie Rabbitt & Crystal Gayle) [Performance Track with Demonstration Vocals]
+          track_number: 1
+          type: track
+          uri: spotify:track:3s5NkKyeKlczRY596PfTN2
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0GQkTwFb7D3ePIpnxwYavf
+              href: https://api.spotify.com/v1/artists/0GQkTwFb7D3ePIpnxwYavf
+              id: 0GQkTwFb7D3ePIpnxwYavf
+              name: Done Again
+              type: artist
+              uri: spotify:artist:0GQkTwFb7D3ePIpnxwYavf
+            external_urls:
+              spotify: https://open.spotify.com/album/7vDy79mjj5VHieqwGB1zyw
+            href: https://api.spotify.com/v1/albums/7vDy79mjj5VHieqwGB1zyw
+            id: 7vDy79mjj5VHieqwGB1zyw
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e6c7693d4ac3dc8fe3a24be7
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e6c7693d4ac3dc8fe3a24be7
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e6c7693d4ac3dc8fe3a24be7
+            is_playable: true
+            name: You and I (In the Style of Eddie Rabbitt & Crystal Gayle) [Performance Track with Demonstration Vocals] - Single
+            release_date: '2012-09-19'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:7vDy79mjj5VHieqwGB1zyw
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0GQkTwFb7D3ePIpnxwYavf
+            href: https://api.spotify.com/v1/artists/0GQkTwFb7D3ePIpnxwYavf
+            id: 0GQkTwFb7D3ePIpnxwYavf
+            name: Done Again
+            type: artist
+            uri: spotify:artist:0GQkTwFb7D3ePIpnxwYavf
+          disc_number: 1
+          duration_ms: 235869
+          explicit: false
+          external_ids:
+            isrc: USK4W0709470
+          external_urls:
+            spotify: https://open.spotify.com/track/1y3NbALlmnMXtqShRueQjO
+          href: https://api.spotify.com/v1/tracks/1y3NbALlmnMXtqShRueQjO
+          id: 1y3NbALlmnMXtqShRueQjO
+          is_local: false
+          is_playable: true
+          name: You and I (In the Style of Eddie Rabbitt & Crystal Gayle) [Performance Track with Demonstration Vocals]
+          track_number: 1
+          type: track
+          uri: spotify:track:1y3NbALlmnMXtqShRueQjO
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5UloVKzUNJcjORzhhTWWiJ
+              href: https://api.spotify.com/v1/artists/5UloVKzUNJcjORzhhTWWiJ
+              id: 5UloVKzUNJcjORzhhTWWiJ
+              name: The Karaoke Channel
+              type: artist
+              uri: spotify:artist:5UloVKzUNJcjORzhhTWWiJ
+            external_urls:
+              spotify: https://open.spotify.com/album/4HPdvzh6IStGHS5bkq3uyl
+            href: https://api.spotify.com/v1/albums/4HPdvzh6IStGHS5bkq3uyl
+            id: 4HPdvzh6IStGHS5bkq3uyl
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730ca42c02187ede50a9ba8ada
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020ca42c02187ede50a9ba8ada
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510ca42c02187ede50a9ba8ada
+            is_playable: true
+            name: The Karaoke Channel Valentine's Day Songs, Vol. 7
+            release_date: '2008'
+            release_date_precision: year
+            total_tracks: 12
+            type: album
+            uri: spotify:album:4HPdvzh6IStGHS5bkq3uyl
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5UloVKzUNJcjORzhhTWWiJ
+            href: https://api.spotify.com/v1/artists/5UloVKzUNJcjORzhhTWWiJ
+            id: 5UloVKzUNJcjORzhhTWWiJ
+            name: The Karaoke Channel
+            type: artist
+            uri: spotify:artist:5UloVKzUNJcjORzhhTWWiJ
+          disc_number: 1
+          duration_ms: 236825
+          explicit: false
+          external_ids:
+            isrc: USK4W0709470
+          external_urls:
+            spotify: https://open.spotify.com/track/4HWUXw8oQOZi6qOwP8qFTV
+          href: https://api.spotify.com/v1/tracks/4HWUXw8oQOZi6qOwP8qFTV
+          id: 4HWUXw8oQOZi6qOwP8qFTV
+          is_local: false
+          is_playable: true
+          name: 'You And I - Composed Or Made Famous By: Eddie Rabbitt & Crystal Gayle, Karaoke Demonstration With Lead Vocal'
+          track_number: 6
+          type: track
+          uri: spotify:track:4HWUXw8oQOZi6qOwP8qFTV
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7jocoSCuCtpCxCI6IbP8ye
+              href: https://api.spotify.com/v1/artists/7jocoSCuCtpCxCI6IbP8ye
+              id: 7jocoSCuCtpCxCI6IbP8ye
+              name: Digital Underground
+              type: artist
+              uri: spotify:artist:7jocoSCuCtpCxCI6IbP8ye
+            external_urls:
+              spotify: https://open.spotify.com/album/6u24nyC8dhuP2DI9L2QR9w
+            href: https://api.spotify.com/v1/albums/6u24nyC8dhuP2DI9L2QR9w
+            id: 6u24nyC8dhuP2DI9L2QR9w
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c62bd129ea2b4bc1908edc48
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c62bd129ea2b4bc1908edc48
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c62bd129ea2b4bc1908edc48
+            is_playable: true
+            name: Sons of the P
+            release_date: '1991-10-15'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:6u24nyC8dhuP2DI9L2QR9w
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7jocoSCuCtpCxCI6IbP8ye
+            href: https://api.spotify.com/v1/artists/7jocoSCuCtpCxCI6IbP8ye
+            id: 7jocoSCuCtpCxCI6IbP8ye
+            name: Digital Underground
+            type: artist
+            uri: spotify:artist:7jocoSCuCtpCxCI6IbP8ye
+          disc_number: 1
+          duration_ms: 694826
+          explicit: true
+          external_ids:
+            isrc: USTB10300489
+          external_urls:
+            spotify: https://open.spotify.com/track/37oSGDtprqOWqcprhCinQE
+          href: https://api.spotify.com/v1/tracks/37oSGDtprqOWqcprhCinQE
+          id: 37oSGDtprqOWqcprhCinQE
+          is_local: false
+          is_playable: true
+          name: Good Thing We're Rappin'
+          track_number: 11
+          type: track
+          uri: spotify:track:37oSGDtprqOWqcprhCinQE
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5UloVKzUNJcjORzhhTWWiJ
+              href: https://api.spotify.com/v1/artists/5UloVKzUNJcjORzhhTWWiJ
+              id: 5UloVKzUNJcjORzhhTWWiJ
+              name: The Karaoke Channel
+              type: artist
+              uri: spotify:artist:5UloVKzUNJcjORzhhTWWiJ
+            external_urls:
+              spotify: https://open.spotify.com/album/08X1gQnp9pqqgTpmCqCFsM
+            href: https://api.spotify.com/v1/albums/08X1gQnp9pqqgTpmCqCFsM
+            id: 08X1gQnp9pqqgTpmCqCFsM
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/d2283d639d394d15b78c049f92571fcb5a6678e0
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/5116e73d63e1db6d13f5a9dcf60898c1b1b9eaf4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/580d36c329e128c7bd9da1e185a9b420142c5c3c
+            is_playable: true
+            name: The Karaoke Channel - Ultimate Karaoke Duets Vol. 3 Classic Country
+            release_date: '2009-12-10'
+            release_date_precision: day
+            total_tracks: 32
+            type: album
+            uri: spotify:album:08X1gQnp9pqqgTpmCqCFsM
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5UloVKzUNJcjORzhhTWWiJ
+            href: https://api.spotify.com/v1/artists/5UloVKzUNJcjORzhhTWWiJ
+            id: 5UloVKzUNJcjORzhhTWWiJ
+            name: The Karaoke Channel
+            type: artist
+            uri: spotify:artist:5UloVKzUNJcjORzhhTWWiJ
+          disc_number: 1
+          duration_ms: 236825
+          explicit: false
+          external_ids:
+            isrc: USK4W0709470
+          external_urls:
+            spotify: https://open.spotify.com/track/529JTB5TttnnESl6RsesAA
+          href: https://api.spotify.com/v1/tracks/529JTB5TttnnESl6RsesAA
+          id: 529JTB5TttnnESl6RsesAA
+          is_local: false
+          is_playable: true
+          name: You And I (Karaoke Demonstration With Lead Vocal - In The Style Of Eddie Rabbitt/Crystal Gayle)
+          track_number: 23
+          type: track
+          uri: spotify:track:529JTB5TttnnESl6RsesAA
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/05YVYeV4HxYp5rrWalvuE1
+              href: https://api.spotify.com/v1/artists/05YVYeV4HxYp5rrWalvuE1
+              id: 05YVYeV4HxYp5rrWalvuE1
+              name: Grover Washington, Jr.
+              type: artist
+              uri: spotify:artist:05YVYeV4HxYp5rrWalvuE1
+            external_urls:
+              spotify: https://open.spotify.com/album/3XFcAhdCrCg7L74OPd26Hf
+            href: https://api.spotify.com/v1/albums/3XFcAhdCrCg7L74OPd26Hf
+            id: 3XFcAhdCrCg7L74OPd26Hf
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736c118f876cc80de90736270b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026c118f876cc80de90736270b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516c118f876cc80de90736270b
+            is_playable: true
+            name: 'In the Name of Love: The Elektra Recordings 1979-1984'
+            release_date: '2022-01-14'
+            release_date_precision: day
+            total_tracks: 55
+            type: album
+            uri: spotify:album:3XFcAhdCrCg7L74OPd26Hf
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/05YVYeV4HxYp5rrWalvuE1
+            href: https://api.spotify.com/v1/artists/05YVYeV4HxYp5rrWalvuE1
+            id: 05YVYeV4HxYp5rrWalvuE1
+            name: Grover Washington, Jr.
+            type: artist
+            uri: spotify:artist:05YVYeV4HxYp5rrWalvuE1
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1ThoqLcyIYvZn7iWbj8fsj
+            href: https://api.spotify.com/v1/artists/1ThoqLcyIYvZn7iWbj8fsj
+            id: 1ThoqLcyIYvZn7iWbj8fsj
+            name: Bill Withers
+            type: artist
+            uri: spotify:artist:1ThoqLcyIYvZn7iWbj8fsj
+          disc_number: 1
+          duration_ms: 237106
+          explicit: false
+          external_ids:
+            isrc: USEE19901162
+          external_urls:
+            spotify: https://open.spotify.com/track/4C426PqeHP8XqHU5mQIAKS
+          href: https://api.spotify.com/v1/tracks/4C426PqeHP8XqHU5mQIAKS
+          id: 4C426PqeHP8XqHU5mQIAKS
+          is_local: false
+          is_playable: true
+          name: Just the Two of Us
+          track_number: 14
+          type: track
+          uri: spotify:track:4C426PqeHP8XqHU5mQIAKS
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg
+              href: https://api.spotify.com/v1/artists/2YZyLoL8N0Wb9xBt1NhZWg
+              id: 2YZyLoL8N0Wb9xBt1NhZWg
+              name: Kendrick Lamar
+              type: artist
+              uri: spotify:artist:2YZyLoL8N0Wb9xBt1NhZWg
+            external_urls:
+              spotify: https://open.spotify.com/album/5XClh485CRBIIKaNXWWt7Z
+            href: https://api.spotify.com/v1/albums/5XClh485CRBIIKaNXWWt7Z
+            id: 5XClh485CRBIIKaNXWWt7Z
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27389877ffdd584dc9b7168044b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0289877ffdd584dc9b7168044b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485189877ffdd584dc9b7168044b
+            is_playable: true
+            name: The Heart Part 5
+            release_date: '2022-05-08'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:5XClh485CRBIIKaNXWWt7Z
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg
+            href: https://api.spotify.com/v1/artists/2YZyLoL8N0Wb9xBt1NhZWg
+            id: 2YZyLoL8N0Wb9xBt1NhZWg
+            name: Kendrick Lamar
+            type: artist
+            uri: spotify:artist:2YZyLoL8N0Wb9xBt1NhZWg
+          disc_number: 1
+          duration_ms: 332228
+          explicit: true
+          external_ids:
+            isrc: USUM72208318
+          external_urls:
+            spotify: https://open.spotify.com/track/5MMW4CZsZiZt2iuqAXzzWC
+          href: https://api.spotify.com/v1/tracks/5MMW4CZsZiZt2iuqAXzzWC
+          id: 5MMW4CZsZiZt2iuqAXzzWC
+          is_local: false
+          is_playable: true
+          name: The Heart Part 5
+          track_number: 1
+          type: track
+          uri: spotify:track:5MMW4CZsZiZt2iuqAXzzWC
+    isrc:

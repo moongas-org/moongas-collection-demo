@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: ff2bdf34-cbd4-494d-8984-8b58513c3536
       recordings:
-      - "2e146a3f-3772-44e9-8981-1044ce4d3e3a"
+      - 2e146a3f-3772-44e9-8981-1044ce4d3e3a
       score: 0.9899789
     status: ok
   path: /data/Music/Tommy Guerrero/Lifeboats and Follies [2011]/03 - March Of The Masses.mp3
@@ -37,3 +37,78 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2009'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6JYadTeL037KiHFYSD2Anf
+    trackId: 6JYadTeL037KiHFYSD2Anf
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22March%20Of%20The%20Masses%22%20artist%3A%22Tommy%20Guerrero%22%20album%3A%22Lifeboats%20and%20Follies%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5qnkHpjyS6CUxH1UUy82B7
+              href: https://api.spotify.com/v1/artists/5qnkHpjyS6CUxH1UUy82B7
+              id: 5qnkHpjyS6CUxH1UUy82B7
+              name: Tommy Guerrero
+              type: artist
+              uri: spotify:artist:5qnkHpjyS6CUxH1UUy82B7
+            external_urls:
+              spotify: https://open.spotify.com/album/12uhBbOssyUZtoLrSSb5cO
+            href: https://api.spotify.com/v1/albums/12uhBbOssyUZtoLrSSb5cO
+            id: 12uhBbOssyUZtoLrSSb5cO
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736ec3152b11940641bae15f17
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026ec3152b11940641bae15f17
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516ec3152b11940641bae15f17
+            is_playable: true
+            name: Lifeboats and Follies
+            release_date: '2011-01-01'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:12uhBbOssyUZtoLrSSb5cO
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5qnkHpjyS6CUxH1UUy82B7
+            href: https://api.spotify.com/v1/artists/5qnkHpjyS6CUxH1UUy82B7
+            id: 5qnkHpjyS6CUxH1UUy82B7
+            name: Tommy Guerrero
+            type: artist
+            uri: spotify:artist:5qnkHpjyS6CUxH1UUy82B7
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5zVD7xuW4ChyJtLi12ySXa
+            href: https://api.spotify.com/v1/artists/5zVD7xuW4ChyJtLi12ySXa
+            id: 5zVD7xuW4ChyJtLi12ySXa
+            name: Marc Capelle
+            type: artist
+            uri: spotify:artist:5zVD7xuW4ChyJtLi12ySXa
+          disc_number: 1
+          duration_ms: 183093
+          explicit: false
+          external_ids:
+            isrc: US75M1101763
+          external_urls:
+            spotify: https://open.spotify.com/track/6JYadTeL037KiHFYSD2Anf
+          href: https://api.spotify.com/v1/tracks/6JYadTeL037KiHFYSD2Anf
+          id: 6JYadTeL037KiHFYSD2Anf
+          is_local: false
+          is_playable: true
+          name: March Of The Masses
+          track_number: 3
+          type: track
+          uri: spotify:track:6JYadTeL037KiHFYSD2Anf
+    isrc:

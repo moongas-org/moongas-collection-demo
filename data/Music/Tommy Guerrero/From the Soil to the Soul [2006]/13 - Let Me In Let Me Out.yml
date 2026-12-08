@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 7924ce72-336f-4750-80ae-092570badb2b
       recordings:
-      - "c9d61761-2f8d-4dd8-9526-083aaa762e6e"
+      - c9d61761-2f8d-4dd8-9526-083aaa762e6e
       score: 0.9860891
     status: ok
   path: /data/Music/Tommy Guerrero/From the Soil to the Soul [2006]/13 - Let Me In Let Me Out.mp3
@@ -37,3 +37,78 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: 2006-10
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6i0AktixrIUh1NT17YwvaE
+    trackId: 6i0AktixrIUh1NT17YwvaE
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Let%20Me%20In%20Let%20Me%20Out%22%20artist%3A%22Tommy%20Guerrero%22%20album%3A%22From%20the%20Soil%20to%20the%20Soul%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5qnkHpjyS6CUxH1UUy82B7
+              href: https://api.spotify.com/v1/artists/5qnkHpjyS6CUxH1UUy82B7
+              id: 5qnkHpjyS6CUxH1UUy82B7
+              name: Tommy Guerrero
+              type: artist
+              uri: spotify:artist:5qnkHpjyS6CUxH1UUy82B7
+            external_urls:
+              spotify: https://open.spotify.com/album/01zqnR8BBnXMzlNrv58a2k
+            href: https://api.spotify.com/v1/albums/01zqnR8BBnXMzlNrv58a2k
+            id: 01zqnR8BBnXMzlNrv58a2k
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738973eb71b2720e7590016bfd
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028973eb71b2720e7590016bfd
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518973eb71b2720e7590016bfd
+            is_playable: true
+            name: From the Soil to the Soul
+            release_date: '2006'
+            release_date_precision: year
+            total_tracks: 14
+            type: album
+            uri: spotify:album:01zqnR8BBnXMzlNrv58a2k
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5qnkHpjyS6CUxH1UUy82B7
+            href: https://api.spotify.com/v1/artists/5qnkHpjyS6CUxH1UUy82B7
+            id: 5qnkHpjyS6CUxH1UUy82B7
+            name: Tommy Guerrero
+            type: artist
+            uri: spotify:artist:5qnkHpjyS6CUxH1UUy82B7
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3X3DHASP1G1waqVoEDWMHr
+            href: https://api.spotify.com/v1/artists/3X3DHASP1G1waqVoEDWMHr
+            id: 3X3DHASP1G1waqVoEDWMHr
+            name: Lyrics Born
+            type: artist
+            uri: spotify:artist:3X3DHASP1G1waqVoEDWMHr
+          disc_number: 1
+          duration_ms: 161160
+          explicit: true
+          external_ids:
+            isrc: US75M1101753
+          external_urls:
+            spotify: https://open.spotify.com/track/6i0AktixrIUh1NT17YwvaE
+          href: https://api.spotify.com/v1/tracks/6i0AktixrIUh1NT17YwvaE
+          id: 6i0AktixrIUh1NT17YwvaE
+          is_local: false
+          is_playable: true
+          name: Let Me In Let Me Out
+          track_number: 13
+          type: track
+          uri: spotify:track:6i0AktixrIUh1NT17YwvaE
+    isrc:

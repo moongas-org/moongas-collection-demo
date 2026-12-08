@@ -41,3 +41,125 @@ trackIdData:
       - GBCCS1000197
       - GBCCS1400224
       - GBCCS1000170
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/53ywCv41nNhWqpMJfrfD2c
+    trackId: 53ywCv41nNhWqpMJfrfD2c
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBCCS1000197&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB
+              href: https://api.spotify.com/v1/artists/4STHEaNw4mPZ2tzheohgXB
+              id: 4STHEaNw4mPZ2tzheohgXB
+              name: Paul McCartney
+              type: artist
+              uri: spotify:artist:4STHEaNw4mPZ2tzheohgXB
+            external_urls:
+              spotify: https://open.spotify.com/album/5rxvNpqTBWZz9JKzctabww
+            href: https://api.spotify.com/v1/albums/5rxvNpqTBWZz9JKzctabww
+            id: 5rxvNpqTBWZz9JKzctabww
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273fcf6a25733a4a023f6022b4e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02fcf6a25733a4a023f6022b4e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851fcf6a25733a4a023f6022b4e
+            is_playable: true
+            name: McCartney II (Archive Edition)
+            release_date: '1980-05-16'
+            release_date_precision: day
+            total_tracks: 27
+            type: album
+            uri: spotify:album:5rxvNpqTBWZz9JKzctabww
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB
+            href: https://api.spotify.com/v1/artists/4STHEaNw4mPZ2tzheohgXB
+            id: 4STHEaNw4mPZ2tzheohgXB
+            name: Paul McCartney
+            type: artist
+            uri: spotify:artist:4STHEaNw4mPZ2tzheohgXB
+          disc_number: 1
+          duration_ms: 205546
+          explicit: false
+          external_ids:
+            isrc: GBCCS1000197
+          external_urls:
+            spotify: https://open.spotify.com/track/53ywCv41nNhWqpMJfrfD2c
+          href: https://api.spotify.com/v1/tracks/53ywCv41nNhWqpMJfrfD2c
+          id: 53ywCv41nNhWqpMJfrfD2c
+          is_local: false
+          is_playable: true
+          name: Summer's Day Song - Remastered 2011
+          track_number: 7
+          type: track
+          uri: spotify:track:53ywCv41nNhWqpMJfrfD2c
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB
+              href: https://api.spotify.com/v1/artists/4STHEaNw4mPZ2tzheohgXB
+              id: 4STHEaNw4mPZ2tzheohgXB
+              name: Paul McCartney
+              type: artist
+              uri: spotify:artist:4STHEaNw4mPZ2tzheohgXB
+            external_urls:
+              spotify: https://open.spotify.com/album/48rypPDKdKiusMXKaYcEGV
+            href: https://api.spotify.com/v1/albums/48rypPDKdKiusMXKaYcEGV
+            id: 48rypPDKdKiusMXKaYcEGV
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733cef016d13d82873d45af84a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023cef016d13d82873d45af84a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513cef016d13d82873d45af84a
+            is_playable: true
+            name: McCartney II (Special Edition)
+            release_date: '1980-05-16'
+            release_date_precision: day
+            total_tracks: 19
+            type: album
+            uri: spotify:album:48rypPDKdKiusMXKaYcEGV
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB
+            href: https://api.spotify.com/v1/artists/4STHEaNw4mPZ2tzheohgXB
+            id: 4STHEaNw4mPZ2tzheohgXB
+            name: Paul McCartney
+            type: artist
+            uri: spotify:artist:4STHEaNw4mPZ2tzheohgXB
+          disc_number: 1
+          duration_ms: 205546
+          explicit: false
+          external_ids:
+            isrc: GBCCS1000197
+          external_urls:
+            spotify: https://open.spotify.com/track/2lH0ec2c65QExPsggOQqci
+          href: https://api.spotify.com/v1/tracks/2lH0ec2c65QExPsggOQqci
+          id: 2lH0ec2c65QExPsggOQqci
+          is_local: false
+          is_playable: true
+          name: Summer's Day Song - Remastered 2011
+          track_number: 7
+          type: track
+          uri: spotify:track:2lH0ec2c65QExPsggOQqci
+    isrc: GBCCS1000197

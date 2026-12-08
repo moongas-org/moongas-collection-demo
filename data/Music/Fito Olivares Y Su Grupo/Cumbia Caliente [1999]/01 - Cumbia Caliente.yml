@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 171ec78f-48d2-4132-ae45-61558b0dfc74
       recordings:
-      - "0389afcc-db03-4ac9-a733-9f608424139e"
-      - "36d9cf97-db18-4d7b-b8a8-573890dd8c74"
+      - 0389afcc-db03-4ac9-a733-9f608424139e
+      - 36d9cf97-db18-4d7b-b8a8-573890dd8c74
       score: 0.9541139
     status: ok
   path: /data/Music/Fito Olivares Y Su Grupo/Cumbia Caliente [1999]/01 - Cumbia Caliente.mp3
@@ -45,3 +45,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2012-11-13'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6Jsgvr5U97pEyjlRXSlRRN
+    trackId: 6Jsgvr5U97pEyjlRXSlRRN
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Cumbia%20Caliente%22%20artist%3A%22Fito%20Olivares%20Y%20Su%20Grupo%22%20album%3A%22Cumbia%20Caliente%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3qkJhpRpbTwDwga8CPMQ3o
+              href: https://api.spotify.com/v1/artists/3qkJhpRpbTwDwga8CPMQ3o
+              id: 3qkJhpRpbTwDwga8CPMQ3o
+              name: Fito Olivares Y La Pura Sabrosura
+              type: artist
+              uri: spotify:artist:3qkJhpRpbTwDwga8CPMQ3o
+            external_urls:
+              spotify: https://open.spotify.com/album/6CeCojZiFmI0WCPwb2pJpW
+            href: https://api.spotify.com/v1/albums/6CeCojZiFmI0WCPwb2pJpW
+            id: 6CeCojZiFmI0WCPwb2pJpW
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738b5309bc4f3889b617bdf655
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028b5309bc4f3889b617bdf655
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518b5309bc4f3889b617bdf655
+            is_playable: true
+            name: Cumbia Caliente
+            release_date: '1999-11-24'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:6CeCojZiFmI0WCPwb2pJpW
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3qkJhpRpbTwDwga8CPMQ3o
+            href: https://api.spotify.com/v1/artists/3qkJhpRpbTwDwga8CPMQ3o
+            id: 3qkJhpRpbTwDwga8CPMQ3o
+            name: Fito Olivares Y La Pura Sabrosura
+            type: artist
+            uri: spotify:artist:3qkJhpRpbTwDwga8CPMQ3o
+          disc_number: 1
+          duration_ms: 189240
+          explicit: false
+          external_ids:
+            isrc: USJ3V2460558
+          external_urls:
+            spotify: https://open.spotify.com/track/6Jsgvr5U97pEyjlRXSlRRN
+          href: https://api.spotify.com/v1/tracks/6Jsgvr5U97pEyjlRXSlRRN
+          id: 6Jsgvr5U97pEyjlRXSlRRN
+          is_local: false
+          is_playable: true
+          name: Cumbia Caliente
+          track_number: 1
+          type: track
+          uri: spotify:track:6Jsgvr5U97pEyjlRXSlRRN
+    isrc:

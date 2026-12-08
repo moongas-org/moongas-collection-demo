@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 5c158924-4594-46ef-acc7-a11ebc01d8ae
       recordings:
-      - "b79ddd84-4c59-4d80-b1e0-ba2ae3d22bb6"
+      - b79ddd84-4c59-4d80-b1e0-ba2ae3d22bb6
       score: 0.97072786
     status: ok
   path: /data/Music/Sonic Youth/Daydream Nation [1988]/27 - Teen Age Riot (Live).mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: 'live, 1989-03-26: Paradiso, Amsterdam, Netherlands'
       firstReleaseDate: '2007-06-12'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2kmKrPOcHC0mDRa4UNHEeA
+    trackId: 2kmKrPOcHC0mDRa4UNHEeA
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Teen%20Age%20Riot%20%28Live%29%22%20artist%3A%22Sonic%20Youth%22%20album%3A%22Daydream%20Nation%20%28Deluxe%20Edition%29%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6
+              href: https://api.spotify.com/v1/artists/5UqTO8smerMvxHYA5xsXb6
+              id: 5UqTO8smerMvxHYA5xsXb6
+              name: Sonic Youth
+              type: artist
+              uri: spotify:artist:5UqTO8smerMvxHYA5xsXb6
+            external_urls:
+              spotify: https://open.spotify.com/album/23O4F21GDWiGd33tFN3ZgI
+            href: https://api.spotify.com/v1/albums/23O4F21GDWiGd33tFN3ZgI
+            id: 23O4F21GDWiGd33tFN3ZgI
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27320f51363b9e2cbd207f158ba
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0220f51363b9e2cbd207f158ba
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485120f51363b9e2cbd207f158ba
+            is_playable: true
+            name: Daydream Nation (Deluxe Edition)
+            release_date: '1988-10-04'
+            release_date_precision: day
+            total_tracks: 34
+            type: album
+            uri: spotify:album:23O4F21GDWiGd33tFN3ZgI
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5UqTO8smerMvxHYA5xsXb6
+            href: https://api.spotify.com/v1/artists/5UqTO8smerMvxHYA5xsXb6
+            id: 5UqTO8smerMvxHYA5xsXb6
+            name: Sonic Youth
+            type: artist
+            uri: spotify:artist:5UqTO8smerMvxHYA5xsXb6
+          disc_number: 1
+          duration_ms: 278200
+          explicit: false
+          external_ids:
+            isrc: USUM70737348
+          external_urls:
+            spotify: https://open.spotify.com/track/2kmKrPOcHC0mDRa4UNHEeA
+          href: https://api.spotify.com/v1/tracks/2kmKrPOcHC0mDRa4UNHEeA
+          id: 2kmKrPOcHC0mDRa4UNHEeA
+          is_local: false
+          is_playable: true
+          name: Teen Age Riot (Live)
+          track_number: 27
+          type: track
+          uri: spotify:track:2kmKrPOcHC0mDRa4UNHEeA
+    isrc:

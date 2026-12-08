@@ -13,12 +13,12 @@ mediaFileData:
     results:
     - id: 05dacef1-ac79-4b57-8f97-00de447544b2
       recordings:
-      - "b7b6d4e7-e6fa-4c5b-b0e5-8444d03edf37"
+      - b7b6d4e7-e6fa-4c5b-b0e5-8444d03edf37
       score: 0.9992748
     - id: 37e8087f-cd37-4402-8bac-084b3faac87e
       recordings:
-      - "139583d6-e19a-44a4-9c62-b87ad718bb37"
-      - "b7b6d4e7-e6fa-4c5b-b0e5-8444d03edf37"
+      - 139583d6-e19a-44a4-9c62-b87ad718bb37
+      - b7b6d4e7-e6fa-4c5b-b0e5-8444d03edf37
       score: 0.79684204
     status: ok
   path: /data/Music/Joomanji/Manj [2013]/Manj - 13 Around The World (Instrumental).mp3
@@ -49,3 +49,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2013-01-22'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4RQUWpxULAwx3o2g2prhqS
+    trackId: 4RQUWpxULAwx3o2g2prhqS
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Around%20The%20World%20%28Instrumental%29%22%20artist%3A%22Joomanji%22%20album%3A%22Manj%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1TGyEDXHDYwHNB012Otfhj
+              href: https://api.spotify.com/v1/artists/1TGyEDXHDYwHNB012Otfhj
+              id: 1TGyEDXHDYwHNB012Otfhj
+              name: Joomanji
+              type: artist
+              uri: spotify:artist:1TGyEDXHDYwHNB012Otfhj
+            external_urls:
+              spotify: https://open.spotify.com/album/7CXt8JYtClt3A50E11lfAf
+            href: https://api.spotify.com/v1/albums/7CXt8JYtClt3A50E11lfAf
+            id: 7CXt8JYtClt3A50E11lfAf
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b6d7228a704388ea1bdda26c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b6d7228a704388ea1bdda26c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b6d7228a704388ea1bdda26c
+            is_playable: true
+            name: Manj (Instrumentals)
+            release_date: '2026-01-16'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:7CXt8JYtClt3A50E11lfAf
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1TGyEDXHDYwHNB012Otfhj
+            href: https://api.spotify.com/v1/artists/1TGyEDXHDYwHNB012Otfhj
+            id: 1TGyEDXHDYwHNB012Otfhj
+            name: Joomanji
+            type: artist
+            uri: spotify:artist:1TGyEDXHDYwHNB012Otfhj
+          disc_number: 1
+          duration_ms: 252276
+          explicit: false
+          external_ids:
+            isrc: QT65W2628072
+          external_urls:
+            spotify: https://open.spotify.com/track/4RQUWpxULAwx3o2g2prhqS
+          href: https://api.spotify.com/v1/tracks/4RQUWpxULAwx3o2g2prhqS
+          id: 4RQUWpxULAwx3o2g2prhqS
+          is_local: false
+          is_playable: true
+          name: Around The World (Instrumental)
+          track_number: 5
+          type: track
+          uri: spotify:track:4RQUWpxULAwx3o2g2prhqS
+    isrc:

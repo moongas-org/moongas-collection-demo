@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 433d9388-3541-4fb9-a12f-ea82e46f273c
       recordings:
-      - "db300081-a933-421b-9feb-17370f749594"
+      - db300081-a933-421b-9feb-17370f749594
       score: 0.979793
     status: ok
   path: /data/Music/Max Romeo/War Ina Babylon [1976]/Chase The Devil.mp3
@@ -37,3 +37,78 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2008-03-03'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6KGggJ08SRmMuJojRYM4Lv
+    trackId: 6KGggJ08SRmMuJojRYM4Lv
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Chase%20The%20Devil%22%20artist%3A%22Max%20Romeo%22%20album%3A%22War%20Ina%20Babylon%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1oqbNeqtKSD6AytDl6mHh0
+              href: https://api.spotify.com/v1/artists/1oqbNeqtKSD6AytDl6mHh0
+              id: 1oqbNeqtKSD6AytDl6mHh0
+              name: Max Romeo & The Upsetters
+              type: artist
+              uri: spotify:artist:1oqbNeqtKSD6AytDl6mHh0
+            external_urls:
+              spotify: https://open.spotify.com/album/7xlWX3qBfCI68LjswqlBH6
+            href: https://api.spotify.com/v1/albums/7xlWX3qBfCI68LjswqlBH6
+            id: 7xlWX3qBfCI68LjswqlBH6
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27300a00a66166f127f716c52d1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0200a00a66166f127f716c52d1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485100a00a66166f127f716c52d1
+            is_playable: true
+            name: War Ina Babylon (Expanded Edition)
+            release_date: '1976-01-01'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:7xlWX3qBfCI68LjswqlBH6
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/45QpZznbXYo3nWy0TIhvgv
+            href: https://api.spotify.com/v1/artists/45QpZznbXYo3nWy0TIhvgv
+            id: 45QpZznbXYo3nWy0TIhvgv
+            name: Max Romeo
+            type: artist
+            uri: spotify:artist:45QpZznbXYo3nWy0TIhvgv
+          - external_urls:
+              spotify: https://open.spotify.com/artist/12CNljuN6DW9e5x61FS03b
+            href: https://api.spotify.com/v1/artists/12CNljuN6DW9e5x61FS03b
+            id: 12CNljuN6DW9e5x61FS03b
+            name: The Upsetters
+            type: artist
+            uri: spotify:artist:12CNljuN6DW9e5x61FS03b
+          disc_number: 1
+          duration_ms: 206306
+          explicit: false
+          external_ids:
+            isrc: USIR27600022
+          external_urls:
+            spotify: https://open.spotify.com/track/6KGggJ08SRmMuJojRYM4Lv
+          href: https://api.spotify.com/v1/tracks/6KGggJ08SRmMuJojRYM4Lv
+          id: 6KGggJ08SRmMuJojRYM4Lv
+          is_local: false
+          is_playable: true
+          name: Chase The Devil
+          track_number: 3
+          type: track
+          uri: spotify:track:6KGggJ08SRmMuJojRYM4Lv
+    isrc:

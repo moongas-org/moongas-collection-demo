@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 908453ce-6e96-4ed0-a755-954067bfa9fa
       recordings:
-      - "38408874-1f6e-42f9-bd07-aa9a8f38e49d"
-      - "8a90e243-7cdd-4168-a0d1-eb4a32b009ce"
+      - 38408874-1f6e-42f9-bd07-aa9a8f38e49d
+      - 8a90e243-7cdd-4168-a0d1-eb4a32b009ce
       score: 0.9734746
     status: ok
   path: /data/Music/Pavement/Slanted and Enchanted[1992]/22 Box Elder.mp3
@@ -45,3 +45,125 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2002-10-22'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4KDPRGUnpaLhEUBSril3VV
+    trackId: 4KDPRGUnpaLhEUBSril3VV
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Box%20Elder%20%5BLive%5D%22%20artist%3A%22Pavement%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3inCNiUr4R6XQ3W43s9Aqi
+              href: https://api.spotify.com/v1/artists/3inCNiUr4R6XQ3W43s9Aqi
+              id: 3inCNiUr4R6XQ3W43s9Aqi
+              name: Pavement
+              type: artist
+              uri: spotify:artist:3inCNiUr4R6XQ3W43s9Aqi
+            external_urls:
+              spotify: https://open.spotify.com/album/4qV3ueP3Bau6i4kdWQZm2U
+            href: https://api.spotify.com/v1/albums/4qV3ueP3Bau6i4kdWQZm2U
+            id: 4qV3ueP3Bau6i4kdWQZm2U
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ef23abc106b6c87fdb61902c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ef23abc106b6c87fdb61902c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ef23abc106b6c87fdb61902c
+            is_playable: true
+            name: 'Slanted & Enchanted: Luxe & Reduxe'
+            release_date: '2002-10-22'
+            release_date_precision: day
+            total_tracks: 48
+            type: album
+            uri: spotify:album:4qV3ueP3Bau6i4kdWQZm2U
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3inCNiUr4R6XQ3W43s9Aqi
+            href: https://api.spotify.com/v1/artists/3inCNiUr4R6XQ3W43s9Aqi
+            id: 3inCNiUr4R6XQ3W43s9Aqi
+            name: Pavement
+            type: artist
+            uri: spotify:artist:3inCNiUr4R6XQ3W43s9Aqi
+          disc_number: 2
+          duration_ms: 164666
+          explicit: true
+          external_ids:
+            isrc: USMTD0255746
+          external_urls:
+            spotify: https://open.spotify.com/track/4KDPRGUnpaLhEUBSril3VV
+          href: https://api.spotify.com/v1/tracks/4KDPRGUnpaLhEUBSril3VV
+          id: 4KDPRGUnpaLhEUBSril3VV
+          is_local: false
+          is_playable: true
+          name: Box Elder - Live Brixton Academy, London, December 14, 1992
+          track_number: 22
+          type: track
+          uri: spotify:track:4KDPRGUnpaLhEUBSril3VV
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3inCNiUr4R6XQ3W43s9Aqi
+              href: https://api.spotify.com/v1/artists/3inCNiUr4R6XQ3W43s9Aqi
+              id: 3inCNiUr4R6XQ3W43s9Aqi
+              name: Pavement
+              type: artist
+              uri: spotify:artist:3inCNiUr4R6XQ3W43s9Aqi
+            external_urls:
+              spotify: https://open.spotify.com/album/61v8cmSY8KdNa2aOB9e4v6
+            href: https://api.spotify.com/v1/albums/61v8cmSY8KdNa2aOB9e4v6
+            id: 61v8cmSY8KdNa2aOB9e4v6
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273374fdaf3dfc7d73f60e34a66
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02374fdaf3dfc7d73f60e34a66
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851374fdaf3dfc7d73f60e34a66
+            is_playable: true
+            name: Wowee Zowee (Sordid Sentinels Edition)
+            release_date: '2006-11-07'
+            release_date_precision: day
+            total_tracks: 50
+            type: album
+            uri: spotify:album:61v8cmSY8KdNa2aOB9e4v6
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3inCNiUr4R6XQ3W43s9Aqi
+            href: https://api.spotify.com/v1/artists/3inCNiUr4R6XQ3W43s9Aqi
+            id: 3inCNiUr4R6XQ3W43s9Aqi
+            name: Pavement
+            type: artist
+            uri: spotify:artist:3inCNiUr4R6XQ3W43s9Aqi
+          disc_number: 2
+          duration_ms: 316266
+          explicit: true
+          external_ids:
+            isrc: USMTD0672243
+          external_urls:
+            spotify: https://open.spotify.com/track/4AjVzWKskM8HuqSLzpijsj
+          href: https://api.spotify.com/v1/tracks/4AjVzWKskM8HuqSLzpijsj
+          id: 4AjVzWKskM8HuqSLzpijsj
+          is_local: false
+          is_playable: true
+          name: Box Elder - Live, Wireless JJJ Radio, Australia, July 7, 1994
+          track_number: 18
+          type: track
+          uri: spotify:track:4AjVzWKskM8HuqSLzpijsj
+    isrc:

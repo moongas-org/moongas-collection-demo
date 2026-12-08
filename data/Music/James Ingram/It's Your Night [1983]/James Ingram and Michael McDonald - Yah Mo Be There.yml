@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 1f824626-cf5e-4478-84e1-dda726bcebae
       recordings:
-      - "9671e43c-c0f2-486b-90dc-d8b6119273c0"
-      - "ad526097-c39e-4f54-9816-477c7cc4b2dd"
+      - 9671e43c-c0f2-486b-90dc-d8b6119273c0
+      - ad526097-c39e-4f54-9816-477c7cc4b2dd
       score: 0.9860891
     status: ok
   path: /data/Music/James Ingram/It's Your Night [1983]/James Ingram and Michael McDonald - Yah Mo Be There.mp3
@@ -45,3 +45,78 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1983-03-11'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0hzReFC6uRuueTm2EsxIAg
+    trackId: 0hzReFC6uRuueTm2EsxIAg
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Yah%20Mo%20Be%20There%22%20artist%3A%22James%20Ingram%22%20album%3A%22It%27s%20Your%20Night%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5bTTx0CRvZj1kRJwUsWWYo
+              href: https://api.spotify.com/v1/artists/5bTTx0CRvZj1kRJwUsWWYo
+              id: 5bTTx0CRvZj1kRJwUsWWYo
+              name: James Ingram
+              type: artist
+              uri: spotify:artist:5bTTx0CRvZj1kRJwUsWWYo
+            external_urls:
+              spotify: https://open.spotify.com/album/7C8FyMMZfduRC297kObq0B
+            href: https://api.spotify.com/v1/albums/7C8FyMMZfduRC297kObq0B
+            id: 7C8FyMMZfduRC297kObq0B
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27319ae76c6a26be8904784e0d4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0219ae76c6a26be8904784e0d4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485119ae76c6a26be8904784e0d4
+            is_playable: true
+            name: It's Your Night
+            release_date: '1983-01-01'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:7C8FyMMZfduRC297kObq0B
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5bTTx0CRvZj1kRJwUsWWYo
+            href: https://api.spotify.com/v1/artists/5bTTx0CRvZj1kRJwUsWWYo
+            id: 5bTTx0CRvZj1kRJwUsWWYo
+            name: James Ingram
+            type: artist
+            uri: spotify:artist:5bTTx0CRvZj1kRJwUsWWYo
+          - external_urls:
+              spotify: https://open.spotify.com/artist/24hJWbo98sH84tb0nkeaqy
+            href: https://api.spotify.com/v1/artists/24hJWbo98sH84tb0nkeaqy
+            id: 24hJWbo98sH84tb0nkeaqy
+            name: Michael McDonald
+            type: artist
+            uri: spotify:artist:24hJWbo98sH84tb0nkeaqy
+          disc_number: 1
+          duration_ms: 279413
+          explicit: false
+          external_ids:
+            isrc: USQW10200017
+          external_urls:
+            spotify: https://open.spotify.com/track/0hzReFC6uRuueTm2EsxIAg
+          href: https://api.spotify.com/v1/tracks/0hzReFC6uRuueTm2EsxIAg
+          id: 0hzReFC6uRuueTm2EsxIAg
+          is_local: false
+          is_playable: true
+          name: Yah Mo B There
+          track_number: 2
+          type: track
+          uri: spotify:track:0hzReFC6uRuueTm2EsxIAg
+    isrc:

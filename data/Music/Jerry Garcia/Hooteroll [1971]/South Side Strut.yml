@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: aaa753ce-65fc-4cf1-a159-2aa1b8fc4ab8
       recordings:
-      - "7a39d29f-7394-4bef-8249-87cfa909e575"
-      - "a150f303-51e6-4594-a45b-e55bbc0640b7"
+      - 7a39d29f-7394-4bef-8249-87cfa909e575
+      - a150f303-51e6-4594-a45b-e55bbc0640b7
       score: 0.97652954
     - id: 568265f5-227c-44e0-bfe6-d4b6e2636bae
       recordings: []
@@ -48,3 +48,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1970'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5EYwvVG7VJwLIFzECFLhQy
+    trackId: 5EYwvVG7VJwLIFzECFLhQy
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22South%20Side%20Strut%22%20artist%3A%22Jerry%20Garcia%2C%20Howard%20Wales%22%20album%3A%22Hooteroll%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3QDaXfnxfQqqJQK5lSdjLN
+              href: https://api.spotify.com/v1/artists/3QDaXfnxfQqqJQK5lSdjLN
+              id: 3QDaXfnxfQqqJQK5lSdjLN
+              name: Jerry Garcia
+              type: artist
+              uri: spotify:artist:3QDaXfnxfQqqJQK5lSdjLN
+            external_urls:
+              spotify: https://open.spotify.com/album/3XG0hhvtNy62h0DUalZlNw
+            href: https://api.spotify.com/v1/albums/3XG0hhvtNy62h0DUalZlNw
+            id: 3XG0hhvtNy62h0DUalZlNw
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27340c441fe61bb7db5bfe37377
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0240c441fe61bb7db5bfe37377
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485140c441fe61bb7db5bfe37377
+            is_playable: true
+            name: Hooteroll? +2
+            release_date: '1972'
+            release_date_precision: year
+            total_tracks: 11
+            type: album
+            uri: spotify:album:3XG0hhvtNy62h0DUalZlNw
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7vaAHbgQaCmodSjv9r1mUQ
+            href: https://api.spotify.com/v1/artists/7vaAHbgQaCmodSjv9r1mUQ
+            id: 7vaAHbgQaCmodSjv9r1mUQ
+            name: Jerry Garcia & Howard Wales
+            type: artist
+            uri: spotify:artist:7vaAHbgQaCmodSjv9r1mUQ
+          disc_number: 1
+          duration_ms: 344398
+          explicit: false
+          external_ids:
+            isrc: USY251977685
+          external_urls:
+            spotify: https://open.spotify.com/track/5EYwvVG7VJwLIFzECFLhQy
+          href: https://api.spotify.com/v1/tracks/5EYwvVG7VJwLIFzECFLhQy
+          id: 5EYwvVG7VJwLIFzECFLhQy
+          is_local: false
+          is_playable: true
+          name: South Side Strut
+          track_number: 3
+          type: track
+          uri: spotify:track:5EYwvVG7VJwLIFzECFLhQy
+    isrc:

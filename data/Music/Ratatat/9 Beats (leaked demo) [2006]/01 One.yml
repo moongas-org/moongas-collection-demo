@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 8405cf1f-fd50-4167-93f3-aea9092b2ba1
       recordings:
-      - "02298efc-c1de-4d0d-8b2a-1716f35f369d"
-      - "30716f94-094c-4f85-b23c-9b866c05672e"
+      - 02298efc-c1de-4d0d-8b2a-1716f35f369d
+      - 30716f94-094c-4f85-b23c-9b866c05672e
       score: 0.96357465
     status: ok
   path: /data/Music/Ratatat/9 Beats (leaked demo) [2006]/01 One.mp3
@@ -45,3 +45,613 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/48cPRWC33vMr9VADZ99iTa
+    trackId: 48cPRWC33vMr9VADZ99iTa
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=One%20Ratatat&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=One%20Ratatat&type=track
+        offset: 0
+        previous:
+        total: 300
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5v2WhpA59TJSdPh7LCx1lN
+              href: https://api.spotify.com/v1/artists/5v2WhpA59TJSdPh7LCx1lN
+              id: 5v2WhpA59TJSdPh7LCx1lN
+              name: BONES
+              type: artist
+              uri: spotify:artist:5v2WhpA59TJSdPh7LCx1lN
+            external_urls:
+              spotify: https://open.spotify.com/album/1ufgSmpieO6fWLxaS6zOel
+            href: https://api.spotify.com/v1/albums/1ufgSmpieO6fWLxaS6zOel
+            id: 1ufgSmpieO6fWLxaS6zOel
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27353ed76defbdc6a1571f6d57f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0253ed76defbdc6a1571f6d57f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485153ed76defbdc6a1571f6d57f
+            is_playable: true
+            name: BasketCase
+            release_date: '2023-08-25'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:1ufgSmpieO6fWLxaS6zOel
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5v2WhpA59TJSdPh7LCx1lN
+            href: https://api.spotify.com/v1/artists/5v2WhpA59TJSdPh7LCx1lN
+            id: 5v2WhpA59TJSdPh7LCx1lN
+            name: BONES
+            type: artist
+            uri: spotify:artist:5v2WhpA59TJSdPh7LCx1lN
+          disc_number: 1
+          duration_ms: 130873
+          explicit: true
+          external_ids:
+            isrc: USUYG1503575
+          external_urls:
+            spotify: https://open.spotify.com/track/48cPRWC33vMr9VADZ99iTa
+          href: https://api.spotify.com/v1/tracks/48cPRWC33vMr9VADZ99iTa
+          id: 48cPRWC33vMr9VADZ99iTa
+          is_local: false
+          is_playable: true
+          name: Ratatat
+          track_number: 4
+          type: track
+          uri: spotify:track:48cPRWC33vMr9VADZ99iTa
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/4L3cV9CUK0MVXUXLYkWY23
+            href: https://api.spotify.com/v1/albums/4L3cV9CUK0MVXUXLYkWY23
+            id: 4L3cV9CUK0MVXUXLYkWY23
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731dbbe25807996493bc175633
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021dbbe25807996493bc175633
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511dbbe25807996493bc175633
+            is_playable: true
+            name: 'Cyberpunk 2077: Radio, Vol. 3 (Original Soundtrack)'
+            release_date: '2020-12-25'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:4L3cV9CUK0MVXUXLYkWY23
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0KX6uLh7GLKAdIuJHZnkqt
+            href: https://api.spotify.com/v1/artists/0KX6uLh7GLKAdIuJHZnkqt
+            id: 0KX6uLh7GLKAdIuJHZnkqt
+            name: Baron Black
+            type: artist
+            uri: spotify:artist:0KX6uLh7GLKAdIuJHZnkqt
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4oRFYtb8Wfcsbaga2VqR1N
+            href: https://api.spotify.com/v1/artists/4oRFYtb8Wfcsbaga2VqR1N
+            id: 4oRFYtb8Wfcsbaga2VqR1N
+            name: Auer
+            type: artist
+            uri: spotify:artist:4oRFYtb8Wfcsbaga2VqR1N
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0Fvl56xLS9wBxrNbMPyaVk
+            href: https://api.spotify.com/v1/artists/0Fvl56xLS9wBxrNbMPyaVk
+            id: 0Fvl56xLS9wBxrNbMPyaVk
+            name: Baron Celine
+            type: artist
+            uri: spotify:artist:0Fvl56xLS9wBxrNbMPyaVk
+          disc_number: 1
+          duration_ms: 172666
+          explicit: false
+          external_ids:
+            isrc: USLS52085302
+          external_urls:
+            spotify: https://open.spotify.com/track/4qsrpzflY8heOopxpwm4kZ
+          href: https://api.spotify.com/v1/tracks/4qsrpzflY8heOopxpwm4kZ
+          id: 4qsrpzflY8heOopxpwm4kZ
+          is_local: false
+          is_playable: true
+          name: RATATATA
+          track_number: 2
+          type: track
+          uri: spotify:track:4qsrpzflY8heOopxpwm4kZ
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/630wzNP2OL7fl4Xl0GnMWq
+              href: https://api.spotify.com/v1/artists/630wzNP2OL7fl4Xl0GnMWq
+              id: 630wzNP2OL7fl4Xl0GnMWq
+              name: BABYMETAL
+              type: artist
+              uri: spotify:artist:630wzNP2OL7fl4Xl0GnMWq
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1WNoKxsp715jez1Td4vthc
+              href: https://api.spotify.com/v1/artists/1WNoKxsp715jez1Td4vthc
+              id: 1WNoKxsp715jez1Td4vthc
+              name: Electric Callboy
+              type: artist
+              uri: spotify:artist:1WNoKxsp715jez1Td4vthc
+            external_urls:
+              spotify: https://open.spotify.com/album/4DccXktGbSRsgUoBvH8EN7
+            href: https://api.spotify.com/v1/albums/4DccXktGbSRsgUoBvH8EN7
+            id: 4DccXktGbSRsgUoBvH8EN7
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731d4692734ec31adc55aed7e7
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021d4692734ec31adc55aed7e7
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511d4692734ec31adc55aed7e7
+            is_playable: true
+            name: RATATATA
+            release_date: '2024-05-23'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:4DccXktGbSRsgUoBvH8EN7
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/630wzNP2OL7fl4Xl0GnMWq
+            href: https://api.spotify.com/v1/artists/630wzNP2OL7fl4Xl0GnMWq
+            id: 630wzNP2OL7fl4Xl0GnMWq
+            name: BABYMETAL
+            type: artist
+            uri: spotify:artist:630wzNP2OL7fl4Xl0GnMWq
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1WNoKxsp715jez1Td4vthc
+            href: https://api.spotify.com/v1/artists/1WNoKxsp715jez1Td4vthc
+            id: 1WNoKxsp715jez1Td4vthc
+            name: Electric Callboy
+            type: artist
+            uri: spotify:artist:1WNoKxsp715jez1Td4vthc
+          disc_number: 1
+          duration_ms: 216428
+          explicit: true
+          external_ids:
+            isrc: GBDHC2549601
+          external_urls:
+            spotify: https://open.spotify.com/track/14WYmNQWvR2TTWoRp8t9Ml
+          href: https://api.spotify.com/v1/tracks/14WYmNQWvR2TTWoRp8t9Ml
+          id: 14WYmNQWvR2TTWoRp8t9Ml
+          is_local: false
+          is_playable: true
+          name: RATATATA
+          track_number: 1
+          type: track
+          uri: spotify:track:14WYmNQWvR2TTWoRp8t9Ml
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA
+              href: https://api.spotify.com/v1/artists/7w29UYBi0qsHi5RTcv3lmA
+              id: 7w29UYBi0qsHi5RTcv3lmA
+              name: Björk
+              type: artist
+              uri: spotify:artist:7w29UYBi0qsHi5RTcv3lmA
+            external_urls:
+              spotify: https://open.spotify.com/album/7jdHPLmNW38NMUTvPWoT7I
+            href: https://api.spotify.com/v1/albums/7jdHPLmNW38NMUTvPWoT7I
+            id: 7jdHPLmNW38NMUTvPWoT7I
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27355c54e83e11eba6ea0dd501d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0255c54e83e11eba6ea0dd501d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485155c54e83e11eba6ea0dd501d
+            is_playable: true
+            name: Voltaic
+            release_date: '2009-06-23'
+            release_date_precision: day
+            total_tracks: 23
+            type: album
+            uri: spotify:album:7jdHPLmNW38NMUTvPWoT7I
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA
+            href: https://api.spotify.com/v1/artists/7w29UYBi0qsHi5RTcv3lmA
+            id: 7w29UYBi0qsHi5RTcv3lmA
+            name: Björk
+            type: artist
+            uri: spotify:artist:7w29UYBi0qsHi5RTcv3lmA
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4NfBQa9MnTBmZUgiSmec8X
+            href: https://api.spotify.com/v1/artists/4NfBQa9MnTBmZUgiSmec8X
+            id: 4NfBQa9MnTBmZUgiSmec8X
+            name: Ratatat
+            type: artist
+            uri: spotify:artist:4NfBQa9MnTBmZUgiSmec8X
+          disc_number: 2
+          duration_ms: 325933
+          explicit: false
+          external_ids:
+            isrc: GBBTF0700296
+          external_urls:
+            spotify: https://open.spotify.com/track/6OTqXAOccAKVIv0ZrNGphV
+          href: https://api.spotify.com/v1/tracks/6OTqXAOccAKVIv0ZrNGphV
+          id: 6OTqXAOccAKVIv0ZrNGphV
+          is_local: false
+          is_playable: true
+          name: Wanderlust - Ratatat Remix
+          track_number: 4
+          type: track
+          uri: spotify:track:6OTqXAOccAKVIv0ZrNGphV
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0lqcP7gTyHsPEGyUSUV5g3
+              href: https://api.spotify.com/v1/artists/0lqcP7gTyHsPEGyUSUV5g3
+              id: 0lqcP7gTyHsPEGyUSUV5g3
+              name: THØRNS
+              type: artist
+              uri: spotify:artist:0lqcP7gTyHsPEGyUSUV5g3
+            external_urls:
+              spotify: https://open.spotify.com/album/02nfnslnV9se9SH3cKEwR4
+            href: https://api.spotify.com/v1/albums/02nfnslnV9se9SH3cKEwR4
+            id: 02nfnslnV9se9SH3cKEwR4
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27364c8345ec031c73a4a30a6ae
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0264c8345ec031c73a4a30a6ae
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485164c8345ec031c73a4a30a6ae
+            is_playable: true
+            name: Ratatata
+            release_date: '2026-10-01'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:02nfnslnV9se9SH3cKEwR4
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0lqcP7gTyHsPEGyUSUV5g3
+            href: https://api.spotify.com/v1/artists/0lqcP7gTyHsPEGyUSUV5g3
+            id: 0lqcP7gTyHsPEGyUSUV5g3
+            name: THØRNS
+            type: artist
+            uri: spotify:artist:0lqcP7gTyHsPEGyUSUV5g3
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3LRTAkDcQzzxUTLZ6ghd0F
+            href: https://api.spotify.com/v1/artists/3LRTAkDcQzzxUTLZ6ghd0F
+            id: 3LRTAkDcQzzxUTLZ6ghd0F
+            name: Yuma
+            type: artist
+            uri: spotify:artist:3LRTAkDcQzzxUTLZ6ghd0F
+          disc_number: 1
+          duration_ms: 184975
+          explicit: false
+          external_ids:
+            isrc: QT9XQ2614729
+          external_urls:
+            spotify: https://open.spotify.com/track/22gGj7wuo92HEouSQmFoJL
+          href: https://api.spotify.com/v1/tracks/22gGj7wuo92HEouSQmFoJL
+          id: 22gGj7wuo92HEouSQmFoJL
+          is_local: false
+          is_playable: true
+          name: Ratatata
+          track_number: 1
+          type: track
+          uri: spotify:track:22gGj7wuo92HEouSQmFoJL
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA
+              href: https://api.spotify.com/v1/artists/7w29UYBi0qsHi5RTcv3lmA
+              id: 7w29UYBi0qsHi5RTcv3lmA
+              name: Björk
+              type: artist
+              uri: spotify:artist:7w29UYBi0qsHi5RTcv3lmA
+            external_urls:
+              spotify: https://open.spotify.com/album/4vcSmyGyXHZ6p4OnLQPrDF
+            href: https://api.spotify.com/v1/albums/4vcSmyGyXHZ6p4OnLQPrDF
+            id: 4vcSmyGyXHZ6p4OnLQPrDF
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735cf5473e8e5bfbb975e9fa33
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025cf5473e8e5bfbb975e9fa33
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515cf5473e8e5bfbb975e9fa33
+            is_playable: true
+            name: Wanderlust
+            release_date: '2008-04-07'
+            release_date_precision: day
+            total_tracks: 4
+            type: album
+            uri: spotify:album:4vcSmyGyXHZ6p4OnLQPrDF
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA
+            href: https://api.spotify.com/v1/artists/7w29UYBi0qsHi5RTcv3lmA
+            id: 7w29UYBi0qsHi5RTcv3lmA
+            name: Björk
+            type: artist
+            uri: spotify:artist:7w29UYBi0qsHi5RTcv3lmA
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4NfBQa9MnTBmZUgiSmec8X
+            href: https://api.spotify.com/v1/artists/4NfBQa9MnTBmZUgiSmec8X
+            id: 4NfBQa9MnTBmZUgiSmec8X
+            name: Ratatat
+            type: artist
+            uri: spotify:artist:4NfBQa9MnTBmZUgiSmec8X
+          disc_number: 1
+          duration_ms: 325933
+          explicit: false
+          external_ids:
+            isrc: GBBTF0700296
+          external_urls:
+            spotify: https://open.spotify.com/track/00MbzXVIBxSgeZ8htJFZ6x
+          href: https://api.spotify.com/v1/tracks/00MbzXVIBxSgeZ8htJFZ6x
+          id: 00MbzXVIBxSgeZ8htJFZ6x
+          is_local: false
+          is_playable: true
+          name: Wanderlust - Ratatat Remix
+          track_number: 3
+          type: track
+          uri: spotify:track:00MbzXVIBxSgeZ8htJFZ6x
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/630wzNP2OL7fl4Xl0GnMWq
+              href: https://api.spotify.com/v1/artists/630wzNP2OL7fl4Xl0GnMWq
+              id: 630wzNP2OL7fl4Xl0GnMWq
+              name: BABYMETAL
+              type: artist
+              uri: spotify:artist:630wzNP2OL7fl4Xl0GnMWq
+            external_urls:
+              spotify: https://open.spotify.com/album/7JAioi7aQOS0VenAg3xfrp
+            href: https://api.spotify.com/v1/albums/7JAioi7aQOS0VenAg3xfrp
+            id: 7JAioi7aQOS0VenAg3xfrp
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734b0ed3119e27ff6e56298053
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024b0ed3119e27ff6e56298053
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514b0ed3119e27ff6e56298053
+            is_playable: true
+            name: METAL FORTH
+            release_date: '2025-08-08'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:7JAioi7aQOS0VenAg3xfrp
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/630wzNP2OL7fl4Xl0GnMWq
+            href: https://api.spotify.com/v1/artists/630wzNP2OL7fl4Xl0GnMWq
+            id: 630wzNP2OL7fl4Xl0GnMWq
+            name: BABYMETAL
+            type: artist
+            uri: spotify:artist:630wzNP2OL7fl4Xl0GnMWq
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1WNoKxsp715jez1Td4vthc
+            href: https://api.spotify.com/v1/artists/1WNoKxsp715jez1Td4vthc
+            id: 1WNoKxsp715jez1Td4vthc
+            name: Electric Callboy
+            type: artist
+            uri: spotify:artist:1WNoKxsp715jez1Td4vthc
+          disc_number: 1
+          duration_ms: 217032
+          explicit: true
+          external_ids:
+            isrc: USUG12502740
+          external_urls:
+            spotify: https://open.spotify.com/track/2S3u18aJF8eExll5dYwSJb
+          href: https://api.spotify.com/v1/tracks/2S3u18aJF8eExll5dYwSJb
+          id: 2S3u18aJF8eExll5dYwSJb
+          is_local: false
+          is_playable: true
+          name: RATATATA
+          track_number: 2
+          type: track
+          uri: spotify:track:2S3u18aJF8eExll5dYwSJb
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2K61iAekpIr3wFneBSBwe5
+              href: https://api.spotify.com/v1/artists/2K61iAekpIr3wFneBSBwe5
+              id: 2K61iAekpIr3wFneBSBwe5
+              name: Cash Savage and the Last Drinks
+              type: artist
+              uri: spotify:artist:2K61iAekpIr3wFneBSBwe5
+            external_urls:
+              spotify: https://open.spotify.com/album/4aanw60dcYdggD5jx0zGuC
+            href: https://api.spotify.com/v1/albums/4aanw60dcYdggD5jx0zGuC
+            id: 4aanw60dcYdggD5jx0zGuC
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273338802f6c188ad059ca55a12
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02338802f6c188ad059ca55a12
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851338802f6c188ad059ca55a12
+            is_playable: true
+            name: One of Us
+            release_date: '2017-12-29'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:4aanw60dcYdggD5jx0zGuC
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2K61iAekpIr3wFneBSBwe5
+            href: https://api.spotify.com/v1/artists/2K61iAekpIr3wFneBSBwe5
+            id: 2K61iAekpIr3wFneBSBwe5
+            name: Cash Savage and the Last Drinks
+            type: artist
+            uri: spotify:artist:2K61iAekpIr3wFneBSBwe5
+          disc_number: 1
+          duration_ms: 273473
+          explicit: false
+          external_ids:
+            isrc: AUHZM1600005
+          external_urls:
+            spotify: https://open.spotify.com/track/0pcMryjkcJE7FDLX463c24
+          href: https://api.spotify.com/v1/tracks/0pcMryjkcJE7FDLX463c24
+          id: 0pcMryjkcJE7FDLX463c24
+          is_local: false
+          is_playable: true
+          name: Rat-a-tat-tat
+          track_number: 5
+          type: track
+          uri: spotify:track:0pcMryjkcJE7FDLX463c24
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/31VraG3kqlqaV0ZSS8OZha
+              href: https://api.spotify.com/v1/artists/31VraG3kqlqaV0ZSS8OZha
+              id: 31VraG3kqlqaV0ZSS8OZha
+              name: DUBLIN'S ENTENDRE
+              type: artist
+              uri: spotify:artist:31VraG3kqlqaV0ZSS8OZha
+            external_urls:
+              spotify: https://open.spotify.com/album/46XQMdHN4QUL06R86dQU1I
+            href: https://api.spotify.com/v1/albums/46XQMdHN4QUL06R86dQU1I
+            id: 46XQMdHN4QUL06R86dQU1I
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737b25f55c23a71642dd02b74f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027b25f55c23a71642dd02b74f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517b25f55c23a71642dd02b74f
+            is_playable: true
+            name: Ratatata
+            release_date: '2025-06-11'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:46XQMdHN4QUL06R86dQU1I
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/31VraG3kqlqaV0ZSS8OZha
+            href: https://api.spotify.com/v1/artists/31VraG3kqlqaV0ZSS8OZha
+            id: 31VraG3kqlqaV0ZSS8OZha
+            name: DUBLIN'S ENTENDRE
+            type: artist
+            uri: spotify:artist:31VraG3kqlqaV0ZSS8OZha
+          disc_number: 1
+          duration_ms: 257022
+          explicit: true
+          external_ids:
+            isrc: QZTAZ2512792
+          external_urls:
+            spotify: https://open.spotify.com/track/1F4RrSeHRScg1g1Lyx4bW4
+          href: https://api.spotify.com/v1/tracks/1F4RrSeHRScg1g1Lyx4bW4
+          id: 1F4RrSeHRScg1g1Lyx4bW4
+          is_local: false
+          is_playable: true
+          name: Ratatata
+          track_number: 1
+          type: track
+          uri: spotify:track:1F4RrSeHRScg1g1Lyx4bW4
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5hBst02JynfzaF2PFF0MJa
+              href: https://api.spotify.com/v1/artists/5hBst02JynfzaF2PFF0MJa
+              id: 5hBst02JynfzaF2PFF0MJa
+              name: Shah
+              type: artist
+              uri: spotify:artist:5hBst02JynfzaF2PFF0MJa
+            external_urls:
+              spotify: https://open.spotify.com/album/1csILH1Xx3in5COGhMklLv
+            href: https://api.spotify.com/v1/albums/1csILH1Xx3in5COGhMklLv
+            id: 1csILH1Xx3in5COGhMklLv
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737f9829f1b83deb5312f7e393
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027f9829f1b83deb5312f7e393
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517f9829f1b83deb5312f7e393
+            is_playable: true
+            name: Ratata
+            release_date: '2023-05-30'
+            release_date_precision: day
+            total_tracks: 4
+            type: album
+            uri: spotify:album:1csILH1Xx3in5COGhMklLv
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5hBst02JynfzaF2PFF0MJa
+            href: https://api.spotify.com/v1/artists/5hBst02JynfzaF2PFF0MJa
+            id: 5hBst02JynfzaF2PFF0MJa
+            name: Shah
+            type: artist
+            uri: spotify:artist:5hBst02JynfzaF2PFF0MJa
+          disc_number: 1
+          duration_ms: 131160
+          explicit: true
+          external_ids:
+            isrc: QZQAY2371742
+          external_urls:
+            spotify: https://open.spotify.com/track/1AWIDydDF5sbvWNC4vmKYu
+          href: https://api.spotify.com/v1/tracks/1AWIDydDF5sbvWNC4vmKYu
+          id: 1AWIDydDF5sbvWNC4vmKYu
+          is_local: false
+          is_playable: true
+          name: Ratata
+          track_number: 1
+          type: track
+          uri: spotify:track:1AWIDydDF5sbvWNC4vmKYu
+    isrc:

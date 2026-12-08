@@ -13,14 +13,14 @@ mediaFileData:
     results:
     - id: 147fd2ea-de55-4c79-81ad-685c24c30310
       recordings:
-      - "795cadf9-b436-445a-a5ec-a5b081ffbb39"
+      - 795cadf9-b436-445a-a5ec-a5b081ffbb39
       score: 0.9776833
     - id: 4477b2cd-011a-4bd0-b1a6-0f03ccbb93b1
       recordings: []
       score: 0.9006131
     - id: 1ab659ac-67a8-4043-bb96-b8bcba826dae
       recordings:
-      - "795cadf9-b436-445a-a5ec-a5b081ffbb39"
+      - 795cadf9-b436-445a-a5ec-a5b081ffbb39
       score: 0.7433083
     status: ok
   path: /data/Music/Tangerine Dream/Pilots Of Purple Twilight (1980-1983) [1983]/4-10 Moorland ('Tatort').mp3
@@ -44,3 +44,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1983'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7nTcchG55i8VsIQmUKV8QC
+    trackId: 7nTcchG55i8VsIQmUKV8QC
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Moorland%20%28%27Tatort%27%29%22%20artist%3A%22Tangerine%20Dream%22%20album%3A%22Pilots%20of%20Purple%20Twilight%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1BGN1IdyiSR0ZYrkoKNchl
+              href: https://api.spotify.com/v1/artists/1BGN1IdyiSR0ZYrkoKNchl
+              id: 1BGN1IdyiSR0ZYrkoKNchl
+              name: Tangerine Dream
+              type: artist
+              uri: spotify:artist:1BGN1IdyiSR0ZYrkoKNchl
+            external_urls:
+              spotify: https://open.spotify.com/album/4FBgEsYbpDSiO2VytjWrye
+            href: https://api.spotify.com/v1/albums/4FBgEsYbpDSiO2VytjWrye
+            id: 4FBgEsYbpDSiO2VytjWrye
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d72ec3c7e0091c7448e164a4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d72ec3c7e0091c7448e164a4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d72ec3c7e0091c7448e164a4
+            is_playable: true
+            name: Pilots Of Purple Twilight - The Virgin Recordings 1980 - 1983
+            release_date: '2020-10-30'
+            release_date_precision: day
+            total_tracks: 59
+            type: album
+            uri: spotify:album:4FBgEsYbpDSiO2VytjWrye
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1BGN1IdyiSR0ZYrkoKNchl
+            href: https://api.spotify.com/v1/artists/1BGN1IdyiSR0ZYrkoKNchl
+            id: 1BGN1IdyiSR0ZYrkoKNchl
+            name: Tangerine Dream
+            type: artist
+            uri: spotify:artist:1BGN1IdyiSR0ZYrkoKNchl
+          disc_number: 2
+          duration_ms: 237598
+          explicit: false
+          external_ids:
+            isrc: GBUM72001417
+          external_urls:
+            spotify: https://open.spotify.com/track/7nTcchG55i8VsIQmUKV8QC
+          href: https://api.spotify.com/v1/tracks/7nTcchG55i8VsIQmUKV8QC
+          id: 7nTcchG55i8VsIQmUKV8QC
+          is_local: false
+          is_playable: true
+          name: Moorland - From 'Tatort' Original Television Soundtrack / Remastered 2020
+          track_number: 10
+          type: track
+          uri: spotify:track:7nTcchG55i8VsIQmUKV8QC
+    isrc:

@@ -36,3 +36,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2023-06-23'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1mPZxLeTNHxvziqdj0wRls
+    trackId: 1mPZxLeTNHxvziqdj0wRls
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Crucificada%22%20artist%3A%22Violencia%22%20album%3A%22Viviendo%20Tiempos%20A%C3%BAn%20Mas%20Oscuros%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/65TqfGvn1WjUlg5Z0sfjQC
+              href: https://api.spotify.com/v1/artists/65TqfGvn1WjUlg5Z0sfjQC
+              id: 65TqfGvn1WjUlg5Z0sfjQC
+              name: Violencia
+              type: artist
+              uri: spotify:artist:65TqfGvn1WjUlg5Z0sfjQC
+            external_urls:
+              spotify: https://open.spotify.com/album/0oFuSvHfoJsuKahCvTeQ6j
+            href: https://api.spotify.com/v1/albums/0oFuSvHfoJsuKahCvTeQ6j
+            id: 0oFuSvHfoJsuKahCvTeQ6j
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273168928e289199e3054523c30
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02168928e289199e3054523c30
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851168928e289199e3054523c30
+            is_playable: true
+            name: Violencia - Viviendo Tiempos Aún Mas Oscuros
+            release_date: '2023-06-20'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:0oFuSvHfoJsuKahCvTeQ6j
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/65TqfGvn1WjUlg5Z0sfjQC
+            href: https://api.spotify.com/v1/artists/65TqfGvn1WjUlg5Z0sfjQC
+            id: 65TqfGvn1WjUlg5Z0sfjQC
+            name: Violencia
+            type: artist
+            uri: spotify:artist:65TqfGvn1WjUlg5Z0sfjQC
+          disc_number: 1
+          duration_ms: 41081
+          explicit: false
+          external_ids:
+            isrc: QM6P42322642
+          external_urls:
+            spotify: https://open.spotify.com/track/1mPZxLeTNHxvziqdj0wRls
+          href: https://api.spotify.com/v1/tracks/1mPZxLeTNHxvziqdj0wRls
+          id: 1mPZxLeTNHxvziqdj0wRls
+          is_local: false
+          is_playable: true
+          name: Crucificada
+          track_number: 7
+          type: track
+          uri: spotify:track:1mPZxLeTNHxvziqdj0wRls
+    isrc:

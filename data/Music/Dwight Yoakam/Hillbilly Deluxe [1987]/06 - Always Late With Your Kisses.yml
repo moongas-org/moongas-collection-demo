@@ -48,3 +48,125 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2005'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1v0tCyCDZQosf7mY2bHf28
+    trackId: 1v0tCyCDZQosf7mY2bHf28
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSRE19900866&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2sxmKe3CUrWnx7eoXMhOlW
+              href: https://api.spotify.com/v1/artists/2sxmKe3CUrWnx7eoXMhOlW
+              id: 2sxmKe3CUrWnx7eoXMhOlW
+              name: Dwight Yoakam
+              type: artist
+              uri: spotify:artist:2sxmKe3CUrWnx7eoXMhOlW
+            external_urls:
+              spotify: https://open.spotify.com/album/6fMeNf5w9wbUcK3wBoDyzH
+            href: https://api.spotify.com/v1/albums/6fMeNf5w9wbUcK3wBoDyzH
+            id: 6fMeNf5w9wbUcK3wBoDyzH
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273216cd9098f1e2ced0330e74d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02216cd9098f1e2ced0330e74d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851216cd9098f1e2ced0330e74d
+            is_playable: true
+            name: Hillbilly Deluxe
+            release_date: '1987-04-15'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:6fMeNf5w9wbUcK3wBoDyzH
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2sxmKe3CUrWnx7eoXMhOlW
+            href: https://api.spotify.com/v1/artists/2sxmKe3CUrWnx7eoXMhOlW
+            id: 2sxmKe3CUrWnx7eoXMhOlW
+            name: Dwight Yoakam
+            type: artist
+            uri: spotify:artist:2sxmKe3CUrWnx7eoXMhOlW
+          disc_number: 1
+          duration_ms: 130438
+          explicit: false
+          external_ids:
+            isrc: USRE19900866
+          external_urls:
+            spotify: https://open.spotify.com/track/1v0tCyCDZQosf7mY2bHf28
+          href: https://api.spotify.com/v1/tracks/1v0tCyCDZQosf7mY2bHf28
+          id: 1v0tCyCDZQosf7mY2bHf28
+          is_local: false
+          is_playable: true
+          name: Always Late with Your Kisses
+          track_number: 6
+          type: track
+          uri: spotify:track:1v0tCyCDZQosf7mY2bHf28
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/011pxWwFBvDOI3lbg9ZY8o
+            href: https://api.spotify.com/v1/albums/011pxWwFBvDOI3lbg9ZY8o
+            id: 011pxWwFBvDOI3lbg9ZY8o
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273631f92c2e2e4998521ac9ebd
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02631f92c2e2e4998521ac9ebd
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851631f92c2e2e4998521ac9ebd
+            is_playable: true
+            name: Hat Country Classics
+            release_date: '2017-05-22'
+            release_date_precision: day
+            total_tracks: 20
+            type: album
+            uri: spotify:album:011pxWwFBvDOI3lbg9ZY8o
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2sxmKe3CUrWnx7eoXMhOlW
+            href: https://api.spotify.com/v1/artists/2sxmKe3CUrWnx7eoXMhOlW
+            id: 2sxmKe3CUrWnx7eoXMhOlW
+            name: Dwight Yoakam
+            type: artist
+            uri: spotify:artist:2sxmKe3CUrWnx7eoXMhOlW
+          disc_number: 1
+          duration_ms: 130439
+          explicit: false
+          external_ids:
+            isrc: USRE19900866
+          external_urls:
+            spotify: https://open.spotify.com/track/3mupLZ0e05G0u5fS0PtZdG
+          href: https://api.spotify.com/v1/tracks/3mupLZ0e05G0u5fS0PtZdG
+          id: 3mupLZ0e05G0u5fS0PtZdG
+          is_local: false
+          is_playable: true
+          name: Always Late With Your Kisses
+          track_number: 4
+          type: track
+          uri: spotify:track:3mupLZ0e05G0u5fS0PtZdG
+    isrc: USRE19900866

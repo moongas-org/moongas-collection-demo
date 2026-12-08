@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 05c6ea21-af8c-4c85-a000-a024847f5d86
       recordings:
-      - "c522bd1d-d3bc-4456-a900-6cc37f204ba3"
+      - c522bd1d-d3bc-4456-a900-6cc37f204ba3
       score: 0.9999341
     status: ok
   path: /data/Music/Senses Fail/From the Depths of Dreams [2002]/02 Bastard Son.mp3
@@ -37,3 +37,125 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2004-09-07'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0iH6Xnuwci2ZYl1GuQlt1I
+    trackId: 0iH6Xnuwci2ZYl1GuQlt1I
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Bastard%20Son%22%20artist%3A%22Senses%20Fail%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/591yCCsZCLXvaJ0Rg38vLZ
+              href: https://api.spotify.com/v1/artists/591yCCsZCLXvaJ0Rg38vLZ
+              id: 591yCCsZCLXvaJ0Rg38vLZ
+              name: Senses Fail
+              type: artist
+              uri: spotify:artist:591yCCsZCLXvaJ0Rg38vLZ
+            external_urls:
+              spotify: https://open.spotify.com/album/3vuiZU1CvGECwf3jtuGq7a
+            href: https://api.spotify.com/v1/albums/3vuiZU1CvGECwf3jtuGq7a
+            id: 3vuiZU1CvGECwf3jtuGq7a
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2732371bbc404c12d77a4d7335c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e022371bbc404c12d77a4d7335c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048512371bbc404c12d77a4d7335c
+            is_playable: true
+            name: Bastard Son
+            release_date: '2004-09-07'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:3vuiZU1CvGECwf3jtuGq7a
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/591yCCsZCLXvaJ0Rg38vLZ
+            href: https://api.spotify.com/v1/artists/591yCCsZCLXvaJ0Rg38vLZ
+            id: 591yCCsZCLXvaJ0Rg38vLZ
+            name: Senses Fail
+            type: artist
+            uri: spotify:artist:591yCCsZCLXvaJ0Rg38vLZ
+          disc_number: 1
+          duration_ms: 238186
+          explicit: true
+          external_ids:
+            isrc: USVR90280401
+          external_urls:
+            spotify: https://open.spotify.com/track/0iH6Xnuwci2ZYl1GuQlt1I
+          href: https://api.spotify.com/v1/tracks/0iH6Xnuwci2ZYl1GuQlt1I
+          id: 0iH6Xnuwci2ZYl1GuQlt1I
+          is_local: false
+          is_playable: true
+          name: Bastard Son
+          track_number: 1
+          type: track
+          uri: spotify:track:0iH6Xnuwci2ZYl1GuQlt1I
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/591yCCsZCLXvaJ0Rg38vLZ
+              href: https://api.spotify.com/v1/artists/591yCCsZCLXvaJ0Rg38vLZ
+              id: 591yCCsZCLXvaJ0Rg38vLZ
+              name: Senses Fail
+              type: artist
+              uri: spotify:artist:591yCCsZCLXvaJ0Rg38vLZ
+            external_urls:
+              spotify: https://open.spotify.com/album/6CjpSH4cfBIAYdA74RM1rQ
+            href: https://api.spotify.com/v1/albums/6CjpSH4cfBIAYdA74RM1rQ
+            id: 6CjpSH4cfBIAYdA74RM1rQ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738ec3d3ba3c8b662c71c60742
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028ec3d3ba3c8b662c71c60742
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518ec3d3ba3c8b662c71c60742
+            is_playable: true
+            name: From the Depths of Dreams
+            release_date: '2019-09-06'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:6CjpSH4cfBIAYdA74RM1rQ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/591yCCsZCLXvaJ0Rg38vLZ
+            href: https://api.spotify.com/v1/artists/591yCCsZCLXvaJ0Rg38vLZ
+            id: 591yCCsZCLXvaJ0Rg38vLZ
+            name: Senses Fail
+            type: artist
+            uri: spotify:artist:591yCCsZCLXvaJ0Rg38vLZ
+          disc_number: 1
+          duration_ms: 240190
+          explicit: false
+          external_ids:
+            isrc: USSTT1900097
+          external_urls:
+            spotify: https://open.spotify.com/track/2VTe3W1ZefaQdndjT8S7D2
+          href: https://api.spotify.com/v1/tracks/2VTe3W1ZefaQdndjT8S7D2
+          id: 2VTe3W1ZefaQdndjT8S7D2
+          is_local: false
+          is_playable: true
+          name: Bastard Son - Re-Imagined
+          track_number: 7
+          type: track
+          uri: spotify:track:2VTe3W1ZefaQdndjT8S7D2
+    isrc:

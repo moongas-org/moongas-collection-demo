@@ -13,18 +13,18 @@ mediaFileData:
     results:
     - id: 5564c959-24dd-4085-b40a-5a0424ab9158
       recordings:
-      - "658dbae8-b657-4def-8c03-973b0749e908"
-      - "6aa71f24-fb00-461f-8ff8-2117f64b4f7b"
-      - "870859fc-c937-49e2-a1b8-88d45c7406e2"
-      - "97261ce7-8528-4903-987e-26f0363d1de9"
-      - "9ab77338-6864-4add-a0d4-a03e5c6d2ad5"
-      - "c1162fbc-81b1-49fd-9b45-61b5a22b66ee"
+      - 658dbae8-b657-4def-8c03-973b0749e908
+      - 6aa71f24-fb00-461f-8ff8-2117f64b4f7b
+      - 870859fc-c937-49e2-a1b8-88d45c7406e2
+      - 97261ce7-8528-4903-987e-26f0363d1de9
+      - 9ab77338-6864-4add-a0d4-a03e5c6d2ad5
+      - c1162fbc-81b1-49fd-9b45-61b5a22b66ee
       score: 0.9784085
     - id: a4652d86-b530-4439-bce7-da82ca7f5f73
       recordings:
-      - "658dbae8-b657-4def-8c03-973b0749e908"
-      - "6aa71f24-fb00-461f-8ff8-2117f64b4f7b"
-      - "97261ce7-8528-4903-987e-26f0363d1de9"
+      - 658dbae8-b657-4def-8c03-973b0749e908
+      - 6aa71f24-fb00-461f-8ff8-2117f64b4f7b
+      - 97261ce7-8528-4903-987e-26f0363d1de9
       score: 0.8450686
     status: ok
   path: /data/Music/Butt Trumpet/Primitive Enema [1994]/09 - I'm Ugly and I Don't Know Why.mp3
@@ -83,3 +83,571 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1994'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6jAZBvkIHeikmu0FicZBID
+    trackId: 6jAZBvkIHeikmu0FicZBID
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=I%27m%20Ugly%20and%20I%20Don%27t%20Know%20Why%20Butt%20Trumpet&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=I%27m%20Ugly%20and%20I%20Don%27t%20Know%20Why%20Butt%20Trumpet&type=track
+        offset: 0
+        previous:
+        total: 1000
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6illIVqwwXvB3fT1ZfLrBK
+              href: https://api.spotify.com/v1/artists/6illIVqwwXvB3fT1ZfLrBK
+              id: 6illIVqwwXvB3fT1ZfLrBK
+              name: Betty Blowtorch
+              type: artist
+              uri: spotify:artist:6illIVqwwXvB3fT1ZfLrBK
+            external_urls:
+              spotify: https://open.spotify.com/album/2NP50wZSxXlKssthqiSOco
+            href: https://api.spotify.com/v1/albums/2NP50wZSxXlKssthqiSOco
+            id: 2NP50wZSxXlKssthqiSOco
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739c9ea8e25fe69298b1bd4fd5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029c9ea8e25fe69298b1bd4fd5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519c9ea8e25fe69298b1bd4fd5
+            is_playable: true
+            name: Are You Man Enough?
+            release_date: '2008-11-11'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:2NP50wZSxXlKssthqiSOco
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6illIVqwwXvB3fT1ZfLrBK
+            href: https://api.spotify.com/v1/artists/6illIVqwwXvB3fT1ZfLrBK
+            id: 6illIVqwwXvB3fT1ZfLrBK
+            name: Betty Blowtorch
+            type: artist
+            uri: spotify:artist:6illIVqwwXvB3fT1ZfLrBK
+          disc_number: 1
+          duration_ms: 164693
+          explicit: false
+          external_ids:
+            isrc: USME30801759
+          external_urls:
+            spotify: https://open.spotify.com/track/6jAZBvkIHeikmu0FicZBID
+          href: https://api.spotify.com/v1/tracks/6jAZBvkIHeikmu0FicZBID
+          id: 6jAZBvkIHeikmu0FicZBID
+          is_local: false
+          is_playable: true
+          name: I'm Ugly and I Don't Know Why
+          track_number: 5
+          type: track
+          uri: spotify:track:6jAZBvkIHeikmu0FicZBID
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3A5tHz1SfngyOZM2gItYKu
+              href: https://api.spotify.com/v1/artists/3A5tHz1SfngyOZM2gItYKu
+              id: 3A5tHz1SfngyOZM2gItYKu
+              name: Earl Sweatshirt
+              type: artist
+              uri: spotify:artist:3A5tHz1SfngyOZM2gItYKu
+            external_urls:
+              spotify: https://open.spotify.com/album/5vRfIDOPJHy3W2wHWbzLlE
+            href: https://api.spotify.com/v1/albums/5vRfIDOPJHy3W2wHWbzLlE
+            id: 5vRfIDOPJHy3W2wHWbzLlE
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27346f9bf1154c7205b0e8b1667
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0246f9bf1154c7205b0e8b1667
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485146f9bf1154c7205b0e8b1667
+            is_playable: true
+            name: Doris
+            release_date: '2013-08-16'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:5vRfIDOPJHy3W2wHWbzLlE
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3A5tHz1SfngyOZM2gItYKu
+            href: https://api.spotify.com/v1/artists/3A5tHz1SfngyOZM2gItYKu
+            id: 3A5tHz1SfngyOZM2gItYKu
+            name: Earl Sweatshirt
+            type: artist
+            uri: spotify:artist:3A5tHz1SfngyOZM2gItYKu
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2h93pZq0e7k5yf4dywlkpM
+            href: https://api.spotify.com/v1/artists/2h93pZq0e7k5yf4dywlkpM
+            id: 2h93pZq0e7k5yf4dywlkpM
+            name: Frank Ocean
+            type: artist
+            uri: spotify:artist:2h93pZq0e7k5yf4dywlkpM
+          disc_number: 1
+          duration_ms: 205800
+          explicit: true
+          external_ids:
+            isrc: USQX91301335
+          external_urls:
+            spotify: https://open.spotify.com/track/0fAehaneUJdlSlWXYe1KZp
+          href: https://api.spotify.com/v1/tracks/0fAehaneUJdlSlWXYe1KZp
+          id: 0fAehaneUJdlSlWXYe1KZp
+          is_local: false
+          is_playable: true
+          name: Sunday (feat. Frank Ocean)
+          track_number: 4
+          type: track
+          uri: spotify:track:0fAehaneUJdlSlWXYe1KZp
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7n2wHs1TKAczGzO7Dd2rGr
+              href: https://api.spotify.com/v1/artists/7n2wHs1TKAczGzO7Dd2rGr
+              id: 7n2wHs1TKAczGzO7Dd2rGr
+              name: Shawn Mendes
+              type: artist
+              uri: spotify:artist:7n2wHs1TKAczGzO7Dd2rGr
+            external_urls:
+              spotify: https://open.spotify.com/album/5FYFgRnlsl9Qrm1xD8cqo7
+            href: https://api.spotify.com/v1/albums/5FYFgRnlsl9Qrm1xD8cqo7
+            id: 5FYFgRnlsl9Qrm1xD8cqo7
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27304d6b1cca796816d03f4d698
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0204d6b1cca796816d03f4d698
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485104d6b1cca796816d03f4d698
+            is_playable: true
+            name: Shawn
+            release_date: '2024-11-15'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:5FYFgRnlsl9Qrm1xD8cqo7
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7n2wHs1TKAczGzO7Dd2rGr
+            href: https://api.spotify.com/v1/artists/7n2wHs1TKAczGzO7Dd2rGr
+            id: 7n2wHs1TKAczGzO7Dd2rGr
+            name: Shawn Mendes
+            type: artist
+            uri: spotify:artist:7n2wHs1TKAczGzO7Dd2rGr
+          disc_number: 1
+          duration_ms: 169041
+          explicit: true
+          external_ids:
+            isrc: USUM72408543
+          external_urls:
+            spotify: https://open.spotify.com/track/0kPIcJ1Mp6m9AR9Y7UnMLR
+          href: https://api.spotify.com/v1/tracks/0kPIcJ1Mp6m9AR9Y7UnMLR
+          id: 0kPIcJ1Mp6m9AR9Y7UnMLR
+          is_local: false
+          is_playable: true
+          name: Why Why Why
+          track_number: 2
+          type: track
+          uri: spotify:track:0kPIcJ1Mp6m9AR9Y7UnMLR
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4vBlee4knd2VTRy7tDmqui
+              href: https://api.spotify.com/v1/artists/4vBlee4knd2VTRy7tDmqui
+              id: 4vBlee4knd2VTRy7tDmqui
+              name: Roger Alan Wade
+              type: artist
+              uri: spotify:artist:4vBlee4knd2VTRy7tDmqui
+            external_urls:
+              spotify: https://open.spotify.com/album/3LwHCPUSIwCkjYJXjaTsB2
+            href: https://api.spotify.com/v1/albums/3LwHCPUSIwCkjYJXjaTsB2
+            id: 3LwHCPUSIwCkjYJXjaTsB2
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738cf0b609cc78221fa8285d21
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028cf0b609cc78221fa8285d21
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518cf0b609cc78221fa8285d21
+            is_playable: true
+            name: All Likkered Up
+            release_date: '2005-07-26'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:3LwHCPUSIwCkjYJXjaTsB2
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4vBlee4knd2VTRy7tDmqui
+            href: https://api.spotify.com/v1/artists/4vBlee4knd2VTRy7tDmqui
+            id: 4vBlee4knd2VTRy7tDmqui
+            name: Roger Alan Wade
+            type: artist
+            uri: spotify:artist:4vBlee4knd2VTRy7tDmqui
+          disc_number: 1
+          duration_ms: 113253
+          explicit: true
+          external_ids:
+            isrc: USOEG0583501
+          external_urls:
+            spotify: https://open.spotify.com/track/5rtGkBfghA7kPeg8o1PKw3
+          href: https://api.spotify.com/v1/tracks/5rtGkBfghA7kPeg8o1PKw3
+          id: 5rtGkBfghA7kPeg8o1PKw3
+          is_local: false
+          is_playable: true
+          name: Butt Ugly Slut
+          track_number: 1
+          type: track
+          uri: spotify:track:5rtGkBfghA7kPeg8o1PKw3
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5LGo1zHegJTWzqVXgeNplt
+              href: https://api.spotify.com/v1/artists/5LGo1zHegJTWzqVXgeNplt
+              id: 5LGo1zHegJTWzqVXgeNplt
+              name: Ryan Mack
+              type: artist
+              uri: spotify:artist:5LGo1zHegJTWzqVXgeNplt
+            external_urls:
+              spotify: https://open.spotify.com/album/4u0dN8niOhG6Yw1MslxayH
+            href: https://api.spotify.com/v1/albums/4u0dN8niOhG6Yw1MslxayH
+            id: 4u0dN8niOhG6Yw1MslxayH
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738b5329b5b206ee7334924bec
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028b5329b5b206ee7334924bec
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518b5329b5b206ee7334924bec
+            is_playable: true
+            name: Sad Fuck
+            release_date: '2022-10-23'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:4u0dN8niOhG6Yw1MslxayH
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5LGo1zHegJTWzqVXgeNplt
+            href: https://api.spotify.com/v1/artists/5LGo1zHegJTWzqVXgeNplt
+            id: 5LGo1zHegJTWzqVXgeNplt
+            name: Ryan Mack
+            type: artist
+            uri: spotify:artist:5LGo1zHegJTWzqVXgeNplt
+          disc_number: 1
+          duration_ms: 128306
+          explicit: true
+          external_ids:
+            isrc: IERZR2100005
+          external_urls:
+            spotify: https://open.spotify.com/track/3gj6KnA0ZpMSeVwwBxrvcf
+          href: https://api.spotify.com/v1/tracks/3gj6KnA0ZpMSeVwwBxrvcf
+          id: 3gj6KnA0ZpMSeVwwBxrvcf
+          is_local: false
+          is_playable: true
+          name: Sad Fuck
+          track_number: 1
+          type: track
+          uri: spotify:track:3gj6KnA0ZpMSeVwwBxrvcf
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/67FB4n52MgexGQIG8s0yUH
+              href: https://api.spotify.com/v1/artists/67FB4n52MgexGQIG8s0yUH
+              id: 67FB4n52MgexGQIG8s0yUH
+              name: Lola Young
+              type: artist
+              uri: spotify:artist:67FB4n52MgexGQIG8s0yUH
+            external_urls:
+              spotify: https://open.spotify.com/album/5jUCvcrzCNng7N3iNVY4ts
+            href: https://api.spotify.com/v1/albums/5jUCvcrzCNng7N3iNVY4ts
+            id: 5jUCvcrzCNng7N3iNVY4ts
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a5e839a3959bf5b15344927c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a5e839a3959bf5b15344927c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a5e839a3959bf5b15344927c
+            is_playable: true
+            name: I’m Only F**king Myself
+            release_date: '2025-09-19'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:5jUCvcrzCNng7N3iNVY4ts
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/67FB4n52MgexGQIG8s0yUH
+            href: https://api.spotify.com/v1/artists/67FB4n52MgexGQIG8s0yUH
+            id: 67FB4n52MgexGQIG8s0yUH
+            name: Lola Young
+            type: artist
+            uri: spotify:artist:67FB4n52MgexGQIG8s0yUH
+          disc_number: 1
+          duration_ms: 261959
+          explicit: false
+          external_ids:
+            isrc: GBUM72502983
+          external_urls:
+            spotify: https://open.spotify.com/track/1n4Y7LSSZ38HgEdpPpivpg
+          href: https://api.spotify.com/v1/tracks/1n4Y7LSSZ38HgEdpPpivpg
+          id: 1n4Y7LSSZ38HgEdpPpivpg
+          is_local: false
+          is_playable: true
+          name: Post Sex Clarity
+          track_number: 8
+          type: track
+          uri: spotify:track:1n4Y7LSSZ38HgEdpPpivpg
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4xtWjIlVuZwTCeqVAsgEXy
+              href: https://api.spotify.com/v1/artists/4xtWjIlVuZwTCeqVAsgEXy
+              id: 4xtWjIlVuZwTCeqVAsgEXy
+              name: Insane Clown Posse
+              type: artist
+              uri: spotify:artist:4xtWjIlVuZwTCeqVAsgEXy
+            external_urls:
+              spotify: https://open.spotify.com/album/0a81OpKcVmKCaeug0H4xCg
+            href: https://api.spotify.com/v1/albums/0a81OpKcVmKCaeug0H4xCg
+            id: 0a81OpKcVmKCaeug0H4xCg
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c7ea057ecdd258946d97f55f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c7ea057ecdd258946d97f55f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c7ea057ecdd258946d97f55f
+            is_playable: true
+            name: Pug Ugly
+            release_date: '2022-08-05'
+            release_date_precision: day
+            total_tracks: 7
+            type: album
+            uri: spotify:album:0a81OpKcVmKCaeug0H4xCg
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4xtWjIlVuZwTCeqVAsgEXy
+            href: https://api.spotify.com/v1/artists/4xtWjIlVuZwTCeqVAsgEXy
+            id: 4xtWjIlVuZwTCeqVAsgEXy
+            name: Insane Clown Posse
+            type: artist
+            uri: spotify:artist:4xtWjIlVuZwTCeqVAsgEXy
+          disc_number: 1
+          duration_ms: 198626
+          explicit: true
+          external_ids:
+            isrc: QM6P42215252
+          external_urls:
+            spotify: https://open.spotify.com/track/4uiRBqOIuW4HxdPvKfs9Cn
+          href: https://api.spotify.com/v1/tracks/4uiRBqOIuW4HxdPvKfs9Cn
+          id: 4uiRBqOIuW4HxdPvKfs9Cn
+          is_local: false
+          is_playable: true
+          name: I'm Ugly
+          track_number: 1
+          type: track
+          uri: spotify:track:4uiRBqOIuW4HxdPvKfs9Cn
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0dUYLC7DLjeS8gIh8cz2Pq
+              href: https://api.spotify.com/v1/artists/0dUYLC7DLjeS8gIh8cz2Pq
+              id: 0dUYLC7DLjeS8gIh8cz2Pq
+              name: Jenevieve
+              type: artist
+              uri: spotify:artist:0dUYLC7DLjeS8gIh8cz2Pq
+            external_urls:
+              spotify: https://open.spotify.com/album/1J4F7Yozx9ckI5xc6yjlqu
+            href: https://api.spotify.com/v1/albums/1J4F7Yozx9ckI5xc6yjlqu
+            id: 1J4F7Yozx9ckI5xc6yjlqu
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27303f01f495ed76d0c668e17e5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0203f01f495ed76d0c668e17e5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485103f01f495ed76d0c668e17e5
+            is_playable: true
+            name: CRYSALIS (CODA)
+            release_date: '2026-05-08'
+            release_date_precision: day
+            total_tracks: 20
+            type: album
+            uri: spotify:album:1J4F7Yozx9ckI5xc6yjlqu
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0dUYLC7DLjeS8gIh8cz2Pq
+            href: https://api.spotify.com/v1/artists/0dUYLC7DLjeS8gIh8cz2Pq
+            id: 0dUYLC7DLjeS8gIh8cz2Pq
+            name: Jenevieve
+            type: artist
+            uri: spotify:artist:0dUYLC7DLjeS8gIh8cz2Pq
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7F1iAHRYxR3MY7yAEuFqgL
+            href: https://api.spotify.com/v1/artists/7F1iAHRYxR3MY7yAEuFqgL
+            id: 7F1iAHRYxR3MY7yAEuFqgL
+            name: JIHYO
+            type: artist
+            uri: spotify:artist:7F1iAHRYxR3MY7yAEuFqgL
+          disc_number: 2
+          duration_ms: 177173
+          explicit: true
+          external_ids:
+            isrc: USUM72603315
+          external_urls:
+            spotify: https://open.spotify.com/track/2PqFh92NTHhlbshWLOumzl
+          href: https://api.spotify.com/v1/tracks/2PqFh92NTHhlbshWLOumzl
+          id: 2PqFh92NTHhlbshWLOumzl
+          is_local: false
+          is_playable: true
+          name: Hvnly (feat. JIHYO)
+          track_number: 5
+          type: track
+          uri: spotify:track:2PqFh92NTHhlbshWLOumzl
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1ZjXhESKpjsv31L7ykuJBE
+              href: https://api.spotify.com/v1/artists/1ZjXhESKpjsv31L7ykuJBE
+              id: 1ZjXhESKpjsv31L7ykuJBE
+              name: Mckenna Grace
+              type: artist
+              uri: spotify:artist:1ZjXhESKpjsv31L7ykuJBE
+            external_urls:
+              spotify: https://open.spotify.com/album/3yzjllwbnDV0UYkSN1lotP
+            href: https://api.spotify.com/v1/albums/3yzjllwbnDV0UYkSN1lotP
+            id: 3yzjllwbnDV0UYkSN1lotP
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d1af28ebcd141bbcb493c251
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d1af28ebcd141bbcb493c251
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d1af28ebcd141bbcb493c251
+            is_playable: true
+            name: Ugly and Rotten
+            release_date: '2026-06-05'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:3yzjllwbnDV0UYkSN1lotP
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1ZjXhESKpjsv31L7ykuJBE
+            href: https://api.spotify.com/v1/artists/1ZjXhESKpjsv31L7ykuJBE
+            id: 1ZjXhESKpjsv31L7ykuJBE
+            name: Mckenna Grace
+            type: artist
+            uri: spotify:artist:1ZjXhESKpjsv31L7ykuJBE
+          disc_number: 1
+          duration_ms: 169953
+          explicit: false
+          external_ids:
+            isrc: QZ47A2600901
+          external_urls:
+            spotify: https://open.spotify.com/track/5hzzV3Obinhe4peRvsiW75
+          href: https://api.spotify.com/v1/tracks/5hzzV3Obinhe4peRvsiW75
+          id: 5hzzV3Obinhe4peRvsiW75
+          is_local: false
+          is_playable: true
+          name: Ugly and Rotten
+          track_number: 1
+          type: track
+          uri: spotify:track:5hzzV3Obinhe4peRvsiW75
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1yxkGzE4KTOkQtmqq5QbX6
+              href: https://api.spotify.com/v1/artists/1yxkGzE4KTOkQtmqq5QbX6
+              id: 1yxkGzE4KTOkQtmqq5QbX6
+              name: zombiwebz
+              type: artist
+              uri: spotify:artist:1yxkGzE4KTOkQtmqq5QbX6
+            external_urls:
+              spotify: https://open.spotify.com/album/6Pb4NgNPP6heifBjxIMUSt
+            href: https://api.spotify.com/v1/albums/6Pb4NgNPP6heifBjxIMUSt
+            id: 6Pb4NgNPP6heifBjxIMUSt
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735486f7f17683ea01dfcacae7
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025486f7f17683ea01dfcacae7
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515486f7f17683ea01dfcacae7
+            is_playable: true
+            name: ugly face
+            release_date: '2025-12-25'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:6Pb4NgNPP6heifBjxIMUSt
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1yxkGzE4KTOkQtmqq5QbX6
+            href: https://api.spotify.com/v1/artists/1yxkGzE4KTOkQtmqq5QbX6
+            id: 1yxkGzE4KTOkQtmqq5QbX6
+            name: zombiwebz
+            type: artist
+            uri: spotify:artist:1yxkGzE4KTOkQtmqq5QbX6
+          disc_number: 1
+          duration_ms: 93782
+          explicit: false
+          external_ids:
+            isrc: QZS7J2568159
+          external_urls:
+            spotify: https://open.spotify.com/track/7zmZoOglEmHa1SVhV61HNu
+          href: https://api.spotify.com/v1/tracks/7zmZoOglEmHa1SVhV61HNu
+          id: 7zmZoOglEmHa1SVhV61HNu
+          is_local: false
+          is_playable: true
+          name: ugly face
+          track_number: 1
+          type: track
+          uri: spotify:track:7zmZoOglEmHa1SVhV61HNu
+    isrc:

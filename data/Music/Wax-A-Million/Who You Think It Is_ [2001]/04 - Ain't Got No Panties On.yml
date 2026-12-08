@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 31e5c5d9-a108-4a4e-bd24-4d6a1e18f15d
       recordings:
-      - "e8a548fe-0ba8-4d8b-ab85-a2f4b05139b4"
+      - e8a548fe-0ba8-4d8b-ab85-a2f4b05139b4
       score: 0.9622561
     status: ok
   path: /data/Music/Wax-A-Million/Who You Think It Is_ [2001]/04 - Ain't Got No Panties On.mp3
@@ -37,3 +37,125 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2001'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5Ng7Qema5IaUI5dwmwWVzI
+    trackId: 5Ng7Qema5IaUI5dwmwWVzI
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Ain%27t%20Got%20No%20Panties%20On%22%20artist%3A%22Wax-A-Million%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7LPnS6wqG4e92XXZffW98e
+              href: https://api.spotify.com/v1/artists/7LPnS6wqG4e92XXZffW98e
+              id: 7LPnS6wqG4e92XXZffW98e
+              name: Wax-A-Million
+              type: artist
+              uri: spotify:artist:7LPnS6wqG4e92XXZffW98e
+            external_urls:
+              spotify: https://open.spotify.com/album/1NOk3dvXgd0qP4aI0EbCKI
+            href: https://api.spotify.com/v1/albums/1NOk3dvXgd0qP4aI0EbCKI
+            id: 1NOk3dvXgd0qP4aI0EbCKI
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273268f114923db627a4b88c376
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02268f114923db627a4b88c376
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851268f114923db627a4b88c376
+            is_playable: true
+            name: I Aint Got No Panties on on the Dance Flooo
+            release_date: '1998-01-01'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:1NOk3dvXgd0qP4aI0EbCKI
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7LPnS6wqG4e92XXZffW98e
+            href: https://api.spotify.com/v1/artists/7LPnS6wqG4e92XXZffW98e
+            id: 7LPnS6wqG4e92XXZffW98e
+            name: Wax-A-Million
+            type: artist
+            uri: spotify:artist:7LPnS6wqG4e92XXZffW98e
+          disc_number: 1
+          duration_ms: 214124
+          explicit: true
+          external_ids:
+            isrc: QMEU32110928
+          external_urls:
+            spotify: https://open.spotify.com/track/5Ng7Qema5IaUI5dwmwWVzI
+          href: https://api.spotify.com/v1/tracks/5Ng7Qema5IaUI5dwmwWVzI
+          id: 5Ng7Qema5IaUI5dwmwWVzI
+          is_local: false
+          is_playable: true
+          name: I Aint Got No Panties on on the Dance Flooo
+          track_number: 1
+          type: track
+          uri: spotify:track:5Ng7Qema5IaUI5dwmwWVzI
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7LPnS6wqG4e92XXZffW98e
+              href: https://api.spotify.com/v1/artists/7LPnS6wqG4e92XXZffW98e
+              id: 7LPnS6wqG4e92XXZffW98e
+              name: Wax-A-Million
+              type: artist
+              uri: spotify:artist:7LPnS6wqG4e92XXZffW98e
+            external_urls:
+              spotify: https://open.spotify.com/album/4L4bOmhy1J3dAg23Hlmxw4
+            href: https://api.spotify.com/v1/albums/4L4bOmhy1J3dAg23Hlmxw4
+            id: 4L4bOmhy1J3dAg23Hlmxw4
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c3db9c04239202b1bd2e499e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c3db9c04239202b1bd2e499e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c3db9c04239202b1bd2e499e
+            is_playable: true
+            name: I Aint Got No Panties on on the Dance Floooooo
+            release_date: '1998-01-01'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:4L4bOmhy1J3dAg23Hlmxw4
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7LPnS6wqG4e92XXZffW98e
+            href: https://api.spotify.com/v1/artists/7LPnS6wqG4e92XXZffW98e
+            id: 7LPnS6wqG4e92XXZffW98e
+            name: Wax-A-Million
+            type: artist
+            uri: spotify:artist:7LPnS6wqG4e92XXZffW98e
+          disc_number: 1
+          duration_ms: 214124
+          explicit: false
+          external_ids:
+            isrc: QMEU32110927
+          external_urls:
+            spotify: https://open.spotify.com/track/71eeO3k40fREyXmtwj2Mh6
+          href: https://api.spotify.com/v1/tracks/71eeO3k40fREyXmtwj2Mh6
+          id: 71eeO3k40fREyXmtwj2Mh6
+          is_local: false
+          is_playable: true
+          name: I Aint Got No Panties on on the Dance Floooooo
+          track_number: 1
+          type: track
+          uri: spotify:track:71eeO3k40fREyXmtwj2Mh6
+    isrc:

@@ -15,3 +15,557 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '1999'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7sKzdpjyWkbWlBoyuBVQdF
+    trackId: 7sKzdpjyWkbWlBoyuBVQdF
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=Somebody%20to%20Love%20Me%20%5Bunknown%5D&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=Somebody%20to%20Love%20Me%20%5Bunknown%5D&type=track
+        offset: 0
+        previous:
+        total: 29
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7pxRMCCrbTv5oOAgI2G0x6
+              href: https://api.spotify.com/v1/artists/7pxRMCCrbTv5oOAgI2G0x6
+              id: 7pxRMCCrbTv5oOAgI2G0x6
+              name: DR. Z
+              type: artist
+              uri: spotify:artist:7pxRMCCrbTv5oOAgI2G0x6
+            external_urls:
+              spotify: https://open.spotify.com/album/2NWgLTX8MVec1pVkY8t5w4
+            href: https://api.spotify.com/v1/albums/2NWgLTX8MVec1pVkY8t5w4
+            id: 2NWgLTX8MVec1pVkY8t5w4
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27379d7180e345c981d59e92c98
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0279d7180e345c981d59e92c98
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485179d7180e345c981d59e92c98
+            is_playable: true
+            name: Somebody to Love Me
+            release_date: '2026-10-03'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:2NWgLTX8MVec1pVkY8t5w4
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7pxRMCCrbTv5oOAgI2G0x6
+            href: https://api.spotify.com/v1/artists/7pxRMCCrbTv5oOAgI2G0x6
+            id: 7pxRMCCrbTv5oOAgI2G0x6
+            name: DR. Z
+            type: artist
+            uri: spotify:artist:7pxRMCCrbTv5oOAgI2G0x6
+          disc_number: 1
+          duration_ms: 145000
+          explicit: false
+          external_ids:
+            isrc: QT9XQ2627413
+          external_urls:
+            spotify: https://open.spotify.com/track/7sKzdpjyWkbWlBoyuBVQdF
+          href: https://api.spotify.com/v1/tracks/7sKzdpjyWkbWlBoyuBVQdF
+          id: 7sKzdpjyWkbWlBoyuBVQdF
+          is_local: false
+          is_playable: true
+          name: Somebody to Love Me
+          track_number: 1
+          type: track
+          uri: spotify:track:7sKzdpjyWkbWlBoyuBVQdF
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d
+              href: https://api.spotify.com/v1/artists/1dfeR4HaWDbWqFHLkxsg1d
+              id: 1dfeR4HaWDbWqFHLkxsg1d
+              name: Queen
+              type: artist
+              uri: spotify:artist:1dfeR4HaWDbWqFHLkxsg1d
+            external_urls:
+              spotify: https://open.spotify.com/album/32wu2qeQwVA6D8z1nWk68Q
+            href: https://api.spotify.com/v1/albums/32wu2qeQwVA6D8z1nWk68Q
+            id: 32wu2qeQwVA6D8z1nWk68Q
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733aa2d125c28475c322ac831e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023aa2d125c28475c322ac831e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513aa2d125c28475c322ac831e
+            is_playable: true
+            name: A Day At The Races (Deluxe Edition)
+            release_date: '1976-12-10'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:32wu2qeQwVA6D8z1nWk68Q
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d
+            href: https://api.spotify.com/v1/artists/1dfeR4HaWDbWqFHLkxsg1d
+            id: 1dfeR4HaWDbWqFHLkxsg1d
+            name: Queen
+            type: artist
+            uri: spotify:artist:1dfeR4HaWDbWqFHLkxsg1d
+          disc_number: 1
+          duration_ms: 297017
+          explicit: false
+          external_ids:
+            isrc: GBUM71029613
+          external_urls:
+            spotify: https://open.spotify.com/track/18OMrZoyyZuVy06FttIFhq
+          href: https://api.spotify.com/v1/tracks/18OMrZoyyZuVy06FttIFhq
+          id: 18OMrZoyyZuVy06FttIFhq
+          is_local: false
+          is_playable: true
+          name: Somebody To Love
+          track_number: 6
+          type: track
+          uri: spotify:track:18OMrZoyyZuVy06FttIFhq
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4HrkLxQHZ5mgCtIVpiH5QX
+              href: https://api.spotify.com/v1/artists/4HrkLxQHZ5mgCtIVpiH5QX
+              id: 4HrkLxQHZ5mgCtIVpiH5QX
+              name: From Ashes to New
+              type: artist
+              uri: spotify:artist:4HrkLxQHZ5mgCtIVpiH5QX
+            external_urls:
+              spotify: https://open.spotify.com/album/7s0wnxn8Ts1NIY4bxtpb2Z
+            href: https://api.spotify.com/v1/albums/7s0wnxn8Ts1NIY4bxtpb2Z
+            id: 7s0wnxn8Ts1NIY4bxtpb2Z
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27318f5e5742a956b1dad9b02cc
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0218f5e5742a956b1dad9b02cc
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485118f5e5742a956b1dad9b02cc
+            is_playable: true
+            name: Reflections (Deluxe)
+            release_date: '2026-11-13'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:7s0wnxn8Ts1NIY4bxtpb2Z
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4HrkLxQHZ5mgCtIVpiH5QX
+            href: https://api.spotify.com/v1/artists/4HrkLxQHZ5mgCtIVpiH5QX
+            id: 4HrkLxQHZ5mgCtIVpiH5QX
+            name: From Ashes to New
+            type: artist
+            uri: spotify:artist:4HrkLxQHZ5mgCtIVpiH5QX
+          disc_number: 1
+          duration_ms: 219618
+          explicit: false
+          external_ids:
+            isrc: USDPK2600060
+          external_urls:
+            spotify: https://open.spotify.com/track/5Dlo89vM3CaA5Osy5Wc0qg
+          href: https://api.spotify.com/v1/tracks/5Dlo89vM3CaA5Osy5Wc0qg
+          id: 5Dlo89vM3CaA5Osy5Wc0qg
+          is_local: false
+          is_playable: true
+          name: Love Me
+          track_number: 13
+          type: track
+          uri: spotify:track:5Dlo89vM3CaA5Osy5Wc0qg
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4HrkLxQHZ5mgCtIVpiH5QX
+              href: https://api.spotify.com/v1/artists/4HrkLxQHZ5mgCtIVpiH5QX
+              id: 4HrkLxQHZ5mgCtIVpiH5QX
+              name: From Ashes to New
+              type: artist
+              uri: spotify:artist:4HrkLxQHZ5mgCtIVpiH5QX
+            external_urls:
+              spotify: https://open.spotify.com/album/463nsRpoLRViNinPdht7t0
+            href: https://api.spotify.com/v1/albums/463nsRpoLRViNinPdht7t0
+            id: 463nsRpoLRViNinPdht7t0
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ef90dad70ac7cb4ebb05249f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ef90dad70ac7cb4ebb05249f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ef90dad70ac7cb4ebb05249f
+            is_playable: true
+            name: Love Me
+            release_date: '2026-09-25'
+            release_date_precision: day
+            total_tracks: 2
+            type: album
+            uri: spotify:album:463nsRpoLRViNinPdht7t0
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4HrkLxQHZ5mgCtIVpiH5QX
+            href: https://api.spotify.com/v1/artists/4HrkLxQHZ5mgCtIVpiH5QX
+            id: 4HrkLxQHZ5mgCtIVpiH5QX
+            name: From Ashes to New
+            type: artist
+            uri: spotify:artist:4HrkLxQHZ5mgCtIVpiH5QX
+          disc_number: 1
+          duration_ms: 219618
+          explicit: false
+          external_ids:
+            isrc: USDPK2600060
+          external_urls:
+            spotify: https://open.spotify.com/track/2fxVTedZUETGQy0Kcyugil
+          href: https://api.spotify.com/v1/tracks/2fxVTedZUETGQy0Kcyugil
+          id: 2fxVTedZUETGQy0Kcyugil
+          is_local: false
+          is_playable: true
+          name: Love Me
+          track_number: 1
+          type: track
+          uri: spotify:track:2fxVTedZUETGQy0Kcyugil
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2qFr8w5sWUITRlzZ9kZotF
+              href: https://api.spotify.com/v1/artists/2qFr8w5sWUITRlzZ9kZotF
+              id: 2qFr8w5sWUITRlzZ9kZotF
+              name: Jefferson Airplane
+              type: artist
+              uri: spotify:artist:2qFr8w5sWUITRlzZ9kZotF
+            external_urls:
+              spotify: https://open.spotify.com/album/6lPb7Eoon6QPbscWbMsk6a
+            href: https://api.spotify.com/v1/albums/6lPb7Eoon6QPbscWbMsk6a
+            id: 6lPb7Eoon6QPbscWbMsk6a
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736a74089537c2dbd548c4a95e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026a74089537c2dbd548c4a95e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516a74089537c2dbd548c4a95e
+            is_playable: true
+            name: Surrealistic Pillow
+            release_date: '1967'
+            release_date_precision: year
+            total_tracks: 17
+            type: album
+            uri: spotify:album:6lPb7Eoon6QPbscWbMsk6a
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2qFr8w5sWUITRlzZ9kZotF
+            href: https://api.spotify.com/v1/artists/2qFr8w5sWUITRlzZ9kZotF
+            id: 2qFr8w5sWUITRlzZ9kZotF
+            name: Jefferson Airplane
+            type: artist
+            uri: spotify:artist:2qFr8w5sWUITRlzZ9kZotF
+          disc_number: 1
+          duration_ms: 174840
+          explicit: false
+          external_ids:
+            isrc: USRC10301008
+          external_urls:
+            spotify: https://open.spotify.com/track/4uGIJG1jYFonGc4LGp5uQL
+          href: https://api.spotify.com/v1/tracks/4uGIJG1jYFonGc4LGp5uQL
+          id: 4uGIJG1jYFonGc4LGp5uQL
+          is_local: false
+          is_playable: true
+          name: Somebody to Love
+          track_number: 2
+          type: track
+          uri: spotify:track:4uGIJG1jYFonGc4LGp5uQL
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5bfglVyGJppmmNoC2rhBUG
+              href: https://api.spotify.com/v1/artists/5bfglVyGJppmmNoC2rhBUG
+              id: 5bfglVyGJppmmNoC2rhBUG
+              name: Natalie Jane
+              type: artist
+              uri: spotify:artist:5bfglVyGJppmmNoC2rhBUG
+            external_urls:
+              spotify: https://open.spotify.com/album/3azyEFtI48wqFlyWHG2Oxe
+            href: https://api.spotify.com/v1/albums/3azyEFtI48wqFlyWHG2Oxe
+            id: 3azyEFtI48wqFlyWHG2Oxe
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27345fb3b41a888eee05acd4ccb
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0245fb3b41a888eee05acd4ccb
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485145fb3b41a888eee05acd4ccb
+            is_playable: true
+            name: Somebody to Someone (I Just Wanna Fall in Love)
+            release_date: '2024-06-21'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:3azyEFtI48wqFlyWHG2Oxe
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5bfglVyGJppmmNoC2rhBUG
+            href: https://api.spotify.com/v1/artists/5bfglVyGJppmmNoC2rhBUG
+            id: 5bfglVyGJppmmNoC2rhBUG
+            name: Natalie Jane
+            type: artist
+            uri: spotify:artist:5bfglVyGJppmmNoC2rhBUG
+          disc_number: 1
+          duration_ms: 157683
+          explicit: false
+          external_ids:
+            isrc: USUM72407308
+          external_urls:
+            spotify: https://open.spotify.com/track/1EsQXJmZYsrQJoCam6StOW
+          href: https://api.spotify.com/v1/tracks/1EsQXJmZYsrQJoCam6StOW
+          id: 1EsQXJmZYsrQJoCam6StOW
+          is_local: false
+          is_playable: true
+          name: Somebody to Someone (I Just Wanna Fall in Love)
+          track_number: 1
+          type: track
+          uri: spotify:track:1EsQXJmZYsrQJoCam6StOW
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/07DKO7j14AB9zo1K3zx8ia
+              href: https://api.spotify.com/v1/artists/07DKO7j14AB9zo1K3zx8ia
+              id: 07DKO7j14AB9zo1K3zx8ia
+              name: Alhambra
+              type: artist
+              uri: spotify:artist:07DKO7j14AB9zo1K3zx8ia
+            external_urls:
+              spotify: https://open.spotify.com/album/52rUJu1ic500NfAZF9Jf5a
+            href: https://api.spotify.com/v1/albums/52rUJu1ic500NfAZF9Jf5a
+            id: 52rUJu1ic500NfAZF9Jf5a
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273df1a460fc95a96a169e6aaa4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02df1a460fc95a96a169e6aaa4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851df1a460fc95a96a169e6aaa4
+            is_playable: true
+            name: Somebody to Love Me
+            release_date: '2025-04-18'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:52rUJu1ic500NfAZF9Jf5a
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/07DKO7j14AB9zo1K3zx8ia
+            href: https://api.spotify.com/v1/artists/07DKO7j14AB9zo1K3zx8ia
+            id: 07DKO7j14AB9zo1K3zx8ia
+            name: Alhambra
+            type: artist
+            uri: spotify:artist:07DKO7j14AB9zo1K3zx8ia
+          disc_number: 1
+          duration_ms: 226919
+          explicit: false
+          external_ids:
+            isrc: QZK6F2530376
+          external_urls:
+            spotify: https://open.spotify.com/track/3b6MeXAuWUbszkK32EtFcF
+          href: https://api.spotify.com/v1/tracks/3b6MeXAuWUbszkK32EtFcF
+          id: 3b6MeXAuWUbszkK32EtFcF
+          is_local: false
+          is_playable: true
+          name: Somebody to Love Me
+          track_number: 1
+          type: track
+          uri: spotify:track:3b6MeXAuWUbszkK32EtFcF
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5ZsFI1h6hIdQRw2ti0hz81
+              href: https://api.spotify.com/v1/artists/5ZsFI1h6hIdQRw2ti0hz81
+              id: 5ZsFI1h6hIdQRw2ti0hz81
+              name: ZAYN
+              type: artist
+              uri: spotify:artist:5ZsFI1h6hIdQRw2ti0hz81
+            external_urls:
+              spotify: https://open.spotify.com/album/5amj9zNeZ3B2EdpBgXrOZ0
+            href: https://api.spotify.com/v1/albums/5amj9zNeZ3B2EdpBgXrOZ0
+            id: 5amj9zNeZ3B2EdpBgXrOZ0
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273b4c42ba7470503094d5a1c5a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02b4c42ba7470503094d5a1c5a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851b4c42ba7470503094d5a1c5a
+            is_playable: true
+            name: Mind Of Mine (Deluxe Edition)
+            release_date: '2016-03-25'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:5amj9zNeZ3B2EdpBgXrOZ0
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5ZsFI1h6hIdQRw2ti0hz81
+            href: https://api.spotify.com/v1/artists/5ZsFI1h6hIdQRw2ti0hz81
+            id: 5ZsFI1h6hIdQRw2ti0hz81
+            name: ZAYN
+            type: artist
+            uri: spotify:artist:5ZsFI1h6hIdQRw2ti0hz81
+          disc_number: 1
+          duration_ms: 189964
+          explicit: false
+          external_ids:
+            isrc: USRC11600388
+          external_urls:
+            spotify: https://open.spotify.com/track/48qaQk75LoWs5qgsZgbkA5
+          href: https://api.spotify.com/v1/tracks/48qaQk75LoWs5qgsZgbkA5
+          id: 48qaQk75LoWs5qgsZgbkA5
+          is_local: false
+          is_playable: true
+          name: sHe
+          track_number: 5
+          type: track
+          uri: spotify:track:48qaQk75LoWs5qgsZgbkA5
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3K9muOlJVKLgH4SIwwZiDe
+              href: https://api.spotify.com/v1/artists/3K9muOlJVKLgH4SIwwZiDe
+              id: 3K9muOlJVKLgH4SIwwZiDe
+              name: Self Esteem
+              type: artist
+              uri: spotify:artist:3K9muOlJVKLgH4SIwwZiDe
+            external_urls:
+              spotify: https://open.spotify.com/album/1HkSxzhUUhZBEhgLSYenex
+            href: https://api.spotify.com/v1/albums/1HkSxzhUUhZBEhgLSYenex
+            id: 1HkSxzhUUhZBEhgLSYenex
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27387ded8d95db6e02384875ccf
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0287ded8d95db6e02384875ccf
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485187ded8d95db6e02384875ccf
+            is_playable: true
+            name: Compliments Please (Deluxe)
+            release_date: '2019-10-10'
+            release_date_precision: day
+            total_tracks: 17
+            type: album
+            uri: spotify:album:1HkSxzhUUhZBEhgLSYenex
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3K9muOlJVKLgH4SIwwZiDe
+            href: https://api.spotify.com/v1/artists/3K9muOlJVKLgH4SIwwZiDe
+            id: 3K9muOlJVKLgH4SIwwZiDe
+            name: Self Esteem
+            type: artist
+            uri: spotify:artist:3K9muOlJVKLgH4SIwwZiDe
+          disc_number: 1
+          duration_ms: 244173
+          explicit: false
+          external_ids:
+            isrc: GBUM71807592
+          external_urls:
+            spotify: https://open.spotify.com/track/6T3QToHkDxXdIQGLjkgK9t
+          href: https://api.spotify.com/v1/tracks/6T3QToHkDxXdIQGLjkgK9t
+          id: 6T3QToHkDxXdIQGLjkgK9t
+          is_local: false
+          is_playable: true
+          name: Girl Crush
+          track_number: 4
+          type: track
+          uri: spotify:track:6T3QToHkDxXdIQGLjkgK9t
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2dUjApyXX9UqIsFGzoHyhX
+              href: https://api.spotify.com/v1/artists/2dUjApyXX9UqIsFGzoHyhX
+              id: 2dUjApyXX9UqIsFGzoHyhX
+              name: CHANEY
+              type: artist
+              uri: spotify:artist:2dUjApyXX9UqIsFGzoHyhX
+            external_urls:
+              spotify: https://open.spotify.com/album/5rJt6afdkioBpYOAB5PDR4
+            href: https://api.spotify.com/v1/albums/5rJt6afdkioBpYOAB5PDR4
+            id: 5rJt6afdkioBpYOAB5PDR4
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738e81ad025d44fa7dd17d01c1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028e81ad025d44fa7dd17d01c1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518e81ad025d44fa7dd17d01c1
+            is_playable: true
+            name: Blank Space
+            release_date: '2022-04-29'
+            release_date_precision: day
+            total_tracks: 2
+            type: album
+            uri: spotify:album:5rJt6afdkioBpYOAB5PDR4
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2dUjApyXX9UqIsFGzoHyhX
+            href: https://api.spotify.com/v1/artists/2dUjApyXX9UqIsFGzoHyhX
+            id: 2dUjApyXX9UqIsFGzoHyhX
+            name: CHANEY
+            type: artist
+            uri: spotify:artist:2dUjApyXX9UqIsFGzoHyhX
+          disc_number: 1
+          duration_ms: 198750
+          explicit: false
+          external_ids:
+            isrc: GBJAJ2200533
+          external_urls:
+            spotify: https://open.spotify.com/track/5mRAG78zUjsakidiVqYzqn
+          href: https://api.spotify.com/v1/tracks/5mRAG78zUjsakidiVqYzqn
+          id: 5mRAG78zUjsakidiVqYzqn
+          is_local: false
+          is_playable: true
+          name: Blank Space
+          track_number: 1
+          type: track
+          uri: spotify:track:5mRAG78zUjsakidiVqYzqn
+    isrc:

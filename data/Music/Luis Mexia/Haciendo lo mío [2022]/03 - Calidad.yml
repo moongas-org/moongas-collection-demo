@@ -15,3 +15,78 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2022-07-15'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4rX1QSvkaQE2y5LJLVjFqG
+    trackId: 4rX1QSvkaQE2y5LJLVjFqG
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Calidad%22%20artist%3A%22Luis%20Mexia%20%26%20Grupo%20Firme%22%20album%3A%22Haciendo%20lo%20m%C3%ADo%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4IEP61D1hdCPQVzAYzP9VC
+              href: https://api.spotify.com/v1/artists/4IEP61D1hdCPQVzAYzP9VC
+              id: 4IEP61D1hdCPQVzAYzP9VC
+              name: Luis Mexia
+              type: artist
+              uri: spotify:artist:4IEP61D1hdCPQVzAYzP9VC
+            external_urls:
+              spotify: https://open.spotify.com/album/4QZT8OKrozrzH5IIJGVZBx
+            href: https://api.spotify.com/v1/albums/4QZT8OKrozrzH5IIJGVZBx
+            id: 4QZT8OKrozrzH5IIJGVZBx
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273130cea82784ca2adf25bb8e2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02130cea82784ca2adf25bb8e2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851130cea82784ca2adf25bb8e2
+            is_playable: true
+            name: Haciendo Lo Mío
+            release_date: '2022-07-15'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:4QZT8OKrozrzH5IIJGVZBx
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4IEP61D1hdCPQVzAYzP9VC
+            href: https://api.spotify.com/v1/artists/4IEP61D1hdCPQVzAYzP9VC
+            id: 4IEP61D1hdCPQVzAYzP9VC
+            name: Luis Mexia
+            type: artist
+            uri: spotify:artist:4IEP61D1hdCPQVzAYzP9VC
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1dKdetem2xEmjgvyymzytS
+            href: https://api.spotify.com/v1/artists/1dKdetem2xEmjgvyymzytS
+            id: 1dKdetem2xEmjgvyymzytS
+            name: Grupo Firme
+            type: artist
+            uri: spotify:artist:1dKdetem2xEmjgvyymzytS
+          disc_number: 1
+          duration_ms: 170053
+          explicit: false
+          external_ids:
+            isrc: QZDQH2257713
+          external_urls:
+            spotify: https://open.spotify.com/track/4rX1QSvkaQE2y5LJLVjFqG
+          href: https://api.spotify.com/v1/tracks/4rX1QSvkaQE2y5LJLVjFqG
+          id: 4rX1QSvkaQE2y5LJLVjFqG
+          is_local: false
+          is_playable: true
+          name: Calidad
+          track_number: 3
+          type: track
+          uri: spotify:track:4rX1QSvkaQE2y5LJLVjFqG
+    isrc:

@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 615982c2-9b1e-47a2-b532-322e6189d022
       recordings:
-      - "88fe9f65-40e2-42cd-8940-fbd4ae9f10f2"
-      - "c1e60098-bb69-45bb-8d47-cfcc1caf411a"
+      - 88fe9f65-40e2-42cd-8940-fbd4ae9f10f2
+      - c1e60098-bb69-45bb-8d47-cfcc1caf411a
       score: 0.9973958
     status: ok
   path: /data/Music/John Scofield/Groove Elation [1995]/06 Groove Elation.mp3
@@ -45,3 +45,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1995-10-24'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1gaIwoWNJiQaGL7bBd2QSd
+    trackId: 1gaIwoWNJiQaGL7bBd2QSd
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Groove%20Elation%22%20artist%3A%22John%20Scofield%22%20album%3A%22Groove%20Elation%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/14RXohtx6NiBGFTW8IdmAK
+              href: https://api.spotify.com/v1/artists/14RXohtx6NiBGFTW8IdmAK
+              id: 14RXohtx6NiBGFTW8IdmAK
+              name: John Scofield
+              type: artist
+              uri: spotify:artist:14RXohtx6NiBGFTW8IdmAK
+            external_urls:
+              spotify: https://open.spotify.com/album/7hpNAWhATFPdrkDrOm9Trz
+            href: https://api.spotify.com/v1/albums/7hpNAWhATFPdrkDrOm9Trz
+            id: 7hpNAWhATFPdrkDrOm9Trz
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c60c7741cf1c773ba1a924c3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c60c7741cf1c773ba1a924c3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c60c7741cf1c773ba1a924c3
+            is_playable: true
+            name: Groove Elation
+            release_date: '1995-01-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:7hpNAWhATFPdrkDrOm9Trz
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/14RXohtx6NiBGFTW8IdmAK
+            href: https://api.spotify.com/v1/artists/14RXohtx6NiBGFTW8IdmAK
+            id: 14RXohtx6NiBGFTW8IdmAK
+            name: John Scofield
+            type: artist
+            uri: spotify:artist:14RXohtx6NiBGFTW8IdmAK
+          disc_number: 1
+          duration_ms: 411693
+          explicit: false
+          external_ids:
+            isrc: USBN29500388
+          external_urls:
+            spotify: https://open.spotify.com/track/1gaIwoWNJiQaGL7bBd2QSd
+          href: https://api.spotify.com/v1/tracks/1gaIwoWNJiQaGL7bBd2QSd
+          id: 1gaIwoWNJiQaGL7bBd2QSd
+          is_local: false
+          is_playable: true
+          name: Groove Elation
+          track_number: 6
+          type: track
+          uri: spotify:track:1gaIwoWNJiQaGL7bBd2QSd
+    isrc:

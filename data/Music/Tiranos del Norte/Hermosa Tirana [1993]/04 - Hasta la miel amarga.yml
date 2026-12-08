@@ -15,3 +15,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '1993'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6xRMuq2bvsDZn3WSIcqK0p
+    trackId: 6xRMuq2bvsDZn3WSIcqK0p
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Hasta%20la%20miel%20amarga%22%20artist%3A%22Tiranos%20del%20Norte%22%20album%3A%22Hermosa%20Tirana%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1utHYFInTd5VfFdsshUQ7H
+              href: https://api.spotify.com/v1/artists/1utHYFInTd5VfFdsshUQ7H
+              id: 1utHYFInTd5VfFdsshUQ7H
+              name: Los Tiranos Del Norte
+              type: artist
+              uri: spotify:artist:1utHYFInTd5VfFdsshUQ7H
+            external_urls:
+              spotify: https://open.spotify.com/album/6L69NftVVtlSbBjaegb0Jn
+            href: https://api.spotify.com/v1/albums/6L69NftVVtlSbBjaegb0Jn
+            id: 6L69NftVVtlSbBjaegb0Jn
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273234931c60fc45794d7a743b8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02234931c60fc45794d7a743b8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851234931c60fc45794d7a743b8
+            is_playable: true
+            name: Hermosa Tirana
+            release_date: '1998'
+            release_date_precision: year
+            total_tracks: 13
+            type: album
+            uri: spotify:album:6L69NftVVtlSbBjaegb0Jn
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1utHYFInTd5VfFdsshUQ7H
+            href: https://api.spotify.com/v1/artists/1utHYFInTd5VfFdsshUQ7H
+            id: 1utHYFInTd5VfFdsshUQ7H
+            name: Los Tiranos Del Norte
+            type: artist
+            uri: spotify:artist:1utHYFInTd5VfFdsshUQ7H
+          disc_number: 1
+          duration_ms: 216293
+          explicit: false
+          external_ids:
+            isrc: USJ3V1487759
+          external_urls:
+            spotify: https://open.spotify.com/track/6xRMuq2bvsDZn3WSIcqK0p
+          href: https://api.spotify.com/v1/tracks/6xRMuq2bvsDZn3WSIcqK0p
+          id: 6xRMuq2bvsDZn3WSIcqK0p
+          is_local: false
+          is_playable: true
+          name: Hasta la Miel Amarga
+          track_number: 4
+          type: track
+          uri: spotify:track:6xRMuq2bvsDZn3WSIcqK0p
+    isrc:

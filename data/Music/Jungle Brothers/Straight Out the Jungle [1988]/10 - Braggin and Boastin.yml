@@ -29,3 +29,125 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '1988'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/40MN6FNA62ba9IMDqspW9x
+    trackId: 40MN6FNA62ba9IMDqspW9x
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Braggin%20and%20Boastin%22%20artist%3A%22Jungle%20Brothers%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2iclO3rlyF0YVNE46ctYRj
+              href: https://api.spotify.com/v1/artists/2iclO3rlyF0YVNE46ctYRj
+              id: 2iclO3rlyF0YVNE46ctYRj
+              name: Jungle Brothers
+              type: artist
+              uri: spotify:artist:2iclO3rlyF0YVNE46ctYRj
+            external_urls:
+              spotify: https://open.spotify.com/album/0VdsVRE0BNAWJ3zPkjT3S8
+            href: https://api.spotify.com/v1/albums/0VdsVRE0BNAWJ3zPkjT3S8
+            id: 0VdsVRE0BNAWJ3zPkjT3S8
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273594f8d6872531044b1dcdb6c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02594f8d6872531044b1dcdb6c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851594f8d6872531044b1dcdb6c
+            is_playable: true
+            name: Jimbrowski
+            release_date: '1987-10-26'
+            release_date_precision: day
+            total_tracks: 5
+            type: album
+            uri: spotify:album:0VdsVRE0BNAWJ3zPkjT3S8
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2iclO3rlyF0YVNE46ctYRj
+            href: https://api.spotify.com/v1/artists/2iclO3rlyF0YVNE46ctYRj
+            id: 2iclO3rlyF0YVNE46ctYRj
+            name: Jungle Brothers
+            type: artist
+            uri: spotify:artist:2iclO3rlyF0YVNE46ctYRj
+          disc_number: 1
+          duration_ms: 232064
+          explicit: false
+          external_ids:
+            isrc: USWR38701404
+          external_urls:
+            spotify: https://open.spotify.com/track/40MN6FNA62ba9IMDqspW9x
+          href: https://api.spotify.com/v1/tracks/40MN6FNA62ba9IMDqspW9x
+          id: 40MN6FNA62ba9IMDqspW9x
+          is_local: false
+          is_playable: true
+          name: Bragging and Boasting
+          track_number: 4
+          type: track
+          uri: spotify:track:40MN6FNA62ba9IMDqspW9x
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2iclO3rlyF0YVNE46ctYRj
+              href: https://api.spotify.com/v1/artists/2iclO3rlyF0YVNE46ctYRj
+              id: 2iclO3rlyF0YVNE46ctYRj
+              name: Jungle Brothers
+              type: artist
+              uri: spotify:artist:2iclO3rlyF0YVNE46ctYRj
+            external_urls:
+              spotify: https://open.spotify.com/album/0VdsVRE0BNAWJ3zPkjT3S8
+            href: https://api.spotify.com/v1/albums/0VdsVRE0BNAWJ3zPkjT3S8
+            id: 0VdsVRE0BNAWJ3zPkjT3S8
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273594f8d6872531044b1dcdb6c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02594f8d6872531044b1dcdb6c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851594f8d6872531044b1dcdb6c
+            is_playable: true
+            name: Jimbrowski
+            release_date: '1987-10-26'
+            release_date_precision: day
+            total_tracks: 5
+            type: album
+            uri: spotify:album:0VdsVRE0BNAWJ3zPkjT3S8
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2iclO3rlyF0YVNE46ctYRj
+            href: https://api.spotify.com/v1/artists/2iclO3rlyF0YVNE46ctYRj
+            id: 2iclO3rlyF0YVNE46ctYRj
+            name: Jungle Brothers
+            type: artist
+            uri: spotify:artist:2iclO3rlyF0YVNE46ctYRj
+          disc_number: 1
+          duration_ms: 233584
+          explicit: false
+          external_ids:
+            isrc: USWR38701405
+          external_urls:
+            spotify: https://open.spotify.com/track/5hYlnpo4e0ZxeS25JgZj2D
+          href: https://api.spotify.com/v1/tracks/5hYlnpo4e0ZxeS25JgZj2D
+          id: 5hYlnpo4e0ZxeS25JgZj2D
+          is_local: false
+          is_playable: true
+          name: Bragging and Boasting - Instrumental
+          track_number: 5
+          type: track
+          uri: spotify:track:5hYlnpo4e0ZxeS25JgZj2D
+    isrc:

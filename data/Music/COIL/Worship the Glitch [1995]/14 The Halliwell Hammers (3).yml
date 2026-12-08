@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: f858407b-a02a-4822-bfa2-406928ce8755
       recordings:
-      - "86a8c362-cc06-4bf0-af0a-efa5d6ff284c"
+      - 86a8c362-cc06-4bf0-af0a-efa5d6ff284c
       score: 0.99996704
     status: ok
   path: /data/Music/COIL/Worship the Glitch [1995]/14 The Halliwell Hammers (3).mp3
@@ -37,3 +37,125 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1995'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6FVkanYqHZaCdZs7mQ3ZD5
+    trackId: 6FVkanYqHZaCdZs7mQ3ZD5
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22The%20Halliwell%20Hammers%20%283%29%22%20artist%3A%22COIL%22%20album%3A%22Worship%20the%20Glitch%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/37KB5e6cGsN1AQAB9Omm1U
+              href: https://api.spotify.com/v1/artists/37KB5e6cGsN1AQAB9Omm1U
+              id: 37KB5e6cGsN1AQAB9Omm1U
+              name: Coil
+              type: artist
+              uri: spotify:artist:37KB5e6cGsN1AQAB9Omm1U
+            external_urls:
+              spotify: https://open.spotify.com/album/1MITVwGpxD9mCM6ShGmhKN
+            href: https://api.spotify.com/v1/albums/1MITVwGpxD9mCM6ShGmhKN
+            id: 1MITVwGpxD9mCM6ShGmhKN
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273840298f2f562493f7058155f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02840298f2f562493f7058155f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851840298f2f562493f7058155f
+            is_playable: true
+            name: 'ELpH vs Coil : Worship The Glitch'
+            release_date: '1995-06-09'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:1MITVwGpxD9mCM6ShGmhKN
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/37KB5e6cGsN1AQAB9Omm1U
+            href: https://api.spotify.com/v1/artists/37KB5e6cGsN1AQAB9Omm1U
+            id: 37KB5e6cGsN1AQAB9Omm1U
+            name: Coil
+            type: artist
+            uri: spotify:artist:37KB5e6cGsN1AQAB9Omm1U
+          disc_number: 1
+          duration_ms: 216440
+          explicit: false
+          external_ids:
+            isrc: QMDA71867630
+          external_urls:
+            spotify: https://open.spotify.com/track/6FVkanYqHZaCdZs7mQ3ZD5
+          href: https://api.spotify.com/v1/tracks/6FVkanYqHZaCdZs7mQ3ZD5
+          id: 6FVkanYqHZaCdZs7mQ3ZD5
+          is_local: false
+          is_playable: true
+          name: The Halliwell Hammers (3)
+          track_number: 14
+          type: track
+          uri: spotify:track:6FVkanYqHZaCdZs7mQ3ZD5
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/37KB5e6cGsN1AQAB9Omm1U
+              href: https://api.spotify.com/v1/artists/37KB5e6cGsN1AQAB9Omm1U
+              id: 37KB5e6cGsN1AQAB9Omm1U
+              name: Coil
+              type: artist
+              uri: spotify:artist:37KB5e6cGsN1AQAB9Omm1U
+            external_urls:
+              spotify: https://open.spotify.com/album/7KsfHl2XsX2IRLSi7FF5Pg
+            href: https://api.spotify.com/v1/albums/7KsfHl2XsX2IRLSi7FF5Pg
+            id: 7KsfHl2XsX2IRLSi7FF5Pg
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a21e37530f7adc5ca197374c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a21e37530f7adc5ca197374c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a21e37530f7adc5ca197374c
+            is_playable: true
+            name: 'ELpH vs Coil : Worship The Glitch'
+            release_date: '1995-06-09'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:7KsfHl2XsX2IRLSi7FF5Pg
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/37KB5e6cGsN1AQAB9Omm1U
+            href: https://api.spotify.com/v1/artists/37KB5e6cGsN1AQAB9Omm1U
+            id: 37KB5e6cGsN1AQAB9Omm1U
+            name: Coil
+            type: artist
+            uri: spotify:artist:37KB5e6cGsN1AQAB9Omm1U
+          disc_number: 1
+          duration_ms: 216440
+          explicit: false
+          external_ids:
+            isrc: QMDA71867630
+          external_urls:
+            spotify: https://open.spotify.com/track/6DhxmjO7NAoVKYVTvqYDlF
+          href: https://api.spotify.com/v1/tracks/6DhxmjO7NAoVKYVTvqYDlF
+          id: 6DhxmjO7NAoVKYVTvqYDlF
+          is_local: false
+          is_playable: true
+          name: The Halliwell Hammers (3)
+          track_number: 14
+          type: track
+          uri: spotify:track:6DhxmjO7NAoVKYVTvqYDlF
+    isrc:

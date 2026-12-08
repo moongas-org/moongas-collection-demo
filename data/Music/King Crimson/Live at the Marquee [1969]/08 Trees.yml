@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: b70b2d2a-f435-441a-9237-45d62e6781b0
       recordings:
-      - "214926a7-56cf-4b1d-acab-258a7f745360"
+      - 214926a7-56cf-4b1d-acab-258a7f745360
       score: 1.0
     status: ok
   path: /data/Music/King Crimson/Live at the Marquee [1969]/08 Trees.mp3
@@ -37,3 +37,85 @@ trackIdData:
       video: false
       disambiguation: 'live, 1969‐10‐17: Fairfield Halls, Croydon, England, UK'
       firstReleaseDate: 1998-10
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2YU2qhdf7OoJYqs5Yor7xe
+    trackId: 2YU2qhdf7OoJYqs5Yor7xe
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Trees%22%20artist%3A%22King%20Crimson%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/08LLOQi61Q1VEPwUnB2u1F
+              href: https://api.spotify.com/v1/artists/08LLOQi61Q1VEPwUnB2u1F
+              id: 08LLOQi61Q1VEPwUnB2u1F
+              name: King Woodz
+              type: artist
+              uri: spotify:artist:08LLOQi61Q1VEPwUnB2u1F
+            - external_urls:
+                spotify: https://open.spotify.com/artist/00h0Mg9OBEtSydiAGpXtnO
+              href: https://api.spotify.com/v1/artists/00h0Mg9OBEtSydiAGpXtnO
+              id: 00h0Mg9OBEtSydiAGpXtnO
+              name: Crimson
+              type: artist
+              uri: spotify:artist:00h0Mg9OBEtSydiAGpXtnO
+            external_urls:
+              spotify: https://open.spotify.com/album/6jnJVV6njkdh9qBohSGiQF
+            href: https://api.spotify.com/v1/albums/6jnJVV6njkdh9qBohSGiQF
+            id: 6jnJVV6njkdh9qBohSGiQF
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737c99da9153393d8e8ebd8721
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027c99da9153393d8e8ebd8721
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517c99da9153393d8e8ebd8721
+            is_playable: true
+            name: The King & the Gentleman
+            release_date: '2021-04-02'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:6jnJVV6njkdh9qBohSGiQF
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/08LLOQi61Q1VEPwUnB2u1F
+            href: https://api.spotify.com/v1/artists/08LLOQi61Q1VEPwUnB2u1F
+            id: 08LLOQi61Q1VEPwUnB2u1F
+            name: King Woodz
+            type: artist
+            uri: spotify:artist:08LLOQi61Q1VEPwUnB2u1F
+          - external_urls:
+              spotify: https://open.spotify.com/artist/00h0Mg9OBEtSydiAGpXtnO
+            href: https://api.spotify.com/v1/artists/00h0Mg9OBEtSydiAGpXtnO
+            id: 00h0Mg9OBEtSydiAGpXtnO
+            name: Crimson
+            type: artist
+            uri: spotify:artist:00h0Mg9OBEtSydiAGpXtnO
+          disc_number: 1
+          duration_ms: 284307
+          explicit: true
+          external_ids:
+            isrc: usdy42106839
+          external_urls:
+            spotify: https://open.spotify.com/track/2YU2qhdf7OoJYqs5Yor7xe
+          href: https://api.spotify.com/v1/tracks/2YU2qhdf7OoJYqs5Yor7xe
+          id: 2YU2qhdf7OoJYqs5Yor7xe
+          is_local: false
+          is_playable: true
+          name: Trees Trees
+          track_number: 8
+          type: track
+          uri: spotify:track:2YU2qhdf7OoJYqs5Yor7xe
+    isrc:

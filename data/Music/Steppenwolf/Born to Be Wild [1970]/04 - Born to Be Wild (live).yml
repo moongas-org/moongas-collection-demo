@@ -29,3 +29,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '1997-03-21'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/61NwJYeehmaq6IHTWONFsK
+    trackId: 61NwJYeehmaq6IHTWONFsK
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Born%20to%20Be%20Wild%20%28live%29%22%20artist%3A%22Steppenwolf%22%20album%3A%22Born%20to%20Be%20Wild%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1WRM9i067hd2ujxxi8FI3m
+              href: https://api.spotify.com/v1/artists/1WRM9i067hd2ujxxi8FI3m
+              id: 1WRM9i067hd2ujxxi8FI3m
+              name: Steppenwolf
+              type: artist
+              uri: spotify:artist:1WRM9i067hd2ujxxi8FI3m
+            external_urls:
+              spotify: https://open.spotify.com/album/7j3TdaGzw2QxXVPDfLVQPU
+            href: https://api.spotify.com/v1/albums/7j3TdaGzw2QxXVPDfLVQPU
+            id: 7j3TdaGzw2QxXVPDfLVQPU
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27376b950183427bf1335138d94
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0276b950183427bf1335138d94
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485176b950183427bf1335138d94
+            is_playable: true
+            name: Born To Be Wild / Magic Carpet Ride (Medley/Live On The Ed Sullivan Show, August 17, 1969)
+            release_date: '2021-04-11'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:7j3TdaGzw2QxXVPDfLVQPU
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1WRM9i067hd2ujxxi8FI3m
+            href: https://api.spotify.com/v1/artists/1WRM9i067hd2ujxxi8FI3m
+            id: 1WRM9i067hd2ujxxi8FI3m
+            name: Steppenwolf
+            type: artist
+            uri: spotify:artist:1WRM9i067hd2ujxxi8FI3m
+          disc_number: 1
+          duration_ms: 133800
+          explicit: false
+          external_ids:
+            isrc: QZECT2002024
+          external_urls:
+            spotify: https://open.spotify.com/track/61NwJYeehmaq6IHTWONFsK
+          href: https://api.spotify.com/v1/tracks/61NwJYeehmaq6IHTWONFsK
+          id: 61NwJYeehmaq6IHTWONFsK
+          is_local: false
+          is_playable: true
+          name: Born To Be Wild / Magic Carpet Ride - Medley/Live On The Ed Sullivan Show, August 17, 1969
+          track_number: 1
+          type: track
+          uri: spotify:track:61NwJYeehmaq6IHTWONFsK
+    isrc:

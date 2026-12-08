@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: f30962fd-f2d9-4c40-9732-d1fbfcfa6ab4
       recordings:
-      - "b00c578f-8c4f-44bf-8ad7-cd2bad225c28"
+      - b00c578f-8c4f-44bf-8ad7-cd2bad225c28
       score: 0.9801226
     status: ok
   path: /data/Music/Bleed the Sky/Alone in the Dark [2005]/01 Minion.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2005-02-08'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/12sDn5YJ6PTU3aokTqhI0U
+    trackId: 12sDn5YJ6PTU3aokTqhI0U
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Minion%22%20artist%3A%22Bleed%20the%20Sky%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5Uja5NwAaord75KaD0jLXv
+              href: https://api.spotify.com/v1/artists/5Uja5NwAaord75KaD0jLXv
+              id: 5Uja5NwAaord75KaD0jLXv
+              name: Bleed The Sky
+              type: artist
+              uri: spotify:artist:5Uja5NwAaord75KaD0jLXv
+            external_urls:
+              spotify: https://open.spotify.com/album/25P210IIJEC3ld6JyEbuh2
+            href: https://api.spotify.com/v1/albums/25P210IIJEC3ld6JyEbuh2
+            id: 25P210IIJEC3ld6JyEbuh2
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27318a93f4020db974ac4a54fab
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0218a93f4020db974ac4a54fab
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485118a93f4020db974ac4a54fab
+            is_playable: true
+            name: Paradigm in Entropy
+            release_date: '2005-04-25'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:25P210IIJEC3ld6JyEbuh2
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5Uja5NwAaord75KaD0jLXv
+            href: https://api.spotify.com/v1/artists/5Uja5NwAaord75KaD0jLXv
+            id: 5Uja5NwAaord75KaD0jLXv
+            name: Bleed The Sky
+            type: artist
+            uri: spotify:artist:5Uja5NwAaord75KaD0jLXv
+          disc_number: 1
+          duration_ms: 251760
+          explicit: true
+          external_ids:
+            isrc: DED830583201
+          external_urls:
+            spotify: https://open.spotify.com/track/12sDn5YJ6PTU3aokTqhI0U
+          href: https://api.spotify.com/v1/tracks/12sDn5YJ6PTU3aokTqhI0U
+          id: 12sDn5YJ6PTU3aokTqhI0U
+          is_local: false
+          is_playable: true
+          name: Minion
+          track_number: 1
+          type: track
+          uri: spotify:track:12sDn5YJ6PTU3aokTqhI0U
+    isrc:

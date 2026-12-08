@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: e98ff81f-8aac-4c30-9199-5f8e4f59d201
       recordings:
-      - "167536ba-adb9-4d65-916e-7b81eb6eb2ee"
-      - "e5b82df2-a95b-4d1f-a69f-1a244fa7c558"
+      - 167536ba-adb9-4d65-916e-7b81eb6eb2ee
+      - e5b82df2-a95b-4d1f-a69f-1a244fa7c558
       score: 0.9910008
     status: ok
   path: /data/Music/John Scofield/Groove Elation [1995]/03 Let The Cat Out.mp3
@@ -45,3 +45,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1995-10-24'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/43dCwgSIUneEiHs9JIhGkp
+    trackId: 43dCwgSIUneEiHs9JIhGkp
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Let%20The%20Cat%20Out%22%20artist%3A%22John%20Scofield%22%20album%3A%22Groove%20Elation%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/14RXohtx6NiBGFTW8IdmAK
+              href: https://api.spotify.com/v1/artists/14RXohtx6NiBGFTW8IdmAK
+              id: 14RXohtx6NiBGFTW8IdmAK
+              name: John Scofield
+              type: artist
+              uri: spotify:artist:14RXohtx6NiBGFTW8IdmAK
+            external_urls:
+              spotify: https://open.spotify.com/album/7hpNAWhATFPdrkDrOm9Trz
+            href: https://api.spotify.com/v1/albums/7hpNAWhATFPdrkDrOm9Trz
+            id: 7hpNAWhATFPdrkDrOm9Trz
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c60c7741cf1c773ba1a924c3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c60c7741cf1c773ba1a924c3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c60c7741cf1c773ba1a924c3
+            is_playable: true
+            name: Groove Elation
+            release_date: '1995-01-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:7hpNAWhATFPdrkDrOm9Trz
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/14RXohtx6NiBGFTW8IdmAK
+            href: https://api.spotify.com/v1/artists/14RXohtx6NiBGFTW8IdmAK
+            id: 14RXohtx6NiBGFTW8IdmAK
+            name: John Scofield
+            type: artist
+            uri: spotify:artist:14RXohtx6NiBGFTW8IdmAK
+          disc_number: 1
+          duration_ms: 337200
+          explicit: false
+          external_ids:
+            isrc: USBN29500390
+          external_urls:
+            spotify: https://open.spotify.com/track/43dCwgSIUneEiHs9JIhGkp
+          href: https://api.spotify.com/v1/tracks/43dCwgSIUneEiHs9JIhGkp
+          id: 43dCwgSIUneEiHs9JIhGkp
+          is_local: false
+          is_playable: true
+          name: Let The Cat Out
+          track_number: 3
+          type: track
+          uri: spotify:track:43dCwgSIUneEiHs9JIhGkp
+    isrc:

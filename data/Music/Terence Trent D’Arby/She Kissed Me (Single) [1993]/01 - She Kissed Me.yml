@@ -44,3 +44,71 @@ trackIdData:
       disambiguation: live
       firstReleaseDate: '1993-10-25'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/79SpCqY9GZWV1sZPr6XmY4
+    trackId: 79SpCqY9GZWV1sZPr6XmY4
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBBBN0009243&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6RGxLsQUoGk5PLyMVwb3yE
+              href: https://api.spotify.com/v1/artists/6RGxLsQUoGk5PLyMVwb3yE
+              id: 6RGxLsQUoGk5PLyMVwb3yE
+              name: Sananda Maitreya
+              type: artist
+              uri: spotify:artist:6RGxLsQUoGk5PLyMVwb3yE
+            external_urls:
+              spotify: https://open.spotify.com/album/2LZdObLqYP8LxDAHZP34fz
+            href: https://api.spotify.com/v1/albums/2LZdObLqYP8LxDAHZP34fz
+            id: 2LZdObLqYP8LxDAHZP34fz
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273049d284eaa2436710b13d3a4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02049d284eaa2436710b13d3a4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851049d284eaa2436710b13d3a4
+            is_playable: true
+            name: Sananda Maitreya's Symphony Or Damn
+            release_date: '1992-01-01'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:2LZdObLqYP8LxDAHZP34fz
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6RGxLsQUoGk5PLyMVwb3yE
+            href: https://api.spotify.com/v1/artists/6RGxLsQUoGk5PLyMVwb3yE
+            id: 6RGxLsQUoGk5PLyMVwb3yE
+            name: Sananda Maitreya
+            type: artist
+            uri: spotify:artist:6RGxLsQUoGk5PLyMVwb3yE
+          disc_number: 1
+          duration_ms: 219560
+          explicit: false
+          external_ids:
+            isrc: GBBBN0009243
+          external_urls:
+            spotify: https://open.spotify.com/track/79SpCqY9GZWV1sZPr6XmY4
+          href: https://api.spotify.com/v1/tracks/79SpCqY9GZWV1sZPr6XmY4
+          id: 79SpCqY9GZWV1sZPr6XmY4
+          is_local: false
+          is_playable: true
+          name: She Kissed Me
+          track_number: 2
+          type: track
+          uri: spotify:track:79SpCqY9GZWV1sZPr6XmY4
+    isrc: GBBBN0009243

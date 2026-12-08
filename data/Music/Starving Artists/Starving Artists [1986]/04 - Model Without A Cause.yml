@@ -15,3 +15,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '1986'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6LHCckrJG3jcKKE5Zsggoj
+    trackId: 6LHCckrJG3jcKKE5Zsggoj
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Model%20Without%20A%20Cause%22%20artist%3A%22Starving%20Artists%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3cyVLe9Qy9uCAcm028PlIi
+              href: https://api.spotify.com/v1/artists/3cyVLe9Qy9uCAcm028PlIi
+              id: 3cyVLe9Qy9uCAcm028PlIi
+              name: Starving Artists
+              type: artist
+              uri: spotify:artist:3cyVLe9Qy9uCAcm028PlIi
+            external_urls:
+              spotify: https://open.spotify.com/album/1MHwQuRoo642dwbkrqJmsm
+            href: https://api.spotify.com/v1/albums/1MHwQuRoo642dwbkrqJmsm
+            id: 1MHwQuRoo642dwbkrqJmsm
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730800959d757ef57613d6ca56
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020800959d757ef57613d6ca56
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510800959d757ef57613d6ca56
+            is_playable: true
+            name: Model Without A Cause
+            release_date: '2024-04-10'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:1MHwQuRoo642dwbkrqJmsm
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3cyVLe9Qy9uCAcm028PlIi
+            href: https://api.spotify.com/v1/artists/3cyVLe9Qy9uCAcm028PlIi
+            id: 3cyVLe9Qy9uCAcm028PlIi
+            name: Starving Artists
+            type: artist
+            uri: spotify:artist:3cyVLe9Qy9uCAcm028PlIi
+          disc_number: 1
+          duration_ms: 177398
+          explicit: false
+          external_ids:
+            isrc: USHM82481858
+          external_urls:
+            spotify: https://open.spotify.com/track/6LHCckrJG3jcKKE5Zsggoj
+          href: https://api.spotify.com/v1/tracks/6LHCckrJG3jcKKE5Zsggoj
+          id: 6LHCckrJG3jcKKE5Zsggoj
+          is_local: false
+          is_playable: true
+          name: Model Without A Cause
+          track_number: 1
+          type: track
+          uri: spotify:track:6LHCckrJG3jcKKE5Zsggoj
+    isrc:

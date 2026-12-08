@@ -13,15 +13,15 @@ mediaFileData:
     results:
     - id: b47e1844-3daf-4bfc-b7fb-75f2dd561ab0
       recordings:
-      - "1c058700-6769-4632-86c2-1cb8f981bf98"
-      - "2c07dd1c-f8fe-48ed-98da-0e8dfa561b48"
-      - "79927f7a-de36-45ce-947e-7a72abb72627"
-      - "ab58541f-2be0-4357-8363-60037ad30f21"
-      - "c04d9e8b-b40a-4686-9e69-9c913f427e25"
+      - 1c058700-6769-4632-86c2-1cb8f981bf98
+      - 2c07dd1c-f8fe-48ed-98da-0e8dfa561b48
+      - 79927f7a-de36-45ce-947e-7a72abb72627
+      - ab58541f-2be0-4357-8363-60037ad30f21
+      - c04d9e8b-b40a-4686-9e69-9c913f427e25
       score: 1.0
     - id: 54cad98b-30b9-45be-8811-e067efb0e5c7
       recordings:
-      - "ab58541f-2be0-4357-8363-60037ad30f21"
+      - ab58541f-2be0-4357-8363-60037ad30f21
       score: 0.8108518
     - id: 9ea2b125-e3a3-4559-9c27-a37094f55544
       recordings: []
@@ -76,3 +76,585 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1994-11-07'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1mlIx5V0uyzoZe5G03Uauo
+    trackId: 1mlIx5V0uyzoZe5G03Uauo
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=Higher%20Ground%20%5BDaddyo%20Mix%5D%20Red%20Hot%20Chili%20Peppers&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=Higher%20Ground%20%5BDaddyo%20Mix%5D%20Red%20Hot%20Chili%20Peppers&type=track
+        offset: 0
+        previous:
+        total: 17
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/3FRSvijw01Nntm9h0kgG1P
+            href: https://api.spotify.com/v1/albums/3FRSvijw01Nntm9h0kgG1P
+            id: 3FRSvijw01Nntm9h0kgG1P
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273226b87d6a52ec2373fad8853
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02226b87d6a52ec2373fad8853
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851226b87d6a52ec2373fad8853
+            is_playable: true
+            name: Mother's Milk (Remastered)
+            release_date: '1989-01-01'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:3FRSvijw01Nntm9h0kgG1P
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 201586
+          explicit: false
+          external_ids:
+            isrc: USEM30200310
+          external_urls:
+            spotify: https://open.spotify.com/track/1mlIx5V0uyzoZe5G03Uauo
+          href: https://api.spotify.com/v1/tracks/1mlIx5V0uyzoZe5G03Uauo
+          id: 1mlIx5V0uyzoZe5G03Uauo
+          is_local: false
+          is_playable: true
+          name: Higher Ground - Remastered 2003
+          track_number: 2
+          type: track
+          uri: spotify:track:1mlIx5V0uyzoZe5G03Uauo
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/59l8x9sYQYZFTu6Pqn1hJs
+            href: https://api.spotify.com/v1/albums/59l8x9sYQYZFTu6Pqn1hJs
+            id: 59l8x9sYQYZFTu6Pqn1hJs
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27390ae40244b1e06ee7b94e3a8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0290ae40244b1e06ee7b94e3a8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485190ae40244b1e06ee7b94e3a8
+            is_playable: true
+            name: Higher Ground
+            release_date: '1989-01-01'
+            release_date_precision: day
+            total_tracks: 2
+            type: album
+            uri: spotify:album:59l8x9sYQYZFTu6Pqn1hJs
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          - external_urls:
+              spotify: https://open.spotify.com/artist/47aIH1tdGmw7spOXT5TV2T
+            href: https://api.spotify.com/v1/artists/47aIH1tdGmw7spOXT5TV2T
+            id: 47aIH1tdGmw7spOXT5TV2T
+            name: J.G. Thirwell
+            type: artist
+            uri: spotify:artist:47aIH1tdGmw7spOXT5TV2T
+          disc_number: 1
+          duration_ms: 369866
+          explicit: false
+          external_ids:
+            isrc: USCA28901584
+          external_urls:
+            spotify: https://open.spotify.com/track/3vD8HDoRIwi1Aw4JtRscbH
+          href: https://api.spotify.com/v1/tracks/3vD8HDoRIwi1Aw4JtRscbH
+          id: 3vD8HDoRIwi1Aw4JtRscbH
+          is_local: false
+          is_playable: true
+          name: Higher Ground - Dub Mix
+          track_number: 2
+          type: track
+          uri: spotify:track:3vD8HDoRIwi1Aw4JtRscbH
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/53tvjWbVNZKd3CvpENkzOC
+            href: https://api.spotify.com/v1/albums/53tvjWbVNZKd3CvpENkzOC
+            id: 53tvjWbVNZKd3CvpENkzOC
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735590b4ee88187cb06a5b102d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025590b4ee88187cb06a5b102d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515590b4ee88187cb06a5b102d
+            is_playable: true
+            name: Greatest Hits
+            release_date: '2003-11-18'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:53tvjWbVNZKd3CvpENkzOC
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 203453
+          explicit: false
+          external_ids:
+            isrc: USEM38900123
+          external_urls:
+            spotify: https://open.spotify.com/track/5jotVjBvm9rSZSHvj4QA9R
+          href: https://api.spotify.com/v1/tracks/5jotVjBvm9rSZSHvj4QA9R
+          id: 5jotVjBvm9rSZSHvj4QA9R
+          is_local: false
+          is_playable: true
+          name: Higher Ground
+          track_number: 12
+          type: track
+          uri: spotify:track:5jotVjBvm9rSZSHvj4QA9R
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6vdMPayKk8YJxxeNP5oMCb
+              href: https://api.spotify.com/v1/artists/6vdMPayKk8YJxxeNP5oMCb
+              id: 6vdMPayKk8YJxxeNP5oMCb
+              name: Chamillionaire
+              type: artist
+              uri: spotify:artist:6vdMPayKk8YJxxeNP5oMCb
+            external_urls:
+              spotify: https://open.spotify.com/album/1kqFUWqRNLcb1YyTcAG58N
+            href: https://api.spotify.com/v1/albums/1kqFUWqRNLcb1YyTcAG58N
+            id: 1kqFUWqRNLcb1YyTcAG58N
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27395e5aa5590d1108e364d12d5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0295e5aa5590d1108e364d12d5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485195e5aa5590d1108e364d12d5
+            is_playable: true
+            name: Ultimate Victory
+            release_date: '2007-01-01'
+            release_date_precision: day
+            total_tracks: 19
+            type: album
+            uri: spotify:album:1kqFUWqRNLcb1YyTcAG58N
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6vdMPayKk8YJxxeNP5oMCb
+            href: https://api.spotify.com/v1/artists/6vdMPayKk8YJxxeNP5oMCb
+            id: 6vdMPayKk8YJxxeNP5oMCb
+            name: Chamillionaire
+            type: artist
+            uri: spotify:artist:6vdMPayKk8YJxxeNP5oMCb
+          - external_urls:
+              spotify: https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865
+            href: https://api.spotify.com/v1/artists/55Aa2cqylxrFIXC767Z865
+            id: 55Aa2cqylxrFIXC767Z865
+            name: Lil Wayne
+            type: artist
+            uri: spotify:artist:55Aa2cqylxrFIXC767Z865
+          disc_number: 1
+          duration_ms: 300813
+          explicit: false
+          external_ids:
+            isrc: USUM70749209
+          external_urls:
+            spotify: https://open.spotify.com/track/4wXviBFaVtY9eW3pei9DNC
+          href: https://api.spotify.com/v1/tracks/4wXviBFaVtY9eW3pei9DNC
+          id: 4wXviBFaVtY9eW3pei9DNC
+          is_local: false
+          is_playable: true
+          name: Rock Star
+          track_number: 7
+          type: track
+          uri: spotify:track:4wXviBFaVtY9eW3pei9DNC
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/186UL3Mfl8caFwMUTFiICc
+            href: https://api.spotify.com/v1/albums/186UL3Mfl8caFwMUTFiICc
+            id: 186UL3Mfl8caFwMUTFiICc
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273064a421f8b68c9d8cd798161
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02064a421f8b68c9d8cd798161
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851064a421f8b68c9d8cd798161
+            is_playable: true
+            name: Mother's Milk
+            release_date: '2005-01-01'
+            release_date_precision: day
+            total_tracks: 19
+            type: album
+            uri: spotify:album:186UL3Mfl8caFwMUTFiICc
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 201586
+          explicit: false
+          external_ids:
+            isrc: USEM30200310
+          external_urls:
+            spotify: https://open.spotify.com/track/77PPA4XcxkmBHTaau06FfB
+          href: https://api.spotify.com/v1/tracks/77PPA4XcxkmBHTaau06FfB
+          id: 77PPA4XcxkmBHTaau06FfB
+          is_local: false
+          is_playable: true
+          name: Higher Ground - Remastered 2003
+          track_number: 2
+          type: track
+          uri: spotify:track:77PPA4XcxkmBHTaau06FfB
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6vdMPayKk8YJxxeNP5oMCb
+              href: https://api.spotify.com/v1/artists/6vdMPayKk8YJxxeNP5oMCb
+              id: 6vdMPayKk8YJxxeNP5oMCb
+              name: Chamillionaire
+              type: artist
+              uri: spotify:artist:6vdMPayKk8YJxxeNP5oMCb
+            external_urls:
+              spotify: https://open.spotify.com/album/5WHXx8VC5fJVwteDaGeN3L
+            href: https://api.spotify.com/v1/albums/5WHXx8VC5fJVwteDaGeN3L
+            id: 5WHXx8VC5fJVwteDaGeN3L
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ad9e511922fa75e4187d0ad6
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ad9e511922fa75e4187d0ad6
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ad9e511922fa75e4187d0ad6
+            is_playable: true
+            name: Ultimate Victory
+            release_date: '2007-01-01'
+            release_date_precision: day
+            total_tracks: 19
+            type: album
+            uri: spotify:album:5WHXx8VC5fJVwteDaGeN3L
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6vdMPayKk8YJxxeNP5oMCb
+            href: https://api.spotify.com/v1/artists/6vdMPayKk8YJxxeNP5oMCb
+            id: 6vdMPayKk8YJxxeNP5oMCb
+            name: Chamillionaire
+            type: artist
+            uri: spotify:artist:6vdMPayKk8YJxxeNP5oMCb
+          - external_urls:
+              spotify: https://open.spotify.com/artist/55Aa2cqylxrFIXC767Z865
+            href: https://api.spotify.com/v1/artists/55Aa2cqylxrFIXC767Z865
+            id: 55Aa2cqylxrFIXC767Z865
+            name: Lil Wayne
+            type: artist
+            uri: spotify:artist:55Aa2cqylxrFIXC767Z865
+          disc_number: 1
+          duration_ms: 300813
+          explicit: false
+          external_ids:
+            isrc: USUM70749209
+          external_urls:
+            spotify: https://open.spotify.com/track/7ydMYJhfknY3CPxY0wS2j3
+          href: https://api.spotify.com/v1/tracks/7ydMYJhfknY3CPxY0wS2j3
+          id: 7ydMYJhfknY3CPxY0wS2j3
+          is_local: false
+          is_playable: true
+          name: Rock Star
+          track_number: 7
+          type: track
+          uri: spotify:track:7ydMYJhfknY3CPxY0wS2j3
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2d9DFAvIxxdVzAkB8MgSQx
+              href: https://api.spotify.com/v1/artists/2d9DFAvIxxdVzAkB8MgSQx
+              id: 2d9DFAvIxxdVzAkB8MgSQx
+              name: Stoner Jordan
+              type: artist
+              uri: spotify:artist:2d9DFAvIxxdVzAkB8MgSQx
+            external_urls:
+              spotify: https://open.spotify.com/album/6kxXlnK9IHsQuv6KQEtlvk
+            href: https://api.spotify.com/v1/albums/6kxXlnK9IHsQuv6KQEtlvk
+            id: 6kxXlnK9IHsQuv6KQEtlvk
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c785dadb40874036bacfafde
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c785dadb40874036bacfafde
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c785dadb40874036bacfafde
+            is_playable: true
+            name: Kick It With A Cracker
+            release_date: '2023-01-01'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:6kxXlnK9IHsQuv6KQEtlvk
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2d9DFAvIxxdVzAkB8MgSQx
+            href: https://api.spotify.com/v1/artists/2d9DFAvIxxdVzAkB8MgSQx
+            id: 2d9DFAvIxxdVzAkB8MgSQx
+            name: Stoner Jordan
+            type: artist
+            uri: spotify:artist:2d9DFAvIxxdVzAkB8MgSQx
+          - external_urls:
+              spotify: https://open.spotify.com/artist/78ApasTGbTRhayTMiyvj2T
+            href: https://api.spotify.com/v1/artists/78ApasTGbTRhayTMiyvj2T
+            id: 78ApasTGbTRhayTMiyvj2T
+            name: D-Loc
+            type: artist
+            uri: spotify:artist:78ApasTGbTRhayTMiyvj2T
+          disc_number: 1
+          duration_ms: 261783
+          explicit: true
+          external_ids:
+            isrc: QZTB82225349
+          external_urls:
+            spotify: https://open.spotify.com/track/7hG6Kg1vB71CYzL8gqBfJ5
+          href: https://api.spotify.com/v1/tracks/7hG6Kg1vB71CYzL8gqBfJ5
+          id: 7hG6Kg1vB71CYzL8gqBfJ5
+          is_local: false
+          is_playable: true
+          name: Kick It With A Cracker
+          track_number: 1
+          type: track
+          uri: spotify:track:7hG6Kg1vB71CYzL8gqBfJ5
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4yfPiAauSgUfyc4k4WtwM9
+              href: https://api.spotify.com/v1/artists/4yfPiAauSgUfyc4k4WtwM9
+              id: 4yfPiAauSgUfyc4k4WtwM9
+              name: Laura Jane Grace
+              type: artist
+              uri: spotify:artist:4yfPiAauSgUfyc4k4WtwM9
+            external_urls:
+              spotify: https://open.spotify.com/album/2mWIi7kmpQ0tPqsuXPLXaI
+            href: https://api.spotify.com/v1/albums/2mWIi7kmpQ0tPqsuXPLXaI
+            id: 2mWIi7kmpQ0tPqsuXPLXaI
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731b463182fdb114619030bd0c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021b463182fdb114619030bd0c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511b463182fdb114619030bd0c
+            is_playable: true
+            name: Hole In My Head
+            release_date: '2024-02-16'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:2mWIi7kmpQ0tPqsuXPLXaI
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4yfPiAauSgUfyc4k4WtwM9
+            href: https://api.spotify.com/v1/artists/4yfPiAauSgUfyc4k4WtwM9
+            id: 4yfPiAauSgUfyc4k4WtwM9
+            name: Laura Jane Grace
+            type: artist
+            uri: spotify:artist:4yfPiAauSgUfyc4k4WtwM9
+          disc_number: 1
+          duration_ms: 117604
+          explicit: false
+          external_ids:
+            isrc: US3R42448804
+          external_urls:
+            spotify: https://open.spotify.com/track/3aA7Q4RzfNcWq8Vq1xvMYW
+          href: https://api.spotify.com/v1/tracks/3aA7Q4RzfNcWq8Vq1xvMYW
+          id: 3aA7Q4RzfNcWq8Vq1xvMYW
+          is_local: false
+          is_playable: true
+          name: Birds Talk Too
+          track_number: 4
+          type: track
+          uri: spotify:track:3aA7Q4RzfNcWq8Vq1xvMYW
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0R3nxCEMcGKvltvpaJ8fqN
+              href: https://api.spotify.com/v1/artists/0R3nxCEMcGKvltvpaJ8fqN
+              id: 0R3nxCEMcGKvltvpaJ8fqN
+              name: Dreams of Audio
+              type: artist
+              uri: spotify:artist:0R3nxCEMcGKvltvpaJ8fqN
+            external_urls:
+              spotify: https://open.spotify.com/album/32LiyTwfl39BoK0RRhYz0w
+            href: https://api.spotify.com/v1/albums/32LiyTwfl39BoK0RRhYz0w
+            id: 32LiyTwfl39BoK0RRhYz0w
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273850cda88842fee63f7ba026d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02850cda88842fee63f7ba026d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851850cda88842fee63f7ba026d
+            is_playable: true
+            name: Cuff You Like a RockStar
+            release_date: '2020-07-04'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:32LiyTwfl39BoK0RRhYz0w
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0R3nxCEMcGKvltvpaJ8fqN
+            href: https://api.spotify.com/v1/artists/0R3nxCEMcGKvltvpaJ8fqN
+            id: 0R3nxCEMcGKvltvpaJ8fqN
+            name: Dreams of Audio
+            type: artist
+            uri: spotify:artist:0R3nxCEMcGKvltvpaJ8fqN
+          disc_number: 1
+          duration_ms: 170031
+          explicit: false
+          external_ids:
+            isrc: QZHN82013053
+          external_urls:
+            spotify: https://open.spotify.com/track/4mARag3VGAebataZ7tmE0b
+          href: https://api.spotify.com/v1/tracks/4mARag3VGAebataZ7tmE0b
+          id: 4mARag3VGAebataZ7tmE0b
+          is_local: false
+          is_playable: true
+          name: Cuff You Like a RockStar
+          track_number: 1
+          type: track
+          uri: spotify:track:4mARag3VGAebataZ7tmE0b
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/06zf4M4XMfFPkwK7H0zRFz
+              href: https://api.spotify.com/v1/artists/06zf4M4XMfFPkwK7H0zRFz
+              id: 06zf4M4XMfFPkwK7H0zRFz
+              name: MC Apollo
+              type: artist
+              uri: spotify:artist:06zf4M4XMfFPkwK7H0zRFz
+            external_urls:
+              spotify: https://open.spotify.com/album/14WXld517M2ETqfuZ3jKmJ
+            href: https://api.spotify.com/v1/albums/14WXld517M2ETqfuZ3jKmJ
+            id: 14WXld517M2ETqfuZ3jKmJ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27386f2597a7b000d444f6baac2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0286f2597a7b000d444f6baac2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485186f2597a7b000d444f6baac2
+            is_playable: true
+            name: Funky revival
+            release_date: '2026-04-01'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:14WXld517M2ETqfuZ3jKmJ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/06zf4M4XMfFPkwK7H0zRFz
+            href: https://api.spotify.com/v1/artists/06zf4M4XMfFPkwK7H0zRFz
+            id: 06zf4M4XMfFPkwK7H0zRFz
+            name: MC Apollo
+            type: artist
+            uri: spotify:artist:06zf4M4XMfFPkwK7H0zRFz
+          disc_number: 1
+          duration_ms: 210834
+          explicit: false
+          external_ids:
+            isrc: QT6Y22531419
+          external_urls:
+            spotify: https://open.spotify.com/track/05yRcLsAnmGBcvfFs1fSRK
+          href: https://api.spotify.com/v1/tracks/05yRcLsAnmGBcvfFs1fSRK
+          id: 05yRcLsAnmGBcvfFs1fSRK
+          is_local: false
+          is_playable: true
+          name: Funky revival
+          track_number: 1
+          type: track
+          uri: spotify:track:05yRcLsAnmGBcvfFs1fSRK
+    isrc:

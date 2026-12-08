@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 6fd02c6e-5f65-4830-9290-602faf00148b
       recordings:
-      - "124cc453-4649-4984-a98a-61b3cba0372c"
+      - 124cc453-4649-4984-a98a-61b3cba0372c
       score: 0.99482465
     status: ok
   path: /data/Music/Inspiral Carpets/Dung 4 [1989]/04 - Causeway.mp3
@@ -37,3 +37,125 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2014-04-28'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1UjobaRxHJqyjapdReXdch
+    trackId: 1UjobaRxHJqyjapdReXdch
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Causeway%22%20artist%3A%22Inspiral%20Carpets%22%20album%3A%22Dung%204%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/66GWpx9iLxrvvfhDsG9STP
+              href: https://api.spotify.com/v1/artists/66GWpx9iLxrvvfhDsG9STP
+              id: 66GWpx9iLxrvvfhDsG9STP
+              name: Inspiral Carpets
+              type: artist
+              uri: spotify:artist:66GWpx9iLxrvvfhDsG9STP
+            external_urls:
+              spotify: https://open.spotify.com/album/2RWbHD96AE9Ok0q8XpXrgA
+            href: https://api.spotify.com/v1/albums/2RWbHD96AE9Ok0q8XpXrgA
+            id: 2RWbHD96AE9Ok0q8XpXrgA
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f2d704ea2ced872c70ea188f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f2d704ea2ced872c70ea188f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f2d704ea2ced872c70ea188f
+            is_playable: true
+            name: Dung 4
+            release_date: '2014-04-28'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:2RWbHD96AE9Ok0q8XpXrgA
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/66GWpx9iLxrvvfhDsG9STP
+            href: https://api.spotify.com/v1/artists/66GWpx9iLxrvvfhDsG9STP
+            id: 66GWpx9iLxrvvfhDsG9STP
+            name: Inspiral Carpets
+            type: artist
+            uri: spotify:artist:66GWpx9iLxrvvfhDsG9STP
+          disc_number: 1
+          duration_ms: 192386
+          explicit: false
+          external_ids:
+            isrc: GBBLY1400278
+          external_urls:
+            spotify: https://open.spotify.com/track/1UjobaRxHJqyjapdReXdch
+          href: https://api.spotify.com/v1/tracks/1UjobaRxHJqyjapdReXdch
+          id: 1UjobaRxHJqyjapdReXdch
+          is_local: false
+          is_playable: true
+          name: Causeway
+          track_number: 4
+          type: track
+          uri: spotify:track:1UjobaRxHJqyjapdReXdch
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/66GWpx9iLxrvvfhDsG9STP
+              href: https://api.spotify.com/v1/artists/66GWpx9iLxrvvfhDsG9STP
+              id: 66GWpx9iLxrvvfhDsG9STP
+              name: Inspiral Carpets
+              type: artist
+              uri: spotify:artist:66GWpx9iLxrvvfhDsG9STP
+            external_urls:
+              spotify: https://open.spotify.com/album/0IcTcsDuRY1niFrHzWOMKx
+            href: https://api.spotify.com/v1/albums/0IcTcsDuRY1niFrHzWOMKx
+            id: 0IcTcsDuRY1niFrHzWOMKx
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d11fb7a3c1e70dc81dd19a85
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d11fb7a3c1e70dc81dd19a85
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d11fb7a3c1e70dc81dd19a85
+            is_playable: true
+            name: Dung 4
+            release_date: '2014-04-28'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:0IcTcsDuRY1niFrHzWOMKx
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/66GWpx9iLxrvvfhDsG9STP
+            href: https://api.spotify.com/v1/artists/66GWpx9iLxrvvfhDsG9STP
+            id: 66GWpx9iLxrvvfhDsG9STP
+            name: Inspiral Carpets
+            type: artist
+            uri: spotify:artist:66GWpx9iLxrvvfhDsG9STP
+          disc_number: 1
+          duration_ms: 192386
+          explicit: false
+          external_ids:
+            isrc: GBBLY1400278
+          external_urls:
+            spotify: https://open.spotify.com/track/2A1nkGbu0cfKR9YkliVjsW
+          href: https://api.spotify.com/v1/tracks/2A1nkGbu0cfKR9YkliVjsW
+          id: 2A1nkGbu0cfKR9YkliVjsW
+          is_local: false
+          is_playable: true
+          name: Causeway
+          track_number: 4
+          type: track
+          uri: spotify:track:2A1nkGbu0cfKR9YkliVjsW
+    isrc:

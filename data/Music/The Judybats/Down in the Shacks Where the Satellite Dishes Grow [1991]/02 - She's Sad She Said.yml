@@ -15,3 +15,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate:
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2zbwY7Wn7zX9ju2f8HuGzn
+    trackId: 2zbwY7Wn7zX9ju2f8HuGzn
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22She%27s%20Sad%20She%20Said%22%20artist%3A%22The%20Judybats%22%20album%3A%22Down%20in%20the%20Shacks%20Where%20the%20Satellite%20Dishes%20Grow%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/27nMLT6J64VaT51kMt7skd
+              href: https://api.spotify.com/v1/artists/27nMLT6J64VaT51kMt7skd
+              id: 27nMLT6J64VaT51kMt7skd
+              name: The Judybats
+              type: artist
+              uri: spotify:artist:27nMLT6J64VaT51kMt7skd
+            external_urls:
+              spotify: https://open.spotify.com/album/2K2982voczNNk56UZeig3e
+            href: https://api.spotify.com/v1/albums/2K2982voczNNk56UZeig3e
+            id: 2K2982voczNNk56UZeig3e
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a7fda300fbde13f37fc41d8e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a7fda300fbde13f37fc41d8e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a7fda300fbde13f37fc41d8e
+            is_playable: true
+            name: Down In The Shacks Where The Satellite Dishes Grow
+            release_date: '1991'
+            release_date_precision: year
+            total_tracks: 12
+            type: album
+            uri: spotify:album:2K2982voczNNk56UZeig3e
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/27nMLT6J64VaT51kMt7skd
+            href: https://api.spotify.com/v1/artists/27nMLT6J64VaT51kMt7skd
+            id: 27nMLT6J64VaT51kMt7skd
+            name: The Judybats
+            type: artist
+            uri: spotify:artist:27nMLT6J64VaT51kMt7skd
+          disc_number: 1
+          duration_ms: 196666
+          explicit: false
+          external_ids:
+            isrc: USWB10903263
+          external_urls:
+            spotify: https://open.spotify.com/track/2zbwY7Wn7zX9ju2f8HuGzn
+          href: https://api.spotify.com/v1/tracks/2zbwY7Wn7zX9ju2f8HuGzn
+          id: 2zbwY7Wn7zX9ju2f8HuGzn
+          is_local: false
+          is_playable: true
+          name: She's Sad She Said
+          track_number: 2
+          type: track
+          uri: spotify:track:2zbwY7Wn7zX9ju2f8HuGzn
+    isrc:

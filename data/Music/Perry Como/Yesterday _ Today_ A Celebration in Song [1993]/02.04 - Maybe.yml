@@ -44,3 +44,153 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2012'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5ZdK9glICyuZ2mXJFMmtEr
+    trackId: 5ZdK9glICyuZ2mXJFMmtEr
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSRC15204650&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5v8jlSmAQfrkTjAlpUfWtu
+              href: https://api.spotify.com/v1/artists/5v8jlSmAQfrkTjAlpUfWtu
+              id: 5v8jlSmAQfrkTjAlpUfWtu
+              name: Perry Como
+              type: artist
+              uri: spotify:artist:5v8jlSmAQfrkTjAlpUfWtu
+            external_urls:
+              spotify: https://open.spotify.com/album/6guLNpxip1tU3OYWNkPksw
+            href: https://api.spotify.com/v1/albums/6guLNpxip1tU3OYWNkPksw
+            id: 6guLNpxip1tU3OYWNkPksw
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738996ed54d0409f7393ed9c3a
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028996ed54d0409f7393ed9c3a
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518996ed54d0409f7393ed9c3a
+            is_playable: true
+            name: The Essential Perry Como
+            release_date: '2010-10-26'
+            release_date_precision: day
+            total_tracks: 51
+            type: album
+            uri: spotify:album:6guLNpxip1tU3OYWNkPksw
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5v8jlSmAQfrkTjAlpUfWtu
+            href: https://api.spotify.com/v1/artists/5v8jlSmAQfrkTjAlpUfWtu
+            id: 5v8jlSmAQfrkTjAlpUfWtu
+            name: Perry Como
+            type: artist
+            uri: spotify:artist:5v8jlSmAQfrkTjAlpUfWtu
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6bHSJldq5J4lYowHOm9OOX
+            href: https://api.spotify.com/v1/artists/6bHSJldq5J4lYowHOm9OOX
+            id: 6bHSJldq5J4lYowHOm9OOX
+            name: Eddie Fisher
+            type: artist
+            uri: spotify:artist:6bHSJldq5J4lYowHOm9OOX
+          - external_urls:
+              spotify: https://open.spotify.com/artist/52QcSsYPYali8Zc1G6bjL8
+            href: https://api.spotify.com/v1/artists/52QcSsYPYali8Zc1G6bjL8
+            id: 52QcSsYPYali8Zc1G6bjL8
+            name: Mitchell Ayres
+            type: artist
+            uri: spotify:artist:52QcSsYPYali8Zc1G6bjL8
+          disc_number: 2
+          duration_ms: 171640
+          explicit: false
+          external_ids:
+            isrc: USRC15204650
+          external_urls:
+            spotify: https://open.spotify.com/track/5ZdK9glICyuZ2mXJFMmtEr
+          href: https://api.spotify.com/v1/tracks/5ZdK9glICyuZ2mXJFMmtEr
+          id: 5ZdK9glICyuZ2mXJFMmtEr
+          is_local: false
+          is_playable: true
+          name: Maybe
+          track_number: 3
+          type: track
+          uri: spotify:track:5ZdK9glICyuZ2mXJFMmtEr
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5v8jlSmAQfrkTjAlpUfWtu
+              href: https://api.spotify.com/v1/artists/5v8jlSmAQfrkTjAlpUfWtu
+              id: 5v8jlSmAQfrkTjAlpUfWtu
+              name: Perry Como
+              type: artist
+              uri: spotify:artist:5v8jlSmAQfrkTjAlpUfWtu
+            external_urls:
+              spotify: https://open.spotify.com/album/1Xn52rnZPmftC6oPyNOTfv
+            href: https://api.spotify.com/v1/albums/1Xn52rnZPmftC6oPyNOTfv
+            id: 1Xn52rnZPmftC6oPyNOTfv
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c143b8172ccb7ac602cffec5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c143b8172ccb7ac602cffec5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c143b8172ccb7ac602cffec5
+            is_playable: true
+            name: Perry Como's Greatest Hits
+            release_date: '1999-09-28'
+            release_date_precision: day
+            total_tracks: 51
+            type: album
+            uri: spotify:album:1Xn52rnZPmftC6oPyNOTfv
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5v8jlSmAQfrkTjAlpUfWtu
+            href: https://api.spotify.com/v1/artists/5v8jlSmAQfrkTjAlpUfWtu
+            id: 5v8jlSmAQfrkTjAlpUfWtu
+            name: Perry Como
+            type: artist
+            uri: spotify:artist:5v8jlSmAQfrkTjAlpUfWtu
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6bHSJldq5J4lYowHOm9OOX
+            href: https://api.spotify.com/v1/artists/6bHSJldq5J4lYowHOm9OOX
+            id: 6bHSJldq5J4lYowHOm9OOX
+            name: Eddie Fisher
+            type: artist
+            uri: spotify:artist:6bHSJldq5J4lYowHOm9OOX
+          - external_urls:
+              spotify: https://open.spotify.com/artist/52QcSsYPYali8Zc1G6bjL8
+            href: https://api.spotify.com/v1/artists/52QcSsYPYali8Zc1G6bjL8
+            id: 52QcSsYPYali8Zc1G6bjL8
+            name: Mitchell Ayres
+            type: artist
+            uri: spotify:artist:52QcSsYPYali8Zc1G6bjL8
+          disc_number: 2
+          duration_ms: 171640
+          explicit: false
+          external_ids:
+            isrc: USRC15204650
+          external_urls:
+            spotify: https://open.spotify.com/track/6qirHEnv1ckP67hYZBbm7u
+          href: https://api.spotify.com/v1/tracks/6qirHEnv1ckP67hYZBbm7u
+          id: 6qirHEnv1ckP67hYZBbm7u
+          is_local: false
+          is_playable: true
+          name: Maybe
+          track_number: 3
+          type: track
+          uri: spotify:track:6qirHEnv1ckP67hYZBbm7u
+    isrc: USRC15204650

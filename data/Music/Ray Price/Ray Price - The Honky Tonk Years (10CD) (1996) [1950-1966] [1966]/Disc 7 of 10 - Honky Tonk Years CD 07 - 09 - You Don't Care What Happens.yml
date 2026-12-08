@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 70b28196-faf7-4ce3-a8fb-5613f257aba7
       recordings:
-      - "fdcdfe2d-c5d8-4d79-9b70-8498eaf70016"
+      - fdcdfe2d-c5d8-4d79-9b70-8498eaf70016
       score: 0.979826
     status: ok
   path: /data/Music/Ray Price/Ray Price - The Honky Tonk Years (10CD) (1996) [1950-1966] [1966]/Disc 7 of 10 - Honky Tonk Years CD 07 - 09 - You Don't Care What Happens.mp3
@@ -37,3 +37,71 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1995-11-08'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1jSxM67pgLiDxadno9B2EF
+    trackId: 1jSxM67pgLiDxadno9B2EF
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22You%20Don%27t%20Care%20What%20Happens%20To%20Me%22%20artist%3A%22Ray%20Price%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+              href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+              id: 5sAg1HZePcFfhrs0G8A8OP
+              name: Ray Price
+              type: artist
+              uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+            external_urls:
+              spotify: https://open.spotify.com/album/1OjxpXXkyBqMXkBbfTiX9q
+            href: https://api.spotify.com/v1/albums/1OjxpXXkyBqMXkBbfTiX9q
+            id: 1OjxpXXkyBqMXkBbfTiX9q
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273245956bb578f6ee1a89a2f60
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02245956bb578f6ee1a89a2f60
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851245956bb578f6ee1a89a2f60
+            is_playable: true
+            name: Sings San Antonio Rose
+            release_date: '1962'
+            release_date_precision: year
+            total_tracks: 13
+            type: album
+            uri: spotify:album:1OjxpXXkyBqMXkBbfTiX9q
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sAg1HZePcFfhrs0G8A8OP
+            href: https://api.spotify.com/v1/artists/5sAg1HZePcFfhrs0G8A8OP
+            id: 5sAg1HZePcFfhrs0G8A8OP
+            name: Ray Price
+            type: artist
+            uri: spotify:artist:5sAg1HZePcFfhrs0G8A8OP
+          disc_number: 1
+          duration_ms: 160985
+          explicit: false
+          external_ids:
+            isrc: USG4X0800068
+          external_urls:
+            spotify: https://open.spotify.com/track/1jSxM67pgLiDxadno9B2EF
+          href: https://api.spotify.com/v1/tracks/1jSxM67pgLiDxadno9B2EF
+          id: 1jSxM67pgLiDxadno9B2EF
+          is_local: false
+          is_playable: true
+          name: You Don't Care What Happens to Me
+          track_number: 10
+          type: track
+          uri: spotify:track:1jSxM67pgLiDxadno9B2EF
+    isrc:

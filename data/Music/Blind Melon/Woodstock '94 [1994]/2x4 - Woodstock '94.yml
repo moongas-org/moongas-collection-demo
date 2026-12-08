@@ -13,11 +13,11 @@ mediaFileData:
     results:
     - id: 2b739ad8-3a94-492e-a3b5-895d603f275e
       recordings:
-      - "132bea52-9333-48ee-9bc2-6f5a44ac9877"
+      - 132bea52-9333-48ee-9bc2-6f5a44ac9877
       score: 0.9712223
     - id: f50bca55-7e7f-4d5c-a03d-69a3437a5d25
       recordings:
-      - "132bea52-9333-48ee-9bc2-6f5a44ac9877"
+      - 132bea52-9333-48ee-9bc2-6f5a44ac9877
       score: 0.6881263
     status: ok
   path: /data/Music/Blind Melon/Woodstock '94 [1994]/2x4 - Woodstock '94.mp3
@@ -41,3 +41,557 @@ trackIdData:
       video: false
       disambiguation: 'live, 1995-09-12: MuchMusic Studios, Toronto, ON, Canada'
       firstReleaseDate: '1995-12-09'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4jy80oG5ONPMIoO4FrXXJH
+    trackId: 4jy80oG5ONPMIoO4FrXXJH
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=2x4%20-%20Woodstock%20%2794%20Blind%20Melon&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=2x4%20-%20Woodstock%20%2794%20Blind%20Melon&type=track
+        offset: 0
+        previous:
+        total: 16
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+              href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+              id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+              name: Blind Melon
+              type: artist
+              uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+            external_urls:
+              spotify: https://open.spotify.com/album/1oFb2lITfburNYlKeyGnMO
+            href: https://api.spotify.com/v1/albums/1oFb2lITfburNYlKeyGnMO
+            id: 1oFb2lITfburNYlKeyGnMO
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736bfb013eeeb7040dfe761315
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026bfb013eeeb7040dfe761315
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516bfb013eeeb7040dfe761315
+            is_playable: true
+            name: Soup
+            release_date: '1995-01-01'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:1oFb2lITfburNYlKeyGnMO
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+            href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+            id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+            name: Blind Melon
+            type: artist
+            uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+          disc_number: 1
+          duration_ms: 240400
+          explicit: false
+          external_ids:
+            isrc: USCA29500709
+          external_urls:
+            spotify: https://open.spotify.com/track/4jy80oG5ONPMIoO4FrXXJH
+          href: https://api.spotify.com/v1/tracks/4jy80oG5ONPMIoO4FrXXJH
+          id: 4jy80oG5ONPMIoO4FrXXJH
+          is_local: false
+          is_playable: true
+          name: 2 X 4
+          track_number: 2
+          type: track
+          uri: spotify:track:4jy80oG5ONPMIoO4FrXXJH
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+              href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+              id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+              name: Blind Melon
+              type: artist
+              uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+            external_urls:
+              spotify: https://open.spotify.com/album/55jET4vDioHHd7ztX7OX3h
+            href: https://api.spotify.com/v1/albums/55jET4vDioHHd7ztX7OX3h
+            id: 55jET4vDioHHd7ztX7OX3h
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737ed1df1690df31d094d7c2bc
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027ed1df1690df31d094d7c2bc
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517ed1df1690df31d094d7c2bc
+            is_playable: true
+            name: Blind Melon
+            release_date: '1992-01-01'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:55jET4vDioHHd7ztX7OX3h
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+            href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+            id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+            name: Blind Melon
+            type: artist
+            uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+          disc_number: 1
+          duration_ms: 217106
+          explicit: false
+          external_ids:
+            isrc: USCA29200194
+          external_urls:
+            spotify: https://open.spotify.com/track/6txWz9UapYHVxEd7dDIHXT
+          href: https://api.spotify.com/v1/tracks/6txWz9UapYHVxEd7dDIHXT
+          id: 6txWz9UapYHVxEd7dDIHXT
+          is_local: false
+          is_playable: true
+          name: No Rain
+          track_number: 7
+          type: track
+          uri: spotify:track:6txWz9UapYHVxEd7dDIHXT
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+              href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+              id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+              name: Blind Melon
+              type: artist
+              uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+            external_urls:
+              spotify: https://open.spotify.com/album/55jET4vDioHHd7ztX7OX3h
+            href: https://api.spotify.com/v1/albums/55jET4vDioHHd7ztX7OX3h
+            id: 55jET4vDioHHd7ztX7OX3h
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737ed1df1690df31d094d7c2bc
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027ed1df1690df31d094d7c2bc
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517ed1df1690df31d094d7c2bc
+            is_playable: true
+            name: Blind Melon
+            release_date: '1992-01-01'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:55jET4vDioHHd7ztX7OX3h
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+            href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+            id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+            name: Blind Melon
+            type: artist
+            uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+          disc_number: 1
+          duration_ms: 221866
+          explicit: false
+          external_ids:
+            isrc: USCA29200465
+          external_urls:
+            spotify: https://open.spotify.com/track/44RW9FEY76mLQCRQUjT0Zt
+          href: https://api.spotify.com/v1/tracks/44RW9FEY76mLQCRQUjT0Zt
+          id: 44RW9FEY76mLQCRQUjT0Zt
+          is_local: false
+          is_playable: true
+          name: Change
+          track_number: 6
+          type: track
+          uri: spotify:track:44RW9FEY76mLQCRQUjT0Zt
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0rpMdBzQXf7aYRnu5fDBJy
+              href: https://api.spotify.com/v1/artists/0rpMdBzQXf7aYRnu5fDBJy
+              id: 0rpMdBzQXf7aYRnu5fDBJy
+              name: Violent Femmes
+              type: artist
+              uri: spotify:artist:0rpMdBzQXf7aYRnu5fDBJy
+            external_urls:
+              spotify: https://open.spotify.com/album/0Ojio25IPzIrw1rUmgrhrG
+            href: https://api.spotify.com/v1/albums/0Ojio25IPzIrw1rUmgrhrG
+            id: 0Ojio25IPzIrw1rUmgrhrG
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27354096a7f898de0233d76f626
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0254096a7f898de0233d76f626
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485154096a7f898de0233d76f626
+            is_playable: true
+            name: Violent Femmes
+            release_date: '1983-01-01'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:0Ojio25IPzIrw1rUmgrhrG
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0rpMdBzQXf7aYRnu5fDBJy
+            href: https://api.spotify.com/v1/artists/0rpMdBzQXf7aYRnu5fDBJy
+            id: 0rpMdBzQXf7aYRnu5fDBJy
+            name: Violent Femmes
+            type: artist
+            uri: spotify:artist:0rpMdBzQXf7aYRnu5fDBJy
+          disc_number: 1
+          duration_ms: 145706
+          explicit: false
+          external_ids:
+            isrc: GBAAP0000838
+          external_urls:
+            spotify: https://open.spotify.com/track/7jIAttgQTpLDoNtykIQXjH
+          href: https://api.spotify.com/v1/tracks/7jIAttgQTpLDoNtykIQXjH
+          id: 7jIAttgQTpLDoNtykIQXjH
+          is_local: false
+          is_playable: true
+          name: Blister In The Sun
+          track_number: 1
+          type: track
+          uri: spotify:track:7jIAttgQTpLDoNtykIQXjH
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+              href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+              id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+              name: Blind Melon
+              type: artist
+              uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+            external_urls:
+              spotify: https://open.spotify.com/album/1oFb2lITfburNYlKeyGnMO
+            href: https://api.spotify.com/v1/albums/1oFb2lITfburNYlKeyGnMO
+            id: 1oFb2lITfburNYlKeyGnMO
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736bfb013eeeb7040dfe761315
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026bfb013eeeb7040dfe761315
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516bfb013eeeb7040dfe761315
+            is_playable: true
+            name: Soup
+            release_date: '1995-01-01'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:1oFb2lITfburNYlKeyGnMO
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5sD1ZLf2dGQ9gQ3YJl1eAd
+            href: https://api.spotify.com/v1/artists/5sD1ZLf2dGQ9gQ3YJl1eAd
+            id: 5sD1ZLf2dGQ9gQ3YJl1eAd
+            name: Blind Melon
+            type: artist
+            uri: spotify:artist:5sD1ZLf2dGQ9gQ3YJl1eAd
+          disc_number: 1
+          duration_ms: 187133
+          explicit: false
+          external_ids:
+            isrc: USCA29500712
+          external_urls:
+            spotify: https://open.spotify.com/track/3NfLSMOVWDKfYDE0WAm7uf
+          href: https://api.spotify.com/v1/tracks/3NfLSMOVWDKfYDE0WAm7uf
+          id: 3NfLSMOVWDKfYDE0WAm7uf
+          is_local: false
+          is_playable: true
+          name: Toes Across The Floor
+          track_number: 5
+          type: track
+          uri: spotify:track:3NfLSMOVWDKfYDE0WAm7uf
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4IvS1ZZ5nyiNMheybfx3Hf
+              href: https://api.spotify.com/v1/artists/4IvS1ZZ5nyiNMheybfx3Hf
+              id: 4IvS1ZZ5nyiNMheybfx3Hf
+              name: The Coup
+              type: artist
+              uri: spotify:artist:4IvS1ZZ5nyiNMheybfx3Hf
+            external_urls:
+              spotify: https://open.spotify.com/album/57FTDQU90L56WbOqadgrd2
+            href: https://api.spotify.com/v1/albums/57FTDQU90L56WbOqadgrd2
+            id: 57FTDQU90L56WbOqadgrd2
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c9152cdbe13676da75835732
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c9152cdbe13676da75835732
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c9152cdbe13676da75835732
+            is_playable: true
+            name: Genocide & Juice
+            release_date: '1994-10-18'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:57FTDQU90L56WbOqadgrd2
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4IvS1ZZ5nyiNMheybfx3Hf
+            href: https://api.spotify.com/v1/artists/4IvS1ZZ5nyiNMheybfx3Hf
+            id: 4IvS1ZZ5nyiNMheybfx3Hf
+            name: The Coup
+            type: artist
+            uri: spotify:artist:4IvS1ZZ5nyiNMheybfx3Hf
+          disc_number: 1
+          duration_ms: 305093
+          explicit: true
+          external_ids:
+            isrc: USZXT0810186
+          external_urls:
+            spotify: https://open.spotify.com/track/0waxOQzSbS08q50OXVydrC
+          href: https://api.spotify.com/v1/tracks/0waxOQzSbS08q50OXVydrC
+          id: 0waxOQzSbS08q50OXVydrC
+          is_local: false
+          is_playable: true
+          name: Pimps (Free Stylin At The Fortune 500 Club)
+          track_number: 3
+          type: track
+          uri: spotify:track:0waxOQzSbS08q50OXVydrC
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6sYR8JTRUUUzSD9IydLhfG
+              href: https://api.spotify.com/v1/artists/6sYR8JTRUUUzSD9IydLhfG
+              id: 6sYR8JTRUUUzSD9IydLhfG
+              name: Guizmo
+              type: artist
+              uri: spotify:artist:6sYR8JTRUUUzSD9IydLhfG
+            external_urls:
+              spotify: https://open.spotify.com/album/5cCk4nG9aLSXmEmnvBOT2F
+            href: https://api.spotify.com/v1/albums/5cCk4nG9aLSXmEmnvBOT2F
+            id: 5cCk4nG9aLSXmEmnvBOT2F
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273a6efb22f47971ecbc60dc0f7
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02a6efb22f47971ecbc60dc0f7
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851a6efb22f47971ecbc60dc0f7
+            is_playable: true
+            name: RÉÉDITION 10 ANS
+            release_date: '2023-03-31'
+            release_date_precision: day
+            total_tracks: 23
+            type: album
+            uri: spotify:album:5cCk4nG9aLSXmEmnvBOT2F
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6sYR8JTRUUUzSD9IydLhfG
+            href: https://api.spotify.com/v1/artists/6sYR8JTRUUUzSD9IydLhfG
+            id: 6sYR8JTRUUUzSD9IydLhfG
+            name: Guizmo
+            type: artist
+            uri: spotify:artist:6sYR8JTRUUUzSD9IydLhfG
+          disc_number: 1
+          duration_ms: 494080
+          explicit: true
+          external_ids:
+            isrc: FR5GK2101150
+          external_urls:
+            spotify: https://open.spotify.com/track/6OqyvfmlzsG3G2RrI86Ogs
+          href: https://api.spotify.com/v1/tracks/6OqyvfmlzsG3G2RrI86Ogs
+          id: 6OqyvfmlzsG3G2RrI86Ogs
+          is_local: false
+          is_playable: true
+          name: Seyar
+          track_number: 23
+          type: track
+          uri: spotify:track:6OqyvfmlzsG3G2RrI86Ogs
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1scEyrJmA7L08pWO2PBGoJ
+              href: https://api.spotify.com/v1/artists/1scEyrJmA7L08pWO2PBGoJ
+              id: 1scEyrJmA7L08pWO2PBGoJ
+              name: Jamal Rashon
+              type: artist
+              uri: spotify:artist:1scEyrJmA7L08pWO2PBGoJ
+            external_urls:
+              spotify: https://open.spotify.com/album/1pghogjWxW7fdj4UVzLzq6
+            href: https://api.spotify.com/v1/albums/1pghogjWxW7fdj4UVzLzq6
+            id: 1pghogjWxW7fdj4UVzLzq6
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27381bdb6f4ec1bebacda55b4ef
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0281bdb6f4ec1bebacda55b4ef
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485181bdb6f4ec1bebacda55b4ef
+            is_playable: true
+            name: External Conflict (Character vs Society)
+            release_date: '2025-02-14'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:1pghogjWxW7fdj4UVzLzq6
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1scEyrJmA7L08pWO2PBGoJ
+            href: https://api.spotify.com/v1/artists/1scEyrJmA7L08pWO2PBGoJ
+            id: 1scEyrJmA7L08pWO2PBGoJ
+            name: Jamal Rashon
+            type: artist
+            uri: spotify:artist:1scEyrJmA7L08pWO2PBGoJ
+          disc_number: 1
+          duration_ms: 212796
+          explicit: true
+          external_ids:
+            isrc: QZES72528524
+          external_urls:
+            spotify: https://open.spotify.com/track/152wHNF1afkQNeaDms7AR0
+          href: https://api.spotify.com/v1/tracks/152wHNF1afkQNeaDms7AR0
+          id: 152wHNF1afkQNeaDms7AR0
+          is_local: false
+          is_playable: true
+          name: Confessions
+          track_number: 1
+          type: track
+          uri: spotify:track:152wHNF1afkQNeaDms7AR0
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6sYR8JTRUUUzSD9IydLhfG
+              href: https://api.spotify.com/v1/artists/6sYR8JTRUUUzSD9IydLhfG
+              id: 6sYR8JTRUUUzSD9IydLhfG
+              name: Guizmo
+              type: artist
+              uri: spotify:artist:6sYR8JTRUUUzSD9IydLhfG
+            external_urls:
+              spotify: https://open.spotify.com/album/29mGjo7n4gCwG31sMhRozf
+            href: https://api.spotify.com/v1/albums/29mGjo7n4gCwG31sMhRozf
+            id: 29mGjo7n4gCwG31sMhRozf
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cf9f013a65f8f0c04649952c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cf9f013a65f8f0c04649952c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cf9f013a65f8f0c04649952c
+            is_playable: true
+            name: 10 ANS
+            release_date: '2021-12-17'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:29mGjo7n4gCwG31sMhRozf
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6sYR8JTRUUUzSD9IydLhfG
+            href: https://api.spotify.com/v1/artists/6sYR8JTRUUUzSD9IydLhfG
+            id: 6sYR8JTRUUUzSD9IydLhfG
+            name: Guizmo
+            type: artist
+            uri: spotify:artist:6sYR8JTRUUUzSD9IydLhfG
+          disc_number: 1
+          duration_ms: 494080
+          explicit: true
+          external_ids:
+            isrc: FR5GK2101150
+          external_urls:
+            spotify: https://open.spotify.com/track/7cq8S0Z7nTADscvQQTKijT
+          href: https://api.spotify.com/v1/tracks/7cq8S0Z7nTADscvQQTKijT
+          id: 7cq8S0Z7nTADscvQQTKijT
+          is_local: false
+          is_playable: true
+          name: Seyar
+          track_number: 15
+          type: track
+          uri: spotify:track:7cq8S0Z7nTADscvQQTKijT
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1ZMwAUWdG4agL20Lxsv5Ah
+              href: https://api.spotify.com/v1/artists/1ZMwAUWdG4agL20Lxsv5Ah
+              id: 1ZMwAUWdG4agL20Lxsv5Ah
+              name: Enhancer
+              type: artist
+              uri: spotify:artist:1ZMwAUWdG4agL20Lxsv5Ah
+            external_urls:
+              spotify: https://open.spotify.com/album/5H5wogwt7titOvQyo6r1rS
+            href: https://api.spotify.com/v1/albums/5H5wogwt7titOvQyo6r1rS
+            id: 5H5wogwt7titOvQyo6r1rS
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27321e50497fdd09520357da90b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0221e50497fdd09520357da90b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485121e50497fdd09520357da90b
+            is_playable: true
+            name: Street Trash
+            release_date: '2003-01-01'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:5H5wogwt7titOvQyo6r1rS
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1ZMwAUWdG4agL20Lxsv5Ah
+            href: https://api.spotify.com/v1/artists/1ZMwAUWdG4agL20Lxsv5Ah
+            id: 1ZMwAUWdG4agL20Lxsv5Ah
+            name: Enhancer
+            type: artist
+            uri: spotify:artist:1ZMwAUWdG4agL20Lxsv5Ah
+          disc_number: 1
+          duration_ms: 523173
+          explicit: false
+          external_ids:
+            isrc: FRZ010301650
+          external_urls:
+            spotify: https://open.spotify.com/track/6rkcaqKfZ5Gz85il0K3OZl
+          href: https://api.spotify.com/v1/tracks/6rkcaqKfZ5Gz85il0K3OZl
+          id: 6rkcaqKfZ5Gz85il0K3OZl
+          is_local: false
+          is_playable: true
+          name: Ma Musique
+          track_number: 14
+          type: track
+          uri: spotify:track:6rkcaqKfZ5Gz85il0K3OZl
+    isrc:

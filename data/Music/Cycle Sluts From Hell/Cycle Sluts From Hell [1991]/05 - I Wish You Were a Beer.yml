@@ -15,3 +15,71 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '1991-05-07'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6DeJNBjDKhD3HKlp7CVuGv
+    trackId: 6DeJNBjDKhD3HKlp7CVuGv
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22I%20Wish%20You%20Were%20a%20Beer%22%20artist%3A%22Cycle%20Sluts%20From%20Hell%22%20album%3A%22Cycle%20Sluts%20From%20Hell%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2ZaeXyTyzSJGbGbgwFvXzk
+              href: https://api.spotify.com/v1/artists/2ZaeXyTyzSJGbGbgwFvXzk
+              id: 2ZaeXyTyzSJGbGbgwFvXzk
+              name: Cycle Sluts From Hell
+              type: artist
+              uri: spotify:artist:2ZaeXyTyzSJGbGbgwFvXzk
+            external_urls:
+              spotify: https://open.spotify.com/album/4V0ndXlmx7bAphhFN7sVO1
+            href: https://api.spotify.com/v1/albums/4V0ndXlmx7bAphhFN7sVO1
+            id: 4V0ndXlmx7bAphhFN7sVO1
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730f00b6c3bed72948021ba533
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020f00b6c3bed72948021ba533
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510f00b6c3bed72948021ba533
+            is_playable: true
+            name: Cycle Sluts From Hell
+            release_date: '1991-06-09'
+            release_date_precision: day
+            total_tracks: 11
+            type: album
+            uri: spotify:album:4V0ndXlmx7bAphhFN7sVO1
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2ZaeXyTyzSJGbGbgwFvXzk
+            href: https://api.spotify.com/v1/artists/2ZaeXyTyzSJGbGbgwFvXzk
+            id: 2ZaeXyTyzSJGbGbgwFvXzk
+            name: Cycle Sluts From Hell
+            type: artist
+            uri: spotify:artist:2ZaeXyTyzSJGbGbgwFvXzk
+          disc_number: 1
+          duration_ms: 138306
+          explicit: false
+          external_ids:
+            isrc: USSM10305116
+          external_urls:
+            spotify: https://open.spotify.com/track/6DeJNBjDKhD3HKlp7CVuGv
+          href: https://api.spotify.com/v1/tracks/6DeJNBjDKhD3HKlp7CVuGv
+          id: 6DeJNBjDKhD3HKlp7CVuGv
+          is_local: false
+          is_playable: true
+          name: I Wish You Were a Beer
+          track_number: 5
+          type: track
+          uri: spotify:track:6DeJNBjDKhD3HKlp7CVuGv
+    isrc:

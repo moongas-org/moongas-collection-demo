@@ -13,12 +13,12 @@ mediaFileData:
     results:
     - id: e2afbe32-244a-42e0-9210-9c998eae397e
       recordings:
-      - "8cf88388-8f20-417a-a70f-4a3998120b9b"
+      - 8cf88388-8f20-417a-a70f-4a3998120b9b
       score: 0.99996704
     - id: 4b60669a-1e72-4d10-a6f9-7861dc87defc
       recordings:
-      - "5baeeee2-7598-49d2-b8ba-b1d873405c39"
-      - "8cf88388-8f20-417a-a70f-4a3998120b9b"
+      - 5baeeee2-7598-49d2-b8ba-b1d873405c39
+      - 8cf88388-8f20-417a-a70f-4a3998120b9b
       score: 0.86972576
     status: ok
   path: /data/Music/Fleetwood Mac/The Original Fleetwood Mac [1971]/A Fool No More.mp3
@@ -49,3 +49,585 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1994'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3Y4BqG5FGXgGFQaJzX1MQC
+    trackId: 3Y4BqG5FGXgGFQaJzX1MQC
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=A%20Fool%20No%20More%20Fleetwood%20Mac&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=A%20Fool%20No%20More%20Fleetwood%20Mac&type=track
+        offset: 0
+        previous:
+        total: 14
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1HwM5zlC5qNWhJtM00yXzG
+              href: https://api.spotify.com/v1/artists/1HwM5zlC5qNWhJtM00yXzG
+              id: 1HwM5zlC5qNWhJtM00yXzG
+              name: DMX
+              type: artist
+              uri: spotify:artist:1HwM5zlC5qNWhJtM00yXzG
+            external_urls:
+              spotify: https://open.spotify.com/album/0YSOBUJOdE2jkYOwG7KttO
+            href: https://api.spotify.com/v1/albums/0YSOBUJOdE2jkYOwG7KttO
+            id: 0YSOBUJOdE2jkYOwG7KttO
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273bb8a75c7248725e2ebc04187
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02bb8a75c7248725e2ebc04187
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851bb8a75c7248725e2ebc04187
+            is_playable: true
+            name: "DMX: Don't Try to Understand"
+            release_date: '2021-11-26'
+            release_date_precision: day
+            total_tracks: 6
+            type: album
+            uri: spotify:album:0YSOBUJOdE2jkYOwG7KttO
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1HwM5zlC5qNWhJtM00yXzG
+            href: https://api.spotify.com/v1/artists/1HwM5zlC5qNWhJtM00yXzG
+            id: 1HwM5zlC5qNWhJtM00yXzG
+            name: DMX
+            type: artist
+            uri: spotify:artist:1HwM5zlC5qNWhJtM00yXzG
+          disc_number: 1
+          duration_ms: 228400
+          explicit: false
+          external_ids:
+            isrc: USDJ20010705
+          external_urls:
+            spotify: https://open.spotify.com/track/3Y4BqG5FGXgGFQaJzX1MQC
+          href: https://api.spotify.com/v1/tracks/3Y4BqG5FGXgGFQaJzX1MQC
+          id: 3Y4BqG5FGXgGFQaJzX1MQC
+          is_local: false
+          is_playable: true
+          name: Party Up (Up In Here)
+          track_number: 4
+          type: track
+          uri: spotify:track:3Y4BqG5FGXgGFQaJzX1MQC
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1HwM5zlC5qNWhJtM00yXzG
+              href: https://api.spotify.com/v1/artists/1HwM5zlC5qNWhJtM00yXzG
+              id: 1HwM5zlC5qNWhJtM00yXzG
+              name: DMX
+              type: artist
+              uri: spotify:artist:1HwM5zlC5qNWhJtM00yXzG
+            external_urls:
+              spotify: https://open.spotify.com/album/62l3f8u6j9eyDhuxsZA2iH
+            href: https://api.spotify.com/v1/albums/62l3f8u6j9eyDhuxsZA2iH
+            id: 62l3f8u6j9eyDhuxsZA2iH
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273581d9fcb8a2e6d600d59b819
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02581d9fcb8a2e6d600d59b819
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851581d9fcb8a2e6d600d59b819
+            is_playable: true
+            name: '...And Then There Was X'
+            release_date: '1999-12-21'
+            release_date_precision: day
+            total_tracks: 18
+            type: album
+            uri: spotify:album:62l3f8u6j9eyDhuxsZA2iH
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1HwM5zlC5qNWhJtM00yXzG
+            href: https://api.spotify.com/v1/artists/1HwM5zlC5qNWhJtM00yXzG
+            id: 1HwM5zlC5qNWhJtM00yXzG
+            name: DMX
+            type: artist
+            uri: spotify:artist:1HwM5zlC5qNWhJtM00yXzG
+          disc_number: 1
+          duration_ms: 268866
+          explicit: true
+          external_ids:
+            isrc: USDJ29905352
+          external_urls:
+            spotify: https://open.spotify.com/track/0LWkaEyQRkF0XAms8Bg1fC
+          href: https://api.spotify.com/v1/tracks/0LWkaEyQRkF0XAms8Bg1fC
+          id: 0LWkaEyQRkF0XAms8Bg1fC
+          is_local: false
+          is_playable: true
+          name: Party Up
+          track_number: 7
+          type: track
+          uri: spotify:track:0LWkaEyQRkF0XAms8Bg1fC
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/46SHBwWsqBkxI7EeeBEQG7
+              href: https://api.spotify.com/v1/artists/46SHBwWsqBkxI7EeeBEQG7
+              id: 46SHBwWsqBkxI7EeeBEQG7
+              name: Kodak Black
+              type: artist
+              uri: spotify:artist:46SHBwWsqBkxI7EeeBEQG7
+            external_urls:
+              spotify: https://open.spotify.com/album/1mUwtBhnrDj0dkwnEjhOj0
+            href: https://api.spotify.com/v1/albums/1mUwtBhnrDj0dkwnEjhOj0
+            id: 1mUwtBhnrDj0dkwnEjhOj0
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c4b5744bceeafc06a9cc4d6d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c4b5744bceeafc06a9cc4d6d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c4b5744bceeafc06a9cc4d6d
+            is_playable: true
+            name: FEMA (Finesse Elevate Motivate Achieve)
+            release_date: '2017-10-31'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:1mUwtBhnrDj0dkwnEjhOj0
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/46SHBwWsqBkxI7EeeBEQG7
+            href: https://api.spotify.com/v1/artists/46SHBwWsqBkxI7EeeBEQG7
+            id: 46SHBwWsqBkxI7EeeBEQG7
+            name: Kodak Black
+            type: artist
+            uri: spotify:artist:46SHBwWsqBkxI7EeeBEQG7
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3jksrX4oBklxR78ft8gv3j
+            href: https://api.spotify.com/v1/artists/3jksrX4oBklxR78ft8gv3j
+            id: 3jksrX4oBklxR78ft8gv3j
+            name: Plies
+            type: artist
+            uri: spotify:artist:3jksrX4oBklxR78ft8gv3j
+          disc_number: 1
+          duration_ms: 205877
+          explicit: true
+          external_ids:
+            isrc: USAEA8168352
+          external_urls:
+            spotify: https://open.spotify.com/track/4cNjnUoV6Hh1AwxlTkHdw3
+          href: https://api.spotify.com/v1/tracks/4cNjnUoV6Hh1AwxlTkHdw3
+          id: 4cNjnUoV6Hh1AwxlTkHdw3
+          is_local: false
+          is_playable: true
+          name: Cut Throat
+          track_number: 10
+          type: track
+          uri: spotify:track:4cNjnUoV6Hh1AwxlTkHdw3
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6QtgPSJPSzcnn7dPZ4VINp
+              href: https://api.spotify.com/v1/artists/6QtgPSJPSzcnn7dPZ4VINp
+              id: 6QtgPSJPSzcnn7dPZ4VINp
+              name: King Von
+              type: artist
+              uri: spotify:artist:6QtgPSJPSzcnn7dPZ4VINp
+            external_urls:
+              spotify: https://open.spotify.com/album/7gGJ9rNtigRF53dsFo48Wp
+            href: https://api.spotify.com/v1/albums/7gGJ9rNtigRF53dsFo48Wp
+            id: 7gGJ9rNtigRF53dsFo48Wp
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273429d4b3d9261b9ccc24d7d36
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02429d4b3d9261b9ccc24d7d36
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851429d4b3d9261b9ccc24d7d36
+            is_playable: true
+            name: Welcome to O'Block
+            release_date: '2020-10-30'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:7gGJ9rNtigRF53dsFo48Wp
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6QtgPSJPSzcnn7dPZ4VINp
+            href: https://api.spotify.com/v1/artists/6QtgPSJPSzcnn7dPZ4VINp
+            id: 6QtgPSJPSzcnn7dPZ4VINp
+            name: King Von
+            type: artist
+            uri: spotify:artist:6QtgPSJPSzcnn7dPZ4VINp
+          disc_number: 1
+          duration_ms: 160293
+          explicit: true
+          external_ids:
+            isrc: USUYG1334259
+          external_urls:
+            spotify: https://open.spotify.com/track/7ueAzFpkUwrLePgFwEevFN
+          href: https://api.spotify.com/v1/tracks/7ueAzFpkUwrLePgFwEevFN
+          id: 7ueAzFpkUwrLePgFwEevFN
+          is_local: false
+          is_playable: true
+          name: Can't Relate
+          track_number: 10
+          type: track
+          uri: spotify:track:7ueAzFpkUwrLePgFwEevFN
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4fxd5Ee7UefO4CUXgwJ7IP
+              href: https://api.spotify.com/v1/artists/4fxd5Ee7UefO4CUXgwJ7IP
+              id: 4fxd5Ee7UefO4CUXgwJ7IP
+              name: GIVĒON
+              type: artist
+              uri: spotify:artist:4fxd5Ee7UefO4CUXgwJ7IP
+            external_urls:
+              spotify: https://open.spotify.com/album/1otOJAtgvO5VCBL4Gykrrd
+            href: https://api.spotify.com/v1/albums/1otOJAtgvO5VCBL4Gykrrd
+            id: 1otOJAtgvO5VCBL4Gykrrd
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27304db0c2be4abbe7a085e5675
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0204db0c2be4abbe7a085e5675
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485104db0c2be4abbe7a085e5675
+            is_playable: true
+            name: When It's All Said And Done... Take Time
+            release_date: '2021-03-12'
+            release_date_precision: day
+            total_tracks: 13
+            type: album
+            uri: spotify:album:1otOJAtgvO5VCBL4Gykrrd
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4fxd5Ee7UefO4CUXgwJ7IP
+            href: https://api.spotify.com/v1/artists/4fxd5Ee7UefO4CUXgwJ7IP
+            id: 4fxd5Ee7UefO4CUXgwJ7IP
+            name: GIVĒON
+            type: artist
+            uri: spotify:artist:4fxd5Ee7UefO4CUXgwJ7IP
+          disc_number: 1
+          duration_ms: 205205
+          explicit: false
+          external_ids:
+            isrc: USSM12005370
+          external_urls:
+            spotify: https://open.spotify.com/track/3LBM25IgxI9y549SiYxtSi
+          href: https://api.spotify.com/v1/tracks/3LBM25IgxI9y549SiYxtSi
+          id: 3LBM25IgxI9y549SiYxtSi
+          is_local: false
+          is_playable: true
+          name: Stuck On You
+          track_number: 12
+          type: track
+          uri: spotify:track:3LBM25IgxI9y549SiYxtSi
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/272ygo5fv9cYsiCLcV0HV2
+              href: https://api.spotify.com/v1/artists/272ygo5fv9cYsiCLcV0HV2
+              id: 272ygo5fv9cYsiCLcV0HV2
+              name: Bill Conti
+              type: artist
+              uri: spotify:artist:272ygo5fv9cYsiCLcV0HV2
+            external_urls:
+              spotify: https://open.spotify.com/album/1DqgNIlDZPscRHgdCgDhZR
+            href: https://api.spotify.com/v1/albums/1DqgNIlDZPscRHgdCgDhZR
+            id: 1DqgNIlDZPscRHgdCgDhZR
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273559769036607549f92579d08
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02559769036607549f92579d08
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851559769036607549f92579d08
+            is_playable: true
+            name: Rocky III (Original Motion Picture Score)
+            release_date: '1982-01-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:1DqgNIlDZPscRHgdCgDhZR
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3BucZwouCkpiGi2UxqfWn9
+            href: https://api.spotify.com/v1/artists/3BucZwouCkpiGi2UxqfWn9
+            id: 3BucZwouCkpiGi2UxqfWn9
+            name: Frank Stallone
+            type: artist
+            uri: spotify:artist:3BucZwouCkpiGi2UxqfWn9
+          disc_number: 1
+          duration_ms: 220106
+          explicit: false
+          external_ids:
+            isrc: USEM38200098
+          external_urls:
+            spotify: https://open.spotify.com/track/1XEOhs9rpfiqCaqhJJxuoQ
+          href: https://api.spotify.com/v1/tracks/1XEOhs9rpfiqCaqhJJxuoQ
+          id: 1XEOhs9rpfiqCaqhJJxuoQ
+          is_local: false
+          is_playable: true
+          name: Take You Back
+          track_number: 6
+          type: track
+          uri: spotify:track:1XEOhs9rpfiqCaqhJJxuoQ
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4W7fxKwDR9luCrOryB3GVK
+              href: https://api.spotify.com/v1/artists/4W7fxKwDR9luCrOryB3GVK
+              id: 4W7fxKwDR9luCrOryB3GVK
+              name: Rundown Spaz
+              type: artist
+              uri: spotify:artist:4W7fxKwDR9luCrOryB3GVK
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3vh0hSUAhFfS2QDNsSgtDG
+              href: https://api.spotify.com/v1/artists/3vh0hSUAhFfS2QDNsSgtDG
+              id: 3vh0hSUAhFfS2QDNsSgtDG
+              name: Rundown Choppaboy
+              type: artist
+              uri: spotify:artist:3vh0hSUAhFfS2QDNsSgtDG
+            external_urls:
+              spotify: https://open.spotify.com/album/5IWlUkKiVtW7tlqUxf6IIl
+            href: https://api.spotify.com/v1/albums/5IWlUkKiVtW7tlqUxf6IIl
+            id: 5IWlUkKiVtW7tlqUxf6IIl
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e687994d08e6ebf230756692
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e687994d08e6ebf230756692
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e687994d08e6ebf230756692
+            is_playable: true
+            name: First Day Out (Freestyle) [Youngboy Edition] [feat. YoungBoy Never Broke Again]
+            release_date: '2023-11-24'
+            release_date_precision: day
+            total_tracks: 2
+            type: album
+            uri: spotify:album:5IWlUkKiVtW7tlqUxf6IIl
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4W7fxKwDR9luCrOryB3GVK
+            href: https://api.spotify.com/v1/artists/4W7fxKwDR9luCrOryB3GVK
+            id: 4W7fxKwDR9luCrOryB3GVK
+            name: Rundown Spaz
+            type: artist
+            uri: spotify:artist:4W7fxKwDR9luCrOryB3GVK
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3vh0hSUAhFfS2QDNsSgtDG
+            href: https://api.spotify.com/v1/artists/3vh0hSUAhFfS2QDNsSgtDG
+            id: 3vh0hSUAhFfS2QDNsSgtDG
+            name: Rundown Choppaboy
+            type: artist
+            uri: spotify:artist:3vh0hSUAhFfS2QDNsSgtDG
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7wlFDEWiM5OoIAt8RSli8b
+            href: https://api.spotify.com/v1/artists/7wlFDEWiM5OoIAt8RSli8b
+            id: 7wlFDEWiM5OoIAt8RSli8b
+            name: YoungBoy Never Broke Again
+            type: artist
+            uri: spotify:artist:7wlFDEWiM5OoIAt8RSli8b
+          disc_number: 1
+          duration_ms: 185618
+          explicit: true
+          external_ids:
+            isrc: QZJ842004217
+          external_urls:
+            spotify: https://open.spotify.com/track/58e7g18X3GUExo13Vtoz3P
+          href: https://api.spotify.com/v1/tracks/58e7g18X3GUExo13Vtoz3P
+          id: 58e7g18X3GUExo13Vtoz3P
+          is_local: false
+          is_playable: true
+          name: First Day Out (Freestyle) [Youngboy Edition] [feat. YoungBoy Never Broke Again]
+          track_number: 1
+          type: track
+          uri: spotify:track:58e7g18X3GUExo13Vtoz3P
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3y1DgnVXqckGJrbwOKchdU
+              href: https://api.spotify.com/v1/artists/3y1DgnVXqckGJrbwOKchdU
+              id: 3y1DgnVXqckGJrbwOKchdU
+              name: Peter Green
+              type: artist
+              uri: spotify:artist:3y1DgnVXqckGJrbwOKchdU
+            external_urls:
+              spotify: https://open.spotify.com/album/6t9AXiAHR0S6BFKzVYNTQB
+            href: https://api.spotify.com/v1/albums/6t9AXiAHR0S6BFKzVYNTQB
+            id: 6t9AXiAHR0S6BFKzVYNTQB
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736c3d96ecf24f3e3c919720db
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026c3d96ecf24f3e3c919720db
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516c3d96ecf24f3e3c919720db
+            is_playable: true
+            name: In the Skies
+            release_date: '1979-01-01'
+            release_date_precision: day
+            total_tracks: 9
+            type: album
+            uri: spotify:album:6t9AXiAHR0S6BFKzVYNTQB
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3y1DgnVXqckGJrbwOKchdU
+            href: https://api.spotify.com/v1/artists/3y1DgnVXqckGJrbwOKchdU
+            id: 3y1DgnVXqckGJrbwOKchdU
+            name: Peter Green
+            type: artist
+            uri: spotify:artist:3y1DgnVXqckGJrbwOKchdU
+          disc_number: 1
+          duration_ms: 464666
+          explicit: false
+          external_ids:
+            isrc: GBAJE7800307
+          external_urls:
+            spotify: https://open.spotify.com/track/4h5r5YL1QXFiblkRUtTXCb
+          href: https://api.spotify.com/v1/tracks/4h5r5YL1QXFiblkRUtTXCb
+          id: 4h5r5YL1QXFiblkRUtTXCb
+          is_local: false
+          is_playable: true
+          name: A Fool No More
+          track_number: 3
+          type: track
+          uri: spotify:track:4h5r5YL1QXFiblkRUtTXCb
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/485uL27bPomh29R4JmQehQ
+              href: https://api.spotify.com/v1/artists/485uL27bPomh29R4JmQehQ
+              id: 485uL27bPomh29R4JmQehQ
+              name: Bob Seger
+              type: artist
+              uri: spotify:artist:485uL27bPomh29R4JmQehQ
+            external_urls:
+              spotify: https://open.spotify.com/album/0D0izf9iXE3pphBaGtUjMw
+            href: https://api.spotify.com/v1/albums/0D0izf9iXE3pphBaGtUjMw
+            id: 0D0izf9iXE3pphBaGtUjMw
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27326c63a7b6f436f30df7def33
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0226c63a7b6f436f30df7def33
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485126c63a7b6f436f30df7def33
+            is_playable: true
+            name: Face The Promise (Expanded Edition)
+            release_date: '2026-09-18'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:0D0izf9iXE3pphBaGtUjMw
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/485uL27bPomh29R4JmQehQ
+            href: https://api.spotify.com/v1/artists/485uL27bPomh29R4JmQehQ
+            id: 485uL27bPomh29R4JmQehQ
+            name: Bob Seger
+            type: artist
+            uri: spotify:artist:485uL27bPomh29R4JmQehQ
+          disc_number: 1
+          duration_ms: 178963
+          explicit: false
+          external_ids:
+            isrc: USHRD0620070
+          external_urls:
+            spotify: https://open.spotify.com/track/5GtpG1ve7lF5EYf6Em1bBE
+          href: https://api.spotify.com/v1/tracks/5GtpG1ve7lF5EYf6Em1bBE
+          id: 5GtpG1ve7lF5EYf6Em1bBE
+          is_local: false
+          is_playable: true
+          name: No More
+          track_number: 7
+          type: track
+          uri: spotify:track:5GtpG1ve7lF5EYf6Em1bBE
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5CzlICF8GCY0pRC82MKrhX
+              href: https://api.spotify.com/v1/artists/5CzlICF8GCY0pRC82MKrhX
+              id: 5CzlICF8GCY0pRC82MKrhX
+              name: Labi Siffre
+              type: artist
+              uri: spotify:artist:5CzlICF8GCY0pRC82MKrhX
+            external_urls:
+              spotify: https://open.spotify.com/album/3KJxMjUnBZu3jLeQTIe6aQ
+            href: https://api.spotify.com/v1/albums/3KJxMjUnBZu3jLeQTIe6aQ
+            id: 3KJxMjUnBZu3jLeQTIe6aQ
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ea5cea785aab2932281b90a5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ea5cea785aab2932281b90a5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ea5cea785aab2932281b90a5
+            is_playable: true
+            name: Crying Laughing Loving Lying
+            release_date: '1972'
+            release_date_precision: year
+            total_tracks: 12
+            type: album
+            uri: spotify:album:3KJxMjUnBZu3jLeQTIe6aQ
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5CzlICF8GCY0pRC82MKrhX
+            href: https://api.spotify.com/v1/artists/5CzlICF8GCY0pRC82MKrhX
+            id: 5CzlICF8GCY0pRC82MKrhX
+            name: Labi Siffre
+            type: artist
+            uri: spotify:artist:5CzlICF8GCY0pRC82MKrhX
+          disc_number: 1
+          duration_ms: 224706
+          explicit: false
+          external_ids:
+            isrc: GB01A0600037
+          external_urls:
+            spotify: https://open.spotify.com/track/1GxCJ6QRoRv1BHUDto1mGn
+          href: https://api.spotify.com/v1/tracks/1GxCJ6QRoRv1BHUDto1mGn
+          id: 1GxCJ6QRoRv1BHUDto1mGn
+          is_local: false
+          is_playable: true
+          name: Fool Me a Good Night
+          track_number: 3
+          type: track
+          uri: spotify:track:1GxCJ6QRoRv1BHUDto1mGn
+    isrc:
