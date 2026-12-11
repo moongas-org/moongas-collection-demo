@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 5f929823-ec92-416b-9649-b16677f211e0
       recordings:
-      - "765b4588-1e64-4b70-aedd-e15a48afce85"
+      - 765b4588-1e64-4b70-aedd-e15a48afce85
       score: 0.9924182
     status: ok
   path: /data/Music/Surf City/Surf City [2007]/Headin' Inside.mp3
@@ -37,3 +37,171 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2007-08-02'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7LCrBGGFXOVoZlC4MpBYVa
+    trackId: 7LCrBGGFXOVoZlC4MpBYVa
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Headin%27%20Inside%22%20artist%3A%22Surf%20City%22%20album%3A%22Surf%20City%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3pLqKYiKL4ukLOZaZl2LUE
+              href: https://api.spotify.com/v1/artists/3pLqKYiKL4ukLOZaZl2LUE
+              id: 3pLqKYiKL4ukLOZaZl2LUE
+              name: Surf City
+              type: artist
+              uri: spotify:artist:3pLqKYiKL4ukLOZaZl2LUE
+            external_urls:
+              spotify: https://open.spotify.com/album/1B0Z9sI8B0e9smPAo1EI8g
+            href: https://api.spotify.com/v1/albums/1B0Z9sI8B0e9smPAo1EI8g
+            id: 1B0Z9sI8B0e9smPAo1EI8g
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730f919e4d0eaef162f7e1ac54
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020f919e4d0eaef162f7e1ac54
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510f919e4d0eaef162f7e1ac54
+            is_playable: true
+            name: Surf City
+            release_date: '2008-11-07'
+            release_date_precision: day
+            total_tracks: 6
+            available_markets:
+            - AR
+            - AT
+            - BE
+            - BR
+            - CA
+            - CH
+            - CL
+            - CW
+            - CZ
+            - DE
+            - DK
+            - EE
+            - ES
+            - FI
+            - FR
+            - GB
+            - GR
+            - HR
+            - HU
+            - ID
+            - IE
+            - IL
+            - IN
+            - IS
+            - IT
+            - JP
+            - KR
+            - KW
+            - LI
+            - LT
+            - LU
+            - LV
+            - MC
+            - MD
+            - MT
+            - MX
+            - NL
+            - "NO"
+            - PL
+            - PT
+            - SE
+            - SG
+            - SI
+            - SK
+            - TR
+            - TW
+            - UA
+            - US
+            - ZA
+            type: album
+            uri: spotify:album:1B0Z9sI8B0e9smPAo1EI8g
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3pLqKYiKL4ukLOZaZl2LUE
+            href: https://api.spotify.com/v1/artists/3pLqKYiKL4ukLOZaZl2LUE
+            id: 3pLqKYiKL4ukLOZaZl2LUE
+            name: Surf City
+            type: artist
+            uri: spotify:artist:3pLqKYiKL4ukLOZaZl2LUE
+          disc_number: 1
+          duration_ms: 147813
+          explicit: false
+          external_ids:
+            isrc: DEX260808701
+          external_urls:
+            spotify: https://open.spotify.com/track/7LCrBGGFXOVoZlC4MpBYVa
+          href: https://api.spotify.com/v1/tracks/7LCrBGGFXOVoZlC4MpBYVa
+          id: 7LCrBGGFXOVoZlC4MpBYVa
+          is_local: false
+          is_playable: true
+          name: Headin' Inside
+          available_markets:
+          - AR
+          - AT
+          - BE
+          - BR
+          - CA
+          - CH
+          - CL
+          - CW
+          - CZ
+          - DE
+          - DK
+          - EE
+          - ES
+          - FI
+          - FR
+          - GB
+          - GR
+          - HR
+          - HU
+          - ID
+          - IE
+          - IL
+          - IN
+          - IS
+          - IT
+          - JP
+          - KR
+          - KW
+          - LI
+          - LT
+          - LU
+          - LV
+          - MC
+          - MD
+          - MT
+          - MX
+          - NL
+          - "NO"
+          - PL
+          - PT
+          - SE
+          - SG
+          - SI
+          - SK
+          - TR
+          - TW
+          - UA
+          - US
+          - ZA
+          track_number: 1
+          type: track
+          uri: spotify:track:7LCrBGGFXOVoZlC4MpBYVa
+    isrc:

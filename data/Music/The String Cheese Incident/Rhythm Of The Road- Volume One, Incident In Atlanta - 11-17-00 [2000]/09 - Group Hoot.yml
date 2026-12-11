@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 9f6450d6-11db-4ac6-a768-8a2932226877
       recordings:
-      - "6a8dac52-b5ed-413c-9ef2-ab42c6c1e960"
+      - 6a8dac52-b5ed-413c-9ef2-ab42c6c1e960
       score: 0.99607724
     status: ok
   path: /data/Music/The String Cheese Incident/Rhythm Of The Road- Volume One, Incident In Atlanta - 11-17-00 [2000]/09 - Group Hoot.mp3
@@ -37,3 +37,77 @@ trackIdData:
       video: false
       disambiguation: 'live, 2000-11-17: Tabernacle, Atlanta, GA, USA'
       firstReleaseDate: '2010'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/76FOuxt8ltHPQL7YogSbXN
+    trackId: 76FOuxt8ltHPQL7YogSbXN
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Group%20Hoot%22%20artist%3A%22The%20String%20Cheese%20Incident%22%20album%3A%22Rhythm%20of%20the%20Road%3A%20Volume%20One%2C%20Incident%20in%20Atlanta%20-11.17.00%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7N3JfLDzzjXdPbsyco7X0l
+              href: https://api.spotify.com/v1/artists/7N3JfLDzzjXdPbsyco7X0l
+              id: 7N3JfLDzzjXdPbsyco7X0l
+              name: The String Cheese Incident
+              type: artist
+              uri: spotify:artist:7N3JfLDzzjXdPbsyco7X0l
+            external_urls:
+              spotify: https://open.spotify.com/album/33eRh00tERv1BscbFnuUtF
+            href: https://api.spotify.com/v1/albums/33eRh00tERv1BscbFnuUtF
+            id: 33eRh00tERv1BscbFnuUtF
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739d5c7d793d1f89b1be976c0b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029d5c7d793d1f89b1be976c0b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519d5c7d793d1f89b1be976c0b
+            is_playable: true
+            name: 'Rhythm of the Road: Volume One, Incident in Atlanta -11.17.00'
+            release_date: '2010-11-09'
+            release_date_precision: day
+            total_tracks: 20
+            available_markets:
+            - CA
+            - US
+            type: album
+            uri: spotify:album:33eRh00tERv1BscbFnuUtF
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7N3JfLDzzjXdPbsyco7X0l
+            href: https://api.spotify.com/v1/artists/7N3JfLDzzjXdPbsyco7X0l
+            id: 7N3JfLDzzjXdPbsyco7X0l
+            name: The String Cheese Incident
+            type: artist
+            uri: spotify:artist:7N3JfLDzzjXdPbsyco7X0l
+          disc_number: 2
+          duration_ms: 250720
+          explicit: false
+          external_ids:
+            isrc: USSGI1010009
+          external_urls:
+            spotify: https://open.spotify.com/track/76FOuxt8ltHPQL7YogSbXN
+          href: https://api.spotify.com/v1/tracks/76FOuxt8ltHPQL7YogSbXN
+          id: 76FOuxt8ltHPQL7YogSbXN
+          is_local: false
+          is_playable: true
+          name: Group Hoot
+          available_markets:
+          - CA
+          - US
+          track_number: 1
+          type: track
+          uri: spotify:track:76FOuxt8ltHPQL7YogSbXN
+    isrc:

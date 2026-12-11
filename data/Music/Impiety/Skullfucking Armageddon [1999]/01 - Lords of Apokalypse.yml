@@ -16,3 +16,77 @@ trackIdData:
       firstReleaseDate: '1999'
       isrcs:
       - USME31100714
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7LUpEYLFXQleqmxdSERXfV
+    trackId: 7LUpEYLFXQleqmxdSERXfV
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSME31100714&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/50takIb0sgbp0hfA0HoUWf
+              href: https://api.spotify.com/v1/artists/50takIb0sgbp0hfA0HoUWf
+              id: 50takIb0sgbp0hfA0HoUWf
+              name: Impiety
+              type: artist
+              uri: spotify:artist:50takIb0sgbp0hfA0HoUWf
+            external_urls:
+              spotify: https://open.spotify.com/album/3j9X36hUei7UAGKemWrern
+            href: https://api.spotify.com/v1/albums/3j9X36hUei7UAGKemWrern
+            id: 3j9X36hUei7UAGKemWrern
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273fbd711e84e5ac2d93091eaf5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02fbd711e84e5ac2d93091eaf5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851fbd711e84e5ac2d93091eaf5
+            is_playable: true
+            name: Skullfucking Armageddon
+            release_date: '2011-08-16'
+            release_date_precision: day
+            total_tracks: 8
+            available_markets:
+            - CA
+            - US
+            type: album
+            uri: spotify:album:3j9X36hUei7UAGKemWrern
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/50takIb0sgbp0hfA0HoUWf
+            href: https://api.spotify.com/v1/artists/50takIb0sgbp0hfA0HoUWf
+            id: 50takIb0sgbp0hfA0HoUWf
+            name: Impiety
+            type: artist
+            uri: spotify:artist:50takIb0sgbp0hfA0HoUWf
+          disc_number: 1
+          duration_ms: 419631
+          explicit: true
+          external_ids:
+            isrc: USME31100714
+          external_urls:
+            spotify: https://open.spotify.com/track/7LUpEYLFXQleqmxdSERXfV
+          href: https://api.spotify.com/v1/tracks/7LUpEYLFXQleqmxdSERXfV
+          id: 7LUpEYLFXQleqmxdSERXfV
+          is_local: false
+          is_playable: true
+          name: Lords of Apokalypse
+          available_markets:
+          - CA
+          - US
+          track_number: 1
+          type: track
+          uri: spotify:track:7LUpEYLFXQleqmxdSERXfV
+    isrc: USME31100714

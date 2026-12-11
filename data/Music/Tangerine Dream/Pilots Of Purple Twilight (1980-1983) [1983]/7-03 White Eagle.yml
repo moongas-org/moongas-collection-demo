@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: d56ca2ea-90fd-43d8-b9a3-af717065f8b5
       recordings:
-      - "f4a4c591-a1ac-4a29-b5f4-01eab9e17008"
+      - f4a4c591-a1ac-4a29-b5f4-01eab9e17008
       score: 0.9821005
     status: ok
   path: /data/Music/Tangerine Dream/Pilots Of Purple Twilight (1980-1983) [1983]/7-03 White Eagle.mp3
@@ -37,3 +37,133 @@ trackIdData:
       video: false
       disambiguation: 'live, 1982-11-06: Dominion Theatre, London, England, UK'
       firstReleaseDate: 2003-05
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/45xksk2i8wl919qpnZ2bLL
+    trackId: 45xksk2i8wl919qpnZ2bLL
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22White%20Eagle%22%20artist%3A%22Tangerine%20Dream%22%20album%3A%22Pilots%20of%20Purple%20Twilight%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1BGN1IdyiSR0ZYrkoKNchl
+              href: https://api.spotify.com/v1/artists/1BGN1IdyiSR0ZYrkoKNchl
+              id: 1BGN1IdyiSR0ZYrkoKNchl
+              name: Tangerine Dream
+              type: artist
+              uri: spotify:artist:1BGN1IdyiSR0ZYrkoKNchl
+            external_urls:
+              spotify: https://open.spotify.com/album/4FBgEsYbpDSiO2VytjWrye
+            href: https://api.spotify.com/v1/albums/4FBgEsYbpDSiO2VytjWrye
+            id: 4FBgEsYbpDSiO2VytjWrye
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d72ec3c7e0091c7448e164a4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d72ec3c7e0091c7448e164a4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d72ec3c7e0091c7448e164a4
+            is_playable: true
+            name: Pilots Of Purple Twilight - The Virgin Recordings 1980 - 1983
+            release_date: '2020-10-30'
+            release_date_precision: day
+            total_tracks: 59
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:4FBgEsYbpDSiO2VytjWrye
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1BGN1IdyiSR0ZYrkoKNchl
+            href: https://api.spotify.com/v1/artists/1BGN1IdyiSR0ZYrkoKNchl
+            id: 1BGN1IdyiSR0ZYrkoKNchl
+            name: Tangerine Dream
+            type: artist
+            uri: spotify:artist:1BGN1IdyiSR0ZYrkoKNchl
+          disc_number: 2
+          duration_ms: 278796
+          explicit: false
+          external_ids:
+            isrc: GBUM72001411
+          external_urls:
+            spotify: https://open.spotify.com/track/45xksk2i8wl919qpnZ2bLL
+          href: https://api.spotify.com/v1/tracks/45xksk2i8wl919qpnZ2bLL
+          id: 45xksk2i8wl919qpnZ2bLL
+          is_local: false
+          is_playable: true
+          name: White Eagle - Remastered 2020
+          available_markets:
+          - US
+          track_number: 4
+          type: track
+          uri: spotify:track:45xksk2i8wl919qpnZ2bLL
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1BGN1IdyiSR0ZYrkoKNchl
+              href: https://api.spotify.com/v1/artists/1BGN1IdyiSR0ZYrkoKNchl
+              id: 1BGN1IdyiSR0ZYrkoKNchl
+              name: Tangerine Dream
+              type: artist
+              uri: spotify:artist:1BGN1IdyiSR0ZYrkoKNchl
+            external_urls:
+              spotify: https://open.spotify.com/album/4FBgEsYbpDSiO2VytjWrye
+            href: https://api.spotify.com/v1/albums/4FBgEsYbpDSiO2VytjWrye
+            id: 4FBgEsYbpDSiO2VytjWrye
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d72ec3c7e0091c7448e164a4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d72ec3c7e0091c7448e164a4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d72ec3c7e0091c7448e164a4
+            is_playable: true
+            name: Pilots Of Purple Twilight - The Virgin Recordings 1980 - 1983
+            release_date: '2020-10-30'
+            release_date_precision: day
+            total_tracks: 59
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:4FBgEsYbpDSiO2VytjWrye
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1BGN1IdyiSR0ZYrkoKNchl
+            href: https://api.spotify.com/v1/artists/1BGN1IdyiSR0ZYrkoKNchl
+            id: 1BGN1IdyiSR0ZYrkoKNchl
+            name: Tangerine Dream
+            type: artist
+            uri: spotify:artist:1BGN1IdyiSR0ZYrkoKNchl
+          disc_number: 5
+          duration_ms: 293904
+          explicit: false
+          external_ids:
+            isrc: GBUM72001421
+          external_urls:
+            spotify: https://open.spotify.com/track/5dT3qBuQdEXbCEjpaLS8bh
+          href: https://api.spotify.com/v1/tracks/5dT3qBuQdEXbCEjpaLS8bh
+          id: 5dT3qBuQdEXbCEjpaLS8bh
+          is_local: false
+          is_playable: true
+          name: White Eagle - Live From The Dominion Theatre, London / 6th November 1982
+          available_markets:
+          - US
+          track_number: 3
+          type: track
+          uri: spotify:track:5dT3qBuQdEXbCEjpaLS8bh
+    isrc:

@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 56ed3d77-7c9e-4c7a-adc3-e249a0ae92c7
       recordings:
-      - "d7458b15-9848-4790-816f-2193408086d6"
+      - d7458b15-9848-4790-816f-2193408086d6
       score: 0.99996704
     status: ok
   path: /data/Music/Red Hot Chili Peppers/Live Magik [1992]/11 Magic Johnson.mp3
@@ -37,3 +37,249 @@ trackIdData:
       video: false
       disambiguation: 'live, 1992-02-25: Live Magik: Theaterfabrik, München, Germany'
       firstReleaseDate: '1992'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1BB9ZHngEwGSBVcq2HHMRK
+    trackId: 1BB9ZHngEwGSBVcq2HHMRK
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Magic%20Johnson%22%20artist%3A%22Red%20Hot%20Chili%20Peppers%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 4
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/3FRSvijw01Nntm9h0kgG1P
+            href: https://api.spotify.com/v1/albums/3FRSvijw01Nntm9h0kgG1P
+            id: 3FRSvijw01Nntm9h0kgG1P
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273226b87d6a52ec2373fad8853
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02226b87d6a52ec2373fad8853
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851226b87d6a52ec2373fad8853
+            is_playable: true
+            name: Mother's Milk (Remastered)
+            release_date: '1989-01-01'
+            release_date_precision: day
+            total_tracks: 13
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:3FRSvijw01Nntm9h0kgG1P
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 177486
+          explicit: true
+          external_ids:
+            isrc: USEM30200312
+          external_urls:
+            spotify: https://open.spotify.com/track/1BB9ZHngEwGSBVcq2HHMRK
+          href: https://api.spotify.com/v1/tracks/1BB9ZHngEwGSBVcq2HHMRK
+          id: 1BB9ZHngEwGSBVcq2HHMRK
+          is_local: false
+          is_playable: true
+          name: Magic Johnson - Remastered 2003
+          available_markets:
+          - US
+          track_number: 4
+          type: track
+          uri: spotify:track:1BB9ZHngEwGSBVcq2HHMRK
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/186UL3Mfl8caFwMUTFiICc
+            href: https://api.spotify.com/v1/albums/186UL3Mfl8caFwMUTFiICc
+            id: 186UL3Mfl8caFwMUTFiICc
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273064a421f8b68c9d8cd798161
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02064a421f8b68c9d8cd798161
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851064a421f8b68c9d8cd798161
+            is_playable: true
+            name: Mother's Milk
+            release_date: '2005-01-01'
+            release_date_precision: day
+            total_tracks: 19
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:186UL3Mfl8caFwMUTFiICc
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 177486
+          explicit: true
+          external_ids:
+            isrc: USEM30200312
+          external_urls:
+            spotify: https://open.spotify.com/track/3VIHqloBOHLFa8a3K9piv9
+          href: https://api.spotify.com/v1/tracks/3VIHqloBOHLFa8a3K9piv9
+          id: 3VIHqloBOHLFa8a3K9piv9
+          is_local: false
+          is_playable: true
+          name: Magic Johnson - Remastered 2003
+          available_markets:
+          - US
+          track_number: 4
+          type: track
+          uri: spotify:track:3VIHqloBOHLFa8a3K9piv9
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/2qxOuLTViYHZkNJDySMLl3
+            href: https://api.spotify.com/v1/albums/2qxOuLTViYHZkNJDySMLl3
+            id: 2qxOuLTViYHZkNJDySMLl3
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27334f54a4d5b868bda7c2aa2c2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0234f54a4d5b868bda7c2aa2c2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485134f54a4d5b868bda7c2aa2c2
+            is_playable: true
+            name: Mother's Milk
+            release_date: '1989-08-16'
+            release_date_precision: day
+            total_tracks: 13
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:2qxOuLTViYHZkNJDySMLl3
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 177486
+          explicit: true
+          external_ids:
+            isrc: USEM30200312
+          external_urls:
+            spotify: https://open.spotify.com/track/62LjqovJW9A2qUp4eijQzK
+          href: https://api.spotify.com/v1/tracks/62LjqovJW9A2qUp4eijQzK
+          id: 62LjqovJW9A2qUp4eijQzK
+          is_local: false
+          is_playable: true
+          name: Magic Johnson - Remastered 2003
+          available_markets:
+          - US
+          track_number: 4
+          type: track
+          uri: spotify:track:62LjqovJW9A2qUp4eijQzK
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/0hIOlZC7paSRgh0MBz8wQA
+            href: https://api.spotify.com/v1/albums/0hIOlZC7paSRgh0MBz8wQA
+            id: 0hIOlZC7paSRgh0MBz8wQA
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27345da3dccedaf35c919958857
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0245da3dccedaf35c919958857
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485145da3dccedaf35c919958857
+            is_playable: true
+            name: Mother's Milk (Remastered)
+            release_date: '1989-08-28'
+            release_date_precision: day
+            total_tracks: 13
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:0hIOlZC7paSRgh0MBz8wQA
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 177486
+          explicit: true
+          external_ids:
+            isrc: USEM30200312
+          external_urls:
+            spotify: https://open.spotify.com/track/3JMUzMBR25M4DSadnX1EAv
+          href: https://api.spotify.com/v1/tracks/3JMUzMBR25M4DSadnX1EAv
+          id: 3JMUzMBR25M4DSadnX1EAv
+          is_local: false
+          is_playable: true
+          name: Magic Johnson - Remastered 2003
+          available_markets:
+          - US
+          track_number: 4
+          type: track
+          uri: spotify:track:3JMUzMBR25M4DSadnX1EAv
+    isrc:

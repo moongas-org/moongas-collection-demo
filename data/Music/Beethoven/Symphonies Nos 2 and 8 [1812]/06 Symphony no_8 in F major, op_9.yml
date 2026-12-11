@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 367c1f53-6121-4961-ba2f-d351342c5f01
       recordings:
-      - "694476bc-5102-4e55-bd99-095a3f046dc5"
-      - "db1398d3-30b0-4a67-9423-a59804cc302c"
+      - 694476bc-5102-4e55-bd99-095a3f046dc5
+      - db1398d3-30b0-4a67-9423-a59804cc302c
       score: 0.9789359
     status: ok
   path: /data/Music/Beethoven/Symphonies Nos 2 and 8 [1812]/06 Symphony no_8 in F major, op_9.mp3
@@ -45,3 +45,837 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0BcgKiNVOPcCxVBqfIsf7v
+    trackId: 0BcgKiNVOPcCxVBqfIsf7v
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Symphony%20no.8%20in%20F%20major%2C%20op.9%22%20artist%3A%22Beethoven%22%20album%3A%22Symphonies%202%20%26%208%22&type=track
+        limit: 10
+        next: https://api.spotify.com/v1/search?offset=10&limit=10&query=track%3A%22Symphony%20no.8%20in%20F%20major%2C%20op.9%22%20artist%3A%22Beethoven%22%20album%3A%22Symphonies%202%20%26%208%22&type=track
+        offset: 0
+        previous:
+        total: 68
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+              href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+              id: 2wOqMjp9TyABvtHdOSOTUS
+              name: Ludwig van Beethoven
+              type: artist
+              uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4wPH3awoVXijuEmNElbpmt
+              href: https://api.spotify.com/v1/artists/4wPH3awoVXijuEmNElbpmt
+              id: 4wPH3awoVXijuEmNElbpmt
+              name: Serge Koussevitzky
+              type: artist
+              uri: spotify:artist:4wPH3awoVXijuEmNElbpmt
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0K23lQ2hSQAlxSEeZ05bjI
+              href: https://api.spotify.com/v1/artists/0K23lQ2hSQAlxSEeZ05bjI
+              id: 0K23lQ2hSQAlxSEeZ05bjI
+              name: Boston Symphony Orchestra
+              type: artist
+              uri: spotify:artist:0K23lQ2hSQAlxSEeZ05bjI
+            external_urls:
+              spotify: https://open.spotify.com/album/3jbIdpNURu4wcKG1pTXYkx
+            href: https://api.spotify.com/v1/albums/3jbIdpNURu4wcKG1pTXYkx
+            id: 3jbIdpNURu4wcKG1pTXYkx
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737764ee6b4ae85d0d961a0725
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027764ee6b4ae85d0d961a0725
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517764ee6b4ae85d0d961a0725
+            is_playable: true
+            name: 'Beethoven: Symphonies Nos. 8 & 2 (2026 Remastered)'
+            release_date: '2026-11-20'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:3jbIdpNURu4wcKG1pTXYkx
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+            href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+            id: 2wOqMjp9TyABvtHdOSOTUS
+            name: Ludwig van Beethoven
+            type: artist
+            uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4wPH3awoVXijuEmNElbpmt
+            href: https://api.spotify.com/v1/artists/4wPH3awoVXijuEmNElbpmt
+            id: 4wPH3awoVXijuEmNElbpmt
+            name: Serge Koussevitzky
+            type: artist
+            uri: spotify:artist:4wPH3awoVXijuEmNElbpmt
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0K23lQ2hSQAlxSEeZ05bjI
+            href: https://api.spotify.com/v1/artists/0K23lQ2hSQAlxSEeZ05bjI
+            id: 0K23lQ2hSQAlxSEeZ05bjI
+            name: Boston Symphony Orchestra
+            type: artist
+            uri: spotify:artist:0K23lQ2hSQAlxSEeZ05bjI
+          disc_number: 1
+          duration_ms: 228459
+          explicit: false
+          external_ids:
+            isrc: USSM12406561
+          external_urls:
+            spotify: https://open.spotify.com/track/0BcgKiNVOPcCxVBqfIsf7v
+          href: https://api.spotify.com/v1/tracks/0BcgKiNVOPcCxVBqfIsf7v
+          id: 0BcgKiNVOPcCxVBqfIsf7v
+          is_local: false
+          is_playable: true
+          name: 'Symphony No. 8 in F Major, Op. 93: II. Allegretto scherzando'
+          track_number: 2
+          type: track
+          uri: spotify:track:0BcgKiNVOPcCxVBqfIsf7v
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+              href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+              id: 2wOqMjp9TyABvtHdOSOTUS
+              name: Ludwig van Beethoven
+              type: artist
+              uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4wPH3awoVXijuEmNElbpmt
+              href: https://api.spotify.com/v1/artists/4wPH3awoVXijuEmNElbpmt
+              id: 4wPH3awoVXijuEmNElbpmt
+              name: Serge Koussevitzky
+              type: artist
+              uri: spotify:artist:4wPH3awoVXijuEmNElbpmt
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0K23lQ2hSQAlxSEeZ05bjI
+              href: https://api.spotify.com/v1/artists/0K23lQ2hSQAlxSEeZ05bjI
+              id: 0K23lQ2hSQAlxSEeZ05bjI
+              name: Boston Symphony Orchestra
+              type: artist
+              uri: spotify:artist:0K23lQ2hSQAlxSEeZ05bjI
+            external_urls:
+              spotify: https://open.spotify.com/album/3jbIdpNURu4wcKG1pTXYkx
+            href: https://api.spotify.com/v1/albums/3jbIdpNURu4wcKG1pTXYkx
+            id: 3jbIdpNURu4wcKG1pTXYkx
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737764ee6b4ae85d0d961a0725
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027764ee6b4ae85d0d961a0725
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517764ee6b4ae85d0d961a0725
+            is_playable: true
+            name: 'Beethoven: Symphonies Nos. 8 & 2 (2026 Remastered)'
+            release_date: '2026-11-20'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:3jbIdpNURu4wcKG1pTXYkx
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+            href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+            id: 2wOqMjp9TyABvtHdOSOTUS
+            name: Ludwig van Beethoven
+            type: artist
+            uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4wPH3awoVXijuEmNElbpmt
+            href: https://api.spotify.com/v1/artists/4wPH3awoVXijuEmNElbpmt
+            id: 4wPH3awoVXijuEmNElbpmt
+            name: Serge Koussevitzky
+            type: artist
+            uri: spotify:artist:4wPH3awoVXijuEmNElbpmt
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0K23lQ2hSQAlxSEeZ05bjI
+            href: https://api.spotify.com/v1/artists/0K23lQ2hSQAlxSEeZ05bjI
+            id: 0K23lQ2hSQAlxSEeZ05bjI
+            name: Boston Symphony Orchestra
+            type: artist
+            uri: spotify:artist:0K23lQ2hSQAlxSEeZ05bjI
+          disc_number: 1
+          duration_ms: 537432
+          explicit: false
+          external_ids:
+            isrc: USSM12406560
+          external_urls:
+            spotify: https://open.spotify.com/track/4ypx8rgMiUrA9xBU9C4AH7
+          href: https://api.spotify.com/v1/tracks/4ypx8rgMiUrA9xBU9C4AH7
+          id: 4ypx8rgMiUrA9xBU9C4AH7
+          is_local: false
+          is_playable: true
+          name: 'Symphony No. 8 in F Major, Op. 93: I. Allegro vivace e con brio'
+          track_number: 1
+          type: track
+          uri: spotify:track:4ypx8rgMiUrA9xBU9C4AH7
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+              href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+              id: 2wOqMjp9TyABvtHdOSOTUS
+              name: Ludwig van Beethoven
+              type: artist
+              uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4wPH3awoVXijuEmNElbpmt
+              href: https://api.spotify.com/v1/artists/4wPH3awoVXijuEmNElbpmt
+              id: 4wPH3awoVXijuEmNElbpmt
+              name: Serge Koussevitzky
+              type: artist
+              uri: spotify:artist:4wPH3awoVXijuEmNElbpmt
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0K23lQ2hSQAlxSEeZ05bjI
+              href: https://api.spotify.com/v1/artists/0K23lQ2hSQAlxSEeZ05bjI
+              id: 0K23lQ2hSQAlxSEeZ05bjI
+              name: Boston Symphony Orchestra
+              type: artist
+              uri: spotify:artist:0K23lQ2hSQAlxSEeZ05bjI
+            external_urls:
+              spotify: https://open.spotify.com/album/3jbIdpNURu4wcKG1pTXYkx
+            href: https://api.spotify.com/v1/albums/3jbIdpNURu4wcKG1pTXYkx
+            id: 3jbIdpNURu4wcKG1pTXYkx
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737764ee6b4ae85d0d961a0725
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027764ee6b4ae85d0d961a0725
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517764ee6b4ae85d0d961a0725
+            is_playable: true
+            name: 'Beethoven: Symphonies Nos. 8 & 2 (2026 Remastered)'
+            release_date: '2026-11-20'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:3jbIdpNURu4wcKG1pTXYkx
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+            href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+            id: 2wOqMjp9TyABvtHdOSOTUS
+            name: Ludwig van Beethoven
+            type: artist
+            uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4wPH3awoVXijuEmNElbpmt
+            href: https://api.spotify.com/v1/artists/4wPH3awoVXijuEmNElbpmt
+            id: 4wPH3awoVXijuEmNElbpmt
+            name: Serge Koussevitzky
+            type: artist
+            uri: spotify:artist:4wPH3awoVXijuEmNElbpmt
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0K23lQ2hSQAlxSEeZ05bjI
+            href: https://api.spotify.com/v1/artists/0K23lQ2hSQAlxSEeZ05bjI
+            id: 0K23lQ2hSQAlxSEeZ05bjI
+            name: Boston Symphony Orchestra
+            type: artist
+            uri: spotify:artist:0K23lQ2hSQAlxSEeZ05bjI
+          disc_number: 1
+          duration_ms: 415837
+          explicit: false
+          external_ids:
+            isrc: USSM12406563
+          external_urls:
+            spotify: https://open.spotify.com/track/0EdB4pklOltZh5rweRcC4A
+          href: https://api.spotify.com/v1/tracks/0EdB4pklOltZh5rweRcC4A
+          id: 0EdB4pklOltZh5rweRcC4A
+          is_local: false
+          is_playable: true
+          name: 'Symphony No. 8 in F Major, Op. 93: IV. Allegro vivace'
+          track_number: 4
+          type: track
+          uri: spotify:track:0EdB4pklOltZh5rweRcC4A
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+              href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+              id: 2wOqMjp9TyABvtHdOSOTUS
+              name: Ludwig van Beethoven
+              type: artist
+              uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4wPH3awoVXijuEmNElbpmt
+              href: https://api.spotify.com/v1/artists/4wPH3awoVXijuEmNElbpmt
+              id: 4wPH3awoVXijuEmNElbpmt
+              name: Serge Koussevitzky
+              type: artist
+              uri: spotify:artist:4wPH3awoVXijuEmNElbpmt
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0K23lQ2hSQAlxSEeZ05bjI
+              href: https://api.spotify.com/v1/artists/0K23lQ2hSQAlxSEeZ05bjI
+              id: 0K23lQ2hSQAlxSEeZ05bjI
+              name: Boston Symphony Orchestra
+              type: artist
+              uri: spotify:artist:0K23lQ2hSQAlxSEeZ05bjI
+            external_urls:
+              spotify: https://open.spotify.com/album/3jbIdpNURu4wcKG1pTXYkx
+            href: https://api.spotify.com/v1/albums/3jbIdpNURu4wcKG1pTXYkx
+            id: 3jbIdpNURu4wcKG1pTXYkx
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737764ee6b4ae85d0d961a0725
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027764ee6b4ae85d0d961a0725
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517764ee6b4ae85d0d961a0725
+            is_playable: true
+            name: 'Beethoven: Symphonies Nos. 8 & 2 (2026 Remastered)'
+            release_date: '2026-11-20'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:3jbIdpNURu4wcKG1pTXYkx
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+            href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+            id: 2wOqMjp9TyABvtHdOSOTUS
+            name: Ludwig van Beethoven
+            type: artist
+            uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4wPH3awoVXijuEmNElbpmt
+            href: https://api.spotify.com/v1/artists/4wPH3awoVXijuEmNElbpmt
+            id: 4wPH3awoVXijuEmNElbpmt
+            name: Serge Koussevitzky
+            type: artist
+            uri: spotify:artist:4wPH3awoVXijuEmNElbpmt
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0K23lQ2hSQAlxSEeZ05bjI
+            href: https://api.spotify.com/v1/artists/0K23lQ2hSQAlxSEeZ05bjI
+            id: 0K23lQ2hSQAlxSEeZ05bjI
+            name: Boston Symphony Orchestra
+            type: artist
+            uri: spotify:artist:0K23lQ2hSQAlxSEeZ05bjI
+          disc_number: 1
+          duration_ms: 294065
+          explicit: false
+          external_ids:
+            isrc: USSM12406562
+          external_urls:
+            spotify: https://open.spotify.com/track/3srHRXudE9cFEkrjeRKYpI
+          href: https://api.spotify.com/v1/tracks/3srHRXudE9cFEkrjeRKYpI
+          id: 3srHRXudE9cFEkrjeRKYpI
+          is_local: false
+          is_playable: true
+          name: 'Symphony No. 8 in F Major, Op. 93: III. Tempo di Menuetto'
+          track_number: 3
+          type: track
+          uri: spotify:track:3srHRXudE9cFEkrjeRKYpI
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+              href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+              id: 2wOqMjp9TyABvtHdOSOTUS
+              name: Ludwig van Beethoven
+              type: artist
+              uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3I7xl3kyFq7mUPwYxsHA02
+              href: https://api.spotify.com/v1/artists/3I7xl3kyFq7mUPwYxsHA02
+              id: 3I7xl3kyFq7mUPwYxsHA02
+              name: Orchestre Révolutionnaire et Romantique
+              type: artist
+              uri: spotify:artist:3I7xl3kyFq7mUPwYxsHA02
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1qIRoGEKXINqrCx5N1engi
+              href: https://api.spotify.com/v1/artists/1qIRoGEKXINqrCx5N1engi
+              id: 1qIRoGEKXINqrCx5N1engi
+              name: John Eliot Gardiner
+              type: artist
+              uri: spotify:artist:1qIRoGEKXINqrCx5N1engi
+            external_urls:
+              spotify: https://open.spotify.com/album/0VhEF8ZYWsCJ76nZOhSfnU
+            href: https://api.spotify.com/v1/albums/0VhEF8ZYWsCJ76nZOhSfnU
+            id: 0VhEF8ZYWsCJ76nZOhSfnU
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e702ee341e8bf5e614005cba
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e702ee341e8bf5e614005cba
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e702ee341e8bf5e614005cba
+            is_playable: true
+            name: 'Beethoven: Symphonies Nos. 2 & 8 (Live)'
+            release_date: '2014-10-07'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:0VhEF8ZYWsCJ76nZOhSfnU
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+            href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+            id: 2wOqMjp9TyABvtHdOSOTUS
+            name: Ludwig van Beethoven
+            type: artist
+            uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3I7xl3kyFq7mUPwYxsHA02
+            href: https://api.spotify.com/v1/artists/3I7xl3kyFq7mUPwYxsHA02
+            id: 3I7xl3kyFq7mUPwYxsHA02
+            name: Orchestre Révolutionnaire et Romantique
+            type: artist
+            uri: spotify:artist:3I7xl3kyFq7mUPwYxsHA02
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1qIRoGEKXINqrCx5N1engi
+            href: https://api.spotify.com/v1/artists/1qIRoGEKXINqrCx5N1engi
+            id: 1qIRoGEKXINqrCx5N1engi
+            name: John Eliot Gardiner
+            type: artist
+            uri: spotify:artist:1qIRoGEKXINqrCx5N1engi
+          disc_number: 1
+          duration_ms: 232586
+          explicit: false
+          external_ids:
+            isrc: GBHNG1400038
+          external_urls:
+            spotify: https://open.spotify.com/track/2QOPVSpvWCZVcZaoC0oIXr
+          href: https://api.spotify.com/v1/tracks/2QOPVSpvWCZVcZaoC0oIXr
+          id: 2QOPVSpvWCZVcZaoC0oIXr
+          is_local: false
+          is_playable: true
+          name: 'Symphony No. 8 in F Major, Op. 93: II. Allegretto scherzando (Live)'
+          track_number: 6
+          type: track
+          uri: spotify:track:2QOPVSpvWCZVcZaoC0oIXr
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+              href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+              id: 2wOqMjp9TyABvtHdOSOTUS
+              name: Ludwig van Beethoven
+              type: artist
+              uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3I7xl3kyFq7mUPwYxsHA02
+              href: https://api.spotify.com/v1/artists/3I7xl3kyFq7mUPwYxsHA02
+              id: 3I7xl3kyFq7mUPwYxsHA02
+              name: Orchestre Révolutionnaire et Romantique
+              type: artist
+              uri: spotify:artist:3I7xl3kyFq7mUPwYxsHA02
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1qIRoGEKXINqrCx5N1engi
+              href: https://api.spotify.com/v1/artists/1qIRoGEKXINqrCx5N1engi
+              id: 1qIRoGEKXINqrCx5N1engi
+              name: John Eliot Gardiner
+              type: artist
+              uri: spotify:artist:1qIRoGEKXINqrCx5N1engi
+            external_urls:
+              spotify: https://open.spotify.com/album/0VhEF8ZYWsCJ76nZOhSfnU
+            href: https://api.spotify.com/v1/albums/0VhEF8ZYWsCJ76nZOhSfnU
+            id: 0VhEF8ZYWsCJ76nZOhSfnU
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e702ee341e8bf5e614005cba
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e702ee341e8bf5e614005cba
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e702ee341e8bf5e614005cba
+            is_playable: true
+            name: 'Beethoven: Symphonies Nos. 2 & 8 (Live)'
+            release_date: '2014-10-07'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:0VhEF8ZYWsCJ76nZOhSfnU
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+            href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+            id: 2wOqMjp9TyABvtHdOSOTUS
+            name: Ludwig van Beethoven
+            type: artist
+            uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3I7xl3kyFq7mUPwYxsHA02
+            href: https://api.spotify.com/v1/artists/3I7xl3kyFq7mUPwYxsHA02
+            id: 3I7xl3kyFq7mUPwYxsHA02
+            name: Orchestre Révolutionnaire et Romantique
+            type: artist
+            uri: spotify:artist:3I7xl3kyFq7mUPwYxsHA02
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1qIRoGEKXINqrCx5N1engi
+            href: https://api.spotify.com/v1/artists/1qIRoGEKXINqrCx5N1engi
+            id: 1qIRoGEKXINqrCx5N1engi
+            name: John Eliot Gardiner
+            type: artist
+            uri: spotify:artist:1qIRoGEKXINqrCx5N1engi
+          disc_number: 1
+          duration_ms: 325293
+          explicit: false
+          external_ids:
+            isrc: GBHNG1400039
+          external_urls:
+            spotify: https://open.spotify.com/track/0rvRwHDOVHf4T45phKWN4I
+          href: https://api.spotify.com/v1/tracks/0rvRwHDOVHf4T45phKWN4I
+          id: 0rvRwHDOVHf4T45phKWN4I
+          is_local: false
+          is_playable: true
+          name: 'Symphony No. 8 in F Major, Op. 93: III. Tempo di menuetto (Live)'
+          track_number: 7
+          type: track
+          uri: spotify:track:0rvRwHDOVHf4T45phKWN4I
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+              href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+              id: 2wOqMjp9TyABvtHdOSOTUS
+              name: Ludwig van Beethoven
+              type: artist
+              uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3I7xl3kyFq7mUPwYxsHA02
+              href: https://api.spotify.com/v1/artists/3I7xl3kyFq7mUPwYxsHA02
+              id: 3I7xl3kyFq7mUPwYxsHA02
+              name: Orchestre Révolutionnaire et Romantique
+              type: artist
+              uri: spotify:artist:3I7xl3kyFq7mUPwYxsHA02
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1qIRoGEKXINqrCx5N1engi
+              href: https://api.spotify.com/v1/artists/1qIRoGEKXINqrCx5N1engi
+              id: 1qIRoGEKXINqrCx5N1engi
+              name: John Eliot Gardiner
+              type: artist
+              uri: spotify:artist:1qIRoGEKXINqrCx5N1engi
+            external_urls:
+              spotify: https://open.spotify.com/album/0VhEF8ZYWsCJ76nZOhSfnU
+            href: https://api.spotify.com/v1/albums/0VhEF8ZYWsCJ76nZOhSfnU
+            id: 0VhEF8ZYWsCJ76nZOhSfnU
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e702ee341e8bf5e614005cba
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e702ee341e8bf5e614005cba
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e702ee341e8bf5e614005cba
+            is_playable: true
+            name: 'Beethoven: Symphonies Nos. 2 & 8 (Live)'
+            release_date: '2014-10-07'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:0VhEF8ZYWsCJ76nZOhSfnU
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+            href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+            id: 2wOqMjp9TyABvtHdOSOTUS
+            name: Ludwig van Beethoven
+            type: artist
+            uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3I7xl3kyFq7mUPwYxsHA02
+            href: https://api.spotify.com/v1/artists/3I7xl3kyFq7mUPwYxsHA02
+            id: 3I7xl3kyFq7mUPwYxsHA02
+            name: Orchestre Révolutionnaire et Romantique
+            type: artist
+            uri: spotify:artist:3I7xl3kyFq7mUPwYxsHA02
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1qIRoGEKXINqrCx5N1engi
+            href: https://api.spotify.com/v1/artists/1qIRoGEKXINqrCx5N1engi
+            id: 1qIRoGEKXINqrCx5N1engi
+            name: John Eliot Gardiner
+            type: artist
+            uri: spotify:artist:1qIRoGEKXINqrCx5N1engi
+          disc_number: 1
+          duration_ms: 516680
+          explicit: false
+          external_ids:
+            isrc: GBHNG1400037
+          external_urls:
+            spotify: https://open.spotify.com/track/3D8pIgZCxKnInu0vc56T57
+          href: https://api.spotify.com/v1/tracks/3D8pIgZCxKnInu0vc56T57
+          id: 3D8pIgZCxKnInu0vc56T57
+          is_local: false
+          is_playable: true
+          name: 'Symphony No. 8 in F Major, Op. 93: I. Allegro vivace e con brio (Live)'
+          track_number: 5
+          type: track
+          uri: spotify:track:3D8pIgZCxKnInu0vc56T57
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+              href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+              id: 2wOqMjp9TyABvtHdOSOTUS
+              name: Ludwig van Beethoven
+              type: artist
+              uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3I7xl3kyFq7mUPwYxsHA02
+              href: https://api.spotify.com/v1/artists/3I7xl3kyFq7mUPwYxsHA02
+              id: 3I7xl3kyFq7mUPwYxsHA02
+              name: Orchestre Révolutionnaire et Romantique
+              type: artist
+              uri: spotify:artist:3I7xl3kyFq7mUPwYxsHA02
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1qIRoGEKXINqrCx5N1engi
+              href: https://api.spotify.com/v1/artists/1qIRoGEKXINqrCx5N1engi
+              id: 1qIRoGEKXINqrCx5N1engi
+              name: John Eliot Gardiner
+              type: artist
+              uri: spotify:artist:1qIRoGEKXINqrCx5N1engi
+            external_urls:
+              spotify: https://open.spotify.com/album/0VhEF8ZYWsCJ76nZOhSfnU
+            href: https://api.spotify.com/v1/albums/0VhEF8ZYWsCJ76nZOhSfnU
+            id: 0VhEF8ZYWsCJ76nZOhSfnU
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e702ee341e8bf5e614005cba
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e702ee341e8bf5e614005cba
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e702ee341e8bf5e614005cba
+            is_playable: true
+            name: 'Beethoven: Symphonies Nos. 2 & 8 (Live)'
+            release_date: '2014-10-07'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:0VhEF8ZYWsCJ76nZOhSfnU
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+            href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+            id: 2wOqMjp9TyABvtHdOSOTUS
+            name: Ludwig van Beethoven
+            type: artist
+            uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3I7xl3kyFq7mUPwYxsHA02
+            href: https://api.spotify.com/v1/artists/3I7xl3kyFq7mUPwYxsHA02
+            id: 3I7xl3kyFq7mUPwYxsHA02
+            name: Orchestre Révolutionnaire et Romantique
+            type: artist
+            uri: spotify:artist:3I7xl3kyFq7mUPwYxsHA02
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1qIRoGEKXINqrCx5N1engi
+            href: https://api.spotify.com/v1/artists/1qIRoGEKXINqrCx5N1engi
+            id: 1qIRoGEKXINqrCx5N1engi
+            name: John Eliot Gardiner
+            type: artist
+            uri: spotify:artist:1qIRoGEKXINqrCx5N1engi
+          disc_number: 1
+          duration_ms: 424546
+          explicit: false
+          external_ids:
+            isrc: GBHNG1400040
+          external_urls:
+            spotify: https://open.spotify.com/track/5fQZPw4tjzBuubgjR3wcVl
+          href: https://api.spotify.com/v1/tracks/5fQZPw4tjzBuubgjR3wcVl
+          id: 5fQZPw4tjzBuubgjR3wcVl
+          is_local: false
+          is_playable: true
+          name: 'Symphony No. 8 in F Major, Op. 93: IV. Allegro vivace (Live)'
+          track_number: 8
+          type: track
+          uri: spotify:track:5fQZPw4tjzBuubgjR3wcVl
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+              href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+              id: 2wOqMjp9TyABvtHdOSOTUS
+              name: Ludwig van Beethoven
+              type: artist
+              uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0MvSBMGRQJY3mRwIbJsqF1
+              href: https://api.spotify.com/v1/artists/0MvSBMGRQJY3mRwIbJsqF1
+              id: 0MvSBMGRQJY3mRwIbJsqF1
+              name: Royal Philharmonic Orchestra
+              type: artist
+              uri: spotify:artist:0MvSBMGRQJY3mRwIbJsqF1
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5EMijG4wKSVPJIOQhD4nWX
+              href: https://api.spotify.com/v1/artists/5EMijG4wKSVPJIOQhD4nWX
+              id: 5EMijG4wKSVPJIOQhD4nWX
+              name: Hermann Scherchen
+              type: artist
+              uri: spotify:artist:5EMijG4wKSVPJIOQhD4nWX
+            external_urls:
+              spotify: https://open.spotify.com/album/0jsQ5l1Hkn95F7l2eIckDY
+            href: https://api.spotify.com/v1/albums/0jsQ5l1Hkn95F7l2eIckDY
+            id: 0jsQ5l1Hkn95F7l2eIckDY
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733892692b9608dac75e2795f5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023892692b9608dac75e2795f5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513892692b9608dac75e2795f5
+            is_playable: true
+            name: 'Beethoven: Symphonies No. 2 in D Major, Op. 36; No. 4 in B-Flat Major, Op. 60 & No. 8 in F Major, Op. 93'
+            release_date: '2014-01-01'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:0jsQ5l1Hkn95F7l2eIckDY
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+            href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+            id: 2wOqMjp9TyABvtHdOSOTUS
+            name: Ludwig van Beethoven
+            type: artist
+            uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0MvSBMGRQJY3mRwIbJsqF1
+            href: https://api.spotify.com/v1/artists/0MvSBMGRQJY3mRwIbJsqF1
+            id: 0MvSBMGRQJY3mRwIbJsqF1
+            name: Royal Philharmonic Orchestra
+            type: artist
+            uri: spotify:artist:0MvSBMGRQJY3mRwIbJsqF1
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5EMijG4wKSVPJIOQhD4nWX
+            href: https://api.spotify.com/v1/artists/5EMijG4wKSVPJIOQhD4nWX
+            id: 5EMijG4wKSVPJIOQhD4nWX
+            name: Hermann Scherchen
+            type: artist
+            uri: spotify:artist:5EMijG4wKSVPJIOQhD4nWX
+          disc_number: 1
+          duration_ms: 385560
+          explicit: false
+          external_ids:
+            isrc: DEF055409194
+          external_urls:
+            spotify: https://open.spotify.com/track/2bTSEoM1ooYARWfibVXxsY
+          href: https://api.spotify.com/v1/tracks/2bTSEoM1ooYARWfibVXxsY
+          id: 2bTSEoM1ooYARWfibVXxsY
+          is_local: false
+          is_playable: true
+          name: 'Symphony No. 8 in F Major, Op. 93: IV. Allegro vivace'
+          track_number: 12
+          type: track
+          uri: spotify:track:2bTSEoM1ooYARWfibVXxsY
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+              href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+              id: 2wOqMjp9TyABvtHdOSOTUS
+              name: Ludwig van Beethoven
+              type: artist
+              uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0MvSBMGRQJY3mRwIbJsqF1
+              href: https://api.spotify.com/v1/artists/0MvSBMGRQJY3mRwIbJsqF1
+              id: 0MvSBMGRQJY3mRwIbJsqF1
+              name: Royal Philharmonic Orchestra
+              type: artist
+              uri: spotify:artist:0MvSBMGRQJY3mRwIbJsqF1
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5EMijG4wKSVPJIOQhD4nWX
+              href: https://api.spotify.com/v1/artists/5EMijG4wKSVPJIOQhD4nWX
+              id: 5EMijG4wKSVPJIOQhD4nWX
+              name: Hermann Scherchen
+              type: artist
+              uri: spotify:artist:5EMijG4wKSVPJIOQhD4nWX
+            external_urls:
+              spotify: https://open.spotify.com/album/0jsQ5l1Hkn95F7l2eIckDY
+            href: https://api.spotify.com/v1/albums/0jsQ5l1Hkn95F7l2eIckDY
+            id: 0jsQ5l1Hkn95F7l2eIckDY
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733892692b9608dac75e2795f5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023892692b9608dac75e2795f5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513892692b9608dac75e2795f5
+            is_playable: true
+            name: 'Beethoven: Symphonies No. 2 in D Major, Op. 36; No. 4 in B-Flat Major, Op. 60 & No. 8 in F Major, Op. 93'
+            release_date: '2014-01-01'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:0jsQ5l1Hkn95F7l2eIckDY
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2wOqMjp9TyABvtHdOSOTUS
+            href: https://api.spotify.com/v1/artists/2wOqMjp9TyABvtHdOSOTUS
+            id: 2wOqMjp9TyABvtHdOSOTUS
+            name: Ludwig van Beethoven
+            type: artist
+            uri: spotify:artist:2wOqMjp9TyABvtHdOSOTUS
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0MvSBMGRQJY3mRwIbJsqF1
+            href: https://api.spotify.com/v1/artists/0MvSBMGRQJY3mRwIbJsqF1
+            id: 0MvSBMGRQJY3mRwIbJsqF1
+            name: Royal Philharmonic Orchestra
+            type: artist
+            uri: spotify:artist:0MvSBMGRQJY3mRwIbJsqF1
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5EMijG4wKSVPJIOQhD4nWX
+            href: https://api.spotify.com/v1/artists/5EMijG4wKSVPJIOQhD4nWX
+            id: 5EMijG4wKSVPJIOQhD4nWX
+            name: Hermann Scherchen
+            type: artist
+            uri: spotify:artist:5EMijG4wKSVPJIOQhD4nWX
+          disc_number: 1
+          duration_ms: 234800
+          explicit: false
+          external_ids:
+            isrc: DEF055409192
+          external_urls:
+            spotify: https://open.spotify.com/track/2VZGzJJjAuXXHQCtcPPBOo
+          href: https://api.spotify.com/v1/tracks/2VZGzJJjAuXXHQCtcPPBOo
+          id: 2VZGzJJjAuXXHQCtcPPBOo
+          is_local: false
+          is_playable: true
+          name: 'Symphony No. 8 in F Major, Op. 93: II. Allegretto scherzando'
+          track_number: 10
+          type: track
+          uri: spotify:track:2VZGzJJjAuXXHQCtcPPBOo
+    isrc:

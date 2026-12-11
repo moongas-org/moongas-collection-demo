@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 271bd5e3-d5f9-41fb-9d17-1dbb6d2b2489
       recordings:
-      - "438d0488-0789-40a3-aba4-ff8f2fa43f35"
+      - 438d0488-0789-40a3-aba4-ff8f2fa43f35
       score: 0.9993407
     status: ok
   path: /data/Music/Red Hot Chili Peppers/Live Magik [1992]/01 Out In L_A.mp3
@@ -37,3 +37,249 @@ trackIdData:
       video: false
       disambiguation: 'live, 1992-02-25: Live Magik: Theaterfabrik, München, Germany'
       firstReleaseDate: '1992'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/38ThahJfPb9J36JdFGYdWp
+    trackId: 38ThahJfPb9J36JdFGYdWp
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Out%20In%20L.A.%22%20artist%3A%22Red%20Hot%20Chili%20Peppers%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 4
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/2ahT8mwwsbvw5Jb8sDDwkj
+            href: https://api.spotify.com/v1/albums/2ahT8mwwsbvw5Jb8sDDwkj
+            id: 2ahT8mwwsbvw5Jb8sDDwkj
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730f7c2134bc7923ef034ffe6c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020f7c2134bc7923ef034ffe6c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510f7c2134bc7923ef034ffe6c
+            is_playable: true
+            name: The Red Hot Chili Peppers
+            release_date: '1984-08-10'
+            release_date_precision: day
+            total_tracks: 11
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:2ahT8mwwsbvw5Jb8sDDwkj
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 120529
+          explicit: true
+          external_ids:
+            isrc: USEM30200305
+          external_urls:
+            spotify: https://open.spotify.com/track/38ThahJfPb9J36JdFGYdWp
+          href: https://api.spotify.com/v1/tracks/38ThahJfPb9J36JdFGYdWp
+          id: 38ThahJfPb9J36JdFGYdWp
+          is_local: false
+          is_playable: true
+          name: Out in L.A.
+          available_markets:
+          - US
+          track_number: 8
+          type: track
+          uri: spotify:track:38ThahJfPb9J36JdFGYdWp
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/1YaEekHCMoUxQmjc6HKFqG
+            href: https://api.spotify.com/v1/albums/1YaEekHCMoUxQmjc6HKFqG
+            id: 1YaEekHCMoUxQmjc6HKFqG
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731d6fef760849e8d6ec28c042
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021d6fef760849e8d6ec28c042
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511d6fef760849e8d6ec28c042
+            is_playable: true
+            name: Red Hot Chili Peppers
+            release_date: '1988'
+            release_date_precision: year
+            total_tracks: 11
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:1YaEekHCMoUxQmjc6HKFqG
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 120529
+          explicit: true
+          external_ids:
+            isrc: USEM30200305
+          external_urls:
+            spotify: https://open.spotify.com/track/5og4okjAy4j3WuQXm61LgL
+          href: https://api.spotify.com/v1/tracks/5og4okjAy4j3WuQXm61LgL
+          id: 5og4okjAy4j3WuQXm61LgL
+          is_local: false
+          is_playable: true
+          name: Out in L.A.
+          available_markets:
+          - US
+          track_number: 8
+          type: track
+          uri: spotify:track:5og4okjAy4j3WuQXm61LgL
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/60PCkDbHzlGHK4Fkgm9aq3
+            href: https://api.spotify.com/v1/albums/60PCkDbHzlGHK4Fkgm9aq3
+            id: 60PCkDbHzlGHK4Fkgm9aq3
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273fbc910a8c21c0f9fcad0ce54
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02fbc910a8c21c0f9fcad0ce54
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851fbc910a8c21c0f9fcad0ce54
+            is_playable: true
+            name: The Red Hot Chili Peppers
+            release_date: '1984-08-10'
+            release_date_precision: day
+            total_tracks: 11
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:60PCkDbHzlGHK4Fkgm9aq3
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 120529
+          explicit: true
+          external_ids:
+            isrc: USEM30200305
+          external_urls:
+            spotify: https://open.spotify.com/track/3W7MURZTfM5NgpDesntn1E
+          href: https://api.spotify.com/v1/tracks/3W7MURZTfM5NgpDesntn1E
+          id: 3W7MURZTfM5NgpDesntn1E
+          is_local: false
+          is_playable: true
+          name: Out in L.A.
+          available_markets:
+          - US
+          track_number: 8
+          type: track
+          uri: spotify:track:3W7MURZTfM5NgpDesntn1E
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/4wuKZNSvhjFPQV8tpDZbQw
+            href: https://api.spotify.com/v1/albums/4wuKZNSvhjFPQV8tpDZbQw
+            id: 4wuKZNSvhjFPQV8tpDZbQw
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e6e3816c13d994a988b4d4aa
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e6e3816c13d994a988b4d4aa
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e6e3816c13d994a988b4d4aa
+            is_playable: true
+            name: The Red Hot Chili Peppers
+            release_date: '1988-01-01'
+            release_date_precision: day
+            total_tracks: 11
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:4wuKZNSvhjFPQV8tpDZbQw
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 120626
+          explicit: true
+          external_ids:
+            isrc: USEM38800403
+          external_urls:
+            spotify: https://open.spotify.com/track/6HEwaGFTrDZXoEAbcHRDTL
+          href: https://api.spotify.com/v1/tracks/6HEwaGFTrDZXoEAbcHRDTL
+          id: 6HEwaGFTrDZXoEAbcHRDTL
+          is_local: false
+          is_playable: true
+          name: Out in L.A.
+          available_markets:
+          - US
+          track_number: 8
+          type: track
+          uri: spotify:track:6HEwaGFTrDZXoEAbcHRDTL
+    isrc:

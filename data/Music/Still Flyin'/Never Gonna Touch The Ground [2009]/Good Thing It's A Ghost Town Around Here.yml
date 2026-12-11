@@ -16,8 +16,8 @@ mediaFileData:
       score: 0.99785733
     - id: 14af9ce1-0d30-41b4-af26-e58e3a5c5e9e
       recordings:
-      - "9fc23c0b-6977-4471-9525-6ea43e403f99"
-      - "bd4dcf66-6ad9-40dd-8463-9ae712feb16f"
+      - 9fc23c0b-6977-4471-9525-6ea43e403f99
+      - bd4dcf66-6ad9-40dd-8463-9ae712feb16f
       score: 0.9814412
     status: ok
   path: /data/Music/Still Flyin'/Never Gonna Touch The Ground [2009]/Good Thing It's A Ghost Town Around Here.mp3
@@ -48,3 +48,79 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2009-04-06'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/51rGWLsP1dLArXKB1hZ5RH
+    trackId: 51rGWLsP1dLArXKB1hZ5RH
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Good%20Thing%20It%27s%20A%20Ghost%20Town%20Around%20Here%22%20artist%3A%22Still%20Flyin%27%22%20album%3A%22Never%20Gonna%20Touch%20The%20Ground%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1aTWAh5GbLoDzg0G3hDULG
+              href: https://api.spotify.com/v1/artists/1aTWAh5GbLoDzg0G3hDULG
+              id: 1aTWAh5GbLoDzg0G3hDULG
+              name: Still Flyin'
+              type: artist
+              uri: spotify:artist:1aTWAh5GbLoDzg0G3hDULG
+            external_urls:
+              spotify: https://open.spotify.com/album/1TRYhhKtRhitJVTJBfBJp0
+            href: https://api.spotify.com/v1/albums/1TRYhhKtRhitJVTJBfBJp0
+            id: 1TRYhhKtRhitJVTJBfBJp0
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27304f9b864728da0fecbd782a1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0204f9b864728da0fecbd782a1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485104f9b864728da0fecbd782a1
+            is_playable: true
+            name: Never Gonna Touch the Ground
+            release_date: '2009-04-21'
+            release_date_precision: day
+            total_tracks: 11
+            available_markets:
+            - CA
+            - MX
+            - US
+            type: album
+            uri: spotify:album:1TRYhhKtRhitJVTJBfBJp0
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1aTWAh5GbLoDzg0G3hDULG
+            href: https://api.spotify.com/v1/artists/1aTWAh5GbLoDzg0G3hDULG
+            id: 1aTWAh5GbLoDzg0G3hDULG
+            name: Still Flyin'
+            type: artist
+            uri: spotify:artist:1aTWAh5GbLoDzg0G3hDULG
+          disc_number: 1
+          duration_ms: 303320
+          explicit: false
+          external_ids:
+            isrc: USA560930462
+          external_urls:
+            spotify: https://open.spotify.com/track/51rGWLsP1dLArXKB1hZ5RH
+          href: https://api.spotify.com/v1/tracks/51rGWLsP1dLArXKB1hZ5RH
+          id: 51rGWLsP1dLArXKB1hZ5RH
+          is_local: false
+          is_playable: true
+          name: Good Thing It's A Ghost Town Around Here
+          available_markets:
+          - CA
+          - MX
+          - US
+          track_number: 4
+          type: track
+          uri: spotify:track:51rGWLsP1dLArXKB1hZ5RH
+    isrc:

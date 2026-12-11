@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 51bb419b-8968-443b-90ab-39f7d3a61da8
       recordings:
-      - "602e45a0-0387-4efe-a123-7a4dac211034"
+      - 602e45a0-0387-4efe-a123-7a4dac211034
       score: 0.9730683
     status: ok
   path: /data/Music/Aurora y la Academia/Horas [1997]/01 - Por Que Te Vas.mp3
@@ -37,3 +37,79 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1997'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2W2lnkZqWfp7XuDKLJpZVT
+    trackId: 2W2lnkZqWfp7XuDKLJpZVT
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Por%20Que%20Te%20Vas%22%20artist%3A%22Aurora%20y%20la%20Academia%22%20album%3A%22Horas%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/7xIpdgaeUNHY5lQZozgy10
+              href: https://api.spotify.com/v1/artists/7xIpdgaeUNHY5lQZozgy10
+              id: 7xIpdgaeUNHY5lQZozgy10
+              name: Aurora y La Academia
+              type: artist
+              uri: spotify:artist:7xIpdgaeUNHY5lQZozgy10
+            external_urls:
+              spotify: https://open.spotify.com/album/4QqDH58s9EYKIoQV3UVKd6
+            href: https://api.spotify.com/v1/albums/4QqDH58s9EYKIoQV3UVKd6
+            id: 4QqDH58s9EYKIoQV3UVKd6
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737042fbe701c9fe43b4eb459b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027042fbe701c9fe43b4eb459b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517042fbe701c9fe43b4eb459b
+            is_playable: true
+            name: Horas
+            release_date: '1997-01-01'
+            release_date_precision: day
+            total_tracks: 13
+            available_markets:
+            - CR
+            - MX
+            - US
+            type: album
+            uri: spotify:album:4QqDH58s9EYKIoQV3UVKd6
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7xIpdgaeUNHY5lQZozgy10
+            href: https://api.spotify.com/v1/artists/7xIpdgaeUNHY5lQZozgy10
+            id: 7xIpdgaeUNHY5lQZozgy10
+            name: Aurora y La Academia
+            type: artist
+            uri: spotify:artist:7xIpdgaeUNHY5lQZozgy10
+          disc_number: 1
+          duration_ms: 168186
+          explicit: false
+          external_ids:
+            isrc: MXF119903658
+          external_urls:
+            spotify: https://open.spotify.com/track/2W2lnkZqWfp7XuDKLJpZVT
+          href: https://api.spotify.com/v1/tracks/2W2lnkZqWfp7XuDKLJpZVT
+          id: 2W2lnkZqWfp7XuDKLJpZVT
+          is_local: false
+          is_playable: true
+          name: Por Que Te Vas
+          available_markets:
+          - CR
+          - MX
+          - US
+          track_number: 12
+          type: track
+          uri: spotify:track:2W2lnkZqWfp7XuDKLJpZVT
+    isrc:

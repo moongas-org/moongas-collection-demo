@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 33aeaef9-0067-4e07-8905-69e2df525853
       recordings:
-      - "2ac2886c-42cf-437d-8905-32c63188f945"
+      - 2ac2886c-42cf-437d-8905-32c63188f945
       score: 1.0
     status: ok
   path: /data/Music/Red Hot Chili Peppers/Melodic Flea-Way [2002]/09 Me and My Friends.mp3
@@ -37,3 +37,249 @@ trackIdData:
       video: false
       disambiguation: 'live, 2002-06-26: Wembley Arena, Wembley, Brent, London, UK'
       firstReleaseDate: '2002'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/06Yh5moh1NiqL1SZzm74ro
+    trackId: 06Yh5moh1NiqL1SZzm74ro
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Me%20%26%20My%20Friends%22%20artist%3A%22Red%20Hot%20Chili%20Peppers%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 4
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/7dIsfCWVbZ0cnBK0HyaP6O
+            href: https://api.spotify.com/v1/albums/7dIsfCWVbZ0cnBK0HyaP6O
+            id: 7dIsfCWVbZ0cnBK0HyaP6O
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734d25f6c694e9b96c2a1e6699
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024d25f6c694e9b96c2a1e6699
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514d25f6c694e9b96c2a1e6699
+            is_playable: true
+            name: The Uplift Mofo Party Plan
+            release_date: '1987'
+            release_date_precision: year
+            total_tracks: 12
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:7dIsfCWVbZ0cnBK0HyaP6O
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 187690
+          explicit: false
+          external_ids:
+            isrc: USEM30200286
+          external_urls:
+            spotify: https://open.spotify.com/track/06Yh5moh1NiqL1SZzm74ro
+          href: https://api.spotify.com/v1/tracks/06Yh5moh1NiqL1SZzm74ro
+          id: 06Yh5moh1NiqL1SZzm74ro
+          is_local: false
+          is_playable: true
+          name: Me And My Friends - 2003 Remaster
+          available_markets:
+          - US
+          track_number: 3
+          type: track
+          uri: spotify:track:06Yh5moh1NiqL1SZzm74ro
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/1wQbOBp1HBPsPOXxTgdgzf
+            href: https://api.spotify.com/v1/albums/1wQbOBp1HBPsPOXxTgdgzf
+            id: 1wQbOBp1HBPsPOXxTgdgzf
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273fe8a62aa460a54820dd2b95b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02fe8a62aa460a54820dd2b95b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851fe8a62aa460a54820dd2b95b
+            is_playable: true
+            name: The Uplift Mofo Party Plan
+            release_date: '1987-09-29'
+            release_date_precision: day
+            total_tracks: 12
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:1wQbOBp1HBPsPOXxTgdgzf
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 187690
+          explicit: false
+          external_ids:
+            isrc: USEM30200286
+          external_urls:
+            spotify: https://open.spotify.com/track/39NI7DPSarV6OdjVLMR42m
+          href: https://api.spotify.com/v1/tracks/39NI7DPSarV6OdjVLMR42m
+          id: 39NI7DPSarV6OdjVLMR42m
+          is_local: false
+          is_playable: true
+          name: Me And My Friends - 2003 Remaster
+          available_markets:
+          - US
+          track_number: 3
+          type: track
+          uri: spotify:track:39NI7DPSarV6OdjVLMR42m
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/47lb4ueXtjA6nWViCebcdR
+            href: https://api.spotify.com/v1/albums/47lb4ueXtjA6nWViCebcdR
+            id: 47lb4ueXtjA6nWViCebcdR
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273bedf3e60225fd10bf148b4ef
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02bedf3e60225fd10bf148b4ef
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851bedf3e60225fd10bf148b4ef
+            is_playable: true
+            name: The Uplift Mofo Party Plan
+            release_date: '1987-09-29'
+            release_date_precision: day
+            total_tracks: 12
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:47lb4ueXtjA6nWViCebcdR
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 189133
+          explicit: false
+          external_ids:
+            isrc: USEM38700105
+          external_urls:
+            spotify: https://open.spotify.com/track/3iim5oUmbBksFzlrxrnlxT
+          href: https://api.spotify.com/v1/tracks/3iim5oUmbBksFzlrxrnlxT
+          id: 3iim5oUmbBksFzlrxrnlxT
+          is_local: false
+          is_playable: true
+          name: Me And My Friends
+          available_markets:
+          - US
+          track_number: 3
+          type: track
+          uri: spotify:track:3iim5oUmbBksFzlrxrnlxT
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/1UbVu8tfvlXyKQuY2d8gWl
+            href: https://api.spotify.com/v1/albums/1UbVu8tfvlXyKQuY2d8gWl
+            id: 1UbVu8tfvlXyKQuY2d8gWl
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d88a866d1fdf866b6073dc9f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d88a866d1fdf866b6073dc9f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d88a866d1fdf866b6073dc9f
+            is_playable: true
+            name: The Uplift Mofo Party Plan
+            release_date: '1987'
+            release_date_precision: year
+            total_tracks: 12
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:1UbVu8tfvlXyKQuY2d8gWl
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 187690
+          explicit: false
+          external_ids:
+            isrc: USEM30200286
+          external_urls:
+            spotify: https://open.spotify.com/track/3EzWY1yGDB1KcVWKfqrzph
+          href: https://api.spotify.com/v1/tracks/3EzWY1yGDB1KcVWKfqrzph
+          id: 3EzWY1yGDB1KcVWKfqrzph
+          is_local: false
+          is_playable: true
+          name: Me And My Friends - 2003 Remaster
+          available_markets:
+          - US
+          track_number: 3
+          type: track
+          uri: spotify:track:3EzWY1yGDB1KcVWKfqrzph
+    isrc:

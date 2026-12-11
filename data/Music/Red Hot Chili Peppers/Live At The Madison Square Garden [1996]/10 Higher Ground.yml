@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: c6a01622-f172-43ed-9b63-76e8080697e8
       recordings:
-      - "8acb99a3-42ca-476a-832c-acdbcfdea746"
+      - 8acb99a3-42ca-476a-832c-acdbcfdea746
       score: 0.99996704
     status: ok
   path: /data/Music/Red Hot Chili Peppers/Live At The Madison Square Garden [1996]/10 Higher Ground.mp3
@@ -37,3 +37,1151 @@ trackIdData:
       video: false
       disambiguation: 'live, 1996-02-09: The Garden: Madison Square Garden, New York City, NY, USA'
       firstReleaseDate: '1996'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1mlIx5V0uyzoZe5G03Uauo
+    trackId: 1mlIx5V0uyzoZe5G03Uauo
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Higher%20Ground%22%20artist%3A%22Red%20Hot%20Chili%20Peppers%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 9
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/3FRSvijw01Nntm9h0kgG1P
+            href: https://api.spotify.com/v1/albums/3FRSvijw01Nntm9h0kgG1P
+            id: 3FRSvijw01Nntm9h0kgG1P
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273226b87d6a52ec2373fad8853
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02226b87d6a52ec2373fad8853
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851226b87d6a52ec2373fad8853
+            is_playable: true
+            name: Mother's Milk (Remastered)
+            release_date: '1989-01-01'
+            release_date_precision: day
+            total_tracks: 13
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:3FRSvijw01Nntm9h0kgG1P
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 201586
+          explicit: false
+          external_ids:
+            isrc: USEM30200310
+          external_urls:
+            spotify: https://open.spotify.com/track/1mlIx5V0uyzoZe5G03Uauo
+          href: https://api.spotify.com/v1/tracks/1mlIx5V0uyzoZe5G03Uauo
+          id: 1mlIx5V0uyzoZe5G03Uauo
+          is_local: false
+          is_playable: true
+          name: Higher Ground - Remastered 2003
+          available_markets:
+          - US
+          track_number: 2
+          type: track
+          uri: spotify:track:1mlIx5V0uyzoZe5G03Uauo
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/53tvjWbVNZKd3CvpENkzOC
+            href: https://api.spotify.com/v1/albums/53tvjWbVNZKd3CvpENkzOC
+            id: 53tvjWbVNZKd3CvpENkzOC
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735590b4ee88187cb06a5b102d
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025590b4ee88187cb06a5b102d
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515590b4ee88187cb06a5b102d
+            is_playable: true
+            name: Greatest Hits
+            release_date: '2003-11-18'
+            release_date_precision: day
+            total_tracks: 16
+            available_markets:
+            - AR
+            - AU
+            - AT
+            - BE
+            - BO
+            - BR
+            - BG
+            - CA
+            - CL
+            - CO
+            - CR
+            - CY
+            - CZ
+            - DK
+            - DO
+            - DE
+            - EC
+            - EE
+            - SV
+            - FI
+            - FR
+            - GR
+            - GT
+            - HN
+            - HK
+            - HU
+            - IE
+            - IT
+            - LV
+            - LT
+            - LU
+            - MY
+            - MT
+            - MX
+            - NL
+            - NZ
+            - NI
+            - "NO"
+            - PA
+            - PY
+            - PE
+            - PH
+            - PL
+            - PT
+            - SG
+            - SK
+            - ES
+            - SE
+            - CH
+            - TW
+            - TR
+            - UY
+            - US
+            - GB
+            - LI
+            - ID
+            - JP
+            - TH
+            - VN
+            - RO
+            - IL
+            - ZA
+            - BY
+            - KZ
+            - MD
+            - UA
+            - AL
+            - BA
+            - HR
+            - ME
+            - MK
+            - RS
+            - SI
+            - KR
+            - LK
+            - GH
+            - KE
+            - NG
+            - UG
+            - AG
+            - AM
+            - BS
+            - BB
+            - BZ
+            - BW
+            - BF
+            - CV
+            - CW
+            - DM
+            - FJ
+            - GM
+            - GD
+            - GW
+            - HT
+            - JM
+            - FM
+            - NA
+            - NE
+            - PG
+            - PR
+            - KN
+            - LC
+            - VC
+            - TL
+            - TT
+            - AZ
+            - KH
+            - TD
+            - SZ
+            - KG
+            - LA
+            - MO
+            - MN
+            - NP
+            - UZ
+            - ZW
+            - MU
+            - MZ
+            - TJ
+            - VE
+            - XK
+            type: album
+            uri: spotify:album:53tvjWbVNZKd3CvpENkzOC
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 203453
+          explicit: false
+          external_ids:
+            isrc: USEM38900123
+          external_urls:
+            spotify: https://open.spotify.com/track/5jotVjBvm9rSZSHvj4QA9R
+          href: https://api.spotify.com/v1/tracks/5jotVjBvm9rSZSHvj4QA9R
+          id: 5jotVjBvm9rSZSHvj4QA9R
+          is_local: false
+          is_playable: true
+          name: Higher Ground
+          available_markets:
+          - AR
+          - AU
+          - AT
+          - BE
+          - BO
+          - BR
+          - BG
+          - CA
+          - CL
+          - CO
+          - CR
+          - CY
+          - CZ
+          - DK
+          - DO
+          - DE
+          - EC
+          - EE
+          - SV
+          - FI
+          - FR
+          - GR
+          - GT
+          - HN
+          - HK
+          - HU
+          - IE
+          - IT
+          - LV
+          - LT
+          - LU
+          - MY
+          - MT
+          - MX
+          - NL
+          - NZ
+          - NI
+          - "NO"
+          - PA
+          - PY
+          - PE
+          - PH
+          - PL
+          - PT
+          - SG
+          - SK
+          - ES
+          - SE
+          - CH
+          - TW
+          - TR
+          - UY
+          - US
+          - GB
+          - LI
+          - ID
+          - JP
+          - TH
+          - VN
+          - RO
+          - IL
+          - ZA
+          - BY
+          - KZ
+          - MD
+          - UA
+          - AL
+          - BA
+          - HR
+          - ME
+          - MK
+          - RS
+          - SI
+          - KR
+          - LK
+          - GH
+          - KE
+          - NG
+          - UG
+          - AG
+          - AM
+          - BS
+          - BB
+          - BZ
+          - BW
+          - BF
+          - CV
+          - CW
+          - DM
+          - FJ
+          - GM
+          - GD
+          - GW
+          - HT
+          - JM
+          - FM
+          - NA
+          - NE
+          - PG
+          - PR
+          - KN
+          - LC
+          - VC
+          - TL
+          - TT
+          - AZ
+          - KH
+          - TD
+          - SZ
+          - KG
+          - LA
+          - MO
+          - MN
+          - NP
+          - UZ
+          - ZW
+          - MU
+          - MZ
+          - TJ
+          - VE
+          - XK
+          track_number: 12
+          type: track
+          uri: spotify:track:5jotVjBvm9rSZSHvj4QA9R
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/186UL3Mfl8caFwMUTFiICc
+            href: https://api.spotify.com/v1/albums/186UL3Mfl8caFwMUTFiICc
+            id: 186UL3Mfl8caFwMUTFiICc
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273064a421f8b68c9d8cd798161
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02064a421f8b68c9d8cd798161
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851064a421f8b68c9d8cd798161
+            is_playable: true
+            name: Mother's Milk
+            release_date: '2005-01-01'
+            release_date_precision: day
+            total_tracks: 19
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:186UL3Mfl8caFwMUTFiICc
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 201586
+          explicit: false
+          external_ids:
+            isrc: USEM30200310
+          external_urls:
+            spotify: https://open.spotify.com/track/77PPA4XcxkmBHTaau06FfB
+          href: https://api.spotify.com/v1/tracks/77PPA4XcxkmBHTaau06FfB
+          id: 77PPA4XcxkmBHTaau06FfB
+          is_local: false
+          is_playable: true
+          name: Higher Ground - Remastered 2003
+          available_markets:
+          - US
+          track_number: 2
+          type: track
+          uri: spotify:track:77PPA4XcxkmBHTaau06FfB
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/59l8x9sYQYZFTu6Pqn1hJs
+            href: https://api.spotify.com/v1/albums/59l8x9sYQYZFTu6Pqn1hJs
+            id: 59l8x9sYQYZFTu6Pqn1hJs
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27390ae40244b1e06ee7b94e3a8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0290ae40244b1e06ee7b94e3a8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485190ae40244b1e06ee7b94e3a8
+            is_playable: true
+            name: Higher Ground
+            release_date: '1989-01-01'
+            release_date_precision: day
+            total_tracks: 2
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:59l8x9sYQYZFTu6Pqn1hJs
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          - external_urls:
+              spotify: https://open.spotify.com/artist/47aIH1tdGmw7spOXT5TV2T
+            href: https://api.spotify.com/v1/artists/47aIH1tdGmw7spOXT5TV2T
+            id: 47aIH1tdGmw7spOXT5TV2T
+            name: J.G. Thirwell
+            type: artist
+            uri: spotify:artist:47aIH1tdGmw7spOXT5TV2T
+          disc_number: 1
+          duration_ms: 369866
+          explicit: false
+          external_ids:
+            isrc: USCA28901584
+          external_urls:
+            spotify: https://open.spotify.com/track/3vD8HDoRIwi1Aw4JtRscbH
+          href: https://api.spotify.com/v1/tracks/3vD8HDoRIwi1Aw4JtRscbH
+          id: 3vD8HDoRIwi1Aw4JtRscbH
+          is_local: false
+          is_playable: true
+          name: Higher Ground - Dub Mix
+          available_markets:
+          - US
+          track_number: 2
+          type: track
+          uri: spotify:track:3vD8HDoRIwi1Aw4JtRscbH
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0LyfQWJT6nXafLPZqxe9Of
+              href: https://api.spotify.com/v1/artists/0LyfQWJT6nXafLPZqxe9Of
+              id: 0LyfQWJT6nXafLPZqxe9Of
+              name: Various Artists
+              type: artist
+              uri: spotify:artist:0LyfQWJT6nXafLPZqxe9Of
+            external_urls:
+              spotify: https://open.spotify.com/album/4US5ARBYbzQI177Tc5J37t
+            href: https://api.spotify.com/v1/albums/4US5ARBYbzQI177Tc5J37t
+            id: 4US5ARBYbzQI177Tc5J37t
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c2244fca50540dc4df3b6bbf
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c2244fca50540dc4df3b6bbf
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c2244fca50540dc4df3b6bbf
+            is_playable: true
+            name: 'The Rock & Roll Hall Of Fame: In Concert 2012 & 2013 (Live)'
+            release_date: '2018-04-24'
+            release_date_precision: day
+            total_tracks: 22
+            available_markets:
+            - CA
+            - PR
+            - US
+            type: album
+            uri: spotify:album:4US5ARBYbzQI177Tc5J37t
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2GR96QUDY9NCwNBuqnFYyE
+            href: https://api.spotify.com/v1/artists/2GR96QUDY9NCwNBuqnFYyE
+            id: 2GR96QUDY9NCwNBuqnFYyE
+            name: The Rock & Roll Hall of Fame Jam Band
+            type: artist
+            uri: spotify:artist:2GR96QUDY9NCwNBuqnFYyE
+          disc_number: 1
+          duration_ms: 457166
+          explicit: false
+          external_ids:
+            isrc: USYRC1800034
+          external_urls:
+            spotify: https://open.spotify.com/track/0XTJ3cqaO75SDdD1JVdvgK
+          href: https://api.spotify.com/v1/tracks/0XTJ3cqaO75SDdD1JVdvgK
+          id: 0XTJ3cqaO75SDdD1JVdvgK
+          is_local: false
+          is_playable: true
+          name: Higher Ground (with the Rock & Roll Hall of Fame Jam Band) - Live
+          available_markets:
+          - CA
+          - PR
+          - US
+          track_number: 13
+          type: track
+          uri: spotify:track:0XTJ3cqaO75SDdD1JVdvgK
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/6ZOZ8wfJ1kO5DjoAqxpDtj
+            href: https://api.spotify.com/v1/albums/6ZOZ8wfJ1kO5DjoAqxpDtj
+            id: 6ZOZ8wfJ1kO5DjoAqxpDtj
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730a3c9a0ff03e13b549f3a063
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020a3c9a0ff03e13b549f3a063
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510a3c9a0ff03e13b549f3a063
+            is_playable: true
+            name: Higher Ground / If You Want Me To Stay
+            release_date: '1992-01-01'
+            release_date_precision: day
+            total_tracks: 6
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:6ZOZ8wfJ1kO5DjoAqxpDtj
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7jHrQgFiRvAJVTQSnm2HX1
+            href: https://api.spotify.com/v1/artists/7jHrQgFiRvAJVTQSnm2HX1
+            id: 7jHrQgFiRvAJVTQSnm2HX1
+            name: Ben Grosse
+            type: artist
+            uri: spotify:artist:7jHrQgFiRvAJVTQSnm2HX1
+          disc_number: 1
+          duration_ms: 221066
+          explicit: false
+          external_ids:
+            isrc: USUM71907372
+          external_urls:
+            spotify: https://open.spotify.com/track/55GTSpQyMCdjI5UhKB2J6K
+          href: https://api.spotify.com/v1/tracks/55GTSpQyMCdjI5UhKB2J6K
+          id: 55GTSpQyMCdjI5UhKB2J6K
+          is_local: false
+          is_playable: true
+          name: Higher Ground - Ben's Mix
+          available_markets:
+          - US
+          track_number: 1
+          type: track
+          uri: spotify:track:55GTSpQyMCdjI5UhKB2J6K
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/59l8x9sYQYZFTu6Pqn1hJs
+            href: https://api.spotify.com/v1/albums/59l8x9sYQYZFTu6Pqn1hJs
+            id: 59l8x9sYQYZFTu6Pqn1hJs
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27390ae40244b1e06ee7b94e3a8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0290ae40244b1e06ee7b94e3a8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485190ae40244b1e06ee7b94e3a8
+            is_playable: true
+            name: Higher Ground
+            release_date: '1989-01-01'
+            release_date_precision: day
+            total_tracks: 2
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:59l8x9sYQYZFTu6Pqn1hJs
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2JY5jZj2dinM7TlE1r6wMc
+            href: https://api.spotify.com/v1/artists/2JY5jZj2dinM7TlE1r6wMc
+            id: 2JY5jZj2dinM7TlE1r6wMc
+            name: Daddy-O
+            type: artist
+            uri: spotify:artist:2JY5jZj2dinM7TlE1r6wMc
+          disc_number: 1
+          duration_ms: 317600
+          explicit: false
+          external_ids:
+            isrc: USUM71907379
+          external_urls:
+            spotify: https://open.spotify.com/track/5CMQgMsuRc6IxEdjiTHiwa
+          href: https://api.spotify.com/v1/tracks/5CMQgMsuRc6IxEdjiTHiwa
+          id: 5CMQgMsuRc6IxEdjiTHiwa
+          is_local: false
+          is_playable: true
+          name: Higher Ground - Munchkin Mix
+          available_markets:
+          - US
+          track_number: 1
+          type: track
+          uri: spotify:track:5CMQgMsuRc6IxEdjiTHiwa
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/0hIOlZC7paSRgh0MBz8wQA
+            href: https://api.spotify.com/v1/albums/0hIOlZC7paSRgh0MBz8wQA
+            id: 0hIOlZC7paSRgh0MBz8wQA
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27345da3dccedaf35c919958857
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0245da3dccedaf35c919958857
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485145da3dccedaf35c919958857
+            is_playable: true
+            name: Mother's Milk (Remastered)
+            release_date: '1989-08-28'
+            release_date_precision: day
+            total_tracks: 13
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:0hIOlZC7paSRgh0MBz8wQA
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 201586
+          explicit: false
+          external_ids:
+            isrc: USEM30200310
+          external_urls:
+            spotify: https://open.spotify.com/track/1qsTAcGr0aFP4Hs8w5soSJ
+          href: https://api.spotify.com/v1/tracks/1qsTAcGr0aFP4Hs8w5soSJ
+          id: 1qsTAcGr0aFP4Hs8w5soSJ
+          is_local: false
+          is_playable: true
+          name: Higher Ground - Remastered 2003
+          available_markets:
+          - US
+          track_number: 2
+          type: track
+          uri: spotify:track:1qsTAcGr0aFP4Hs8w5soSJ
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/6kLm0YrEESYq7yszohzkA1
+            href: https://api.spotify.com/v1/albums/6kLm0YrEESYq7yszohzkA1
+            id: 6kLm0YrEESYq7yszohzkA1
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d7c5d13d9e92bd1704de0a6f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d7c5d13d9e92bd1704de0a6f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d7c5d13d9e92bd1704de0a6f
+            is_playable: true
+            name: Greatest Hits
+            release_date: '2003-11-18'
+            release_date_precision: day
+            total_tracks: 16
+            available_markets:
+            - AR
+            - AU
+            - AT
+            - BE
+            - BO
+            - BR
+            - BG
+            - CA
+            - CL
+            - CO
+            - CR
+            - CY
+            - CZ
+            - DK
+            - DO
+            - DE
+            - EC
+            - EE
+            - SV
+            - FI
+            - FR
+            - GR
+            - GT
+            - HN
+            - HK
+            - HU
+            - IS
+            - IE
+            - IT
+            - LV
+            - LT
+            - LU
+            - MY
+            - MT
+            - MX
+            - NL
+            - NZ
+            - NI
+            - "NO"
+            - PA
+            - PY
+            - PE
+            - PH
+            - PL
+            - PT
+            - SG
+            - SK
+            - ES
+            - SE
+            - CH
+            - TW
+            - TR
+            - UY
+            - US
+            - GB
+            - AD
+            - LI
+            - MC
+            - ID
+            - JP
+            - TH
+            - VN
+            - RO
+            - IL
+            - ZA
+            - SA
+            - AE
+            - BH
+            - QA
+            - OM
+            - KW
+            - EG
+            - MA
+            - DZ
+            - TN
+            - LB
+            - JO
+            - PS
+            - IN
+            - BY
+            - KZ
+            - MD
+            - UA
+            - AL
+            - BA
+            - HR
+            - ME
+            - MK
+            - RS
+            - SI
+            - KR
+            - BD
+            - PK
+            - LK
+            - GH
+            - KE
+            - NG
+            - TZ
+            - UG
+            - AG
+            - AM
+            - BS
+            - BB
+            - BZ
+            - BW
+            - BF
+            - CV
+            - CW
+            - DM
+            - FJ
+            - GM
+            - GD
+            - GW
+            - HT
+            - JM
+            - LS
+            - LR
+            - MW
+            - ML
+            - FM
+            - NA
+            - NE
+            - PG
+            - PR
+            - SM
+            - ST
+            - SN
+            - SC
+            - SL
+            - KN
+            - LC
+            - VC
+            - TL
+            - TT
+            - AZ
+            - BN
+            - BI
+            - KH
+            - CM
+            - TD
+            - KM
+            - GQ
+            - SZ
+            - GA
+            - GN
+            - KG
+            - LA
+            - MO
+            - MR
+            - MN
+            - NP
+            - RW
+            - TG
+            - UZ
+            - ZW
+            - BJ
+            - MG
+            - MU
+            - MZ
+            - AO
+            - CI
+            - DJ
+            - ZM
+            - CD
+            - CG
+            - IQ
+            - LY
+            - TJ
+            - VE
+            - ET
+            - XK
+            type: album
+            uri: spotify:album:6kLm0YrEESYq7yszohzkA1
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 203453
+          explicit: false
+          external_ids:
+            isrc: USEM38900123
+          external_urls:
+            spotify: https://open.spotify.com/track/7ApxCth0yTZWtkmx7V8ASu
+          href: https://api.spotify.com/v1/tracks/7ApxCth0yTZWtkmx7V8ASu
+          id: 7ApxCth0yTZWtkmx7V8ASu
+          is_local: false
+          is_playable: true
+          name: Higher Ground
+          available_markets:
+          - AR
+          - AU
+          - AT
+          - BE
+          - BO
+          - BR
+          - BG
+          - CA
+          - CL
+          - CO
+          - CR
+          - CY
+          - CZ
+          - DK
+          - DO
+          - DE
+          - EC
+          - EE
+          - SV
+          - FI
+          - FR
+          - GR
+          - GT
+          - HN
+          - HK
+          - HU
+          - IS
+          - IE
+          - IT
+          - LV
+          - LT
+          - LU
+          - MY
+          - MT
+          - MX
+          - NL
+          - NZ
+          - NI
+          - "NO"
+          - PA
+          - PY
+          - PE
+          - PH
+          - PL
+          - PT
+          - SG
+          - SK
+          - ES
+          - SE
+          - CH
+          - TW
+          - TR
+          - UY
+          - US
+          - GB
+          - AD
+          - LI
+          - MC
+          - ID
+          - JP
+          - TH
+          - VN
+          - RO
+          - IL
+          - ZA
+          - SA
+          - AE
+          - BH
+          - QA
+          - OM
+          - KW
+          - EG
+          - MA
+          - DZ
+          - TN
+          - LB
+          - JO
+          - PS
+          - IN
+          - BY
+          - KZ
+          - MD
+          - UA
+          - AL
+          - BA
+          - HR
+          - ME
+          - MK
+          - RS
+          - SI
+          - KR
+          - BD
+          - PK
+          - LK
+          - GH
+          - KE
+          - NG
+          - TZ
+          - UG
+          - AG
+          - AM
+          - BS
+          - BB
+          - BZ
+          - BW
+          - BF
+          - CV
+          - CW
+          - DM
+          - FJ
+          - GM
+          - GD
+          - GW
+          - HT
+          - JM
+          - LS
+          - LR
+          - MW
+          - ML
+          - FM
+          - NA
+          - NE
+          - PG
+          - PR
+          - SM
+          - ST
+          - SN
+          - SC
+          - SL
+          - KN
+          - LC
+          - VC
+          - TL
+          - TT
+          - AZ
+          - BN
+          - BI
+          - KH
+          - CM
+          - TD
+          - KM
+          - GQ
+          - SZ
+          - GA
+          - GN
+          - KG
+          - LA
+          - MO
+          - MR
+          - MN
+          - NP
+          - RW
+          - TG
+          - UZ
+          - ZW
+          - BJ
+          - MG
+          - MU
+          - MZ
+          - AO
+          - CI
+          - DJ
+          - ZM
+          - CD
+          - CG
+          - IQ
+          - LY
+          - TJ
+          - VE
+          - ET
+          - XK
+          track_number: 12
+          type: track
+          uri: spotify:track:7ApxCth0yTZWtkmx7V8ASu
+    isrc:

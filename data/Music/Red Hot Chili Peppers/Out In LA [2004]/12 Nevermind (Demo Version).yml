@@ -13,12 +13,12 @@ mediaFileData:
     results:
     - id: 514b1a5e-782d-4e9c-accc-29f5fe9d1db6
       recordings:
-      - "66242359-7808-4d02-83ff-a4bc6cc4e47c"
+      - 66242359-7808-4d02-83ff-a4bc6cc4e47c
       score: 0.9907371
     - id: 7d49a1f4-c92c-4016-a406-2cd104fe6925
       recordings:
-      - "5ec83560-428b-4034-8118-8135ae68d5c4"
-      - "66242359-7808-4d02-83ff-a4bc6cc4e47c"
+      - 5ec83560-428b-4034-8118-8135ae68d5c4
+      - 66242359-7808-4d02-83ff-a4bc6cc4e47c
       score: 0.9832542
     status: ok
   path: /data/Music/Red Hot Chili Peppers/Out In LA [2004]/12 Nevermind (Demo Version).mp3
@@ -49,3 +49,75 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1994'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4l5zUpNBQ58uTXQ4ZNLuUS
+    trackId: 4l5zUpNBQ58uTXQ4ZNLuUS
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Nevermind%20%28Demo%20Version%29%22%20artist%3A%22Red%20Hot%20Chili%20Peppers%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/0qx18bAS8TNF4ty2YLhDF0
+            href: https://api.spotify.com/v1/albums/0qx18bAS8TNF4ty2YLhDF0
+            id: 0qx18bAS8TNF4ty2YLhDF0
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2739d2ba1c7dc280c72cdafcb36
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e029d2ba1c7dc280c72cdafcb36
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048519d2ba1c7dc280c72cdafcb36
+            is_playable: true
+            name: Freaky Styley (Expanded Edition / 2003 Remaster)
+            release_date: '1985-08-16'
+            release_date_precision: day
+            total_tracks: 18
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:0qx18bAS8TNF4ty2YLhDF0
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 137040
+          explicit: true
+          external_ids:
+            isrc: USEM30200341
+          external_urls:
+            spotify: https://open.spotify.com/track/4l5zUpNBQ58uTXQ4ZNLuUS
+          href: https://api.spotify.com/v1/tracks/4l5zUpNBQ58uTXQ4ZNLuUS
+          id: 4l5zUpNBQ58uTXQ4ZNLuUS
+          is_local: false
+          is_playable: true
+          name: Nevermind - Demo Version / 2003 Remaster
+          available_markets:
+          - US
+          track_number: 15
+          type: track
+          uri: spotify:track:4l5zUpNBQ58uTXQ4ZNLuUS
+    isrc:

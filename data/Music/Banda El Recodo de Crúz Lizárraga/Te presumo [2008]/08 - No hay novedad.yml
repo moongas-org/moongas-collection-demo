@@ -15,3 +15,227 @@ trackIdData:
       disambiguation:
       firstReleaseDate: '2008'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/40Ro7khWHUr5fE0ZtDxVtb
+    trackId: 40Ro7khWHUr5fE0ZtDxVtb
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22No%20hay%20novedad%22%20artist%3A%22Banda%20El%20Recodo%20de%20Cr%C3%BAz%20Liz%C3%A1rraga%22%20album%3A%22Te%20presumo%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6AcOTCYBMvjKYy4zms0kaC
+              href: https://api.spotify.com/v1/artists/6AcOTCYBMvjKYy4zms0kaC
+              id: 6AcOTCYBMvjKYy4zms0kaC
+              name: Banda El Recodo
+              type: artist
+              uri: spotify:artist:6AcOTCYBMvjKYy4zms0kaC
+            external_urls:
+              spotify: https://open.spotify.com/album/6rIeG5N7Dr1KxvmCMigPcK
+            href: https://api.spotify.com/v1/albums/6rIeG5N7Dr1KxvmCMigPcK
+            id: 6rIeG5N7Dr1KxvmCMigPcK
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273ef8bfa70aeb9a91eee8d541c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02ef8bfa70aeb9a91eee8d541c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851ef8bfa70aeb9a91eee8d541c
+            is_playable: true
+            name: Te Presumo
+            release_date: '2008-01-01'
+            release_date_precision: day
+            total_tracks: 15
+            available_markets:
+            - AE
+            - AG
+            - AR
+            - AT
+            - BA
+            - BB
+            - BD
+            - BH
+            - BN
+            - BO
+            - BS
+            - CL
+            - CO
+            - CR
+            - CW
+            - DE
+            - DM
+            - DO
+            - EC
+            - EE
+            - EG
+            - ES
+            - FI
+            - FJ
+            - FR
+            - GD
+            - GT
+            - GY
+            - HK
+            - HN
+            - HR
+            - HT
+            - HU
+            - ID
+            - IL
+            - IN
+            - IS
+            - JM
+            - JO
+            - KN
+            - KR
+            - LB
+            - LC
+            - LK
+            - LT
+            - LV
+            - ME
+            - MK
+            - MO
+            - MX
+            - MY
+            - NI
+            - NL
+            - "NO"
+            - OM
+            - PA
+            - PE
+            - PH
+            - PK
+            - PT
+            - PY
+            - QA
+            - RS
+            - SA
+            - SE
+            - SI
+            - SR
+            - SV
+            - TN
+            - TR
+            - TT
+            - TW
+            - US
+            - VC
+            - VE
+            - XK
+            - ZA
+            type: album
+            uri: spotify:album:6rIeG5N7Dr1KxvmCMigPcK
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6AcOTCYBMvjKYy4zms0kaC
+            href: https://api.spotify.com/v1/artists/6AcOTCYBMvjKYy4zms0kaC
+            id: 6AcOTCYBMvjKYy4zms0kaC
+            name: Banda El Recodo
+            type: artist
+            uri: spotify:artist:6AcOTCYBMvjKYy4zms0kaC
+          disc_number: 1
+          duration_ms: 172306
+          explicit: false
+          external_ids:
+            isrc: USFI20705797
+          external_urls:
+            spotify: https://open.spotify.com/track/40Ro7khWHUr5fE0ZtDxVtb
+          href: https://api.spotify.com/v1/tracks/40Ro7khWHUr5fE0ZtDxVtb
+          id: 40Ro7khWHUr5fE0ZtDxVtb
+          is_local: false
+          is_playable: true
+          name: No Hay Novedad
+          available_markets:
+          - AE
+          - AG
+          - AR
+          - AT
+          - BA
+          - BB
+          - BD
+          - BH
+          - BN
+          - BO
+          - BS
+          - CL
+          - CO
+          - CR
+          - CW
+          - DE
+          - DM
+          - DO
+          - EC
+          - EE
+          - EG
+          - ES
+          - FI
+          - FJ
+          - FR
+          - GD
+          - GT
+          - GY
+          - HK
+          - HN
+          - HR
+          - HT
+          - HU
+          - ID
+          - IL
+          - IN
+          - IS
+          - JM
+          - JO
+          - KN
+          - KR
+          - LB
+          - LC
+          - LK
+          - LT
+          - LV
+          - ME
+          - MK
+          - MO
+          - MX
+          - MY
+          - NI
+          - NL
+          - "NO"
+          - OM
+          - PA
+          - PE
+          - PH
+          - PK
+          - PT
+          - PY
+          - QA
+          - RS
+          - SA
+          - SE
+          - SI
+          - SR
+          - SV
+          - TN
+          - TR
+          - TT
+          - TW
+          - US
+          - VC
+          - VE
+          - XK
+          - ZA
+          track_number: 8
+          type: track
+          uri: spotify:track:40Ro7khWHUr5fE0ZtDxVtb
+    isrc:

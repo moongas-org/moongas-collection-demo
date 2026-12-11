@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 466380bb-d15c-49ec-a3b2-a62d452ed87f
       recordings:
-      - "4e5d5db3-0dc5-45d7-a2c8-9e50581949e0"
+      - 4e5d5db3-0dc5-45d7-a2c8-9e50581949e0
       score: 0.9906382
     status: ok
   path: /data/Music/Tom Tom Club/Boom Boom Chi Boom Boom [1988]/02 - Kiss Me When I Get Back.mp3
@@ -37,3 +37,77 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1989'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3GOeDPdXu0M6KUC771lS4m
+    trackId: 3GOeDPdXu0M6KUC771lS4m
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Kiss%20Me%20When%20I%20Get%20Back%22%20artist%3A%22Tom%20Tom%20Club%22%20album%3A%22Boom%20Boom%20Chi%20Boom%20Boom%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1m24736Bdew1oQVxTePOCo
+              href: https://api.spotify.com/v1/artists/1m24736Bdew1oQVxTePOCo
+              id: 1m24736Bdew1oQVxTePOCo
+              name: Tom Tom Club
+              type: artist
+              uri: spotify:artist:1m24736Bdew1oQVxTePOCo
+            external_urls:
+              spotify: https://open.spotify.com/album/30ujXqK17Zuu83Rr16PacU
+            href: https://api.spotify.com/v1/albums/30ujXqK17Zuu83Rr16PacU
+            id: 30ujXqK17Zuu83Rr16PacU
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273673f49d2d66908094ba69aad
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02673f49d2d66908094ba69aad
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851673f49d2d66908094ba69aad
+            is_playable: true
+            name: Boom Boom Chi Boom Boom
+            release_date: '1988'
+            release_date_precision: year
+            total_tracks: 11
+            available_markets:
+            - CA
+            - US
+            type: album
+            uri: spotify:album:30ujXqK17Zuu83Rr16PacU
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1m24736Bdew1oQVxTePOCo
+            href: https://api.spotify.com/v1/artists/1m24736Bdew1oQVxTePOCo
+            id: 1m24736Bdew1oQVxTePOCo
+            name: Tom Tom Club
+            type: artist
+            uri: spotify:artist:1m24736Bdew1oQVxTePOCo
+          disc_number: 1
+          duration_ms: 240600
+          explicit: false
+          external_ids:
+            isrc: USWB10400989
+          external_urls:
+            spotify: https://open.spotify.com/track/3GOeDPdXu0M6KUC771lS4m
+          href: https://api.spotify.com/v1/tracks/3GOeDPdXu0M6KUC771lS4m
+          id: 3GOeDPdXu0M6KUC771lS4m
+          is_local: false
+          is_playable: true
+          name: Kiss Me When I Get Back
+          available_markets:
+          - CA
+          - US
+          track_number: 2
+          type: track
+          uri: spotify:track:3GOeDPdXu0M6KUC771lS4m
+    isrc:

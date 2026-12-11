@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 7841dd2a-805b-489f-92f1-5b77ece511a7
       recordings:
-      - "91c70621-c724-4eed-9427-9d1a7f3ab69d"
-      - "a15e1b41-719d-46d9-a526-e103cd33e7f2"
+      - 91c70621-c724-4eed-9427-9d1a7f3ab69d
+      - a15e1b41-719d-46d9-a526-e103cd33e7f2
       score: 0.98773736
     status: ok
   path: /data/Music/Alan Jackson/Here in the real world [1980]/Chasin' That Neon Rainbow.mp3
@@ -45,3 +45,77 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1999'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6QP8JgHuOi0itWXuZ6wdTM
+    trackId: 6QP8JgHuOi0itWXuZ6wdTM
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Chasin%27%20That%20Neon%20Rainbow%22%20artist%3A%22Alan%20Jackson%22%20album%3A%22Here%20in%20the%20real%20world%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4mxWe1mtYIYfP040G38yvS
+              href: https://api.spotify.com/v1/artists/4mxWe1mtYIYfP040G38yvS
+              id: 4mxWe1mtYIYfP040G38yvS
+              name: Alan Jackson
+              type: artist
+              uri: spotify:artist:4mxWe1mtYIYfP040G38yvS
+            external_urls:
+              spotify: https://open.spotify.com/album/7aKsH9D0ud6MzGTjnrwM3e
+            href: https://api.spotify.com/v1/albums/7aKsH9D0ud6MzGTjnrwM3e
+            id: 7aKsH9D0ud6MzGTjnrwM3e
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730f5b2d60b9e47573219c52a6
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020f5b2d60b9e47573219c52a6
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510f5b2d60b9e47573219c52a6
+            is_playable: true
+            name: Here In The Real World
+            release_date: '1990-02-27'
+            release_date_precision: day
+            total_tracks: 10
+            available_markets:
+            - PR
+            - US
+            type: album
+            uri: spotify:album:7aKsH9D0ud6MzGTjnrwM3e
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4mxWe1mtYIYfP040G38yvS
+            href: https://api.spotify.com/v1/artists/4mxWe1mtYIYfP040G38yvS
+            id: 4mxWe1mtYIYfP040G38yvS
+            name: Alan Jackson
+            type: artist
+            uri: spotify:artist:4mxWe1mtYIYfP040G38yvS
+          disc_number: 1
+          duration_ms: 185373
+          explicit: false
+          external_ids:
+            isrc: USAN29900024
+          external_urls:
+            spotify: https://open.spotify.com/track/6QP8JgHuOi0itWXuZ6wdTM
+          href: https://api.spotify.com/v1/tracks/6QP8JgHuOi0itWXuZ6wdTM
+          id: 6QP8JgHuOi0itWXuZ6wdTM
+          is_local: false
+          is_playable: true
+          name: Chasin' That Neon Rainbow
+          available_markets:
+          - PR
+          - US
+          track_number: 5
+          type: track
+          uri: spotify:track:6QP8JgHuOi0itWXuZ6wdTM
+    isrc:

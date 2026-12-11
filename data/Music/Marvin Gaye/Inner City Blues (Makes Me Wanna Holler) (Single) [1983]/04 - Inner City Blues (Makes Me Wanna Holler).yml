@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 0b822796-53c8-42d4-8a03-7073633dcba2
       recordings:
-      - "3307f638-a442-4728-b7d4-d4704ba3fcf1"
-      - "ac2e3596-74da-44ee-b2d7-5e8f5a3f1920"
+      - 3307f638-a442-4728-b7d4-d4704ba3fcf1
+      - ac2e3596-74da-44ee-b2d7-5e8f5a3f1920
       score: 0.99864846
     status: ok
   path: /data/Music/Marvin Gaye/Inner City Blues (Makes Me Wanna Holler) (Single) [1983]/04 - Inner City Blues (Makes Me Wanna Holler).mp3
@@ -45,3 +45,77 @@ trackIdData:
       video: false
       disambiguation: live
       firstReleaseDate: '2007'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5OJVFXb9UHUSM4ACZn00gL
+    trackId: 5OJVFXb9UHUSM4ACZn00gL
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Inner%20City%20Blues%20%28Makes%20Me%20Wanna%20Holler%29%22%20artist%3A%22Marvin%20Gaye%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3koiLjNrgRTNbOwViDipeA
+              href: https://api.spotify.com/v1/artists/3koiLjNrgRTNbOwViDipeA
+              id: 3koiLjNrgRTNbOwViDipeA
+              name: Marvin Gaye
+              type: artist
+              uri: spotify:artist:3koiLjNrgRTNbOwViDipeA
+            external_urls:
+              spotify: https://open.spotify.com/album/5rIoSEBsN8aOKHzIjTgPxN
+            href: https://api.spotify.com/v1/albums/5rIoSEBsN8aOKHzIjTgPxN
+            id: 5rIoSEBsN8aOKHzIjTgPxN
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2732ad371d4fa60dcc5b9c79743
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e022ad371d4fa60dcc5b9c79743
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048512ad371d4fa60dcc5b9c79743
+            is_playable: true
+            name: Greatest Hits Live
+            release_date: '2000-02-01'
+            release_date_precision: day
+            total_tracks: 23
+            available_markets:
+            - CA
+            - US
+            type: album
+            uri: spotify:album:5rIoSEBsN8aOKHzIjTgPxN
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3koiLjNrgRTNbOwViDipeA
+            href: https://api.spotify.com/v1/artists/3koiLjNrgRTNbOwViDipeA
+            id: 3koiLjNrgRTNbOwViDipeA
+            name: Marvin Gaye
+            type: artist
+            uri: spotify:artist:3koiLjNrgRTNbOwViDipeA
+          disc_number: 1
+          duration_ms: 149013
+          explicit: false
+          external_ids:
+            isrc: GBCBR2210065
+          external_urls:
+            spotify: https://open.spotify.com/track/5OJVFXb9UHUSM4ACZn00gL
+          href: https://api.spotify.com/v1/tracks/5OJVFXb9UHUSM4ACZn00gL
+          id: 5OJVFXb9UHUSM4ACZn00gL
+          is_local: false
+          is_playable: true
+          name: Inner City Blues (Makes Me Wanna Holler)
+          available_markets:
+          - CA
+          - US
+          track_number: 15
+          type: track
+          uri: spotify:track:5OJVFXb9UHUSM4ACZn00gL
+    isrc:
