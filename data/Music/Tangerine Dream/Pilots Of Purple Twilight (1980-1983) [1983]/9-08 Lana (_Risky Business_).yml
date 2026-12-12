@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: c3e74120-2709-4147-bdbd-30263a129fb1
       recordings:
-      - "3b8b7694-665a-478b-a47b-0f51109e7352"
+      - 3b8b7694-665a-478b-a47b-0f51109e7352
       score: 0.99149525
     status: ok
   path: /data/Music/Tangerine Dream/Pilots Of Purple Twilight (1980-1983) [1983]/9-08 Lana (_Risky Business_).mp3
@@ -37,3 +37,75 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1984'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/23NGm4V1ghQ9Y9COeE9Rni
+    trackId: 23NGm4V1ghQ9Y9COeE9Rni
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Lana%20%28From%20%27Risky%20Business%27%20Original%20Motion%20Picture%20Soundtrack%29%22%20artist%3A%22Tangerine%20Dream%22%20album%3A%22Pilots%20of%20Purple%20Twilight%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1BGN1IdyiSR0ZYrkoKNchl
+              href: https://api.spotify.com/v1/artists/1BGN1IdyiSR0ZYrkoKNchl
+              id: 1BGN1IdyiSR0ZYrkoKNchl
+              name: Tangerine Dream
+              type: artist
+              uri: spotify:artist:1BGN1IdyiSR0ZYrkoKNchl
+            external_urls:
+              spotify: https://open.spotify.com/album/4FBgEsYbpDSiO2VytjWrye
+            href: https://api.spotify.com/v1/albums/4FBgEsYbpDSiO2VytjWrye
+            id: 4FBgEsYbpDSiO2VytjWrye
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d72ec3c7e0091c7448e164a4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d72ec3c7e0091c7448e164a4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d72ec3c7e0091c7448e164a4
+            is_playable: true
+            name: Pilots Of Purple Twilight - The Virgin Recordings 1980 - 1983
+            release_date: '2020-10-30'
+            release_date_precision: day
+            total_tracks: 59
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:4FBgEsYbpDSiO2VytjWrye
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1BGN1IdyiSR0ZYrkoKNchl
+            href: https://api.spotify.com/v1/artists/1BGN1IdyiSR0ZYrkoKNchl
+            id: 1BGN1IdyiSR0ZYrkoKNchl
+            name: Tangerine Dream
+            type: artist
+            uri: spotify:artist:1BGN1IdyiSR0ZYrkoKNchl
+          disc_number: 7
+          duration_ms: 233182
+          explicit: false
+          external_ids:
+            isrc: GBUM72001439
+          external_urls:
+            spotify: https://open.spotify.com/track/23NGm4V1ghQ9Y9COeE9Rni
+          href: https://api.spotify.com/v1/tracks/23NGm4V1ghQ9Y9COeE9Rni
+          id: 23NGm4V1ghQ9Y9COeE9Rni
+          is_local: false
+          is_playable: true
+          name: Lana - From 'Risky Business' Original Motion Picture Soundtrack / Remastered 2020
+          available_markets:
+          - US
+          track_number: 8
+          type: track
+          uri: spotify:track:23NGm4V1ghQ9Y9COeE9Rni
+    isrc:

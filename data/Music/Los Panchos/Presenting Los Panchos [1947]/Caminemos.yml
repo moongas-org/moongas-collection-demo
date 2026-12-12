@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: 5c61375e-ce41-4191-9c74-ce588d6b4aa6
       recordings:
-      - "f4bc0272-7e37-40c6-9402-333fc7eadd30"
+      - f4bc0272-7e37-40c6-9402-333fc7eadd30
       score: 0.9831883
     status: ok
   path: /data/Music/Los Panchos/Presenting Los Panchos [1947]/Caminemos.mp3
@@ -37,3 +37,133 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1992'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/47QiohMBHcG17h4riJ5MUN
+    trackId: 47QiohMBHcG17h4riJ5MUN
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Caminemos%22%20artist%3A%22Los%20Panchos%22%20album%3A%22Presenting%20Los%20Panchos%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3Ker27Wbb9OcUHGs54JIAz
+              href: https://api.spotify.com/v1/artists/3Ker27Wbb9OcUHGs54JIAz
+              id: 3Ker27Wbb9OcUHGs54JIAz
+              name: Los Panchos
+              type: artist
+              uri: spotify:artist:3Ker27Wbb9OcUHGs54JIAz
+            external_urls:
+              spotify: https://open.spotify.com/album/5z5Ak2HJTugn1QCPgTkAxp
+            href: https://api.spotify.com/v1/albums/5z5Ak2HJTugn1QCPgTkAxp
+            id: 5z5Ak2HJTugn1QCPgTkAxp
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cccdf9deb9a5ca4541596de1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cccdf9deb9a5ca4541596de1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cccdf9deb9a5ca4541596de1
+            is_playable: true
+            name: Presenting Los Panchos
+            release_date: '1947-02-17'
+            release_date_precision: day
+            total_tracks: 35
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:5z5Ak2HJTugn1QCPgTkAxp
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3Ker27Wbb9OcUHGs54JIAz
+            href: https://api.spotify.com/v1/artists/3Ker27Wbb9OcUHGs54JIAz
+            id: 3Ker27Wbb9OcUHGs54JIAz
+            name: Los Panchos
+            type: artist
+            uri: spotify:artist:3Ker27Wbb9OcUHGs54JIAz
+          disc_number: 1
+          duration_ms: 176773
+          explicit: false
+          external_ids:
+            isrc: DEUE22314627
+          external_urls:
+            spotify: https://open.spotify.com/track/47QiohMBHcG17h4riJ5MUN
+          href: https://api.spotify.com/v1/tracks/47QiohMBHcG17h4riJ5MUN
+          id: 47QiohMBHcG17h4riJ5MUN
+          is_local: false
+          is_playable: true
+          name: Caminemos
+          available_markets:
+          - US
+          track_number: 21
+          type: track
+          uri: spotify:track:47QiohMBHcG17h4riJ5MUN
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3Ker27Wbb9OcUHGs54JIAz
+              href: https://api.spotify.com/v1/artists/3Ker27Wbb9OcUHGs54JIAz
+              id: 3Ker27Wbb9OcUHGs54JIAz
+              name: Los Panchos
+              type: artist
+              uri: spotify:artist:3Ker27Wbb9OcUHGs54JIAz
+            external_urls:
+              spotify: https://open.spotify.com/album/5z5Ak2HJTugn1QCPgTkAxp
+            href: https://api.spotify.com/v1/albums/5z5Ak2HJTugn1QCPgTkAxp
+            id: 5z5Ak2HJTugn1QCPgTkAxp
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cccdf9deb9a5ca4541596de1
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cccdf9deb9a5ca4541596de1
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cccdf9deb9a5ca4541596de1
+            is_playable: true
+            name: Presenting Los Panchos
+            release_date: '1947-02-17'
+            release_date_precision: day
+            total_tracks: 35
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:5z5Ak2HJTugn1QCPgTkAxp
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3Ker27Wbb9OcUHGs54JIAz
+            href: https://api.spotify.com/v1/artists/3Ker27Wbb9OcUHGs54JIAz
+            id: 3Ker27Wbb9OcUHGs54JIAz
+            name: Los Panchos
+            type: artist
+            uri: spotify:artist:3Ker27Wbb9OcUHGs54JIAz
+          disc_number: 1
+          duration_ms: 171640
+          explicit: false
+          external_ids:
+            isrc: DEUE22314641
+          external_urls:
+            spotify: https://open.spotify.com/track/73CwOTS5rNbbs1KQ2J8ydU
+          href: https://api.spotify.com/v1/tracks/73CwOTS5rNbbs1KQ2J8ydU
+          id: 73CwOTS5rNbbs1KQ2J8ydU
+          is_local: false
+          is_playable: true
+          name: Caminemos - Versión Alternativa
+          available_markets:
+          - US
+          track_number: 35
+          type: track
+          uri: spotify:track:73CwOTS5rNbbs1KQ2J8ydU
+    isrc:
