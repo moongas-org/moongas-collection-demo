@@ -13,12 +13,12 @@ mediaFileData:
     results:
     - id: bc57fdae-e127-4f58-9b67-216719dbb1f7
       recordings:
-      - "3cc77540-4ccc-44fa-805a-05994d9a300a"
-      - "b39751ba-3aef-4be5-89e4-dc8ea08ef41e"
+      - 3cc77540-4ccc-44fa-805a-05994d9a300a
+      - b39751ba-3aef-4be5-89e4-dc8ea08ef41e
       score: 0.9789359
     - id: eb406931-8419-4813-8f97-1e36e9474852
       recordings:
-      - "b39751ba-3aef-4be5-89e4-dc8ea08ef41e"
+      - b39751ba-3aef-4be5-89e4-dc8ea08ef41e
       score: 0.83313555
     - id: f601b9bb-9b33-46f9-b2dc-702444c81cd9
       recordings: []
@@ -104,6 +104,112 @@ trackIdData:
           type: track
           uri: spotify:track:6p5dUkWbOtGIP0O01kv9h2
     isrc: USUM70600814
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=7jWaOyOqkBU
+    trackId: 7jWaOyOqkBU
+    apiData:
+      kind: youtube#searchResult
+      etag: 47Kd5SmmO0H7WuNEAtp7RXlORlM
+      id:
+        kind: youtube#video
+        videoId: 7jWaOyOqkBU
+      snippet:
+        publishedAt: '2015-07-17T12:20:45Z'
+        channelId: UC7Ot1CZwD2fBUgP7YncvpLQ
+        title: She Is Not Alone
+        description: 'Provided to YouTube by TuneCore She Is Not Alone · Sonic Youth Sonic Youth ℗ 1981 Squeaky Squawk Released on: ...'
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/7jWaOyOqkBU/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/7jWaOyOqkBU/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/7jWaOyOqkBU/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/7jWaOyOqkBU/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/7jWaOyOqkBU/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: Sonic Youth - Topic
+        liveBroadcastContent: none
+        publishTime: '2015-07-17T12:20:45Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=ulYwBVCMQ2g
+    trackId: ulYwBVCMQ2g
+    apiData:
+      kind: youtube#searchResult
+      etag: i5q_mMO3Ytcg6IO8xYTwEbmcuNw
+      id:
+        kind: youtube#video
+        videoId: ulYwBVCMQ2g
+      snippet:
+        publishedAt: '2013-11-28T00:21:09Z'
+        channelId: UCmroI-tqI5nZObjItuyvnsQ
+        title: Sonic Youth - She Is Not Alone
+        description: 'Track # 3 del álbum "Sonic Youth" (1982)'
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/ulYwBVCMQ2g/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/ulYwBVCMQ2g/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/ulYwBVCMQ2g/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/ulYwBVCMQ2g/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/ulYwBVCMQ2g/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: Brahiam Garcia Flores
+        liveBroadcastContent: none
+        publishTime: '2013-11-28T00:21:09Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=DtnO-2ChEYM
+    trackId: DtnO-2ChEYM
+    apiData:
+      kind: youtube#searchResult
+      etag: ZIJ84kvRjZEbDS9p7fz-U2nRmP8
+      id:
+        kind: youtube#video
+        videoId: DtnO-2ChEYM
+      snippet:
+        publishedAt: '2008-07-05T13:46:33Z'
+        channelId: UCZqG9p0bxqOOaP-gdFk79_A
+        title: sonic youth - she is not alone
+        description: july 4, 2008. battery park, nyc. river to river festival. opening song.
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/DtnO-2ChEYM/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/DtnO-2ChEYM/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/DtnO-2ChEYM/hqdefault.jpg
+            width: 480
+            height: 360
+        channelTitle: ttn2n
+        liveBroadcastContent: none
+        publishTime: '2008-07-05T13:46:33Z'
   musicBrainzData:
     recordings:
     - id: 3cc77540-4ccc-44fa-805a-05994d9a300a

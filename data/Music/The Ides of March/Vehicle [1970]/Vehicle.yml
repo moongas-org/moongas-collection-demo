@@ -13,11 +13,11 @@ mediaFileData:
     results:
     - id: f7da2ef0-9bf3-47f5-a6ee-4fe833190352
       recordings:
-      - "181bca14-93c7-4211-a8ed-9c81e5eccd58"
-      - "78c49fef-6331-4c51-beb6-7ef124427f22"
-      - "9625a1ea-db67-4f85-8929-64e0639fa5e5"
-      - "98b2719f-1f0e-4f06-96ad-a9907c198e64"
-      - "aa43d9ca-337e-4d66-86f6-99f36989a3da"
+      - 181bca14-93c7-4211-a8ed-9c81e5eccd58
+      - 78c49fef-6331-4c51-beb6-7ef124427f22
+      - 9625a1ea-db67-4f85-8929-64e0639fa5e5
+      - 98b2719f-1f0e-4f06-96ad-a9907c198e64
+      - aa43d9ca-337e-4d66-86f6-99f36989a3da
       score: 0.9855617
     status: ok
   path: /data/Music/The Ides of March/Vehicle [1970]/Vehicle.mp3
@@ -316,6 +316,108 @@ trackIdData:
           type: track
           uri: spotify:track:1o0qXaztkjEmjGOQK564BU
     isrc: USWB10905072
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=VOFxUM7aOzs
+    trackId: VOFxUM7aOzs
+    apiData:
+      kind: youtube#searchResult
+      etag: EyK6DPOSncupr-FSBsI0aOuTpJ0
+      id:
+        kind: youtube#video
+        videoId: VOFxUM7aOzs
+      snippet:
+        publishedAt: '2015-07-16T14:27:09Z'
+        channelId: UCj-EhHt5RsLMAIoVuriz2bg
+        title: VEHICLE (Live) by The Ides Of March
+        description: VEHICLE Live at the Chicago House Of Blues 2014. From the Ides Of March Boxed Set "Last Band Standing"
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/VOFxUM7aOzs/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/VOFxUM7aOzs/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/VOFxUM7aOzs/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/VOFxUM7aOzs/sddefault.jpg
+            width: 640
+            height: 480
+        channelTitle: The Ides Of March Official
+        liveBroadcastContent: none
+        publishTime: '2015-07-16T14:27:09Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=fiLaNEFyCiM
+    trackId: fiLaNEFyCiM
+    apiData:
+      kind: youtube#searchResult
+      etag: ZBLHbipzV1PJV6uBen4cNUka_GY
+      id:
+        kind: youtube#video
+        videoId: fiLaNEFyCiM
+      snippet:
+        publishedAt: '2012-01-13T06:00:10Z'
+        channelId: UCtyGLsW87abAwOcj6H9RaiA
+        title: Vehicle - The Ides Of March
+        description: The Ides Of March singing their only hit song Vehicle in 1970. Music in stereo.
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/fiLaNEFyCiM/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/fiLaNEFyCiM/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/fiLaNEFyCiM/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/fiLaNEFyCiM/sddefault.jpg
+            width: 640
+            height: 480
+        channelTitle: Gene Payne
+        liveBroadcastContent: none
+        publishTime: '2012-01-13T06:00:10Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=8f6R0SEoDRE
+    trackId: 8f6R0SEoDRE
+    apiData:
+      kind: youtube#searchResult
+      etag: zYPXXxQ8il6h5riJH7jzsuUT3eI
+      id:
+        kind: youtube#video
+        videoId: 8f6R0SEoDRE
+      snippet:
+        publishedAt: '2023-02-12T00:34:53Z'
+        channelId: UCj-EhHt5RsLMAIoVuriz2bg
+        title: The Ides Of March -- &quot;Vehicle&quot; Live
+        description: A hot live performance of their smash hit "Vehicle" from the PBS Soundstage special, "Cornerstones Of Rock." Originally recorded ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/8f6R0SEoDRE/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/8f6R0SEoDRE/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/8f6R0SEoDRE/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/8f6R0SEoDRE/sddefault.jpg
+            width: 640
+            height: 480
+        channelTitle: The Ides Of March Official
+        liveBroadcastContent: none
+        publishTime: '2023-02-12T00:34:53Z'
   musicBrainzData:
     recordings:
     - id: 181bca14-93c7-4211-a8ed-9c81e5eccd58

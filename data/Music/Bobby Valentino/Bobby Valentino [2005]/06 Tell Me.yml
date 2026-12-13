@@ -13,16 +13,16 @@ mediaFileData:
     results:
     - id: d83eab64-8f1e-481a-ac64-a5e62e6e28e3
       recordings:
-      - "4c0b5fb7-cec7-4e37-9565-81c77e238d4d"
-      - "6b6086e5-6b96-47da-a891-4b7864463859"
-      - "d31221b1-ceca-4e64-bae1-42e5577343cf"
-      - "e17b5b8d-d323-4b9f-b272-0f658d601b84"
+      - 4c0b5fb7-cec7-4e37-9565-81c77e238d4d
+      - 6b6086e5-6b96-47da-a891-4b7864463859
+      - d31221b1-ceca-4e64-bae1-42e5577343cf
+      - e17b5b8d-d323-4b9f-b272-0f658d601b84
       score: 0.997231
     - id: 787e626e-0252-48b7-9275-cdb38f6c2970
       recordings:
-      - "a06f7464-b45e-4bbb-bd1e-e93a8907635b"
-      - "d31221b1-ceca-4e64-bae1-42e5577343cf"
-      - "e17b5b8d-d323-4b9f-b272-0f658d601b84"
+      - a06f7464-b45e-4bbb-bd1e-e93a8907635b
+      - d31221b1-ceca-4e64-bae1-42e5577343cf
+      - e17b5b8d-d323-4b9f-b272-0f658d601b84
       score: 0.93126976
     status: ok
   path: /data/Music/Bobby Valentino/Bobby Valentino [2005]/06 Tell Me.mp3
@@ -321,6 +321,108 @@ trackIdData:
           type: track
           uri: spotify:track:05U976PNIlTARq8FXN2R6g
     isrc: USDJ20500235
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=_5Y7xDb2Brw
+    trackId: _5Y7xDb2Brw
+    apiData:
+      kind: youtube#searchResult
+      etag: rMavMyAbgJdo2mWWIDXRaVT7Bxc
+      id:
+        kind: youtube#video
+        videoId: _5Y7xDb2Brw
+      snippet:
+        publishedAt: '2014-09-15T16:15:31Z'
+        channelId: UC_BwV8BkY3HGVnqruB2uXZg
+        title: Bobby V. - Tell Me (Official Music Video)
+        description: Music video by Bobby V. performing Tell Me.© 2005 DTP Records, LLC.
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/_5Y7xDb2Brw/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/_5Y7xDb2Brw/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/_5Y7xDb2Brw/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/_5Y7xDb2Brw/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/_5Y7xDb2Brw/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: BobbyValentinoVEVO
+        liveBroadcastContent: none
+        publishTime: '2014-09-15T16:15:31Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=FAWAKyOiGP8
+    trackId: FAWAKyOiGP8
+    apiData:
+      kind: youtube#searchResult
+      etag: ZxuoLK25PsDrGHrsPbewSibqqEc
+      id:
+        kind: youtube#video
+        videoId: FAWAKyOiGP8
+      snippet:
+        publishedAt: '2020-12-18T15:37:54Z'
+        channelId: UCJ1JWnvNxBHMTiVGTw0vmEw
+        title: Bobby Valentino Tell Me
+        description: ''
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/FAWAKyOiGP8/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/FAWAKyOiGP8/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/FAWAKyOiGP8/hqdefault.jpg
+            width: 480
+            height: 360
+        channelTitle: Norman Hill
+        liveBroadcastContent: none
+        publishTime: '2020-12-18T15:37:54Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=_kW5Trqq0Es
+    trackId: _kW5Trqq0Es
+    apiData:
+      kind: youtube#searchResult
+      etag: Q8FQhGH7sSFWi1Elbv8W83mflJE
+      id:
+        kind: youtube#video
+        videoId: _kW5Trqq0Es
+      snippet:
+        publishedAt: '2009-05-19T11:48:45Z'
+        channelId: UCnMhU3eQnvv0kvVuowbSUtQ
+        title: Bobby Valentino Ft. Lil Wayne - Tell Me Remix (with lyrics)HQ
+        description: Bobby Valentino Ft. Lil Wayne - Tell Me Remix (Made by me with lyrics)
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/_kW5Trqq0Es/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/_kW5Trqq0Es/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/_kW5Trqq0Es/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/_kW5Trqq0Es/sddefault.jpg
+            width: 640
+            height: 480
+        channelTitle: Bege Jackson
+        liveBroadcastContent: none
+        publishTime: '2009-05-19T11:48:45Z'
   musicBrainzData:
     recordings:
     - id: 4c0b5fb7-cec7-4e37-9565-81c77e238d4d

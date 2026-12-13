@@ -13,14 +13,14 @@ mediaFileData:
     results:
     - id: ad6cbc36-f9cc-40af-a1a9-12879822a61a
       recordings:
-      - "1960dee0-54af-40cf-bcd8-c5809775d1a2"
-      - "2312aa57-02ff-481c-afba-4ae0f7fa3ca0"
-      - "b572ec40-3bc2-4a1e-bf3f-8f077613ab3c"
-      - "cbfa78b8-e676-46d9-bf2e-7309e0e823ad"
+      - 1960dee0-54af-40cf-bcd8-c5809775d1a2
+      - 2312aa57-02ff-481c-afba-4ae0f7fa3ca0
+      - b572ec40-3bc2-4a1e-bf3f-8f077613ab3c
+      - cbfa78b8-e676-46d9-bf2e-7309e0e823ad
       score: 0.98523206
     - id: 311c46bc-89fa-4017-96ba-707b51454c43
       recordings:
-      - "2312aa57-02ff-481c-afba-4ae0f7fa3ca0"
+      - 2312aa57-02ff-481c-afba-4ae0f7fa3ca0
       score: 0.9526305
     status: ok
   path: /data/Music/Arcade Fire/The Suburbs [2010]/13 - We Used To Wait.mp3
@@ -157,6 +157,116 @@ trackIdData:
           type: track
           uri: spotify:track:37EmPMVwdBaKs7UhJOkHUU
     isrc: GBUM71021644
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=xQuUN1HGa0c
+    trackId: xQuUN1HGa0c
+    apiData:
+      kind: youtube#searchResult
+      etag: dpvymUSPQayMI0HbjIcvAHUm2Qk
+      id:
+        kind: youtube#video
+        videoId: xQuUN1HGa0c
+      snippet:
+        publishedAt: '2020-12-22T08:00:14Z'
+        channelId: UCUiiO_bccZFMVmnJ2Jj95lg
+        title: Arcade Fire - We Used to Wait (Official Lyric Video)
+        description: Arcade Fire - We Used To Wait (Official Lyric Video) Subscribe https://smarturl.it/ArcadeFireYouTube Spotify ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/xQuUN1HGa0c/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/xQuUN1HGa0c/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/xQuUN1HGa0c/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/xQuUN1HGa0c/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/xQuUN1HGa0c/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: ArcadeFireVEVO
+        liveBroadcastContent: none
+        publishTime: '2020-12-22T08:00:14Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=5Euj9f3gdyM
+    trackId: 5Euj9f3gdyM
+    apiData:
+      kind: youtube#searchResult
+      etag: iJvSv7XBzzaFaYZ00xgvLZk3kSw
+      id:
+        kind: youtube#video
+        videoId: 5Euj9f3gdyM
+      snippet:
+        publishedAt: '2010-11-22T18:02:06Z'
+        channelId: UCUiiO_bccZFMVmnJ2Jj95lg
+        title: Arcade Fire - The Suburbs (Official Video)
+        description: Arcade Fire - The Suburbs (Official Video) Listen on Spotify - http://smarturl.it/TIAF_SP Apple Music ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/5Euj9f3gdyM/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/5Euj9f3gdyM/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/5Euj9f3gdyM/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/5Euj9f3gdyM/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/5Euj9f3gdyM/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: ArcadeFireVEVO
+        liveBroadcastContent: none
+        publishTime: '2010-11-22T18:02:06Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=_nTjn1yJp0w
+    trackId: _nTjn1yJp0w
+    apiData:
+      kind: youtube#searchResult
+      etag: b2AXXnFJsstdoslixsFn66kph1E
+      id:
+        kind: youtube#video
+        videoId: _nTjn1yJp0w
+      snippet:
+        publishedAt: '2010-06-14T19:35:04Z'
+        channelId: UCzbRl6DmyxD__PKPSPQ-Ttw
+        title: We Used To Wait ARCADE FIRE OFFICIAL SINGLE
+        description: New song from Arcade Fire's new album The Suburbs.
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/_nTjn1yJp0w/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/_nTjn1yJp0w/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/_nTjn1yJp0w/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/_nTjn1yJp0w/sddefault.jpg
+            width: 640
+            height: 480
+        channelTitle: ChameleonAlley
+        liveBroadcastContent: none
+        publishTime: '2010-06-14T19:35:04Z'
   musicBrainzData:
     recordings:
     - id: 1960dee0-54af-40cf-bcd8-c5809775d1a2

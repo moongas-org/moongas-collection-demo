@@ -23,3 +23,79 @@ trackIdData:
       firstReleaseDate: '1990-08-31'
       isrcs:
       - USIR20080016
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0CFiPaGgi3i7wRs4hF1y6J
+    trackId: 0CFiPaGgi3i7wRs4hF1y6J
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSIR20080016&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3CcqTY5fsD6Bli5ecGhDKz
+              href: https://api.spotify.com/v1/artists/3CcqTY5fsD6Bli5ecGhDKz
+              id: 3CcqTY5fsD6Bli5ecGhDKz
+              name: William S. Burroughs
+              type: artist
+              uri: spotify:artist:3CcqTY5fsD6Bli5ecGhDKz
+            external_urls:
+              spotify: https://open.spotify.com/album/4ady3uK4K3To5RwQSeKT87
+            href: https://api.spotify.com/v1/albums/4ady3uK4K3To5RwQSeKT87
+            id: 4ady3uK4K3To5RwQSeKT87
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e8418b1915b2e54c7735cfd0
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e8418b1915b2e54c7735cfd0
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e8418b1915b2e54c7735cfd0
+            is_playable: true
+            name: Dead City Radio
+            release_date: '1990-08-31'
+            release_date_precision: day
+            total_tracks: 17
+            available_markets:
+            - CA
+            - MX
+            - US
+            type: album
+            uri: spotify:album:4ady3uK4K3To5RwQSeKT87
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3CcqTY5fsD6Bli5ecGhDKz
+            href: https://api.spotify.com/v1/artists/3CcqTY5fsD6Bli5ecGhDKz
+            id: 3CcqTY5fsD6Bli5ecGhDKz
+            name: William S. Burroughs
+            type: artist
+            uri: spotify:artist:3CcqTY5fsD6Bli5ecGhDKz
+          disc_number: 1
+          duration_ms: 141773
+          explicit: false
+          external_ids:
+            isrc: USIR20080016
+          external_urls:
+            spotify: https://open.spotify.com/track/0CFiPaGgi3i7wRs4hF1y6J
+          href: https://api.spotify.com/v1/tracks/0CFiPaGgi3i7wRs4hF1y6J
+          id: 0CFiPaGgi3i7wRs4hF1y6J
+          is_local: false
+          is_playable: true
+          name: A Thanksgiving Prayer
+          available_markets:
+          - CA
+          - MX
+          - US
+          track_number: 2
+          type: track
+          uri: spotify:track:0CFiPaGgi3i7wRs4hF1y6J
+    isrc: USIR20080016

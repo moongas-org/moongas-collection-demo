@@ -13,10 +13,10 @@ mediaFileData:
     results:
     - id: 7cd375c1-017d-485b-b707-27ec579e84dd
       recordings:
-      - "18ff8252-6099-45b8-a329-295dc6c28ccf"
-      - "51ff75d4-dfc4-4ae8-aeac-f17f9a5b1df0"
-      - "760828c4-c062-4667-94c6-0d358c1c768c"
-      - "d42bc1ff-4fb6-4e2b-b414-41cb59bfa6a5"
+      - 18ff8252-6099-45b8-a329-295dc6c28ccf
+      - 51ff75d4-dfc4-4ae8-aeac-f17f9a5b1df0
+      - 760828c4-c062-4667-94c6-0d358c1c768c
+      - d42bc1ff-4fb6-4e2b-b414-41cb59bfa6a5
       score: 0.9555643
     status: ok
   path: /data/Music/Joni Mitchell/Blue [1971]/02.03 River.mp3
@@ -153,6 +153,120 @@ trackIdData:
           type: track
           uri: spotify:track:6MbncyztJQBGUp34d756HJ
     isrc: USRH12101737
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=OLHxxBTl71I
+    trackId: OLHxxBTl71I
+    apiData:
+      kind: youtube#searchResult
+      etag: _yCS_t1WDAAZOiWWfCrlhjF7uqo
+      id:
+        kind: youtube#video
+        videoId: OLHxxBTl71I
+      snippet:
+        publishedAt: '2021-12-23T15:00:12Z'
+        channelId: UC1wN41s_8Fmew81Pk2LQOxw
+        title: Joni Mitchell - River (Official Music Video)
+        description: Just in time for Christmas, Joni Mitchell has debuted the first official music video for “River,” her wistful contribution to the ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/OLHxxBTl71I/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/OLHxxBTl71I/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/OLHxxBTl71I/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/OLHxxBTl71I/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/OLHxxBTl71I/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: Joni Mitchell
+        liveBroadcastContent: none
+        publishTime: '2021-12-23T15:00:12Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=3NH-ctddY9o
+    trackId: 3NH-ctddY9o
+    apiData:
+      kind: youtube#searchResult
+      etag: dycplcfA8CLFvrR_O4rZRIoqoIE
+      id:
+        kind: youtube#video
+        videoId: 3NH-ctddY9o
+      snippet:
+        publishedAt: '2018-10-08T17:36:21Z'
+        channelId: UC_Y6-bOxFUd32d4amtADQiw
+        title: Joni Mitchell - River
+        description: '"Blue" (1971)'
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/3NH-ctddY9o/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/3NH-ctddY9o/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/3NH-ctddY9o/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/3NH-ctddY9o/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/3NH-ctddY9o/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: jon jon jon
+        liveBroadcastContent: none
+        publishTime: '2018-10-08T17:36:21Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=MvR7Dkg4NQU
+    trackId: MvR7Dkg4NQU
+    apiData:
+      kind: youtube#searchResult
+      etag: lJFX--5X_OhMOoKfdxz8D6oWHCE
+      id:
+        kind: youtube#video
+        videoId: MvR7Dkg4NQU
+      snippet:
+        publishedAt: '2022-07-23T15:00:10Z'
+        channelId: UC1wN41s_8Fmew81Pk2LQOxw
+        title: Joni Mitchell - Blue (Full Album) [Official Video]
+        description: You're watching the official full album video for Joni Mitchell - 'Blue' (1971) . The album marks Mitchell's first entirely self-produced ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/MvR7Dkg4NQU/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/MvR7Dkg4NQU/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/MvR7Dkg4NQU/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/MvR7Dkg4NQU/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/MvR7Dkg4NQU/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: Joni Mitchell
+        liveBroadcastContent: none
+        publishTime: '2022-07-23T15:00:10Z'
   musicBrainzData:
     recordings:
     - id: 18ff8252-6099-45b8-a329-295dc6c28ccf

@@ -13,10 +13,10 @@ mediaFileData:
     results:
     - id: 3e073898-6831-4115-a00e-c9f8addc41f1
       recordings:
-      - "6509730c-d007-44d4-b027-03f9fc6cff95"
-      - "90377ba2-1199-4d64-acdc-e40256e5415c"
-      - "b35825cc-35d0-47b3-b106-bf638cdd48a3"
-      - "dd3fdead-c105-43ca-ba6b-286d5ac472ff"
+      - 6509730c-d007-44d4-b027-03f9fc6cff95
+      - 90377ba2-1199-4d64-acdc-e40256e5415c
+      - b35825cc-35d0-47b3-b106-bf638cdd48a3
+      - dd3fdead-c105-43ca-ba6b-286d5ac472ff
       score: 0.98473763
     status: ok
   path: /data/Music/Miles Davis/In A Silent Way [1969]/5 - It's About That Time.mp3
@@ -99,6 +99,116 @@ trackIdData:
           type: track
           uri: spotify:track:3MTqunsnDFqG5AzpPGLdnl
     isrc: USSM11400147
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=AotbNbrYR3s
+    trackId: AotbNbrYR3s
+    apiData:
+      kind: youtube#searchResult
+      etag: 0ucurO3trqjcWanoKnlXqbnQiAc
+      id:
+        kind: youtube#video
+        videoId: AotbNbrYR3s
+      snippet:
+        publishedAt: '2017-01-25T19:53:04Z'
+        channelId: UCIev2PktTH5mI-QlGmbUkiw
+        title: In A Silent Way / It&#39;s About That Time (LP Version) (New Mix)
+        description: Provided to YouTube by Columbia/Legacy In A Silent Way / It's About That Time (LP Version) (New Mix) · Miles Davis The ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/AotbNbrYR3s/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/AotbNbrYR3s/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/AotbNbrYR3s/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/AotbNbrYR3s/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/AotbNbrYR3s/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: Miles Davis - Topic
+        liveBroadcastContent: none
+        publishTime: '2017-01-25T19:53:04Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=MMINC9EOZME
+    trackId: MMINC9EOZME
+    apiData:
+      kind: youtube#searchResult
+      etag: s9JupyUbEoDqM0HFx4gp3TAHez8
+      id:
+        kind: youtube#video
+        videoId: MMINC9EOZME
+      snippet:
+        publishedAt: '2009-03-23T20:38:06Z'
+        channelId: UCUtzfAs4YF2pN3OEElDA21w
+        title: Miles Davis - In a Silent Way/It&#39;s About That Time/In a Silent Way (1/3)
+        description: The 2nd track of Miles Davis's 1969 album "In a Silent Way"
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/MMINC9EOZME/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/MMINC9EOZME/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/MMINC9EOZME/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/MMINC9EOZME/sddefault.jpg
+            width: 640
+            height: 480
+        channelTitle: PerryCoxPF93
+        liveBroadcastContent: none
+        publishTime: '2009-03-23T20:38:06Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=44ithiPG5cc
+    trackId: 44ithiPG5cc
+    apiData:
+      kind: youtube#searchResult
+      etag: sks2r98bdiA5uaBI8aUCFddq1Rw
+      id:
+        kind: youtube#video
+        videoId: 44ithiPG5cc
+      snippet:
+        publishedAt: '2019-06-08T17:06:26Z'
+        channelId: UC0joUhtQ6dCdeAkwTBKUp2Q
+        title: Miles Davis - It&#39;s About That Time [In a Silent Way, 1969 Stereo]
+        description: I do not own the rights to this content, all right reserved to CBS Inc. Miles Davis – trumpet Wayne Shorter – soprano saxophone ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/44ithiPG5cc/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/44ithiPG5cc/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/44ithiPG5cc/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/44ithiPG5cc/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/44ithiPG5cc/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: sample text
+        liveBroadcastContent: none
+        publishTime: '2019-06-08T17:06:26Z'
   musicBrainzData:
     recordings:
     - id: 6509730c-d007-44d4-b027-03f9fc6cff95

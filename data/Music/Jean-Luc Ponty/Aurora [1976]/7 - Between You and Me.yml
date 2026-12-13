@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: d94b5f0b-f76a-4636-a42c-a11302909308
       recordings:
-      - "bfff4c2d-187f-4770-a910-a91f047fccf5"
+      - bfff4c2d-187f-4770-a910-a91f047fccf5
       score: 0.964201
     - id: 912ef0a5-cbc7-406a-8275-660f2d5ef401
       recordings: []
@@ -40,3 +40,110 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1976'
+  streamingData:
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=pB9eMAGkg6k
+    trackId: pB9eMAGkg6k
+    apiData:
+      kind: youtube#searchResult
+      etag: 97Ch5G4oHA_wFUeXfwpSdGLECA4
+      id:
+        kind: youtube#video
+        videoId: pB9eMAGkg6k
+      snippet:
+        publishedAt: '2014-11-20T18:26:42Z'
+        channelId: UCZpqywzbWEWHWCDA5pTI1Gw
+        title: Between You and Me
+        description: Provided to YouTube by Atlantic Records Between You and Me · Jean-Luc Ponty Aurora ℗ 1976 Atlantic Recording Corporation ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/pB9eMAGkg6k/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/pB9eMAGkg6k/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/pB9eMAGkg6k/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/pB9eMAGkg6k/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/pB9eMAGkg6k/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: Jean-Luc Ponty - Topic
+        liveBroadcastContent: none
+        publishTime: '2014-11-20T18:26:42Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=THDi5DdNh3Y
+    trackId: THDi5DdNh3Y
+    apiData:
+      kind: youtube#searchResult
+      etag: f6J5dj5Er93zUOxFZAnHTA1MlGo
+      id:
+        kind: youtube#video
+        videoId: THDi5DdNh3Y
+      snippet:
+        publishedAt: '2021-12-18T12:21:40Z'
+        channelId: UCWQZlSTrfhprM59WC1GHt5w
+        title: Jean-Luc Ponty | Aurora [ 1975 ] - Between You and Me
+        description: ''
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/THDi5DdNh3Y/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/THDi5DdNh3Y/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/THDi5DdNh3Y/hqdefault.jpg
+            width: 480
+            height: 360
+        channelTitle: Joy Setiawan
+        liveBroadcastContent: none
+        publishTime: '2021-12-18T12:21:40Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=Ct0yfCXyaa0
+    trackId: Ct0yfCXyaa0
+    apiData:
+      kind: youtube#searchResult
+      etag: 6h7iniS-eCOwu9QIyhBwziTpS-s
+      id:
+        kind: youtube#video
+        videoId: Ct0yfCXyaa0
+      snippet:
+        publishedAt: '2021-03-01T00:10:18Z'
+        channelId: UCVxPgOifiqJ6CuFwzkwXZHg
+        title: Jean-Luc Ponty - Between You and Me
+        description: "\"Between You and Me\" is from the 'Aurora' LP, released in 1976. No copyright infringement intended. All copyrights belong to their ..."
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/Ct0yfCXyaa0/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/Ct0yfCXyaa0/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/Ct0yfCXyaa0/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/Ct0yfCXyaa0/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/Ct0yfCXyaa0/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: OldschoolMusicJunkie
+        liveBroadcastContent: none
+        publishTime: '2021-03-01T00:10:18Z'

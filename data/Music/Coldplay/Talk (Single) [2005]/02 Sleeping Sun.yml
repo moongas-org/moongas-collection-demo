@@ -13,15 +13,15 @@ mediaFileData:
     results:
     - id: 0528991c-b301-4da4-94bb-86564428758b
       recordings:
-      - "f61d76eb-22b5-4d68-bbb9-53874599b934"
+      - f61d76eb-22b5-4d68-bbb9-53874599b934
       score: 1.0
     - id: a2234ee0-b2fb-45f8-b915-b9897e7bcaef
       recordings:
-      - "f61d76eb-22b5-4d68-bbb9-53874599b934"
+      - f61d76eb-22b5-4d68-bbb9-53874599b934
       score: 0.9343355
     - id: 1f92031c-771d-4cde-9da5-976ae042cb72
       recordings:
-      - "f61d76eb-22b5-4d68-bbb9-53874599b934"
+      - f61d76eb-22b5-4d68-bbb9-53874599b934
       score: 0.8938885
     status: ok
   path: /data/Music/Coldplay/Talk (Single) [2005]/02 Sleeping Sun.mp3
@@ -158,6 +158,108 @@ trackIdData:
           type: track
           uri: spotify:track:1HS0FlicITlW2hyYllRz8H
     isrc: GBAYE0501774
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=RM2Bo50kSPg
+    trackId: RM2Bo50kSPg
+    apiData:
+      kind: youtube#searchResult
+      etag: CRLVeELKHE5Vxq3ndNKrhuTZE4g
+      id:
+        kind: youtube#video
+        videoId: RM2Bo50kSPg
+      snippet:
+        publishedAt: '2019-09-25T12:45:28Z'
+        channelId: UCIaFw5VBEK8qaW6nRpx_qnw
+        title: Sleeping Sun
+        description: 'Provided to YouTube by Parlophone UK Sleeping Sun · Coldplay Talk ℗ 2005 Parlophone Records Limited Guitar, Piano: Chris ...'
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/RM2Bo50kSPg/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/RM2Bo50kSPg/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/RM2Bo50kSPg/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/RM2Bo50kSPg/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/RM2Bo50kSPg/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: Coldplay - Topic
+        liveBroadcastContent: none
+        publishTime: '2019-09-25T12:45:28Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=yCT_GrMzy9s
+    trackId: yCT_GrMzy9s
+    apiData:
+      kind: youtube#searchResult
+      etag: j8S41Y1NCyASEm7xYlogBUKP980
+      id:
+        kind: youtube#video
+        videoId: yCT_GrMzy9s
+      snippet:
+        publishedAt: '2009-10-02T19:07:10Z'
+        channelId: UCXvCWLzf9Uq_vrmJwTRthGA
+        title: Coldplay - Sleeping Sun (lyrics)
+        description: This is for AlphaFemale222 who asked me to make a vid to this song. I hope you will like it. Coldplay - Sleeping Sun From B-side ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/yCT_GrMzy9s/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/yCT_GrMzy9s/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/yCT_GrMzy9s/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/yCT_GrMzy9s/sddefault.jpg
+            width: 640
+            height: 480
+        channelTitle: RebelliousElf
+        liveBroadcastContent: none
+        publishTime: '2009-10-02T19:07:10Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=qEObcK9qqKQ
+    trackId: qEObcK9qqKQ
+    apiData:
+      kind: youtube#searchResult
+      etag: y9mc7AmR_fdnVZt82NS4mOWWm38
+      id:
+        kind: youtube#video
+        videoId: qEObcK9qqKQ
+      snippet:
+        publishedAt: '2010-02-07T16:23:24Z'
+        channelId: UCZndqodUTw09tsROy6QoiFw
+        title: Coldplay - Sleeping Sun
+        description: A very good song by Coldplay which is, unfortunately, very hard to find. It is unavailable on iTunes, and I've only seen a few ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/qEObcK9qqKQ/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/qEObcK9qqKQ/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/qEObcK9qqKQ/hqdefault.jpg
+            width: 480
+            height: 360
+        channelTitle: coldhopkins8million
+        liveBroadcastContent: none
+        publishTime: '2010-02-07T16:23:24Z'
   musicBrainzData:
     recordings:
     - id: f61d76eb-22b5-4d68-bbb9-53874599b934
