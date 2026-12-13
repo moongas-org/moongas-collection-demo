@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 97628b21-0449-4f44-bc86-972144176880
       recordings:
-      - "6ca3cfd8-1bdc-44ea-9b08-be414799f6e2"
-      - "f80e6d0c-00f6-4b0e-a892-b17d1ed9b133"
+      - 6ca3cfd8-1bdc-44ea-9b08-be414799f6e2
+      - f80e6d0c-00f6-4b0e-a892-b17d1ed9b133
       score: 0.95342165
     status: ok
   path: /data/Music/The Band/Jericho [1993]/Atlantic City.mp3
@@ -45,3 +45,77 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1993'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4JwjzS9WFkWlpzGCwh82fn
+    trackId: 4JwjzS9WFkWlpzGCwh82fn
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Atlantic%20City%22%20artist%3A%22The%20Band%22%20album%3A%22Jericho%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4vpDg7Y7fU982Ds30zawDA
+              href: https://api.spotify.com/v1/artists/4vpDg7Y7fU982Ds30zawDA
+              id: 4vpDg7Y7fU982Ds30zawDA
+              name: The Band
+              type: artist
+              uri: spotify:artist:4vpDg7Y7fU982Ds30zawDA
+            external_urls:
+              spotify: https://open.spotify.com/album/0RLw5OMSYJ9FNUJvBTfHzU
+            href: https://api.spotify.com/v1/albums/0RLw5OMSYJ9FNUJvBTfHzU
+            id: 0RLw5OMSYJ9FNUJvBTfHzU
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27313fec6abc8b16b53bce2a14e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0213fec6abc8b16b53bce2a14e
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485113fec6abc8b16b53bce2a14e
+            is_playable: true
+            name: Jericho
+            release_date: '1993-11-02'
+            release_date_precision: day
+            total_tracks: 12
+            available_markets:
+            - CA
+            - US
+            type: album
+            uri: spotify:album:0RLw5OMSYJ9FNUJvBTfHzU
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4vpDg7Y7fU982Ds30zawDA
+            href: https://api.spotify.com/v1/artists/4vpDg7Y7fU982Ds30zawDA
+            id: 4vpDg7Y7fU982Ds30zawDA
+            name: The Band
+            type: artist
+            uri: spotify:artist:4vpDg7Y7fU982Ds30zawDA
+          disc_number: 1
+          duration_ms: 314840
+          explicit: false
+          external_ids:
+            isrc: USPY10610132
+          external_urls:
+            spotify: https://open.spotify.com/track/4JwjzS9WFkWlpzGCwh82fn
+          href: https://api.spotify.com/v1/tracks/4JwjzS9WFkWlpzGCwh82fn
+          id: 4JwjzS9WFkWlpzGCwh82fn
+          is_local: false
+          is_playable: true
+          name: Atlantic City
+          available_markets:
+          - CA
+          - US
+          track_number: 4
+          type: track
+          uri: spotify:track:4JwjzS9WFkWlpzGCwh82fn
+    isrc:

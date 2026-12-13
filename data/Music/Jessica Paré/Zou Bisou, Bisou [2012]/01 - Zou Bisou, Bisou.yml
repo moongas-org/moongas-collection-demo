@@ -1,7 +1,120 @@
 trackData:
-  album: 'Zou Bisou, Bisou'
+  album: Zou Bisou, Bisou
   albumartist: Jessica Paré
   artist: Jessica Paré
   genre: Pop
-  title: 'Zou Bisou, Bisou'
+  title: Zou Bisou, Bisou
   year: 2012
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5R3Pq4PV6Q1mEKi2sNgkia
+    trackId: 5R3Pq4PV6Q1mEKi2sNgkia
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Zou%20Bisou%2C%20Bisou%22%20artist%3A%22Jessica%20Par%C3%A9%22%20album%3A%22Zou%20Bisou%2C%20Bisou%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5TgO5qxmDRYmRXqk7DFNSG
+              href: https://api.spotify.com/v1/artists/5TgO5qxmDRYmRXqk7DFNSG
+              id: 5TgO5qxmDRYmRXqk7DFNSG
+              name: Jessica Paré
+              type: artist
+              uri: spotify:artist:5TgO5qxmDRYmRXqk7DFNSG
+            external_urls:
+              spotify: https://open.spotify.com/album/4dtAtEaEmsTEMnuktPlh6Q
+            href: https://api.spotify.com/v1/albums/4dtAtEaEmsTEMnuktPlh6Q
+            id: 4dtAtEaEmsTEMnuktPlh6Q
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e7d27b83a80ed015ce5eaa68
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e7d27b83a80ed015ce5eaa68
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e7d27b83a80ed015ce5eaa68
+            is_playable: true
+            name: 'Zou Bisou Bisou (From "Retrospective: The Music Of Mad Men")'
+            release_date: '2015-10-09'
+            release_date_precision: day
+            total_tracks: 1
+            available_markets:
+            - AE
+            - AT
+            - BH
+            - CA
+            - CH
+            - DE
+            - DZ
+            - EG
+            - IQ
+            - JO
+            - KR
+            - KW
+            - LB
+            - LY
+            - MA
+            - MX
+            - OM
+            - QA
+            - SA
+            - TN
+            - US
+            type: album
+            uri: spotify:album:4dtAtEaEmsTEMnuktPlh6Q
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5TgO5qxmDRYmRXqk7DFNSG
+            href: https://api.spotify.com/v1/artists/5TgO5qxmDRYmRXqk7DFNSG
+            id: 5TgO5qxmDRYmRXqk7DFNSG
+            name: Jessica Paré
+            type: artist
+            uri: spotify:artist:5TgO5qxmDRYmRXqk7DFNSG
+          disc_number: 1
+          duration_ms: 137293
+          explicit: false
+          external_ids:
+            isrc: USCK31005900
+          external_urls:
+            spotify: https://open.spotify.com/track/5R3Pq4PV6Q1mEKi2sNgkia
+          href: https://api.spotify.com/v1/tracks/5R3Pq4PV6Q1mEKi2sNgkia
+          id: 5R3Pq4PV6Q1mEKi2sNgkia
+          is_local: false
+          is_playable: true
+          name: 'Zou Bisou Bisou - From "Retrospective: The Music Of Mad Men" Soundtrack'
+          available_markets:
+          - AE
+          - AT
+          - BH
+          - CA
+          - CH
+          - DE
+          - DZ
+          - EG
+          - IQ
+          - JO
+          - KR
+          - KW
+          - LB
+          - LY
+          - MA
+          - MX
+          - OM
+          - QA
+          - SA
+          - TN
+          - US
+          track_number: 1
+          type: track
+          uri: spotify:track:5R3Pq4PV6Q1mEKi2sNgkia
+    isrc:

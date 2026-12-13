@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 05b1b14d-c75f-4cd7-8e33-282c54d7b35a
       recordings:
-      - "255edc48-6b81-49c2-8764-5d2654176996"
-      - "e96e2a13-b8e4-4eb5-8262-157b7516885b"
+      - 255edc48-6b81-49c2-8764-5d2654176996
+      - e96e2a13-b8e4-4eb5-8262-157b7516885b
       score: 0.9661788
     - id: cda0e065-7637-46fb-a58a-559a1c376909
       recordings: []
@@ -48,3 +48,249 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: 1994-05
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4ZTkB9WoBVbfWGBDDH0ZOS
+    trackId: 4ZTkB9WoBVbfWGBDDH0ZOS
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Subway%20To%20Venus%22%20artist%3A%22Red%20Hot%20Chili%20Peppers%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 4
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/3FRSvijw01Nntm9h0kgG1P
+            href: https://api.spotify.com/v1/albums/3FRSvijw01Nntm9h0kgG1P
+            id: 3FRSvijw01Nntm9h0kgG1P
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273226b87d6a52ec2373fad8853
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02226b87d6a52ec2373fad8853
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851226b87d6a52ec2373fad8853
+            is_playable: true
+            name: Mother's Milk (Remastered)
+            release_date: '1989-01-01'
+            release_date_precision: day
+            total_tracks: 13
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:3FRSvijw01Nntm9h0kgG1P
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 265022
+          explicit: false
+          external_ids:
+            isrc: USEM30200311
+          external_urls:
+            spotify: https://open.spotify.com/track/4ZTkB9WoBVbfWGBDDH0ZOS
+          href: https://api.spotify.com/v1/tracks/4ZTkB9WoBVbfWGBDDH0ZOS
+          id: 4ZTkB9WoBVbfWGBDDH0ZOS
+          is_local: false
+          is_playable: true
+          name: Subway to Venus - Remastered 2003
+          available_markets:
+          - US
+          track_number: 3
+          type: track
+          uri: spotify:track:4ZTkB9WoBVbfWGBDDH0ZOS
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/186UL3Mfl8caFwMUTFiICc
+            href: https://api.spotify.com/v1/albums/186UL3Mfl8caFwMUTFiICc
+            id: 186UL3Mfl8caFwMUTFiICc
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273064a421f8b68c9d8cd798161
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02064a421f8b68c9d8cd798161
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851064a421f8b68c9d8cd798161
+            is_playable: true
+            name: Mother's Milk
+            release_date: '2005-01-01'
+            release_date_precision: day
+            total_tracks: 19
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:186UL3Mfl8caFwMUTFiICc
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 265022
+          explicit: false
+          external_ids:
+            isrc: USEM30200311
+          external_urls:
+            spotify: https://open.spotify.com/track/3JfU2ca13cQPZXKZ0xact2
+          href: https://api.spotify.com/v1/tracks/3JfU2ca13cQPZXKZ0xact2
+          id: 3JfU2ca13cQPZXKZ0xact2
+          is_local: false
+          is_playable: true
+          name: Subway to Venus - Remastered 2003
+          available_markets:
+          - US
+          track_number: 3
+          type: track
+          uri: spotify:track:3JfU2ca13cQPZXKZ0xact2
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/2qxOuLTViYHZkNJDySMLl3
+            href: https://api.spotify.com/v1/albums/2qxOuLTViYHZkNJDySMLl3
+            id: 2qxOuLTViYHZkNJDySMLl3
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27334f54a4d5b868bda7c2aa2c2
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0234f54a4d5b868bda7c2aa2c2
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485134f54a4d5b868bda7c2aa2c2
+            is_playable: true
+            name: Mother's Milk
+            release_date: '1989-08-16'
+            release_date_precision: day
+            total_tracks: 13
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:2qxOuLTViYHZkNJDySMLl3
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 265022
+          explicit: false
+          external_ids:
+            isrc: USEM30200311
+          external_urls:
+            spotify: https://open.spotify.com/track/6x1wsynny6kn6GXscyLdzk
+          href: https://api.spotify.com/v1/tracks/6x1wsynny6kn6GXscyLdzk
+          id: 6x1wsynny6kn6GXscyLdzk
+          is_local: false
+          is_playable: true
+          name: Subway to Venus - Remastered 2003
+          available_markets:
+          - US
+          track_number: 3
+          type: track
+          uri: spotify:track:6x1wsynny6kn6GXscyLdzk
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+              href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+              id: 0L8ExT028jH3ddEcZwqJJ5
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+            external_urls:
+              spotify: https://open.spotify.com/album/0hIOlZC7paSRgh0MBz8wQA
+            href: https://api.spotify.com/v1/albums/0hIOlZC7paSRgh0MBz8wQA
+            id: 0hIOlZC7paSRgh0MBz8wQA
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27345da3dccedaf35c919958857
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0245da3dccedaf35c919958857
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485145da3dccedaf35c919958857
+            is_playable: true
+            name: Mother's Milk (Remastered)
+            release_date: '1989-08-28'
+            release_date_precision: day
+            total_tracks: 13
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:0hIOlZC7paSRgh0MBz8wQA
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5
+            href: https://api.spotify.com/v1/artists/0L8ExT028jH3ddEcZwqJJ5
+            id: 0L8ExT028jH3ddEcZwqJJ5
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L8ExT028jH3ddEcZwqJJ5
+          disc_number: 1
+          duration_ms: 265022
+          explicit: false
+          external_ids:
+            isrc: USEM30200311
+          external_urls:
+            spotify: https://open.spotify.com/track/2aRiCWvgfJVo1tx3P8q25x
+          href: https://api.spotify.com/v1/tracks/2aRiCWvgfJVo1tx3P8q25x
+          id: 2aRiCWvgfJVo1tx3P8q25x
+          is_local: false
+          is_playable: true
+          name: Subway to Venus - Remastered 2003
+          available_markets:
+          - US
+          track_number: 3
+          type: track
+          uri: spotify:track:2aRiCWvgfJVo1tx3P8q25x
+    isrc:

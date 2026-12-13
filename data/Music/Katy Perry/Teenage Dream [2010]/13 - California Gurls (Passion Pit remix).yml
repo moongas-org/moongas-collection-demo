@@ -16,3 +16,89 @@ trackIdData:
       firstReleaseDate: '2010-08-24'
       isrcs:
       - USCA21001768
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4ReiFLYiFGvsKx0xvJGAJw
+    trackId: 4ReiFLYiFGvsKx0xvJGAJw
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSCA21001768&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X
+              href: https://api.spotify.com/v1/artists/6jJ0s89eD6GaHleKKya26X
+              id: 6jJ0s89eD6GaHleKKya26X
+              name: Katy Perry
+              type: artist
+              uri: spotify:artist:6jJ0s89eD6GaHleKKya26X
+            external_urls:
+              spotify: https://open.spotify.com/album/3BoUxfC7YhxNq3TpOfnRif
+            href: https://api.spotify.com/v1/albums/3BoUxfC7YhxNq3TpOfnRif
+            id: 3BoUxfC7YhxNq3TpOfnRif
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d5f3739fca04299590fffe59
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d5f3739fca04299590fffe59
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d5f3739fca04299590fffe59
+            is_playable: true
+            name: Teenage Dream
+            release_date: '2010-01-01'
+            release_date_precision: day
+            total_tracks: 16
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:3BoUxfC7YhxNq3TpOfnRif
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X
+            href: https://api.spotify.com/v1/artists/6jJ0s89eD6GaHleKKya26X
+            id: 6jJ0s89eD6GaHleKKya26X
+            name: Katy Perry
+            type: artist
+            uri: spotify:artist:6jJ0s89eD6GaHleKKya26X
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7hJcb9fa4alzcOq3EaNPoG
+            href: https://api.spotify.com/v1/artists/7hJcb9fa4alzcOq3EaNPoG
+            id: 7hJcb9fa4alzcOq3EaNPoG
+            name: Snoop Dogg
+            type: artist
+            uri: spotify:artist:7hJcb9fa4alzcOq3EaNPoG
+          - external_urls:
+              spotify: https://open.spotify.com/artist/7gjAu1qr5C2grXeQFFOGeh
+            href: https://api.spotify.com/v1/artists/7gjAu1qr5C2grXeQFFOGeh
+            id: 7gjAu1qr5C2grXeQFFOGeh
+            name: Passion Pit
+            type: artist
+            uri: spotify:artist:7gjAu1qr5C2grXeQFFOGeh
+          disc_number: 1
+          duration_ms: 251400
+          explicit: false
+          external_ids:
+            isrc: USCA21001768
+          external_urls:
+            spotify: https://open.spotify.com/track/4ReiFLYiFGvsKx0xvJGAJw
+          href: https://api.spotify.com/v1/tracks/4ReiFLYiFGvsKx0xvJGAJw
+          id: 4ReiFLYiFGvsKx0xvJGAJw
+          is_local: false
+          is_playable: true
+          name: California Gurls - Passion Pit Main Mix
+          available_markets:
+          - US
+          track_number: 13
+          type: track
+          uri: spotify:track:4ReiFLYiFGvsKx0xvJGAJw
+    isrc: USCA21001768

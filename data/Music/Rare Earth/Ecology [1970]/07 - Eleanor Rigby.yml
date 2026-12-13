@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: f80a69e5-cf7d-4fd0-898d-00c4c6423e7b
       recordings:
-      - "fa3336bd-47b0-4bc8-b9b9-48859028f0be"
+      - fa3336bd-47b0-4bc8-b9b9-48859028f0be
       score: 0.96275055
     status: ok
   path: /data/Music/Rare Earth/Ecology [1970]/07 - Eleanor Rigby.mp3
@@ -37,3 +37,81 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '1986'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0Q9WqBDv5MTfYOQ0Wvqw5t
+    trackId: 0Q9WqBDv5MTfYOQ0Wvqw5t
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Eleanor%20Rigby%22%20artist%3A%22Rare%20Earth%22%20album%3A%22Ecology%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6eEsIl4wosvhuWI0mfXxAF
+              href: https://api.spotify.com/v1/artists/6eEsIl4wosvhuWI0mfXxAF
+              id: 6eEsIl4wosvhuWI0mfXxAF
+              name: Rare Earth
+              type: artist
+              uri: spotify:artist:6eEsIl4wosvhuWI0mfXxAF
+            external_urls:
+              spotify: https://open.spotify.com/album/2mE465V1hxCpCeaBzzQf1O
+            href: https://api.spotify.com/v1/albums/2mE465V1hxCpCeaBzzQf1O
+            id: 2mE465V1hxCpCeaBzzQf1O
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2737aef61cc9f2863e4bd2aec96
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e027aef61cc9f2863e4bd2aec96
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048517aef61cc9f2863e4bd2aec96
+            is_playable: true
+            name: Ecology
+            release_date: '1970-01-01'
+            release_date_precision: day
+            total_tracks: 7
+            available_markets:
+            - CA
+            - CR
+            - MX
+            - US
+            type: album
+            uri: spotify:album:2mE465V1hxCpCeaBzzQf1O
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6eEsIl4wosvhuWI0mfXxAF
+            href: https://api.spotify.com/v1/artists/6eEsIl4wosvhuWI0mfXxAF
+            id: 6eEsIl4wosvhuWI0mfXxAF
+            name: Rare Earth
+            type: artist
+            uri: spotify:artist:6eEsIl4wosvhuWI0mfXxAF
+          disc_number: 1
+          duration_ms: 357213
+          explicit: false
+          external_ids:
+            isrc: USUM71206657
+          external_urls:
+            spotify: https://open.spotify.com/track/0Q9WqBDv5MTfYOQ0Wvqw5t
+          href: https://api.spotify.com/v1/tracks/0Q9WqBDv5MTfYOQ0Wvqw5t
+          id: 0Q9WqBDv5MTfYOQ0Wvqw5t
+          is_local: false
+          is_playable: true
+          name: Eleanor Rigby
+          available_markets:
+          - CA
+          - CR
+          - MX
+          - US
+          track_number: 7
+          type: track
+          uri: spotify:track:0Q9WqBDv5MTfYOQ0Wvqw5t
+    isrc:
