@@ -13,11 +13,11 @@ mediaFileData:
     results:
     - id: e030e9c8-dfff-4477-be55-5981542aa179
       recordings:
-      - "4585b7cd-90ee-4555-be85-197e4c79cf43"
-      - "71461649-7d14-4a7b-b83e-1fb97cc8f3d8"
-      - "a62c724a-0c98-48ce-9f08-d849035a1e96"
-      - "a93ce3b1-a242-43b6-9bc9-fd3ce1191a3c"
-      - "af0c2700-873c-4772-ac08-26d986bba19e"
+      - 4585b7cd-90ee-4555-be85-197e4c79cf43
+      - 71461649-7d14-4a7b-b83e-1fb97cc8f3d8
+      - a62c724a-0c98-48ce-9f08-d849035a1e96
+      - a93ce3b1-a242-43b6-9bc9-fd3ce1191a3c
+      - af0c2700-873c-4772-ac08-26d986bba19e
       score: 0.9780129
     status: ok
   path: /data/Music/The Black Crowes/Lions [2001]/03 Come On.mp3
@@ -100,6 +100,120 @@ trackIdData:
           type: track
           uri: spotify:track:0bI1rJaATVanSAzDIBsRAa
     isrc: USVT10100065
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=VGnMcuWzu3U
+    trackId: VGnMcuWzu3U
+    apiData:
+      kind: youtube#searchResult
+      etag: mJI_HROUQy9ubSRprV65ZR4UVXY
+      id:
+        kind: youtube#video
+        videoId: VGnMcuWzu3U
+      snippet:
+        publishedAt: '2016-02-28T16:55:14Z'
+        channelId: UCUeGfThnP5CYrxk8JoyNYqw
+        title: The Black Crowes - Lions (Full Album)
+        description: 'The Black Crowes - Lions (Full Album) Released: 2001 Label: V2 Records Track Listing 01. Midnight From The Inside Out 00:00 ...'
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/VGnMcuWzu3U/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/VGnMcuWzu3U/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/VGnMcuWzu3U/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/VGnMcuWzu3U/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/VGnMcuWzu3U/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: Amber
+        liveBroadcastContent: none
+        publishTime: '2016-02-28T16:55:14Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=UEzL6auF_EU
+    trackId: UEzL6auF_EU
+    apiData:
+      kind: youtube#searchResult
+      etag: SpxAwRM2DT3lhB5GzBtE8aRAl9Y
+      id:
+        kind: youtube#video
+        videoId: UEzL6auF_EU
+      snippet:
+        publishedAt: '2025-03-14T17:37:40Z'
+        channelId: UCGqNQHzM7ZDQ0psEJegykpA
+        title: Come On
+        description: 'Provided to YouTube by V2 Come On · Black Crowes Lions ℗ 2001 V2 Released on: 2001-05-08 Main Artist: Black Crowes ...'
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/UEzL6auF_EU/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/UEzL6auF_EU/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/UEzL6auF_EU/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/UEzL6auF_EU/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/UEzL6auF_EU/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: The Black Crowes - Topic
+        liveBroadcastContent: none
+        publishTime: '2025-03-14T17:37:40Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=QKZjlMF9DoE
+    trackId: QKZjlMF9DoE
+    apiData:
+      kind: youtube#searchResult
+      etag: 5iL3s6R4ddhYzasdtDuaLdnJB1E
+      id:
+        kind: youtube#video
+        videoId: QKZjlMF9DoE
+      snippet:
+        publishedAt: '2025-03-14T17:37:40Z'
+        channelId: UCGqNQHzM7ZDQ0psEJegykpA
+        title: Midnight from the Inside Out
+        description: 'Provided to YouTube by V2 Midnight from the Inside Out · Black Crowes Lions ℗ 2001 V2 Released on: 2001-05-08 Main Artist: ...'
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/QKZjlMF9DoE/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/QKZjlMF9DoE/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/QKZjlMF9DoE/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/QKZjlMF9DoE/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/QKZjlMF9DoE/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: The Black Crowes - Topic
+        liveBroadcastContent: none
+        publishTime: '2025-03-14T17:37:40Z'
   musicBrainzData:
     recordings:
     - id: 4585b7cd-90ee-4555-be85-197e4c79cf43

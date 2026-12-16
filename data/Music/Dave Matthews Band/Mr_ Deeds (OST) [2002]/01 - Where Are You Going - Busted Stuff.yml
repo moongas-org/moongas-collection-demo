@@ -13,18 +13,18 @@ mediaFileData:
     results:
     - id: c62e433e-2697-4acb-b13c-53a6708e29c5
       recordings:
-      - "7b2e7a47-40b4-49e1-bfed-f88184acd7ad"
-      - "97126a67-c76d-43be-92d8-f1c89e880341"
-      - "a1268017-c290-4e0a-a5f4-74675c0233f1"
-      - "c4e17639-a2f4-47db-bf98-3912b5457617"
-      - "f4ddbe4b-a752-4aa6-9c4e-4a550804b98e"
+      - 7b2e7a47-40b4-49e1-bfed-f88184acd7ad
+      - 97126a67-c76d-43be-92d8-f1c89e880341
+      - a1268017-c290-4e0a-a5f4-74675c0233f1
+      - c4e17639-a2f4-47db-bf98-3912b5457617
+      - f4ddbe4b-a752-4aa6-9c4e-4a550804b98e
       score: 0.97392535
     - id: cedbb640-a41e-456d-8563-9f4ee574ef60
       recordings:
-      - "4507517a-e558-465e-8dce-216321e2caa4"
-      - "97126a67-c76d-43be-92d8-f1c89e880341"
-      - "a1268017-c290-4e0a-a5f4-74675c0233f1"
-      - "b12cd755-d349-4d5c-a68d-46416b9f7a15"
+      - 4507517a-e558-465e-8dce-216321e2caa4
+      - 97126a67-c76d-43be-92d8-f1c89e880341
+      - a1268017-c290-4e0a-a5f4-74675c0233f1
+      - b12cd755-d349-4d5c-a68d-46416b9f7a15
       score: 0.9593882
     - id: 214a4276-ee34-4f32-a77f-515dd7bb8946
       recordings: []
@@ -164,6 +164,120 @@ trackIdData:
           type: track
           uri: spotify:track:5chjzeFTephg223mCLInK0
     isrc: USRC10200289
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=qjykrjAS5bQ
+    trackId: qjykrjAS5bQ
+    apiData:
+      kind: youtube#searchResult
+      etag: GBZ1qwK_nkgM4c_W0VAc5vLyeh4
+      id:
+        kind: youtube#video
+        videoId: qjykrjAS5bQ
+      snippet:
+        publishedAt: '2009-10-03T04:38:03Z'
+        channelId: UCoDgF0Jh3ZTV1kIUwVXTi1g
+        title: Dave Matthews Band - Where Are You Going (Official Video)
+        description: 'Official Video for ”Where Are You Going” by Dave Matthews Band Listen to Dave Matthews Band: ...'
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/qjykrjAS5bQ/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/qjykrjAS5bQ/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/qjykrjAS5bQ/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/qjykrjAS5bQ/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/qjykrjAS5bQ/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: davematthewsbandVEVO
+        liveBroadcastContent: none
+        publishTime: '2009-10-03T04:38:03Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=zmpSGDP1A9w
+    trackId: zmpSGDP1A9w
+    apiData:
+      kind: youtube#searchResult
+      etag: C9ye87wQhcKZURZQiD6UYI4oiR4
+      id:
+        kind: youtube#video
+        videoId: zmpSGDP1A9w
+      snippet:
+        publishedAt: '2012-08-29T19:31:37Z'
+        channelId: UCDw7villqWqic70cnf9rPXw
+        title: Dave Matthews Band - Where Are You Going (Lyrics Video)
+        description: "http://en.wikipedia.org/wiki/Where_Are_You_Going : \"Where Are You Going\" is the first single from Dave Matthews Band's album ..."
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/zmpSGDP1A9w/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/zmpSGDP1A9w/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/zmpSGDP1A9w/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/zmpSGDP1A9w/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/zmpSGDP1A9w/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: kreestar
+        liveBroadcastContent: none
+        publishTime: '2012-08-29T19:31:37Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=IzQfqDUhX6Y
+    trackId: IzQfqDUhX6Y
+    apiData:
+      kind: youtube#searchResult
+      etag: 3Y1gWnVN2qvQ4jhpOysNTjHerIM
+      id:
+        kind: youtube#video
+        videoId: IzQfqDUhX6Y
+      snippet:
+        publishedAt: '2018-12-14T08:00:01Z'
+        channelId: UCoDgF0Jh3ZTV1kIUwVXTi1g
+        title: Dave Matthews Band - Where Are You Going (Live from Central Park)
+        description: 'Dave Matthews Band performing “Where Are You Going” live in Central Park Listen to The Central Park Concert: ...'
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/IzQfqDUhX6Y/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/IzQfqDUhX6Y/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/IzQfqDUhX6Y/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/IzQfqDUhX6Y/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/IzQfqDUhX6Y/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: davematthewsbandVEVO
+        liveBroadcastContent: none
+        publishTime: '2018-12-14T08:00:01Z'
   musicBrainzData:
     recordings:
     - id: 7b2e7a47-40b4-49e1-bfed-f88184acd7ad

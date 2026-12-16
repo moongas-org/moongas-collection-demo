@@ -13,33 +13,33 @@ mediaFileData:
     results:
     - id: b0f060e4-af0a-4565-abe0-f1bb865fad3c
       recordings:
-      - "0b43560e-389b-406e-a745-73614c83eaae"
-      - "11cc49bd-f531-4cdd-9b59-e1f59b06c1d7"
-      - "5343e14a-2e9c-4c93-8ef1-b4961f16c035"
-      - "55f379d6-d9f2-4741-846f-46e282906ec4"
-      - "5891f069-c4b0-4520-9806-130ab1fd212b"
-      - "6a5b2e57-8c1f-4dd1-af44-d4dc1163d3e6"
-      - "7211450d-4265-4042-aab6-9e9a875602fa"
-      - "768cabb9-dc03-4f96-856e-29239ff9ef77"
-      - "8338b16f-77ff-456c-8e63-a320dae6b97d"
-      - "96818f08-b5ed-4166-9fae-d0364ccfb312"
-      - "ab2ed3eb-fdab-40bc-aec0-9b1a7d925f17"
-      - "aff2495b-855a-49ce-9f01-fc0406fb30b5"
-      - "b4dc0eb9-6bab-48d0-9494-09771d7bf1a2"
-      - "e051eb8a-e05a-429e-b93a-8e45b84271c1"
-      - "f5912b76-0c9f-4b05-a771-be87fd811c94"
+      - 0b43560e-389b-406e-a745-73614c83eaae
+      - 11cc49bd-f531-4cdd-9b59-e1f59b06c1d7
+      - 5343e14a-2e9c-4c93-8ef1-b4961f16c035
+      - 55f379d6-d9f2-4741-846f-46e282906ec4
+      - 5891f069-c4b0-4520-9806-130ab1fd212b
+      - 6a5b2e57-8c1f-4dd1-af44-d4dc1163d3e6
+      - 7211450d-4265-4042-aab6-9e9a875602fa
+      - 768cabb9-dc03-4f96-856e-29239ff9ef77
+      - 8338b16f-77ff-456c-8e63-a320dae6b97d
+      - 96818f08-b5ed-4166-9fae-d0364ccfb312
+      - ab2ed3eb-fdab-40bc-aec0-9b1a7d925f17
+      - aff2495b-855a-49ce-9f01-fc0406fb30b5
+      - b4dc0eb9-6bab-48d0-9494-09771d7bf1a2
+      - e051eb8a-e05a-429e-b93a-8e45b84271c1
+      - f5912b76-0c9f-4b05-a771-be87fd811c94
       score: 0.9877044
     - id: 224a7891-8709-4a66-ac69-d39af54899de
       recordings:
-      - "11cc49bd-f531-4cdd-9b59-e1f59b06c1d7"
-      - "3b4db3ba-2ab6-4b57-bb28-c83a3d6f39b3"
-      - "7211450d-4265-4042-aab6-9e9a875602fa"
-      - "a35511b5-29e9-4854-9b7a-2dbd470919da"
-      - "b711d3d8-90f1-45c1-9a9a-c57c353fbc17"
+      - 11cc49bd-f531-4cdd-9b59-e1f59b06c1d7
+      - 3b4db3ba-2ab6-4b57-bb28-c83a3d6f39b3
+      - 7211450d-4265-4042-aab6-9e9a875602fa
+      - a35511b5-29e9-4854-9b7a-2dbd470919da
+      - b711d3d8-90f1-45c1-9a9a-c57c353fbc17
       score: 0.7534942
     - id: 8b63e0c5-fe03-4ab7-a058-fdccd2b11af7
       recordings:
-      - "11cc49bd-f531-4cdd-9b59-e1f59b06c1d7"
+      - 11cc49bd-f531-4cdd-9b59-e1f59b06c1d7
       score: 0.6936973
     status: ok
   path: /data/Music/Nirvana/Nevermind [1991]/08 Drain You.mp3
@@ -176,6 +176,120 @@ trackIdData:
           type: track
           uri: spotify:track:4EXP8PD6pYOwc53ji90Wkc
     isrc: USUM71310609
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=AJUpHxlJUNQ
+    trackId: AJUpHxlJUNQ
+    apiData:
+      kind: youtube#searchResult
+      etag: Pkbx29kQDVvmbqEEnH1n85vBmmM
+      id:
+        kind: youtube#video
+        videoId: AJUpHxlJUNQ
+      snippet:
+        publishedAt: '2021-11-12T05:00:08Z'
+        channelId: UCzGrGrvf9g8CVVzh_LvGf-g
+        title: Nirvana - Drain You (Audio)
+        description: Official Audio for “Drain You” by Nirvana from the 'Nevermind' 30th anniversary release. Nevermind (30th Anniversary Edition) is ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/AJUpHxlJUNQ/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/AJUpHxlJUNQ/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/AJUpHxlJUNQ/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/AJUpHxlJUNQ/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/AJUpHxlJUNQ/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: NirvanaVEVO
+        liveBroadcastContent: none
+        publishTime: '2021-11-12T05:00:08Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=dUb69RIqfO8
+    trackId: dUb69RIqfO8
+    apiData:
+      kind: youtube#searchResult
+      etag: cw4DY_5LzIziEbibeFR03EYE4cA
+      id:
+        kind: youtube#video
+        videoId: dUb69RIqfO8
+      snippet:
+        publishedAt: '2013-09-24T07:00:12Z'
+        channelId: UCzGrGrvf9g8CVVzh_LvGf-g
+        title: Drain You (Live On &quot;Nulle Part Ailleurs&quot;, Paris, France/1994) (Official Music Video)
+        description: REMASTERED IN HD! Official Music Video for Drain You (Live On "Nulle Part Ailleurs", Paris, France/1994) performed by Nirvana.
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/dUb69RIqfO8/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/dUb69RIqfO8/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/dUb69RIqfO8/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/dUb69RIqfO8/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/dUb69RIqfO8/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: NirvanaVEVO
+        liveBroadcastContent: none
+        publishTime: '2013-09-24T07:00:12Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=KGThlJa92_I
+    trackId: KGThlJa92_I
+    apiData:
+      kind: youtube#searchResult
+      etag: 7M60-dRPXOgZS4ni1T5FgTlan78
+      id:
+        kind: youtube#video
+        videoId: KGThlJa92_I
+      snippet:
+        publishedAt: '2019-06-09T20:00:51Z'
+        channelId: UCL8akmq-Y6pKMli-fPTO6yA
+        title: Nirvana - Drain You [Nevermind] [HQ Sound]
+        description: Nirvana - Drain You Suscribe and Like!
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/KGThlJa92_I/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/KGThlJa92_I/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/KGThlJa92_I/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/KGThlJa92_I/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/KGThlJa92_I/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: Lucatone18
+        liveBroadcastContent: none
+        publishTime: '2019-06-09T20:00:51Z'
   musicBrainzData:
     recordings:
     - id: 0b43560e-389b-406e-a745-73614c83eaae

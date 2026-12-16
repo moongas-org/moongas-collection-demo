@@ -13,11 +13,11 @@ mediaFileData:
     results:
     - id: 2d3cd2b5-ac5d-4b1f-88c5-153805e46cd6
       recordings:
-      - "ace1ec3c-74fd-428f-ad66-793b1a4a56e7"
+      - ace1ec3c-74fd-428f-ad66-793b1a4a56e7
       score: 0.9843091
     - id: b6263b63-da1f-4c45-8fb5-b427e255f730
       recordings:
-      - "ace1ec3c-74fd-428f-ad66-793b1a4a56e7"
+      - ace1ec3c-74fd-428f-ad66-793b1a4a56e7
       score: 0.9497956
     status: ok
   path: /data/Music/Funkadelic/Uncle Jam Wants You [1979]/3 - Uncle Jam.mp3
@@ -42,3 +42,102 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: 1979-09
+  streamingData:
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=tQFYJXMVxTc
+    trackId: tQFYJXMVxTc
+    apiData:
+      kind: youtube#searchResult
+      etag: krJZ1ukyZ1fmOL9Cl8yn4AgtgeE
+      id:
+        kind: youtube#video
+        videoId: tQFYJXMVxTc
+      snippet:
+        publishedAt: '2010-03-30T03:58:10Z'
+        channelId: UCUtzfAs4YF2pN3OEElDA21w
+        title: Funkadelic - Uncle Jam
+        description: The 3rd track of Funkadelic's 1979 album "Uncle Jam Wants You"
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/tQFYJXMVxTc/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/tQFYJXMVxTc/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/tQFYJXMVxTc/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/tQFYJXMVxTc/sddefault.jpg
+            width: 640
+            height: 480
+        channelTitle: PerryCoxPF93
+        liveBroadcastContent: none
+        publishTime: '2010-03-30T03:58:10Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=2uBX7enW91U
+    trackId: 2uBX7enW91U
+    apiData:
+      kind: youtube#searchResult
+      etag: 2H8GnJNrEtkMBjmbsyWdQNg7_9w
+      id:
+        kind: youtube#video
+        videoId: 2uBX7enW91U
+      snippet:
+        publishedAt: '2007-06-25T17:45:31Z'
+        channelId: UCZa_chuoY0UUAmxVavYm-tw
+        title: 'Funkadelic: Uncle Jam'
+        description: From the "Uncle Jam" tour, Nov. '79. Featuring Philippe Wynne (The Spinners)
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/2uBX7enW91U/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/2uBX7enW91U/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/2uBX7enW91U/hqdefault.jpg
+            width: 480
+            height: 360
+        channelTitle: NYRADFilms
+        liveBroadcastContent: none
+        publishTime: '2007-06-25T17:45:31Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=Pi2hk3-HxNs
+    trackId: Pi2hk3-HxNs
+    apiData:
+      kind: youtube#searchResult
+      etag: eD2jypcKkAY0bCN0uQkUpyKSrA4
+      id:
+        kind: youtube#video
+        videoId: Pi2hk3-HxNs
+      snippet:
+        publishedAt: '2011-10-20T13:47:48Z'
+        channelId: UCcWs5wkM3gq_4ynk6XjQ3MA
+        title: Funkadelic - Uncle Jam
+        description: Download and Enjoy It! http://www.4shared.com/audio/NjHU3Cjb/Funkadelic_-_Uncle_Jam.html.
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/Pi2hk3-HxNs/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/Pi2hk3-HxNs/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/Pi2hk3-HxNs/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/Pi2hk3-HxNs/sddefault.jpg
+            width: 640
+            height: 480
+        channelTitle: RootFunk
+        liveBroadcastContent: none
+        publishTime: '2011-10-20T13:47:48Z'

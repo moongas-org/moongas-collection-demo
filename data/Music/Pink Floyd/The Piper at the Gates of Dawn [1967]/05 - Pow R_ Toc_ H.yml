@@ -13,20 +13,20 @@ mediaFileData:
     results:
     - id: ac5e55ec-7bba-49b7-8544-f239fc919a66
       recordings:
-      - "02f4c4f0-a088-4384-8ae2-d67b9ea69b77"
-      - "288f51d3-f3d5-47b7-b078-3b8b78fd8aab"
-      - "2bf00fb2-7ec0-469e-82be-b72b1eaaf467"
-      - "46ac85f2-743b-46e2-8761-d801045c37b6"
-      - "689d6fc1-9c42-4c00-bc8d-2ad8422af964"
-      - "cd58d6ff-75c3-4f65-abdc-b52373c2da11"
-      - "d983b7cf-ae26-49b9-ae30-b97e9e9cdecd"
+      - 02f4c4f0-a088-4384-8ae2-d67b9ea69b77
+      - 288f51d3-f3d5-47b7-b078-3b8b78fd8aab
+      - 2bf00fb2-7ec0-469e-82be-b72b1eaaf467
+      - 46ac85f2-743b-46e2-8761-d801045c37b6
+      - 689d6fc1-9c42-4c00-bc8d-2ad8422af964
+      - cd58d6ff-75c3-4f65-abdc-b52373c2da11
+      - d983b7cf-ae26-49b9-ae30-b97e9e9cdecd
       score: 0.9646954
     - id: 9f8ac160-6002-4f58-b117-2c3b5517e5a5
       recordings:
-      - "02f4c4f0-a088-4384-8ae2-d67b9ea69b77"
-      - "2bf00fb2-7ec0-469e-82be-b72b1eaaf467"
-      - "cd58d6ff-75c3-4f65-abdc-b52373c2da11"
-      - "d983b7cf-ae26-49b9-ae30-b97e9e9cdecd"
+      - 02f4c4f0-a088-4384-8ae2-d67b9ea69b77
+      - 2bf00fb2-7ec0-469e-82be-b72b1eaaf467
+      - cd58d6ff-75c3-4f65-abdc-b52373c2da11
+      - d983b7cf-ae26-49b9-ae30-b97e9e9cdecd
       score: 0.9576134
     status: ok
   path: /data/Music/Pink Floyd/The Piper at the Gates of Dawn [1967]/05 - Pow R_ Toc_ H.mp3
@@ -109,6 +109,108 @@ trackIdData:
           type: track
           uri: spotify:track:0X0SM0KFf88MFvvnJNmi6D
     isrc: GBN9Y1100005
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=z_BMl_inPI0
+    trackId: z_BMl_inPI0
+    apiData:
+      kind: youtube#searchResult
+      etag: SWJ2IkoERHRFhJs2TQrGBS2Ol0k
+      id:
+        kind: youtube#video
+        videoId: z_BMl_inPI0
+      snippet:
+        publishedAt: '2021-08-23T16:00:25Z'
+        channelId: UCY2qt3dw2TQJxvBrDiYGHdQ
+        title: Pink Floyd - Pow R. Toc. H (Official Audio)
+        description: Pink Floyd 8-Tracks - The New Compilation Album Featuring Eight Curated Classics, Spanning 1971 - 1979. Available 5th June ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/z_BMl_inPI0/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/z_BMl_inPI0/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/z_BMl_inPI0/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/z_BMl_inPI0/sddefault.jpg
+            width: 640
+            height: 480
+        channelTitle: Pink Floyd
+        liveBroadcastContent: none
+        publishTime: '2021-08-23T16:00:25Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=nY8GU_-BFzA
+    trackId: nY8GU_-BFzA
+    apiData:
+      kind: youtube#searchResult
+      etag: CsAOCr8BowYf-sMm14nSqJGG8_c
+      id:
+        kind: youtube#video
+        videoId: nY8GU_-BFzA
+      snippet:
+        publishedAt: '2023-05-31T15:31:05Z'
+        channelId: UCI2u5y12wpGaZaAfPASWjJQ
+        title: Pink Floyd - Pow R. Toc H. (14. 05. 67 BBC)
+        description: From The Piper at the Gates of Dawn - The High Resolution Remasters CD4 - BBC Sessions & Bonus Material.
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/nY8GU_-BFzA/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/nY8GU_-BFzA/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/nY8GU_-BFzA/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/nY8GU_-BFzA/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/nY8GU_-BFzA/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: Lulubelle III (Pink Floyd Bootlegs)
+        liveBroadcastContent: none
+        publishTime: '2023-05-31T15:31:05Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=9uLNuFeBRbc
+    trackId: 9uLNuFeBRbc
+    apiData:
+      kind: youtube#searchResult
+      etag: pO7GlpeQkqxravPUJiVZXgaDuIM
+      id:
+        kind: youtube#video
+        videoId: 9uLNuFeBRbc
+      snippet:
+        publishedAt: '2010-04-15T04:09:35Z'
+        channelId: UC7T7NqLeEgupuRb4Ug0_jig
+        title: Pink Floyd - Pow R. Toc. H (Mono)
+        description: Pow R. Toc. H - Pink Floyd - The Piper At The Gates Of Dawn - 1967.
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/9uLNuFeBRbc/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/9uLNuFeBRbc/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/9uLNuFeBRbc/hqdefault.jpg
+            width: 480
+            height: 360
+        channelTitle: groovyhippyman
+        liveBroadcastContent: none
+        publishTime: '2010-04-15T04:09:35Z'
   musicBrainzData:
     recordings:
     - id: 02f4c4f0-a088-4384-8ae2-d67b9ea69b77

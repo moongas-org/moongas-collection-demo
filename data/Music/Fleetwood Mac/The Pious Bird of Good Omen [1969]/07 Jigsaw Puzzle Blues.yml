@@ -13,12 +13,12 @@ mediaFileData:
     results:
     - id: cabcb4ed-88ee-4e8d-89a0-02baebbab515
       recordings:
-      - "290e8223-11af-4ce8-b01c-85a2229fefc7"
-      - "482d7c94-91f9-4b56-ae15-dabc5d0884b5"
-      - "5cbfaafb-6a45-499b-a157-3d52c85b6a57"
-      - "80dec7ce-1856-4520-bca7-295732099e24"
-      - "a072d2d8-5d6a-47f7-96b1-9b57efc621ba"
-      - "edee40e4-d287-4c3b-8e16-346c0b6c7fc2"
+      - 290e8223-11af-4ce8-b01c-85a2229fefc7
+      - 482d7c94-91f9-4b56-ae15-dabc5d0884b5
+      - 5cbfaafb-6a45-499b-a157-3d52c85b6a57
+      - 80dec7ce-1856-4520-bca7-295732099e24
+      - a072d2d8-5d6a-47f7-96b1-9b57efc621ba
+      - edee40e4-d287-4c3b-8e16-346c0b6c7fc2
       score: 0.9671075
     status: ok
   path: /data/Music/Fleetwood Mac/The Pious Bird of Good Omen [1969]/07 Jigsaw Puzzle Blues.mp3
@@ -101,6 +101,78 @@ trackIdData:
           type: track
           uri: spotify:track:10dvdybqPKvTS38X4VTqkg
     isrc: GBBBN6800014
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=fwVMn8AnF4Y
+    trackId: fwVMn8AnF4Y
+    apiData:
+      kind: youtube#searchResult
+      etag: 1_TaDx9o03O0QBVg4W4p0kU1Uq4
+      id:
+        kind: youtube#video
+        videoId: fwVMn8AnF4Y
+      snippet:
+        publishedAt: '2020-04-10T03:24:41Z'
+        channelId: UCCzULu3prrEaPvM2ZtkJlYQ
+        title: Jigsaw Puzzle Blues
+        description: Provided to YouTube by The Orchard Enterprises Jigsaw Puzzle Blues · Fleetwood Mac · Danny Kirwan The Pious Bird of Good ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/fwVMn8AnF4Y/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/fwVMn8AnF4Y/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/fwVMn8AnF4Y/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/fwVMn8AnF4Y/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/fwVMn8AnF4Y/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: Fleetwood Mac - Topic
+        liveBroadcastContent: none
+        publishTime: '2020-04-10T03:24:41Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=rHdSBVVOn94
+    trackId: rHdSBVVOn94
+    apiData:
+      kind: youtube#searchResult
+      etag: r5c0jfxsBeng3WDA4O0NR90sTv4
+      id:
+        kind: youtube#video
+        videoId: rHdSBVVOn94
+      snippet:
+        publishedAt: '2022-07-02T18:43:32Z'
+        channelId: UC1RqGkNwaJKzHvsJ-RBCOpA
+        title: fleetwood mac - jigsaw puzzle blues - stereo remix
+        description: Edit for headphones. Precious gem from the album "The Pious Bird Of Good Omen". Composed by Danny Kirwan (guitar).
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/rHdSBVVOn94/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/rHdSBVVOn94/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/rHdSBVVOn94/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/rHdSBVVOn94/sddefault.jpg
+            width: 640
+            height: 480
+        channelTitle: ruudtes 60s music laboratory
+        liveBroadcastContent: none
+        publishTime: '2022-07-02T18:43:32Z'
   musicBrainzData:
     recordings:
     - id: 290e8223-11af-4ce8-b01c-85a2229fefc7

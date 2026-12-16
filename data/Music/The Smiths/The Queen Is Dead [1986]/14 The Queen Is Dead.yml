@@ -13,17 +13,17 @@ mediaFileData:
     results:
     - id: 0cac305e-6423-42f8-9494-37760a11e49f
       recordings:
-      - "3560a818-3948-4539-b189-7302d3e4c2a0"
-      - "38173c92-3c1f-4300-97cb-4646a588529e"
-      - "46979833-239c-4887-8796-b03394d5f10c"
-      - "a054c935-a346-4533-92f4-00e0ed590680"
-      - "c01985d0-049d-4f74-91dc-e6b84a6b5c28"
-      - "f0e23679-6c03-467a-8b23-9a66dddc0eaa"
+      - 3560a818-3948-4539-b189-7302d3e4c2a0
+      - 38173c92-3c1f-4300-97cb-4646a588529e
+      - 46979833-239c-4887-8796-b03394d5f10c
+      - a054c935-a346-4533-92f4-00e0ed590680
+      - c01985d0-049d-4f74-91dc-e6b84a6b5c28
+      - f0e23679-6c03-467a-8b23-9a66dddc0eaa
       score: 0.96413505
     - id: 4c0e110b-8098-45d5-a5f2-8c365f306c59
       recordings:
-      - "a054c935-a346-4533-92f4-00e0ed590680"
-      - "c01985d0-049d-4f74-91dc-e6b84a6b5c28"
+      - a054c935-a346-4533-92f4-00e0ed590680
+      - c01985d0-049d-4f74-91dc-e6b84a6b5c28
       score: 0.9416535
     status: ok
   path: /data/Music/The Smiths/The Queen Is Dead [1986]/14 The Queen Is Dead.mp3
@@ -322,6 +322,112 @@ trackIdData:
           type: track
           uri: spotify:track:07UZQvlcmM5WLJMNHFbzoJ
     isrc: GBCRL1100046
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=eubgWMwSD0k
+    trackId: eubgWMwSD0k
+    apiData:
+      kind: youtube#searchResult
+      etag: uUqtu32dwILuzdGLMhv7ghy4Gcw
+      id:
+        kind: youtube#video
+        videoId: eubgWMwSD0k
+      snippet:
+        publishedAt: '2010-07-15T07:13:39Z'
+        channelId: UCZ1LAn15GfNapACZA8Eh-Ng
+        title: The Smiths - The Queen Is Dead
+        description: 'From the album: The Queen Is Dead.'
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/eubgWMwSD0k/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/eubgWMwSD0k/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/eubgWMwSD0k/hqdefault.jpg
+            width: 480
+            height: 360
+        channelTitle: TheDayThemusicDidDie
+        liveBroadcastContent: none
+        publishTime: '2010-07-15T07:13:39Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=k30XeJNAbt4
+    trackId: k30XeJNAbt4
+    apiData:
+      kind: youtube#searchResult
+      etag: 90x0ADFDnVX5nqeZJYH4UWwYrrk
+      id:
+        kind: youtube#video
+        videoId: k30XeJNAbt4
+      snippet:
+        publishedAt: '2015-10-17T22:30:57Z'
+        channelId: UCklWLf-5N7mE8S06rj2OrQw
+        title: The Queen Is Dead (2011 Remaster)
+        description: Provided to YouTube by WM UK The Queen Is Dead (2011 Remaster) · The Smiths The Queen Is Dead ℗ 1986 Warner Music UK ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/k30XeJNAbt4/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/k30XeJNAbt4/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/k30XeJNAbt4/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/k30XeJNAbt4/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/k30XeJNAbt4/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: The Smiths - Topic
+        liveBroadcastContent: none
+        publishTime: '2015-10-17T22:30:57Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=Fs5j3NgEDxs
+    trackId: Fs5j3NgEDxs
+    apiData:
+      kind: youtube#searchResult
+      etag: DbiUToqidHYlTVHfSG-zdWqOZMI
+      id:
+        kind: youtube#video
+        videoId: Fs5j3NgEDxs
+      snippet:
+        publishedAt: '2017-10-19T10:18:18Z'
+        channelId: UCklWLf-5N7mE8S06rj2OrQw
+        title: The Queen Is Dead (2017 Master)
+        description: Provided to YouTube by Rhino The Queen Is Dead (2017 Master) · The Smiths The Queen Is Dead ℗ 1986, 2017 Warner Music ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/Fs5j3NgEDxs/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/Fs5j3NgEDxs/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/Fs5j3NgEDxs/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/Fs5j3NgEDxs/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/Fs5j3NgEDxs/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: The Smiths - Topic
+        liveBroadcastContent: none
+        publishTime: '2017-10-19T10:18:18Z'
   musicBrainzData:
     recordings:
     - id: 3560a818-3948-4539-b189-7302d3e4c2a0

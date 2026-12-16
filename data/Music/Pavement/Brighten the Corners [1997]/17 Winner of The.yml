@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: f072df32-c050-4799-b289-421f29d44d61
       recordings:
-      - "0e6312fe-f433-475b-9331-07d3046db0ed"
-      - "2159f88f-61b8-4c98-8949-8539693be390"
+      - 0e6312fe-f433-475b-9331-07d3046db0ed
+      - 2159f88f-61b8-4c98-8949-8539693be390
       score: 0.9962421
     status: ok
   path: /data/Music/Pavement/Brighten the Corners [1997]/17 Winner of The.mp3
@@ -97,6 +97,108 @@ trackIdData:
           type: track
           uri: spotify:track:66mSbRh4bsb6oLyJbpa2tn
     isrc: USMTD0880517
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=Qq11fsr0lqM
+    trackId: Qq11fsr0lqM
+    apiData:
+      kind: youtube#searchResult
+      etag: nGwahLUApkXnHbRA7f-ur0S23cg
+      id:
+        kind: youtube#video
+        videoId: Qq11fsr0lqM
+      snippet:
+        publishedAt: '2009-07-13T00:28:44Z'
+        channelId: UCfVLppiBhD_6TbsOvLi6neA
+        title: Pavement - Winner of the
+        description: 'Brighten the Corners : Nicene Creedence Edition disc 1.'
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/Qq11fsr0lqM/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/Qq11fsr0lqM/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/Qq11fsr0lqM/hqdefault.jpg
+            width: 480
+            height: 360
+        channelTitle: P0000000W
+        liveBroadcastContent: none
+        publishTime: '2009-07-13T00:28:44Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=bYKdRxtfd38
+    trackId: bYKdRxtfd38
+    apiData:
+      kind: youtube#searchResult
+      etag: 0fRuLa_Zwqn3aQP-pUyceuB2K8Y
+      id:
+        kind: youtube#video
+        videoId: bYKdRxtfd38
+      snippet:
+        publishedAt: '2015-03-22T17:40:41Z'
+        channelId: UCE3sYCEaVMFj6KUDafmj_0Q
+        title: Pavement - Winner of the (previously unreleased)
+        description: BBC Radio One Evening Session, January 15, 1997 Nice song.
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/bYKdRxtfd38/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/bYKdRxtfd38/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/bYKdRxtfd38/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/bYKdRxtfd38/sddefault.jpg
+            width: 640
+            height: 480
+        channelTitle: Bingo Teddy
+        liveBroadcastContent: none
+        publishTime: '2015-03-22T17:40:41Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=p5FZZQGv9pg
+    trackId: p5FZZQGv9pg
+    apiData:
+      kind: youtube#searchResult
+      etag: -SRlF6sAcQHg1taQdUFc0CZ8FNU
+      id:
+        kind: youtube#video
+        videoId: p5FZZQGv9pg
+      snippet:
+        publishedAt: '2013-01-06T06:30:08Z'
+        channelId: UC3cC4poLtSkbMtySYUjH3dw
+        title: PAVEMENT  Winner of All BBC 1997
+        description: PAVEMENT Winner of All BBC 1997.
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/p5FZZQGv9pg/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/p5FZZQGv9pg/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/p5FZZQGv9pg/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/p5FZZQGv9pg/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/p5FZZQGv9pg/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: chris oconnell
+        liveBroadcastContent: none
+        publishTime: '2013-01-06T06:30:08Z'
   musicBrainzData:
     recordings:
     - id: 0e6312fe-f433-475b-9331-07d3046db0ed

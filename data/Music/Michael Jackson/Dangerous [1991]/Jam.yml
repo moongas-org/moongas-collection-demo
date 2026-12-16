@@ -13,22 +13,22 @@ mediaFileData:
     results:
     - id: a4fd97f4-65e1-42ee-867d-c31ee208325a
       recordings:
-      - "0479318b-3c7a-4200-9fef-55b022a9146e"
-      - "0eeedb86-95bb-49c1-910b-142fef95d0e8"
-      - "10fab4ec-44ab-4e1a-bc5d-ad73a58fd7e9"
-      - "5104378a-65b3-4d51-b2ff-83b73c9dc5c6"
-      - "8b909a51-639c-42c0-b6fe-1e7c4df80f24"
-      - "9bb1a563-0ab9-4ce0-bfd3-e8f763a0bbb2"
-      - "a613d7e0-a38b-4d8c-9a91-a94a6a8ab58d"
-      - "b41bb987-a9d8-46c6-9f68-ea7b2e971a73"
-      - "bc94bb9e-ea54-4b6f-9a90-848725e75aa6"
-      - "e0e98552-3da5-40f3-bcc3-65302df148f0"
+      - 0479318b-3c7a-4200-9fef-55b022a9146e
+      - 0eeedb86-95bb-49c1-910b-142fef95d0e8
+      - 10fab4ec-44ab-4e1a-bc5d-ad73a58fd7e9
+      - 5104378a-65b3-4d51-b2ff-83b73c9dc5c6
+      - 8b909a51-639c-42c0-b6fe-1e7c4df80f24
+      - 9bb1a563-0ab9-4ce0-bfd3-e8f763a0bbb2
+      - a613d7e0-a38b-4d8c-9a91-a94a6a8ab58d
+      - b41bb987-a9d8-46c6-9f68-ea7b2e971a73
+      - bc94bb9e-ea54-4b6f-9a90-848725e75aa6
+      - e0e98552-3da5-40f3-bcc3-65302df148f0
       score: 0.97221124
     - id: 5dae061c-c1e9-4ed2-a9cd-132778797300
       recordings:
-      - "10fab4ec-44ab-4e1a-bc5d-ad73a58fd7e9"
-      - "8b909a51-639c-42c0-b6fe-1e7c4df80f24"
-      - "ffdc5d9b-1dcf-4c1e-9830-74fc5dbfc6b1"
+      - 10fab4ec-44ab-4e1a-bc5d-ad73a58fd7e9
+      - 8b909a51-639c-42c0-b6fe-1e7c4df80f24
+      - ffdc5d9b-1dcf-4c1e-9830-74fc5dbfc6b1
       score: 0.9547732
     status: ok
   path: /data/Music/Michael Jackson/Dangerous [1991]/Jam.mp3
@@ -111,6 +111,116 @@ trackIdData:
           type: track
           uri: spotify:track:06VeaUmgdJND7Q6RU6569F
     isrc: USSM10905820
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=JbHI1yI1Ndk
+    trackId: JbHI1yI1Ndk
+    apiData:
+      kind: youtube#searchResult
+      etag: jrcGm0ezjlCnwt-XxwBtNGt3ya4
+      id:
+        kind: youtube#video
+        videoId: JbHI1yI1Ndk
+      snippet:
+        publishedAt: '2009-10-03T05:05:55Z'
+        channelId: UCulYu1HEIa7f70L2lYZWHOw
+        title: Michael Jackson - Jam (Official Video - Upscaled)
+        description: 'Official Upscaled Video for "Jam” by Michael Jackson Listen to Michael Jackson: https://MichaelJackson.lnk.to/_listenYD Shot on ...'
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/JbHI1yI1Ndk/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/JbHI1yI1Ndk/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/JbHI1yI1Ndk/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/JbHI1yI1Ndk/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/JbHI1yI1Ndk/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: michaeljacksonVEVO
+        liveBroadcastContent: none
+        publishTime: '2009-10-03T05:05:55Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=g_BeHElKX-o
+    trackId: g_BeHElKX-o
+    apiData:
+      kind: youtube#searchResult
+      etag: KOys2vwR5CryUvuqu-K6Os5HAak
+      id:
+        kind: youtube#video
+        videoId: g_BeHElKX-o
+      snippet:
+        publishedAt: '2012-06-07T21:48:12Z'
+        channelId: UCP3YwnL6zcrYAATVYV1NMxA
+        title: Michael Jackson - Jam
+        description: Michael Jackson - Jam.
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/g_BeHElKX-o/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/g_BeHElKX-o/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/g_BeHElKX-o/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/g_BeHElKX-o/sddefault.jpg
+            width: 640
+            height: 480
+        channelTitle: Addson Souza
+        liveBroadcastContent: none
+        publishTime: '2012-06-07T21:48:12Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=zTiuB5hgRU0
+    trackId: zTiuB5hgRU0
+    apiData:
+      kind: youtube#searchResult
+      etag: 8EwxNJUgeJW_p5R_XSV6hwNkHuo
+      id:
+        kind: youtube#video
+        videoId: zTiuB5hgRU0
+      snippet:
+        publishedAt: '2017-01-18T18:33:00Z'
+        channelId: UCoIOOL7QKuBhQHVKL8y7BEQ
+        title: Jam (Remastered Version)
+        description: Provided to YouTube by Epic Jam (Remastered Version) · Michael Jackson Michael Jackson's This Is It ℗ 1991 MJJ Productions ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/zTiuB5hgRU0/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/zTiuB5hgRU0/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/zTiuB5hgRU0/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/zTiuB5hgRU0/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/zTiuB5hgRU0/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: Michael Jackson - Topic
+        liveBroadcastContent: none
+        publishTime: '2017-01-18T18:33:00Z'
   musicBrainzData:
     recordings:
     - id: 0479318b-3c7a-4200-9fef-55b022a9146e

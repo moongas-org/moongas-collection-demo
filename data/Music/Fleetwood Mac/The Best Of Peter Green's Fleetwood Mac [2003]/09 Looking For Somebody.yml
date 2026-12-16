@@ -13,12 +13,12 @@ mediaFileData:
     results:
     - id: de7ebdc6-ffbe-4f22-827e-814962cd82f2
       recordings:
-      - "23e76d33-70fc-4b0a-9814-3ebeb880577d"
-      - "3dd4a069-0bbe-425a-acf8-4aeb25d8cac1"
-      - "4c81977f-925e-4e08-9aec-6b4dcb18660c"
-      - "6c9fa4db-6166-4561-89e7-f5834380936f"
-      - "808dbd40-b814-499a-89f1-def250f9a84d"
-      - "de930bc2-5b09-4283-81c5-0678bb58437f"
+      - 23e76d33-70fc-4b0a-9814-3ebeb880577d
+      - 3dd4a069-0bbe-425a-acf8-4aeb25d8cac1
+      - 4c81977f-925e-4e08-9aec-6b4dcb18660c
+      - 6c9fa4db-6166-4561-89e7-f5834380936f
+      - 808dbd40-b814-499a-89f1-def250f9a84d
+      - de930bc2-5b09-4283-81c5-0678bb58437f
       score: 1.0
     status: ok
   path: /data/Music/Fleetwood Mac/The Best Of Peter Green's Fleetwood Mac [2003]/09 Looking For Somebody.mp3
@@ -101,6 +101,108 @@ trackIdData:
           type: track
           uri: spotify:track:0tQtiW3o7aeWeHquYdxEZf
     isrc: GBBBN6800045
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=eVrN2E4VHzQ
+    trackId: eVrN2E4VHzQ
+    apiData:
+      kind: youtube#searchResult
+      etag: 6LdKPHCKM41woCYn31fOY4bMezM
+      id:
+        kind: youtube#video
+        videoId: eVrN2E4VHzQ
+      snippet:
+        publishedAt: '2020-04-20T08:02:11Z'
+        channelId: UCKXlUNerPh577QvizdPzliw
+        title: Peter Greens - Fleetwood Mac  Oh Well  ( colourised )
+        description: Dont forget to click like, and subscribe to hear of when new clips are uploaded. "Oh Well" is a song first recorded by Fleetwood ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/eVrN2E4VHzQ/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/eVrN2E4VHzQ/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/eVrN2E4VHzQ/hqdefault.jpg
+            width: 480
+            height: 360
+        channelTitle: Seedy Jeezus
+        liveBroadcastContent: none
+        publishTime: '2020-04-20T08:02:11Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=0yq-Fw7C26Y
+    trackId: 0yq-Fw7C26Y
+    apiData:
+      kind: youtube#searchResult
+      etag: RDrEX8HTAhIEupEC_CE0CSj8aCQ
+      id:
+        kind: youtube#video
+        videoId: 0yq-Fw7C26Y
+      snippet:
+        publishedAt: '2009-08-28T19:03:02Z'
+        channelId: UCdZ_zJbOqrsGpCWznW1ZT3Q
+        title: Peter Green&#39;s Fleetwood Mac - &quot;Oh Well&quot;, Live@ Music Mash 1969
+        description: Peter Green-era Fleetwood Mac throwing it down on the BBC's Monster Music Mash in 1969. With a little more work, I think this ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/0yq-Fw7C26Y/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/0yq-Fw7C26Y/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/0yq-Fw7C26Y/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/0yq-Fw7C26Y/sddefault.jpg
+            width: 640
+            height: 480
+        channelTitle: Einyo
+        liveBroadcastContent: none
+        publishTime: '2009-08-28T19:03:02Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=pJfZ8RhWfUA
+    trackId: pJfZ8RhWfUA
+    apiData:
+      kind: youtube#searchResult
+      etag: 2ssyvj05-A3dsAi-xN8XBpPpPeA
+      id:
+        kind: youtube#video
+        videoId: pJfZ8RhWfUA
+      snippet:
+        publishedAt: '2022-06-29T15:27:13Z'
+        channelId: UCR8yYjRLT2P1ZqVWlmjw7tw
+        title: Peter Greens Fleetwood Mac Live 1968-70
+        description: The last video I made of Peter & Danny's time with Fleetwood was lost when my BadlyDrawnBallbag channel got took down sadly.
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/pJfZ8RhWfUA/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/pJfZ8RhWfUA/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/pJfZ8RhWfUA/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/pJfZ8RhWfUA/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/pJfZ8RhWfUA/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: blues.in.colour
+        liveBroadcastContent: none
+        publishTime: '2022-06-29T15:27:13Z'
   musicBrainzData:
     recordings:
     - id: 23e76d33-70fc-4b0a-9814-3ebeb880577d
