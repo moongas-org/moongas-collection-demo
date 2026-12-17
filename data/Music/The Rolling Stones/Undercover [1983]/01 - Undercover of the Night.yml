@@ -13,35 +13,35 @@ mediaFileData:
     results:
     - id: 92a5b5c9-7c31-480a-bd85-5dbaf2cc4723
       recordings:
-      - "0219e1d4-d804-47b4-af88-7e19cdbd2251"
-      - "19ec6740-9292-4c98-b2ad-13fc6bb508a4"
-      - "5aa14b40-da7c-4fa9-a454-9b195d8ca6ff"
-      - "5b324e89-cc7d-4874-b841-f04656e88b3b"
-      - "60e97ba8-666b-4842-a5af-7d9f03cc177c"
-      - "74008e13-9ddf-4ab0-8ca6-78289aeb9d13"
-      - "7485dbc4-6969-4e31-b519-e8437235c725"
-      - "7b3a28d1-8450-4f1e-9df0-cb01d523dad9"
-      - "8a1e3646-9b4c-490d-a135-d6a903a70d98"
-      - "98dff216-91d2-4f23-bc8b-35688163d4ef"
-      - "9a93b535-b195-4aa3-b1d7-97e8b6f55a76"
-      - "a4492852-6119-42d3-a290-400b77287e6b"
-      - "a4b73cdf-2712-4bf6-8e94-b91b3935c58a"
-      - "a67969eb-ad40-46ff-a98d-075b9ea5684c"
-      - "b704cd65-d8d2-47cd-b346-56b3e18c43b8"
-      - "c69fd5a2-500d-4be1-b1ea-10019e6f7f9e"
-      - "ca387f05-fa44-47ac-a22b-de3c8da53332"
-      - "cfb0ba45-1390-4f5f-95a7-ba9a45b018c8"
-      - "eb33b9c8-7718-45a8-bbf6-dd1ae7da563b"
-      - "eca77f7d-24e3-4d38-a09b-334afadbf6bf"
+      - 0219e1d4-d804-47b4-af88-7e19cdbd2251
+      - 19ec6740-9292-4c98-b2ad-13fc6bb508a4
+      - 5aa14b40-da7c-4fa9-a454-9b195d8ca6ff
+      - 5b324e89-cc7d-4874-b841-f04656e88b3b
+      - 60e97ba8-666b-4842-a5af-7d9f03cc177c
+      - 74008e13-9ddf-4ab0-8ca6-78289aeb9d13
+      - 7485dbc4-6969-4e31-b519-e8437235c725
+      - 7b3a28d1-8450-4f1e-9df0-cb01d523dad9
+      - 8a1e3646-9b4c-490d-a135-d6a903a70d98
+      - 98dff216-91d2-4f23-bc8b-35688163d4ef
+      - 9a93b535-b195-4aa3-b1d7-97e8b6f55a76
+      - a4492852-6119-42d3-a290-400b77287e6b
+      - a4b73cdf-2712-4bf6-8e94-b91b3935c58a
+      - a67969eb-ad40-46ff-a98d-075b9ea5684c
+      - b704cd65-d8d2-47cd-b346-56b3e18c43b8
+      - c69fd5a2-500d-4be1-b1ea-10019e6f7f9e
+      - ca387f05-fa44-47ac-a22b-de3c8da53332
+      - cfb0ba45-1390-4f5f-95a7-ba9a45b018c8
+      - eb33b9c8-7718-45a8-bbf6-dd1ae7da563b
+      - eca77f7d-24e3-4d38-a09b-334afadbf6bf
       score: 0.9976925
     - id: d5c57499-239e-4dce-a4f2-e4fdb81ad5cc
       recordings:
-      - "0219e1d4-d804-47b4-af88-7e19cdbd2251"
-      - "19ec6740-9292-4c98-b2ad-13fc6bb508a4"
-      - "5ac9bab5-2c80-4a98-b095-bc69ff239ebc"
-      - "7485dbc4-6969-4e31-b519-e8437235c725"
-      - "b704cd65-d8d2-47cd-b346-56b3e18c43b8"
-      - "eb33b9c8-7718-45a8-bbf6-dd1ae7da563b"
+      - 0219e1d4-d804-47b4-af88-7e19cdbd2251
+      - 19ec6740-9292-4c98-b2ad-13fc6bb508a4
+      - 5ac9bab5-2c80-4a98-b095-bc69ff239ebc
+      - 7485dbc4-6969-4e31-b519-e8437235c725
+      - b704cd65-d8d2-47cd-b346-56b3e18c43b8
+      - eb33b9c8-7718-45a8-bbf6-dd1ae7da563b
       score: 0.9602123
     status: ok
   path: /data/Music/The Rolling Stones/Undercover [1983]/01 - Undercover of the Night.mp3
@@ -232,6 +232,120 @@ trackIdData:
           type: track
           uri: spotify:track:7n2VQe7FwfapfOlqIHnad8
     isrc: USA176710290
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=DVJkfXeTs9Q
+    trackId: DVJkfXeTs9Q
+    apiData:
+      kind: youtube#searchResult
+      etag: GzUeHnJT0m_INUN-m5SwJou_zeA
+      id:
+        kind: youtube#video
+        videoId: DVJkfXeTs9Q
+      snippet:
+        publishedAt: '2012-06-28T14:36:46Z'
+        channelId: UCB_Z6rBg3WW3NL4-QimhC2A
+        title: The Rolling Stones - Undercover Of The Night - OFFICIAL PROMO (EXPLICIT)
+        description: 'A brand new studio album from The Rolling Stones… Hackney Diamonds Out October 20th & available to pre-order now: ...'
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/DVJkfXeTs9Q/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/DVJkfXeTs9Q/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/DVJkfXeTs9Q/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/DVJkfXeTs9Q/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/DVJkfXeTs9Q/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: The Rolling Stones
+        liveBroadcastContent: none
+        publishTime: '2012-06-28T14:36:46Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=4zctpDmVGjI
+    trackId: 4zctpDmVGjI
+    apiData:
+      kind: youtube#searchResult
+      etag: 6G5ZnKrRs66BdiLBDSBiTAl2ebc
+      id:
+        kind: youtube#video
+        videoId: 4zctpDmVGjI
+      snippet:
+        publishedAt: '2024-02-02T16:00:02Z'
+        channelId: UCB_Z6rBg3WW3NL4-QimhC2A
+        title: The Rolling Stones – Undercover (Of the Night) (Official Lyric Video)
+        description: 'The Rolling Stones – Undercover (Of the Night) (Official Lyric Video) Join The Stones Mailing List: ...'
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/4zctpDmVGjI/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/4zctpDmVGjI/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/4zctpDmVGjI/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/4zctpDmVGjI/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/4zctpDmVGjI/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: The Rolling Stones
+        liveBroadcastContent: none
+        publishTime: '2024-02-02T16:00:02Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=avsEiluMdQ8
+    trackId: avsEiluMdQ8
+    apiData:
+      kind: youtube#searchResult
+      etag: 5KAd6aLn6Eh_huSQ7WdVbHpQz28
+      id:
+        kind: youtube#video
+        videoId: avsEiluMdQ8
+      snippet:
+        publishedAt: '2015-11-14T12:45:02Z'
+        channelId: UCuHCaIcMnJn_iKGy_Sgwwzg
+        title: Rolling Stones - Undercover Of The Night  (Live) Beacon Theatre, New York, 2006
+        description: Rolling Stones "Undercover Of The Night" Live at the Beacon Theatre, New York.
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/avsEiluMdQ8/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/avsEiluMdQ8/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/avsEiluMdQ8/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/avsEiluMdQ8/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/avsEiluMdQ8/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: RollingStones50yrs5
+        liveBroadcastContent: none
+        publishTime: '2015-11-14T12:45:02Z'
   musicBrainzData:
     recordings:
     - id: 0219e1d4-d804-47b4-af88-7e19cdbd2251

@@ -13,41 +13,41 @@ mediaFileData:
     results:
     - id: da890770-de45-46fa-a295-6c14f3e80f63
       recordings:
-      - "01323a74-0b90-42b0-8da0-ec3e628019b0"
-      - "09c4b55a-d01d-4256-b666-1a355c2b8cc0"
-      - "229e63ad-9d3e-4a53-9163-90c40e30de2f"
-      - "363a7ad8-34ef-46d8-a278-a03ed29c2cf3"
-      - "645acbbc-ffb9-4383-affa-6d5cfb052a32"
-      - "8247c4bf-8aa4-4014-887b-f3b66825293f"
-      - "8a4f4280-94f1-484a-9aae-1bc6485ccad6"
-      - "95b9feed-c6a5-48f2-85ee-df7ceba7340d"
-      - "9a5c39e5-56fc-49f9-a02f-3a02e2cb2cd3"
-      - "de9d54eb-cb01-48ea-92fc-2d729e31d59b"
-      - "f4740434-da12-49ff-8d79-9338ec3248a4"
-      - "fc3dd075-87a8-406b-8a31-648e060c89b9"
+      - 01323a74-0b90-42b0-8da0-ec3e628019b0
+      - 09c4b55a-d01d-4256-b666-1a355c2b8cc0
+      - 229e63ad-9d3e-4a53-9163-90c40e30de2f
+      - 363a7ad8-34ef-46d8-a278-a03ed29c2cf3
+      - 645acbbc-ffb9-4383-affa-6d5cfb052a32
+      - 8247c4bf-8aa4-4014-887b-f3b66825293f
+      - 8a4f4280-94f1-484a-9aae-1bc6485ccad6
+      - 95b9feed-c6a5-48f2-85ee-df7ceba7340d
+      - 9a5c39e5-56fc-49f9-a02f-3a02e2cb2cd3
+      - de9d54eb-cb01-48ea-92fc-2d729e31d59b
+      - f4740434-da12-49ff-8d79-9338ec3248a4
+      - fc3dd075-87a8-406b-8a31-648e060c89b9
       score: 0.9904734
     - id: 52b19c23-4adf-4fc2-aaf3-6aa9855d631d
       recordings:
-      - "00e347db-400b-42cd-86be-a01ec72e24f0"
-      - "01323a74-0b90-42b0-8da0-ec3e628019b0"
-      - "229e63ad-9d3e-4a53-9163-90c40e30de2f"
-      - "2ebcd256-5872-4aa8-82c5-52bbe801a2b9"
-      - "303c22e3-857d-4e03-8b8b-33e50a460982"
-      - "363a7ad8-34ef-46d8-a278-a03ed29c2cf3"
-      - "3a644972-febc-462f-b384-b1cdd1b40aed"
-      - "645acbbc-ffb9-4383-affa-6d5cfb052a32"
-      - "64b043fc-048b-4e11-980d-796461cf4c58"
-      - "8247c4bf-8aa4-4014-887b-f3b66825293f"
-      - "8d98a649-3211-49f1-a298-1596ffd84df5"
-      - "95b9feed-c6a5-48f2-85ee-df7ceba7340d"
-      - "be058ff2-935b-44b7-8ed6-e0a304c4c880"
-      - "c9af6c0a-d149-41f5-b15e-8b722e90ce0f"
-      - "ddf4ed16-afa6-4107-97d5-7989e4f510d4"
-      - "fc3dd075-87a8-406b-8a31-648e060c89b9"
+      - 00e347db-400b-42cd-86be-a01ec72e24f0
+      - 01323a74-0b90-42b0-8da0-ec3e628019b0
+      - 229e63ad-9d3e-4a53-9163-90c40e30de2f
+      - 2ebcd256-5872-4aa8-82c5-52bbe801a2b9
+      - 303c22e3-857d-4e03-8b8b-33e50a460982
+      - 363a7ad8-34ef-46d8-a278-a03ed29c2cf3
+      - 3a644972-febc-462f-b384-b1cdd1b40aed
+      - 645acbbc-ffb9-4383-affa-6d5cfb052a32
+      - 64b043fc-048b-4e11-980d-796461cf4c58
+      - 8247c4bf-8aa4-4014-887b-f3b66825293f
+      - 8d98a649-3211-49f1-a298-1596ffd84df5
+      - 95b9feed-c6a5-48f2-85ee-df7ceba7340d
+      - be058ff2-935b-44b7-8ed6-e0a304c4c880
+      - c9af6c0a-d149-41f5-b15e-8b722e90ce0f
+      - ddf4ed16-afa6-4107-97d5-7989e4f510d4
+      - fc3dd075-87a8-406b-8a31-648e060c89b9
       score: 0.974288
     - id: 9c4dcd28-4eff-4a3a-913c-817285e67a44
       recordings:
-      - "645acbbc-ffb9-4383-affa-6d5cfb052a32"
+      - 645acbbc-ffb9-4383-affa-6d5cfb052a32
       score: 0.8137197
     status: ok
   path: /data/Music/Simon and Garfunkel/Bridge Over Troubled Water [1970]/02.01 - The Boxer.mp3
@@ -184,6 +184,120 @@ trackIdData:
           type: track
           uri: spotify:track:6giasabZBW0eUJXDIzed1J
     isrc: USSM10103873
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=l3LFML_pxlY
+    trackId: l3LFML_pxlY
+    apiData:
+      kind: youtube#searchResult
+      etag: muNvXvpYlmtfeNV2yR2kTpT7SmA
+      id:
+        kind: youtube#video
+        videoId: l3LFML_pxlY
+      snippet:
+        publishedAt: '2013-04-16T07:00:08Z'
+        channelId: UCcIszZPVuroWlLXu4HjZdEw
+        title: Simon &amp; Garfunkel - The Boxer (Audio)
+        description: 'The Boxer” by Simon & Garfunkel Listen to Simon & Garfunkel: https://SimonAndGarfunkel.lnk.to/listenYD Subscribe to the official ...'
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/l3LFML_pxlY/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/l3LFML_pxlY/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/l3LFML_pxlY/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/l3LFML_pxlY/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/l3LFML_pxlY/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: SimonGarfunkelVEVO
+        liveBroadcastContent: none
+        publishTime: '2013-04-16T07:00:08Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=4G-YQA_bsOU
+    trackId: 4G-YQA_bsOU
+    apiData:
+      kind: youtube#searchResult
+      etag: GkaXESy5eHp-IIxqhLIEHN2h9bE
+      id:
+        kind: youtube#video
+        videoId: 4G-YQA_bsOU
+      snippet:
+        publishedAt: '2013-04-16T07:00:16Z'
+        channelId: UCcIszZPVuroWlLXu4HjZdEw
+        title: Simon &amp; Garfunkel - Bridge Over Troubled Water (Audio)
+        description: 'Bridge Over Troubled Water” by Simon & Garfunkel Listen to Simon & Garfunkel: https://SimonAndGarfunkel.lnk.to/listenYD ...'
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/4G-YQA_bsOU/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/4G-YQA_bsOU/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/4G-YQA_bsOU/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/4G-YQA_bsOU/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/4G-YQA_bsOU/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: SimonGarfunkelVEVO
+        liveBroadcastContent: none
+        publishTime: '2013-04-16T07:00:16Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=ULIjKYa4lyI
+    trackId: ULIjKYa4lyI
+    apiData:
+      kind: youtube#searchResult
+      etag: BCfL4X0b-JPRY72bSLmV-2G1OIE
+      id:
+        kind: youtube#video
+        videoId: ULIjKYa4lyI
+      snippet:
+        publishedAt: '2010-01-11T01:31:38Z'
+        channelId: UCTlqONeatHELzw3l3DR7JjQ
+        title: Simon &amp; Garfunkel - Bridge Over Troubled Water - Madison Square Garden
+        description: ''
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/ULIjKYa4lyI/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/ULIjKYa4lyI/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/ULIjKYa4lyI/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/ULIjKYa4lyI/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/ULIjKYa4lyI/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: TheJbarreiro
+        liveBroadcastContent: none
+        publishTime: '2010-01-11T01:31:38Z'
   musicBrainzData:
     recordings:
     - id: 01323a74-0b90-42b0-8da0-ec3e628019b0

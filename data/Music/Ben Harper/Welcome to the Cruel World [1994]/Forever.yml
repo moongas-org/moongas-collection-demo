@@ -13,17 +13,17 @@ mediaFileData:
     results:
     - id: 3230e46d-4403-4799-b504-960c79675113
       recordings:
-      - "f5b81cdf-c5e1-463f-898c-c0f3c9838a2e"
+      - f5b81cdf-c5e1-463f-898c-c0f3c9838a2e
       score: 0.9835509
     - id: 219e5949-1dff-4e4d-87bb-7ba3e48fe7cf
       recordings:
-      - "7a2fb8e2-27d8-4948-a33d-11a8757be17e"
-      - "885c21f2-eb53-4d0a-bffb-d2e11aabf1ee"
-      - "f5b81cdf-c5e1-463f-898c-c0f3c9838a2e"
+      - 7a2fb8e2-27d8-4948-a33d-11a8757be17e
+      - 885c21f2-eb53-4d0a-bffb-d2e11aabf1ee
+      - f5b81cdf-c5e1-463f-898c-c0f3c9838a2e
       score: 0.9728705
     - id: c1a4a57b-0aff-4bb5-9cf9-630f954882fb
       recordings:
-      - "f5b81cdf-c5e1-463f-898c-c0f3c9838a2e"
+      - f5b81cdf-c5e1-463f-898c-c0f3c9838a2e
       score: 0.5800876
     status: ok
   path: /data/Music/Ben Harper/Welcome to the Cruel World [1994]/Forever.mp3
@@ -322,6 +322,116 @@ trackIdData:
           type: track
           uri: spotify:track:5ohW7dtKTJDs9ryLpospHq
     isrc: USVI29400013
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=3UUJvMi4OSM
+    trackId: 3UUJvMi4OSM
+    apiData:
+      kind: youtube#searchResult
+      etag: rcBKLMg1UCM_SyFxnkUXQEZmT6M
+      id:
+        kind: youtube#video
+        videoId: 3UUJvMi4OSM
+      snippet:
+        publishedAt: '2017-07-27T23:24:37Z'
+        channelId: UCQDfDVFPX4TxzD8pJXX5OpA
+        title: Forever
+        description: Provided to YouTube by Universal Music Group Forever · Ben Harper Welcome To The Cruel World ℗ 1994 Virgin Records ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/3UUJvMi4OSM/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/3UUJvMi4OSM/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/3UUJvMi4OSM/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/3UUJvMi4OSM/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/3UUJvMi4OSM/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: Ben Harper - Topic
+        liveBroadcastContent: none
+        publishTime: '2017-07-27T23:24:37Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=AioRb3zDOYk
+    trackId: AioRb3zDOYk
+    apiData:
+      kind: youtube#searchResult
+      etag: RJqi_ZYKF4SMS9H6MXkF0AIFf2A
+      id:
+        kind: youtube#video
+        videoId: AioRb3zDOYk
+      snippet:
+        publishedAt: '2017-07-26T10:53:43Z'
+        channelId: UCQDfDVFPX4TxzD8pJXX5OpA
+        title: Welcome To The Cruel World
+        description: Provided to YouTube by Universal Music Group Welcome To The Cruel World · Ben Harper Welcome To The Cruel World ℗ 1994 ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/AioRb3zDOYk/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/AioRb3zDOYk/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/AioRb3zDOYk/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/AioRb3zDOYk/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/AioRb3zDOYk/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: Ben Harper - Topic
+        liveBroadcastContent: none
+        publishTime: '2017-07-26T10:53:43Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=pHzAVDg4m1Q
+    trackId: pHzAVDg4m1Q
+    apiData:
+      kind: youtube#searchResult
+      etag: NQV_uN55XG2FnJ6B3ITm8Pto2_w
+      id:
+        kind: youtube#video
+        videoId: pHzAVDg4m1Q
+      snippet:
+        publishedAt: '2009-07-06T12:26:26Z'
+        channelId: UCMCsR--Y8rX2w3E-3Ed-mIg
+        title: Ben Harper - Forever
+        description: From the album "Welcome To The Cruel World"
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/pHzAVDg4m1Q/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/pHzAVDg4m1Q/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/pHzAVDg4m1Q/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/pHzAVDg4m1Q/sddefault.jpg
+            width: 640
+            height: 480
+        channelTitle: Julian Czech
+        liveBroadcastContent: none
+        publishTime: '2009-07-06T12:26:26Z'
   musicBrainzData:
     recordings:
     - id: f5b81cdf-c5e1-463f-898c-c0f3c9838a2e

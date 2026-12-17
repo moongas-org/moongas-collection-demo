@@ -13,12 +13,12 @@ mediaFileData:
     results:
     - id: 05f7f2a0-8928-4c46-b593-ab2f376befc1
       recordings:
-      - "1ae863ad-86e1-4bb2-9862-0799eb600a4d"
-      - "2b96cb21-6b9e-4142-9305-b5610e7bf6b5"
-      - "3636f491-b535-4a0c-a042-db63f3a7901c"
-      - "7b6e84d4-bc48-489f-a862-e7e2d9911dde"
-      - "a7111c40-cd59-48f5-94cd-faf23c5c5743"
-      - "dec80a75-1baa-448b-b544-b516213eb4a9"
+      - 1ae863ad-86e1-4bb2-9862-0799eb600a4d
+      - 2b96cb21-6b9e-4142-9305-b5610e7bf6b5
+      - 3636f491-b535-4a0c-a042-db63f3a7901c
+      - 7b6e84d4-bc48-489f-a862-e7e2d9911dde
+      - a7111c40-cd59-48f5-94cd-faf23c5c5743
+      - dec80a75-1baa-448b-b544-b516213eb4a9
       score: 0.9838805
     status: ok
   path: /data/Music/Fleetwood Mac/Rumours [1977]/03 Never Going Back Again.mp3
@@ -101,6 +101,120 @@ trackIdData:
           type: track
           uri: spotify:track:3Dvq49hpToqB9NWbj2NbC9
     isrc: USWB22600029
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=0i3ZfrVY9iU
+    trackId: 0i3ZfrVY9iU
+    apiData:
+      kind: youtube#searchResult
+      etag: S50D3JxTSiV79xiqdiG5vasJP_0
+      id:
+        kind: youtube#video
+        videoId: 0i3ZfrVY9iU
+      snippet:
+        publishedAt: '2017-03-04T05:42:20Z'
+        channelId: UCCzULu3prrEaPvM2ZtkJlYQ
+        title: Never Going Back Again (2004 Remaster)
+        description: Provided to YouTube by Rhino/Warner Records Never Going Back Again (2004 Remaster) · Fleetwood Mac Rumours ℗ 1977, ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/0i3ZfrVY9iU/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/0i3ZfrVY9iU/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/0i3ZfrVY9iU/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/0i3ZfrVY9iU/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/0i3ZfrVY9iU/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: Fleetwood Mac - Topic
+        liveBroadcastContent: none
+        publishTime: '2017-03-04T05:42:20Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=jmE3nfcluwA
+    trackId: jmE3nfcluwA
+    apiData:
+      kind: youtube#searchResult
+      etag: --HTW9mtyQdYnePsyvqDOmPKOcg
+      id:
+        kind: youtube#video
+        videoId: jmE3nfcluwA
+      snippet:
+        publishedAt: '2019-02-22T22:00:05Z'
+        channelId: UCTdyX5hhfUhEnbWRjlI22LQ
+        title: Fleetwood Mac &quot;Never Going Back Again&quot; performed by Rumours of Fleetwood Mac
+        description: '"Never Going Back Again" Fleetwood Mac performed by Rumours of Fleetwood Mac. Recorded live at The Sage, Gateshead, ...'
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/jmE3nfcluwA/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/jmE3nfcluwA/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/jmE3nfcluwA/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/jmE3nfcluwA/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/jmE3nfcluwA/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: Rumours Of Fleetwood Mac
+        liveBroadcastContent: none
+        publishTime: '2019-02-22T22:00:05Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=ursuQlY7lH4
+    trackId: ursuQlY7lH4
+    apiData:
+      kind: youtube#searchResult
+      etag: -uj2K_8Vf0e0ErsH6v1z-TpOLUU
+      id:
+        kind: youtube#video
+        videoId: ursuQlY7lH4
+      snippet:
+        publishedAt: '2023-01-19T17:30:59Z'
+        channelId: UCTdyX5hhfUhEnbWRjlI22LQ
+        title: '&quot;Never Going Back Again&quot; Fleetwood Mac performed by Rumours of Fleetwood Mac (2022)'
+        description: In 1977 Fleetwood Mac debuted their album “Rumours”. To this day it remains one of the greatest albums of all time. To celebrate ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/ursuQlY7lH4/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/ursuQlY7lH4/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/ursuQlY7lH4/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/ursuQlY7lH4/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/ursuQlY7lH4/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: Rumours Of Fleetwood Mac
+        liveBroadcastContent: none
+        publishTime: '2023-01-19T17:30:59Z'
   musicBrainzData:
     recordings:
     - id: 1ae863ad-86e1-4bb2-9862-0799eb600a4d

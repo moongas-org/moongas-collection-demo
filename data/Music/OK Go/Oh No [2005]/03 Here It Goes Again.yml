@@ -13,23 +13,23 @@ mediaFileData:
     results:
     - id: deab2f62-11cb-4a7f-a15f-b38fbd375e2c
       recordings:
-      - "385dd896-1f67-4e77-88fe-6cf7ad4b5237"
-      - "681b52a3-b0d0-420c-adb3-740a0a2c44d6"
-      - "a0ac42ef-8ceb-4a02-bc33-80062521b9f1"
-      - "acad68d6-dc06-4782-9add-9481feeac6fd"
-      - "d93c2afc-e40c-487d-8ccf-7096e3fc6f7e"
+      - 385dd896-1f67-4e77-88fe-6cf7ad4b5237
+      - 681b52a3-b0d0-420c-adb3-740a0a2c44d6
+      - a0ac42ef-8ceb-4a02-bc33-80062521b9f1
+      - acad68d6-dc06-4782-9add-9481feeac6fd
+      - d93c2afc-e40c-487d-8ccf-7096e3fc6f7e
       score: 0.9848365
     - id: 9eead30a-bd7b-47d1-91ec-f9915cdfe1b9
       recordings:
-      - "d93c2afc-e40c-487d-8ccf-7096e3fc6f7e"
+      - d93c2afc-e40c-487d-8ccf-7096e3fc6f7e
       score: 0.9784415
     - id: 2fb6462c-8f8b-49f3-b3d8-00dfb59554f4
       recordings:
-      - "2fc307b5-8551-4440-9bcb-7eb7c5e7e795"
-      - "4caba037-ab76-41c9-a563-5a6dd658a3b9"
-      - "a0ac42ef-8ceb-4a02-bc33-80062521b9f1"
-      - "acad68d6-dc06-4782-9add-9481feeac6fd"
-      - "acb7cdd5-dadc-4645-a12e-3eadb5f46907"
+      - 2fc307b5-8551-4440-9bcb-7eb7c5e7e795
+      - 4caba037-ab76-41c9-a563-5a6dd658a3b9
+      - a0ac42ef-8ceb-4a02-bc33-80062521b9f1
+      - acad68d6-dc06-4782-9add-9481feeac6fd
+      - acb7cdd5-dadc-4645-a12e-3eadb5f46907
       score: 0.9707938
     status: ok
   path: /data/Music/OK Go/Oh No [2005]/03 Here It Goes Again.mp3
@@ -112,6 +112,112 @@ trackIdData:
           type: track
           uri: spotify:track:6tJrYdgOMRBqWB2HM5eAfp
     isrc: USSUB0669002
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=dTAAsCNK7RA
+    trackId: dTAAsCNK7RA
+    apiData:
+      kind: youtube#searchResult
+      etag: K9-z7pLoUA7JxhzYuIvfi30HJUE
+      id:
+        kind: youtube#video
+        videoId: dTAAsCNK7RA
+      snippet:
+        publishedAt: '2009-02-27T04:15:26Z'
+        channelId: UCIZEXq0LJbVUw2HgJHE5RJw
+        title: OK Go - Here It Goes Again (Official Music Video)
+        description: REMASTERED IN HD! Official Music Video for Here It Goes Again performed by OK Go. Directed by OK Go and Trish Sie. Follow ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/dTAAsCNK7RA/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/dTAAsCNK7RA/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/dTAAsCNK7RA/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/dTAAsCNK7RA/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/dTAAsCNK7RA/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: OKGoVEVO
+        liveBroadcastContent: none
+        publishTime: '2009-02-27T04:15:26Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=RAU4qVUKPG8
+    trackId: RAU4qVUKPG8
+    apiData:
+      kind: youtube#searchResult
+      etag: Wd8zVTR3NkEmKIqSLL3jokwSJo0
+      id:
+        kind: youtube#video
+        videoId: RAU4qVUKPG8
+      snippet:
+        publishedAt: '2008-05-28T06:46:23Z'
+        channelId: UCA1yuyPeBtm_fy5RkDqL_YA
+        title: Ok Go-Here It Goes Again Lyric Video
+        description: Ok Go-Here It Goes Again Lyric Video.
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/RAU4qVUKPG8/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/RAU4qVUKPG8/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/RAU4qVUKPG8/hqdefault.jpg
+            width: 480
+            height: 360
+        channelTitle: SPROUT232323
+        liveBroadcastContent: none
+        publishTime: '2008-05-28T06:46:23Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=M9lZe7s_dok
+    trackId: M9lZe7s_dok
+    apiData:
+      kind: youtube#searchResult
+      etag: MIQYBRJ9WtvrOq9tPs_OLRkZ5Iw
+      id:
+        kind: youtube#video
+        videoId: M9lZe7s_dok
+      snippet:
+        publishedAt: '2012-11-18T14:23:37Z'
+        channelId: UCnWBCRrpkMDEpbKmcKGJ-qQ
+        title: OK GO - HERE IT GOES AGAIN
+        description: 'OK GO - Here it goes again Album : Oh No.'
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/M9lZe7s_dok/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/M9lZe7s_dok/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/M9lZe7s_dok/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/M9lZe7s_dok/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/M9lZe7s_dok/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: EMY NEM
+        liveBroadcastContent: none
+        publishTime: '2012-11-18T14:23:37Z'
   musicBrainzData:
     recordings:
     - id: 385dd896-1f67-4e77-88fe-6cf7ad4b5237

@@ -13,27 +13,27 @@ mediaFileData:
     results:
     - id: 91adb3f5-bf6a-4740-a33a-b526f0565c59
       recordings:
-      - "0da09d30-5249-4594-88e6-ceff426502d4"
-      - "1ce09966-e8f5-4b6f-bcc9-a5116f611649"
-      - "a57b8ad4-091a-493f-9b6e-f6c0fb64c043"
-      - "ab79ee32-8192-4f73-a328-e2f045ff6863"
+      - 0da09d30-5249-4594-88e6-ceff426502d4
+      - 1ce09966-e8f5-4b6f-bcc9-a5116f611649
+      - a57b8ad4-091a-493f-9b6e-f6c0fb64c043
+      - ab79ee32-8192-4f73-a328-e2f045ff6863
       score: 0.995418
     - id: 78fe7eec-5ad1-44b5-955a-dc40d2315a54
       recordings:
-      - "1480a688-9547-4106-b1b9-368e1a829721"
-      - "6d466b1a-9542-4a6c-9ce0-25ec31460c1d"
-      - "ab79ee32-8192-4f73-a328-e2f045ff6863"
+      - 1480a688-9547-4106-b1b9-368e1a829721
+      - 6d466b1a-9542-4a6c-9ce0-25ec31460c1d
+      - ab79ee32-8192-4f73-a328-e2f045ff6863
       score: 0.9633109
     - id: c779adad-e1cf-4b1c-a787-1071bfe72cc3
       recordings:
-      - "ab79ee32-8192-4f73-a328-e2f045ff6863"
+      - ab79ee32-8192-4f73-a328-e2f045ff6863
       score: 0.95480615
     - id: b9950873-b2c4-495e-ad06-420563452e31
       recordings:
-      - "1ce09966-e8f5-4b6f-bcc9-a5116f611649"
-      - "99ab3256-9502-4af0-860e-546320795306"
-      - "9c9b017b-9df2-484d-8bb6-42e6f826c7f8"
-      - "ab79ee32-8192-4f73-a328-e2f045ff6863"
+      - 1ce09966-e8f5-4b6f-bcc9-a5116f611649
+      - 99ab3256-9502-4af0-860e-546320795306
+      - 9c9b017b-9df2-484d-8bb6-42e6f826c7f8
+      - ab79ee32-8192-4f73-a328-e2f045ff6863
       score: 0.9539491
     status: ok
   path: /data/Music/Santana/Marathon [1979]/Aqua Marine.mp3
@@ -170,6 +170,104 @@ trackIdData:
           type: track
           uri: spotify:track:3C1AQyVE02rhMXucOXteaX
     isrc: USSM17900504
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=waxFYn5LNOU
+    trackId: waxFYn5LNOU
+    apiData:
+      kind: youtube#searchResult
+      etag: u4mS99qTA7NbSY2ZbSjDE657PyU
+      id:
+        kind: youtube#video
+        videoId: waxFYn5LNOU
+      snippet:
+        publishedAt: '2016-01-08T18:55:53Z'
+        channelId: UCX0rR7x8-nLew2t8UH-n2aw
+        title: Aqua Marine
+        description: Provided to YouTube by Columbia Aqua Marine · Santana Marathon ℗ 1979 Columbia Records, a division of Sony Music ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/waxFYn5LNOU/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/waxFYn5LNOU/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/waxFYn5LNOU/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/waxFYn5LNOU/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/waxFYn5LNOU/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: Santana - Topic
+        liveBroadcastContent: none
+        publishTime: '2016-01-08T18:55:53Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=aK0HS1dwKBk
+    trackId: aK0HS1dwKBk
+    apiData:
+      kind: youtube#searchResult
+      etag: KKSYdD6ZHSx8dQO4Qjtf_CQt0fs
+      id:
+        kind: youtube#video
+        videoId: aK0HS1dwKBk
+      snippet:
+        publishedAt: '2013-08-25T06:08:40Z'
+        channelId: UCi-bMq_DF__y4HekQ-YgIGw
+        title: Santana - Aqua Marine
+        description: Santana - Aqua Marine - Dortmund, Germany. 1980.
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/aK0HS1dwKBk/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/aK0HS1dwKBk/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/aK0HS1dwKBk/hqdefault.jpg
+            width: 480
+            height: 360
+        channelTitle: rickm1964
+        liveBroadcastContent: none
+        publishTime: '2013-08-25T06:08:40Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=bfh3p0qcSLs
+    trackId: bfh3p0qcSLs
+    apiData:
+      kind: youtube#searchResult
+      etag: 3XDxTWKmVVpQtscg_i8Djn3AFnE
+      id:
+        kind: youtube#video
+        videoId: bfh3p0qcSLs
+      snippet:
+        publishedAt: '2007-10-18T19:15:59Z'
+        channelId: UC7IhAf5moE1Qr9QNXVOyGCw
+        title: Santana - Marathon 03 Aquamarine
+        description: Santana - Marathon 03 Aquamarine.
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/bfh3p0qcSLs/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/bfh3p0qcSLs/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/bfh3p0qcSLs/hqdefault.jpg
+            width: 480
+            height: 360
+        channelTitle: mirringues
+        liveBroadcastContent: none
+        publishTime: '2007-10-18T19:15:59Z'
   musicBrainzData:
     recordings:
     - id: 0da09d30-5249-4594-88e6-ceff426502d4

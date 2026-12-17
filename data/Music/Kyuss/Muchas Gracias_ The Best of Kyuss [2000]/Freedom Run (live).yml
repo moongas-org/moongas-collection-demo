@@ -13,8 +13,8 @@ mediaFileData:
     results:
     - id: 4cb43490-6a94-43df-961d-4feb29b9f82d
       recordings:
-      - "42d55241-41af-4979-b1d2-6b40dafd5853"
-      - "9ceda52e-3ca4-43dc-88fb-484d1f4dc4ca"
+      - 42d55241-41af-4979-b1d2-6b40dafd5853
+      - 9ceda52e-3ca4-43dc-88fb-484d1f4dc4ca
       score: 0.9700686
     status: ok
   path: /data/Music/Kyuss/Muchas Gracias_ The Best of Kyuss [2000]/Freedom Run (live).mp3
@@ -97,6 +97,108 @@ trackIdData:
           type: track
           uri: spotify:track:5bBZUam1rlxYe6L1IZqFPS
     isrc: USEE10001216
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=97_pLRat02o
+    trackId: 97_pLRat02o
+    apiData:
+      kind: youtube#searchResult
+      etag: Tx2moWqe7OxyyspNEsM5yEgP8r8
+      id:
+        kind: youtube#video
+        videoId: 97_pLRat02o
+      snippet:
+        publishedAt: '2019-06-19T20:05:21Z'
+        channelId: UCnRhBqww1XYGvrOxhwsQZow
+        title: Kyuss - Freedom Run (Live)
+        description: Kyuss - Freedom Run (Live in Italy 1995)
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/97_pLRat02o/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/97_pLRat02o/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/97_pLRat02o/hqdefault.jpg
+            width: 480
+            height: 360
+        channelTitle: Declan K
+        liveBroadcastContent: none
+        publishTime: '2019-06-19T20:05:21Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=DIyxhYmlOdk
+    trackId: DIyxhYmlOdk
+    apiData:
+      kind: youtube#searchResult
+      etag: Q022WkTcZlCgADXg8bvNIgbZ-88
+      id:
+        kind: youtube#video
+        videoId: DIyxhYmlOdk
+      snippet:
+        publishedAt: '2016-04-17T13:37:57Z'
+        channelId: UCYvjoZUbqWq2n3mb7mw76OA
+        title: Kyuss - Live Pinkpop HD 2012
+        description: 'Setlist: Hurricane 0:35 One Inch Man 3:16 Gardenia 7:05 Asteroid 13:52 Supa Scoopa And Mighty Scoop 18:30 Thumb 25:14 ...'
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/DIyxhYmlOdk/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/DIyxhYmlOdk/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/DIyxhYmlOdk/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/DIyxhYmlOdk/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/DIyxhYmlOdk/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: Pidja Man
+        liveBroadcastContent: none
+        publishTime: '2016-04-17T13:37:57Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=D530tDtnM9g
+    trackId: D530tDtnM9g
+    apiData:
+      kind: youtube#searchResult
+      etag: eMjSsg8VacbaH8P7uL9g93Z0YlA
+      id:
+        kind: youtube#video
+        videoId: D530tDtnM9g
+      snippet:
+        publishedAt: '2016-04-13T16:54:32Z'
+        channelId: UCBMtjpwuS-eJuUt4kF-PYeA
+        title: Kyuss - Freedom Run (Bizarre Festival 1995)
+        description: 'Bizarre Festival, Cologne, Germany, August 19, 1995 Full Concert: https://www.youtube.com/watch?v=Gdj_-q76zNs.'
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/D530tDtnM9g/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/D530tDtnM9g/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/D530tDtnM9g/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/D530tDtnM9g/sddefault.jpg
+            width: 640
+            height: 480
+        channelTitle: 90`s Live Archive
+        liveBroadcastContent: none
+        publishTime: '2016-04-13T16:54:32Z'
   musicBrainzData:
     recordings:
     - id: 42d55241-41af-4979-b1d2-6b40dafd5853

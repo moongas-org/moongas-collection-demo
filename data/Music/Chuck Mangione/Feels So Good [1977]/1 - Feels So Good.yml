@@ -13,22 +13,22 @@ mediaFileData:
     results:
     - id: 9dcfac19-c44b-4098-b8c4-c9b798eaa99a
       recordings:
-      - "01bb5b05-4424-42b5-ab34-eec81d3e63b2"
-      - "d2391322-35c9-42c1-87c9-8c05bb3ee4d4"
+      - 01bb5b05-4424-42b5-ab34-eec81d3e63b2
+      - d2391322-35c9-42c1-87c9-8c05bb3ee4d4
       score: 0.9618275
     - id: 0b6ef93d-baed-451d-a50a-54c9fee8aeda
       recordings:
-      - "01bb5b05-4424-42b5-ab34-eec81d3e63b2"
-      - "0e776198-1af3-481a-8218-dc6d03f7b9b0"
-      - "2355258d-8c34-4265-ab37-e8555044d3cd"
-      - "c0e91be3-06b6-4b3d-b9c3-e14b5c4e6252"
-      - "d2391322-35c9-42c1-87c9-8c05bb3ee4d4"
+      - 01bb5b05-4424-42b5-ab34-eec81d3e63b2
+      - 0e776198-1af3-481a-8218-dc6d03f7b9b0
+      - 2355258d-8c34-4265-ab37-e8555044d3cd
+      - c0e91be3-06b6-4b3d-b9c3-e14b5c4e6252
+      - d2391322-35c9-42c1-87c9-8c05bb3ee4d4
       score: 0.9506857
     - id: d3553ff0-51df-4d8e-8a3d-bf0bce0b8302
       recordings:
-      - "2355258d-8c34-4265-ab37-e8555044d3cd"
-      - "bc4b73e2-19a1-48d4-a167-fb507079156d"
-      - "d2391322-35c9-42c1-87c9-8c05bb3ee4d4"
+      - 2355258d-8c34-4265-ab37-e8555044d3cd
+      - bc4b73e2-19a1-48d4-a167-fb507079156d
+      - d2391322-35c9-42c1-87c9-8c05bb3ee4d4
       score: 0.89847046
     - id: ee6a7985-8b5c-4190-8501-bce178c36e06
       recordings: []
@@ -330,6 +330,112 @@ trackIdData:
           type: track
           uri: spotify:track:6fK7yKIMmXbymQyyTw9wWA
     isrc: USAM17700535
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=2-OKy-dO48E
+    trackId: 2-OKy-dO48E
+    apiData:
+      kind: youtube#searchResult
+      etag: IuWZCvYOfFjkrumaeN4ayyvmcMk
+      id:
+        kind: youtube#video
+        videoId: 2-OKy-dO48E
+      snippet:
+        publishedAt: '2018-07-23T15:05:47Z'
+        channelId: UC5bK1enxVpPyRIw_hDFJa4w
+        title: Give It All You Got
+        description: Provided to YouTube by Universal Music Group Give It All You Got · Chuck Mangione Fun And Games ℗ 1979 UMG Recordings, ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/2-OKy-dO48E/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/2-OKy-dO48E/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/2-OKy-dO48E/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/2-OKy-dO48E/sddefault.jpg
+            width: 640
+            height: 480
+          maxres:
+            url: https://i.ytimg.com/vi/2-OKy-dO48E/maxresdefault.jpg
+            width: 1280
+            height: 720
+        channelTitle: Chuck Mangione - Topic
+        liveBroadcastContent: none
+        publishTime: '2018-07-23T15:05:47Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=uzKXQa2BYg0
+    trackId: uzKXQa2BYg0
+    apiData:
+      kind: youtube#searchResult
+      etag: WRquEgITItpALNGJVLYVkET23xg
+      id:
+        kind: youtube#video
+        videoId: uzKXQa2BYg0
+      snippet:
+        publishedAt: '2023-10-24T16:19:44Z'
+        channelId: UC-D55NGTr0VijQeZhQYp0ug
+        title: '1978 HITS ARCHIVE: Feels So Good - Chuck Mangione (stereo 45 single version--#1 A/C)'
+        description: Nearly six months on the singles charts for the most recognizable hit by flugelhornist Mangione, running more than 9½ minutes on ...
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/uzKXQa2BYg0/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/uzKXQa2BYg0/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/uzKXQa2BYg0/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/uzKXQa2BYg0/sddefault.jpg
+            width: 640
+            height: 480
+        channelTitle: AnotherProf
+        liveBroadcastContent: none
+        publishTime: '2023-10-24T16:19:44Z'
+  - streamingService: youtube
+    trackUrl: https://www.youtube.com/watch?v=colXKfrNyow
+    trackId: colXKfrNyow
+    apiData:
+      kind: youtube#searchResult
+      etag: dCqEgeLe2LYoqGu8kvCvVGoAx1o
+      id:
+        kind: youtube#video
+        videoId: colXKfrNyow
+      snippet:
+        publishedAt: '2021-08-19T12:06:36Z'
+        channelId: UCX25s_13czRugUil6SxH0ew
+        title: Feels So Good Alto Sax Sheet Music Backing Track Play Along Partitura
+        description: 'Your donation is highly appreciated. Thank You! paypal: https://www.paypal.me/musicallyyoursarnie Chuck Mangione.'
+        thumbnails:
+          default:
+            url: https://i.ytimg.com/vi/colXKfrNyow/default.jpg
+            width: 120
+            height: 90
+          medium:
+            url: https://i.ytimg.com/vi/colXKfrNyow/mqdefault.jpg
+            width: 320
+            height: 180
+          high:
+            url: https://i.ytimg.com/vi/colXKfrNyow/hqdefault.jpg
+            width: 480
+            height: 360
+          standard:
+            url: https://i.ytimg.com/vi/colXKfrNyow/sddefault.jpg
+            width: 640
+            height: 480
+        channelTitle: Music Minded, Music Hearted
+        liveBroadcastContent: none
+        publishTime: '2021-08-19T12:06:36Z'
   musicBrainzData:
     recordings:
     - id: 01bb5b05-4424-42b5-ab34-eec81d3e63b2
