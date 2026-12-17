@@ -13,7 +13,7 @@ mediaFileData:
     results:
     - id: c1e5f568-5fb5-4b8d-bc0d-45c7036b8766
       recordings:
-      - "ed716775-30fa-45ec-b7ac-cdb66f9195b6"
+      - ed716775-30fa-45ec-b7ac-cdb66f9195b6
       score: 0.99790764
     status: ok
   path: /data/Music/Errors/New Relics [2012]/07 White Infinity.mp3
@@ -37,3 +37,201 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: '2012-10-01'
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3XvSBrFFaeWAIIhUdaII7e
+    trackId: 3XvSBrFFaeWAIIhUdaII7e
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22White%20Infinity%22%20artist%3A%22Errors%22%20album%3A%22New%20Relics%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 2
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3L72kawpHGE2QnSl3a95Ya
+              href: https://api.spotify.com/v1/artists/3L72kawpHGE2QnSl3a95Ya
+              id: 3L72kawpHGE2QnSl3a95Ya
+              name: Errors
+              type: artist
+              uri: spotify:artist:3L72kawpHGE2QnSl3a95Ya
+            external_urls:
+              spotify: https://open.spotify.com/album/6B9qVcv7GE0jZcsus8yPuz
+            href: https://api.spotify.com/v1/albums/6B9qVcv7GE0jZcsus8yPuz
+            id: 6B9qVcv7GE0jZcsus8yPuz
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c0f58f4dfd4e9a1d1cf0a231
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c0f58f4dfd4e9a1d1cf0a231
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c0f58f4dfd4e9a1d1cf0a231
+            is_playable: true
+            name: New Relics
+            release_date: '2012-11-06'
+            release_date_precision: day
+            total_tracks: 8
+            available_markets:
+            - CA
+            - US
+            type: album
+            uri: spotify:album:6B9qVcv7GE0jZcsus8yPuz
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3L72kawpHGE2QnSl3a95Ya
+            href: https://api.spotify.com/v1/artists/3L72kawpHGE2QnSl3a95Ya
+            id: 3L72kawpHGE2QnSl3a95Ya
+            name: Errors
+            type: artist
+            uri: spotify:artist:3L72kawpHGE2QnSl3a95Ya
+          disc_number: 1
+          duration_ms: 262986
+          explicit: false
+          external_ids:
+            isrc: GBGDZ1200037
+          external_urls:
+            spotify: https://open.spotify.com/track/3XvSBrFFaeWAIIhUdaII7e
+          href: https://api.spotify.com/v1/tracks/3XvSBrFFaeWAIIhUdaII7e
+          id: 3XvSBrFFaeWAIIhUdaII7e
+          is_local: false
+          is_playable: true
+          name: White Infinity
+          available_markets:
+          - CA
+          - US
+          track_number: 7
+          type: track
+          uri: spotify:track:3XvSBrFFaeWAIIhUdaII7e
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3L72kawpHGE2QnSl3a95Ya
+              href: https://api.spotify.com/v1/artists/3L72kawpHGE2QnSl3a95Ya
+              id: 3L72kawpHGE2QnSl3a95Ya
+              name: Errors
+              type: artist
+              uri: spotify:artist:3L72kawpHGE2QnSl3a95Ya
+            external_urls:
+              spotify: https://open.spotify.com/album/5wFuuPuSK7JamqlTrb5HLo
+            href: https://api.spotify.com/v1/albums/5wFuuPuSK7JamqlTrb5HLo
+            id: 5wFuuPuSK7JamqlTrb5HLo
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273f256ce4b1bf1ec974847c14b
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02f256ce4b1bf1ec974847c14b
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851f256ce4b1bf1ec974847c14b
+            is_playable: true
+            name: New Relics
+            release_date: '2012-10-01'
+            release_date_precision: day
+            total_tracks: 8
+            available_markets:
+            - AG
+            - AR
+            - BB
+            - BO
+            - BR
+            - BS
+            - BZ
+            - CA
+            - CL
+            - CO
+            - CR
+            - CW
+            - DM
+            - DO
+            - EC
+            - GD
+            - GT
+            - GY
+            - HN
+            - HT
+            - JM
+            - KN
+            - LC
+            - MX
+            - NI
+            - PA
+            - PE
+            - PR
+            - PY
+            - SR
+            - SV
+            - US
+            - UY
+            - VE
+            type: album
+            uri: spotify:album:5wFuuPuSK7JamqlTrb5HLo
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3L72kawpHGE2QnSl3a95Ya
+            href: https://api.spotify.com/v1/artists/3L72kawpHGE2QnSl3a95Ya
+            id: 3L72kawpHGE2QnSl3a95Ya
+            name: Errors
+            type: artist
+            uri: spotify:artist:3L72kawpHGE2QnSl3a95Ya
+          disc_number: 1
+          duration_ms: 260986
+          explicit: false
+          external_ids:
+            isrc: GBGDZ1200037
+          external_urls:
+            spotify: https://open.spotify.com/track/76HkyGWQkHKC7SY722T9F6
+          href: https://api.spotify.com/v1/tracks/76HkyGWQkHKC7SY722T9F6
+          id: 76HkyGWQkHKC7SY722T9F6
+          is_local: false
+          is_playable: true
+          name: White Infinity
+          available_markets:
+          - AG
+          - AR
+          - BB
+          - BO
+          - BR
+          - BS
+          - BZ
+          - CA
+          - CL
+          - CO
+          - CR
+          - CW
+          - DM
+          - DO
+          - EC
+          - GD
+          - GT
+          - GY
+          - HN
+          - HT
+          - JM
+          - KN
+          - LC
+          - MX
+          - NI
+          - PA
+          - PE
+          - PR
+          - PY
+          - SR
+          - SV
+          - US
+          - UY
+          - VE
+          track_number: 7
+          type: track
+          uri: spotify:track:76HkyGWQkHKC7SY722T9F6
+    isrc:
