@@ -5,3 +5,76 @@ trackData:
   genre: Synth-pop
   title: Star (Trafalmadore Mix)
   year: 1990
+trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3vbNBUr0KyPr0xd3n9kTUt
+    trackId: 3vbNBUr0KyPr0xd3n9kTUt
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=10&query=track%3A%22Star%20%28Trafalmadore%20Mix%29%22%20artist%3A%22Erasure%22&type=track
+        limit: 10
+        next:
+        offset: 0
+        previous:
+        total: 1
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0z5DFXmhT4ZNzWElsM7V89
+              href: https://api.spotify.com/v1/artists/0z5DFXmhT4ZNzWElsM7V89
+              id: 0z5DFXmhT4ZNzWElsM7V89
+              name: Erasure
+              type: artist
+              uri: spotify:artist:0z5DFXmhT4ZNzWElsM7V89
+            external_urls:
+              spotify: https://open.spotify.com/album/5czJYXtJYAP7HxGLfbazwh
+            href: https://api.spotify.com/v1/albums/5czJYXtJYAP7HxGLfbazwh
+            id: 5czJYXtJYAP7HxGLfbazwh
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273bc81e4ec5faff514e260718f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02bc81e4ec5faff514e260718f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851bc81e4ec5faff514e260718f
+            is_playable: true
+            name: Erasure 3
+            release_date: '2001-12-03'
+            release_date_precision: day
+            total_tracks: 43
+            available_markets:
+            - US
+            type: album
+            uri: spotify:album:5czJYXtJYAP7HxGLfbazwh
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0z5DFXmhT4ZNzWElsM7V89
+            href: https://api.spotify.com/v1/artists/0z5DFXmhT4ZNzWElsM7V89
+            id: 0z5DFXmhT4ZNzWElsM7V89
+            name: Erasure
+            type: artist
+            uri: spotify:artist:0z5DFXmhT4ZNzWElsM7V89
+          disc_number: 1
+          duration_ms: 388360
+          explicit: false
+          external_ids:
+            isrc: GBAJH9900592
+          external_urls:
+            spotify: https://open.spotify.com/track/3vbNBUr0KyPr0xd3n9kTUt
+          href: https://api.spotify.com/v1/tracks/3vbNBUr0KyPr0xd3n9kTUt
+          id: 3vbNBUr0KyPr0xd3n9kTUt
+          is_local: false
+          is_playable: true
+          name: Star - Trafalmadore Mix
+          available_markets:
+          - US
+          track_number: 39
+          type: track
+          uri: spotify:track:3vbNBUr0KyPr0xd3n9kTUt
+    isrc:
