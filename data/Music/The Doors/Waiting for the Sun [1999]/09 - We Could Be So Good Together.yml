@@ -1,73 +1,140 @@
 trackData:
-  album: Waiting for the Sun
-  albumartist: The Doors
-  artist: The Doors
-  genre: Rock
   title: We Could Be So Good Together
+  artist: The Doors
+  albumartist: The Doors
+  album: Waiting for the Sun
+  genre: Classic Rock
   year: 1999
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4CIGLBUyPKZzHoYankmQzk
+    trackId: 4CIGLBUyPKZzHoYankmQzk
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSRH11702040&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2h0s3Z8g5cZ1q0c5g5c5g5
+              href: https://api.spotify.com/v1/artists/2h0s3Z8g5cZ1q0c5g5c5g5
+              id: 2h0s3Z8g5cZ1q0c5g5c5g5
+              name: The Doors
+              type: artist
+              uri: spotify:artist:2h0s3Z8g5cZ1q0c5g5c5g5
+            external_urls:
+              spotify: https://open.spotify.com/album/1y4s0JN8CQMRwPTJ64jCUp
+            href: https://api.spotify.com/v1/albums/1y4s0JN8CQMRwPTJ64jCUp
+            id: 1y4s0JN8CQMRwPTJ64jCUp
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27322dc4d39d74c4c541f495103
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0222dc4d39d74c4c541f495103
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485122dc4d39d74c4c541f495103
+            is_playable: true
+            name: Waiting for the Sun
+            release_date: '1999-07-03'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:1y4s0JN8CQMRwPTJ64jCUp
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2h0s3Z8g5cZ1q0c5g5c5g5
+            href: https://api.spotify.com/v1/artists/2h0s3Z8g5cZ1q0c5g5c5g5
+            id: 2h0s3Z8g5cZ1q0c5g5c5g5
+            name: The Doors
+            type: artist
+            uri: spotify:artist:2h0s3Z8g5cZ1q0c5g5c5g5
+          disc_number: 1
+          duration_ms: 144544
+          explicit: false
+          external_ids:
+            isrc: USRH11702040
+          external_urls:
+            spotify: https://open.spotify.com/track/4CIGLBUyPKZzHoYankmQzk
+          href: https://api.spotify.com/v1/tracks/4CIGLBUyPKZzHoYankmQzk
+          id: 4CIGLBUyPKZzHoYankmQzk
+          is_local: false
+          is_playable: true
+          name: We Could Be So Good Together
+          track_number: 9
+          type: track
+          uri: spotify:track:4CIGLBUyPKZzHoYankmQzk
   musicBrainzData:
     recordings:
     - id: f1e9ddb9-a906-41db-82fd-ec97b33df978
       title: We Could Be So Good Together
       length: 144544
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2005'
       isrcs: []
     - id: d7e2fa95-086f-4009-b420-9871f51b45db
       title: We Could Be So Good Together
       length: 142981
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2013-12-24'
       isrcs: []
     - id: 405900ca-c566-4314-810d-948bd723b966
       title: We Could Be So Good Together
       length: 142000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2024-11-22'
       isrcs: []
     - id: 4e62d887-40f6-4ad1-990c-dfb763a13743
       title: We Could Be So Good Together
       length: 143160
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1991'
       isrcs: []
     - id: 0a9bbbfb-1475-4a9a-8a54-987131b24f6a
       title: We Could Be So Good Together
       length: 141560
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2000'
       isrcs: []
     - id: a1e540c9-56ef-4a0a-a800-08a7324e2c54
       title: We Could Be So Good Together
       length: 143480
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2003'
       isrcs: []
     - id: 6052201e-2fa4-452d-9c71-4ad42cc7b878
       title: We Could Be So Good Together
       length: 129573
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1985'
       isrcs: []
     - id: 2309ec3a-b3cb-4034-a906-af8080b1ca65
       title: We Could Be So Good Together
       length: 141706
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1999'
       isrcs: []
     - id: ae8a71da-643a-4429-af0e-f1e503c31f23
       title: We Could Be So Good Together
       length: 145833
-      video:
+      video: false
       disambiguation: mono
       firstReleaseDate: '2013-06-26'
       isrcs:
@@ -76,15 +143,15 @@ trackIdData:
     - id: 17e6b7c7-a147-4d07-bf53-97fbb0f0cf6e
       title: We Could Be So Good Together
       length: 144800
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2008'
       isrcs: []
     - id: 7dbd8fe0-f4f8-4c63-9cb8-81160de6d730
       title: We Could Be So Good Together
       length: 143280
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: 1968-07
       isrcs:
       - USEE10608501
@@ -92,7 +159,7 @@ trackIdData:
     - id: 77d766f2-b29d-4d1c-9969-1d7a77b0492d
       title: We Could Be So Good Together
       length: 143760
-      video:
+      video: false
       disambiguation: 40th anniversary mix
       firstReleaseDate: '2006-11-21'
       isrcs:
@@ -100,41 +167,35 @@ trackIdData:
     - id: 1a899f5a-96fd-445d-a8b7-62fcd5ba55dd
       title: We Could Be So Good Together
       length: 145000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1968'
       isrcs: []
     - id: 2771d376-55be-4056-b98d-ec5f86aa5448
       title: We Could Be So Good Together
       length: 143626
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2000'
       isrcs: []
     - id: 6549a146-1130-426f-bf97-ce8a06ccd812
       title: We Could Be So Good Together
       length:
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1991'
       isrcs: []
     - id: e4fd04c2-04ef-4b58-8c11-1d0ddaac3193
       title: We Could Be So Good Together
       length: 143760
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate:
       isrcs: []
     - id: 1be74015-f208-4ead-ae9d-e758ea54d138
       title: We Could Be So Good Together
       length:
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2026-04-18'
       isrcs: []
-  streamingData:
-  - streamingService: spotify
-    trackUrl: https://open.spotify.com/track/4CIGLBUyPKZzHoYankmQzk
-    trackId: 4CIGLBUyPKZzHoYankmQzk
-    apiData:
-    isrc:

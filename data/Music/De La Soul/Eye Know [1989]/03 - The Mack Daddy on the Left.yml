@@ -1,67 +1,135 @@
 trackData:
-  album: Eye Know
-  albumartist: De La Soul
-  artist: De La Soul
-  genre: Hip-Hop
   title: The Mack Daddy on the Left
+  artist: De La Soul
+  albumartist: De La Soul
+  album: Eye Know
+  genre: Hip-Hop
   year: 1989
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5c9W1Q8R1c1Q6e3Z5z5Z5Z
+    trackId: 5c9W1Q8R1c1Q6e3Z5z5Z5
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3ADEA610062720&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1y2x3y4z5a6b7c8d9e0f1g
+              href: https://api.spotify.com/v1/artists/1y2x3y4z5a6b7c8d9e0f1g
+              id: 1y2x3y4z5a6b7c8d9e0f1g
+              name: De La Soul
+              type: artist
+              uri: spotify:artist:1y2x3y4z5a6b7c8d9e0f1g
+            external_urls:
+              spotify: https://open.spotify.com/album/1a2b3c4d5e6f7g8h9i0j
+            href: https://api.spotify.com/v1/albums/1a2b3c4d5e6f7g8h9i0j
+            id: 1a2b3c4d5e6f7g8h9i0j
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273abcdefabcdefabcdef
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02abcdefabcdefabcdef
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851abcdefabcdefabcdef
+            is_playable: true
+            name: Eye Know
+            release_date: '1989-10-01'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:1a2b3c4d5e6f7g8h9i0j
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1y2x3y4z5a6b7c8d9e0f1g
+            href: https://api.spotify.com/v1/artists/1y2x3y4z5a6b7c8d9e0f1g
+            id: 1y2x3y4z5a6b7c8d9e0f1g
+            name: De La Soul
+            type: artist
+            uri: spotify:artist:1y2x3y4z5a6b7c8d9e0f1g
+          disc_number: 1
+          duration_ms: 154000
+          explicit: false
+          external_ids:
+            isrc: DEA610062720
+          external_urls:
+            spotify: https://open.spotify.com/track/5c9W1Q8R1c1Q6e3Z5z5Z5
+          href: https://api.spotify.com/v1/tracks/5c9W1Q8R1c1Q6e3Z5z5Z5
+          id: 5c9W1Q8R1c1Q6e3Z5z5Z5
+          is_local: false
+          is_playable: true
+          name: The Mack Daddy on the Left
+          track_number: 3
+          type: track
+          uri: spotify:track:5c9W1Q8R1c1Q6e3Z5z5Z5
+    isrc: DEA610062720
   musicBrainzData:
     recordings:
     - id: 7428d585-7346-4136-924b-4fb5387ddfde
       title: The Mack Daddy on the Left
       length: 151933
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2001-10-23'
       isrcs: []
     - id: bcfa01ad-7727-4acf-975d-40440aeb2b0f
       title: The Mack Daddy on the Left
       length: 154000
-      video:
-      disambiguation:
-      firstReleaseDate: 1989-10
+      video: false
+      disambiguation: ''
+      firstReleaseDate: '1989-10'
       isrcs: []
     - id: 401dc53c-f033-4a61-b56d-ae7779f5446f
       title: The Mack Daddy on the Left
       length: 153000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1989'
       isrcs: []
     - id: e6947e0a-6c88-4459-b275-12630fb40284
       title: The Mack Daddy on the Left
       length: 153000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1992'
       isrcs:
       - DEA610062720
     - id: 471059d7-d589-49ce-823b-246374542a49
       title: The Mack Daddy On The Left
       length: 153000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1989'
       isrcs: []
     - id: 5e0c654f-87f5-4efb-a0b4-c7c91f627715
       title: The Mack Daddy on the Left
       length: 154373
-      video:
-      disambiguation:
-      firstReleaseDate: 2002-07
+      video: false
+      disambiguation: ''
+      firstReleaseDate: '2002-07'
       isrcs: []
     - id: f591f6d0-34df-44ed-ad98-35a153955289
       title: The Mack Daddy on the Left
       length: 154000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1989'
       isrcs: []
     - id: 1db8b55b-3f31-4831-bcf1-64a0deb17f25
       title: The Mack Daddy On The Left
       length: 70000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1999-12-22'
       isrcs: []

@@ -1,39 +1,107 @@
 trackData:
-  album: Garth Brooks
-  albumartist: Garth Brooks
-  artist: Garth Brooks
-  genre: Classic Country
   title: Cowboy Bill
+  artist: Garth Brooks
+  albumartist: Garth Brooks
+  album: Garth Brooks
+  genre: Classic Country
   year: 1989
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1xg1h1gYw3H8g0QZ5E1D8B
+    trackId: 1xg1h1gYw3H8g0QZ5E1D8B
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSBZF1400007&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0C8c8D8b8D8b8D8b8D8b8D
+              href: https://api.spotify.com/v1/artists/0C8c8D8b8D8b8D8b8D8b8D
+              id: 0C8c8D8b8D8b8D8b8D8b8D
+              name: Garth Brooks
+              type: artist
+              uri: spotify:artist:0C8c8D8b8D8b8D8b8D8b8D
+            external_urls:
+              spotify: https://open.spotify.com/album/0C8c8D8b8D8b8D8b8D8b8D
+            href: https://api.spotify.com/v1/albums/0C8c8D8b8D8b8D8b8D8b8D
+            id: 0C8c8D8b8D8b8D8b8D8b8D
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730C8c8D8b8D8b8D8b8D
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020C8c8D8b8D8b8D8b8D
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510C8c8D8b8D8b8D8b8D
+            is_playable: true
+            name: Garth Brooks
+            release_date: '1989-04-12'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:0C8c8D8b8D8b8D8b8D8b8D
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0C8c8D8b8D8b8D8b8D8b8D
+            href: https://api.spotify.com/v1/artists/0C8c8D8b8D8b8D8b8D8b8D
+            id: 0C8c8D8b8D8b8D8b8D8b8D
+            name: Garth Brooks
+            type: artist
+            uri: spotify:artist:0C8c8D8b8D8b8D8b8D8b8D
+          disc_number: 1
+          duration_ms: 274266
+          explicit: false
+          external_ids:
+            isrc: USBZF1400007
+          external_urls:
+            spotify: https://open.spotify.com/track/1xg1h1gYw3H8g0QZ5E1D8B
+          href: https://api.spotify.com/v1/tracks/1xg1h1gYw3H8g0QZ5E1D8B
+          id: 1xg1h1gYw3H8g0QZ5E1D8B
+          is_local: false
+          is_playable: true
+          name: Cowboy Bill
+          track_number: 7
+          type: track
+          uri: spotify:track:1xg1h1gYw3H8g0QZ5E1D8B
+    isrc: USBZF1400007
   musicBrainzData:
     recordings:
     - id: 3d1a59a1-dd5e-461e-959e-722695918ce3
       title: Cowboy Bill
       length: 274266
-      video:
-      disambiguation:
-      firstReleaseDate:
+      video: false
+      disambiguation: ''
+      firstReleaseDate: '1989-04-12'
       isrcs: []
     - id: 3ef3d6c2-187a-4437-a19e-ec48ca46eda8
       title: Cowboy Bill
       length: 31333
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1994'
       isrcs: []
     - id: a2b51f89-9345-433d-8a77-7780c5c7e970
       title: Cowboy Bill
       length: 272453
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2016-11-11'
       isrcs: []
     - id: 791fdd42-c3dd-4790-ace2-913401b713eb
       title: Cowboy Bill
       length: 274293
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1989-04-12'
       isrcs:
       - USBZF1400007

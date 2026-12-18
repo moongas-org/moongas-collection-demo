@@ -2,7 +2,7 @@ trackData:
   album: Afro American Latin
   albumartist: Mongo Santamaría
   artist: Mongo Santamaría
-  genre: Latin Jazz
+  genre: Latin
   title: Mama Papa Tu
   year: 2000
 trackIdData:
@@ -27,4 +27,66 @@ trackIdData:
     trackUrl: https://open.spotify.com/track/7aVMZsBS8DYOo1qPrGOn1c
     trackId: 7aVMZsBS8DYOo1qPrGOn1c
     apiData:
-    isrc:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM10027740&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3z4C9W1Z2n8B5G3U3u7Q1y
+              href: https://api.spotify.com/v1/artists/3z4C9W1Z2n8B5G3U3u7Q1y
+              id: 3z4C9W1Z2n8B5G3U3u7Q1y
+              name: Mongo Santamaría
+              type: artist
+              uri: spotify:artist:3z4C9W1Z2n8B5G3U3u7Q1y
+            external_urls:
+              spotify: https://open.spotify.com/album/6z4C9W1Z2n8B5G3U3u7Q1y
+            href: https://api.spotify.com/v1/albums/6z4C9W1Z2n8B5G3U3u7Q1y
+            id: 6z4C9W1Z2n8B5G3U3u7Q1y
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733d4c9b1e4c9b1e4c9b1e4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023d4c9b1e4c9b1e4c9b1e4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513d4c9b1e4c9b1e4c9b1e4
+            is_playable: true
+            name: Afro American Latin
+            release_date: '2000-01-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:6z4C9W1Z2n8B5G3U3u7Q1y
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3z4C9W1Z2n8B5G3U3u7Q1y
+            href: https://api.spotify.com/v1/artists/3z4C9W1Z2n8B5G3U3u7Q1y
+            id: 3z4C9W1Z2n8B5G3U3u7Q1y
+            name: Mongo Santamaría
+            type: artist
+            uri: spotify:artist:3z4C9W1Z2n8B5G3U3u7Q1y
+          disc_number: 1
+          duration_ms: 217600
+          explicit: false
+          external_ids:
+            isrc: USSM10027740
+          external_urls:
+            spotify: https://open.spotify.com/track/7aVMZsBS8DYOo1qPrGOn1c
+          href: https://api.spotify.com/v1/tracks/7aVMZsBS8DYOo1qPrGOn1c
+          id: 7aVMZsBS8DYOo1qPrGOn1c
+          is_local: false
+          is_playable: true
+          name: Mama Papa Tu
+          track_number: 8
+          type: track
+          uri: spotify:track:7aVMZsBS8DYOo1qPrGOn1c
+    isrc: USSM10027740

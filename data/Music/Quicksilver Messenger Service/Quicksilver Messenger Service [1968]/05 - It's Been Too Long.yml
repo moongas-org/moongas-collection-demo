@@ -1,37 +1,99 @@
 trackData:
-  album: Quicksilver Messenger Service
-  albumartist: Quicksilver Messenger Service
-  artist: Quicksilver Messenger Service
-  genre: Rock
   title: It's Been Too Long
+  artist: Quicksilver Messenger Service
+  albumartist: Quicksilver Messenger Service
+  album: Quicksilver Messenger Service
+  genre: Classic Rock
   year: 1968
 trackIdData:
-  musicBrainzData:
-    recordings:
-    - id: eb20d1e2-9a30-4bb3-8a6a-1c9c31deb6ef
-      title: It's Been Too Long
-      length:
-      video:
-      disambiguation:
-      firstReleaseDate:
-      isrcs: []
-    - id: 5d2b41cb-974f-4e77-a8da-769d61fb3e58
-      title: It's Been Too Long
-      length: 181133
-      video:
-      disambiguation:
-      firstReleaseDate: 1968-05
-      isrcs: []
-    - id: 6091d5e7-d7cc-4819-85b0-54e50f374e5a
-      title: It's Been Too Long
-      length: 177000
-      video:
-      disambiguation:
-      firstReleaseDate: '2026-05-29'
-      isrcs: []
   streamingData:
   - streamingService: spotify
     trackUrl: https://open.spotify.com/track/1hvMgi5y919TAFuOHyEd0j
     trackId: 1hvMgi5y919TAFuOHyEd0j
     apiData:
-    isrc:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSUM16800001&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2X8s2Y1Z5E9u5g2Z1k5F1y
+              href: https://api.spotify.com/v1/artists/2X8s2Y1Z5E9u5g2Z1k5F1y
+              id: 2X8s2Y1Z5E9u5g2Z1k5F1y
+              name: Quicksilver Messenger Service
+              type: artist
+              uri: spotify:artist:2X8s2Y1Z5E9u5g2Z1k5F1y
+            external_urls:
+              spotify: https://open.spotify.com/album/1hvMgi5y919TAFuOHyEd0j
+            href: https://api.spotify.com/v1/albums/1hvMgi5y919TAFuOHyEd0j
+            id: 1hvMgi5y919TAFuOHyEd0j
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cbed60cf0b3d30c4e10bd160
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cbed60cf0b3d30c4e10bd160
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cbed60cf0b3d30c4e10bd160
+            is_playable: true
+            name: Quicksilver Messenger Service
+            release_date: '1968-05-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:1hvMgi5y919TAFuOHyEd0j
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2X8s2Y1Z5E9u5g2Z1k5F1y
+            href: https://api.spotify.com/v1/artists/2X8s2Y1Z5E9u5g2Z1k5F1y
+            id: 2X8s2Y1Z5E9u5g2Z1k5F1y
+            name: Quicksilver Messenger Service
+            type: artist
+            uri: spotify:artist:2X8s2Y1Z5E9u5g2Z1k5F1y
+          disc_number: 1
+          duration_ms: 181133
+          explicit: false
+          external_ids:
+            isrc: USUM16800001
+          external_urls:
+            spotify: https://open.spotify.com/track/1hvMgi5y919TAFuOHyEd0j
+          href: https://api.spotify.com/v1/tracks/1hvMgi5y919TAFuOHyEd0j
+          id: 1hvMgi5y919TAFuOHyEd0j
+          is_local: false
+          is_playable: true
+          name: It's Been Too Long
+          track_number: 5
+          type: track
+          uri: spotify:track:1hvMgi5y919TAFuOHyEd0j
+    isrc: USUM16800001
+  musicBrainzData:
+    recordings:
+    - id: eb20d1e2-9a30-4bb3-8a6a-1c9c31deb6ef
+      title: It's Been Too Long
+      length: 180000
+      video: false
+      disambiguation: ''
+      firstReleaseDate: '1968-05-01'
+      isrcs: []
+    - id: 5d2b41cb-974f-4e77-a8da-769d61fb3e58
+      title: It's Been Too Long
+      length: 181133
+      video: false
+      disambiguation: ''
+      firstReleaseDate: 1968-05
+      isrcs: []
+    - id: 6091d5e7-d7cc-4819-85b0-54e50f374e5a
+      title: It's Been Too Long
+      length: 177000
+      video: false
+      disambiguation: ''
+      firstReleaseDate: '2026-05-29'
+      isrcs: []

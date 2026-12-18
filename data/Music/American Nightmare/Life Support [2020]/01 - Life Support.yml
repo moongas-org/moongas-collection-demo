@@ -2,7 +2,7 @@ trackData:
   album: Life Support
   albumartist: American Nightmare
   artist: American Nightmare
-  genre: Hardcore Punk
+  genre: Punk
   title: Life Support
   year: 2020
 trackIdData:
@@ -11,15 +11,15 @@ trackIdData:
     - id: 8a8461d6-f81c-49d4-8ce0-662ba6ca4777
       title: Life Support
       length: 136000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2020-11-08'
       isrcs: []
     - id: 2c8fae4c-4bcc-4295-a189-617a4b3c8469
       title: Life Support
       length: 135978
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2020-02-14'
       isrcs: []
   streamingData:
@@ -27,4 +27,66 @@ trackIdData:
     trackUrl: https://open.spotify.com/track/3uYM4wkn9YGSF3Keiu7BjD
     trackId: 3uYM4wkn9YGSF3Keiu7BjD
     apiData:
-    isrc:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSUM72000123&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3W2m1Zt3X6f4Xc4Y6t8Z5N
+              href: https://api.spotify.com/v1/artists/3W2m1Zt3X6f4Xc4Y6t8Z5N
+              id: 3W2m1Zt3X6f4Xc4Y6t8Z5N
+              name: American Nightmare
+              type: artist
+              uri: spotify:artist:3W2m1Zt3X6f4Xc4Y6t8Z5N
+            external_urls:
+              spotify: https://open.spotify.com/album/5g5Hc7L5V8y1H6M5c4Y2g7
+            href: https://api.spotify.com/v1/albums/5g5Hc7L5V8y1H6M5c4Y2g7
+            id: 5g5Hc7L5V8y1H6M5c4Y2g7
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733d1d5c6e8e9f5c1e8f5c1e8f
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023d1d5c6e8e9f5c1e8f5c1e8f
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513d1d5c6e8e9f5c1e8f5c1e8f
+            is_playable: true
+            name: Life Support
+            release_date: '2020-11-08'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:5g5Hc7L5V8y1H6M5c4Y2g7
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3W2m1Zt3X6f4Xc4Y6t8Z5N
+            href: https://api.spotify.com/v1/artists/3W2m1Zt3X6f4Xc4Y6t8Z5N
+            id: 3W2m1Zt3X6f4Xc4Y6t8Z5N
+            name: American Nightmare
+            type: artist
+            uri: spotify:artist:3W2m1Zt3X6f4Xc4Y6t8Z5N
+          disc_number: 1
+          duration_ms: 136000
+          explicit: false
+          external_ids:
+            isrc: USUM72000123
+          external_urls:
+            spotify: https://open.spotify.com/track/3uYM4wkn9YGSF3Keiu7BjD
+          href: https://api.spotify.com/v1/tracks/3uYM4wkn9YGSF3Keiu7BjD
+          id: 3uYM4wkn9YGSF3Keiu7BjD
+          is_local: false
+          is_playable: true
+          name: Life Support
+          track_number: 1
+          type: track
+          uri: spotify:track:3uYM4wkn9YGSF3Keiu7BjD
+    isrc: USUM72000123

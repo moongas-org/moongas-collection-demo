@@ -28,6 +28,74 @@ mediaFileData:
   duration: 28.8391875
   modTime: 2025-01-11 00:41:00.563194+00:00
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/QMUU81911575
+    trackId: "QMUU81911575"
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AQMUU81911575&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3c8t6g2qBq2t4z6Z4pYg7F
+              href: https://api.spotify.com/v1/artists/3c8t6g2qBq2t4z6Z4pYg7F
+              id: 3c8t6g2qBq2t4z6Z4pYg7F
+              name: Billy Strings
+              type: artist
+              uri: spotify:artist:3c8t6g2qBq2t4z6Z4pYg7F
+            external_urls:
+              spotify: https://open.spotify.com/album/3c8t6g2qBq2t4z6Z4pYg7F
+            href: https://api.spotify.com/v1/albums/3c8t6g2qBq2t4z6Z4pYg7F
+            id: 3c8t6g2qBq2t4z6Z4pYg7F
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733c8t6g2qBq2t4z6Z4pYg7F
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023c8t6g2qBq2t4z6Z4pYg7F
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513c8t6g2qBq2t4z6Z4pYg7F
+            is_playable: true
+            name: Home
+            release_date: '2019-09-27'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: spotify:album:3c8t6g2qBq2t4z6Z4pYg7F
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3c8t6g2qBq2t4z6Z4pYg7F
+            href: https://api.spotify.com/v1/artists/3c8t6g2qBq2t4z6Z4pYg7F
+            id: 3c8t6g2qBq2t4z6Z4pYg7F
+            name: Billy Strings
+            type: artist
+            uri: spotify:artist:3c8t6g2qBq2t4z6Z4pYg7F
+          disc_number: 1
+          duration_ms: 28840
+          explicit: false
+          external_ids:
+            isrc: QMUU81911575
+          external_urls:
+            spotify: https://open.spotify.com/track/QMUU81911575
+          href: https://api.spotify.com/v1/tracks/QMUU81911575
+          id: QMUU81911575
+          is_local: false
+          is_playable: true
+          name: [Hidden Track]
+          track_number: 15
+          type: track
+          uri: spotify:track:QMUU81911575
+    isrc: QMUU81911575
   musicBrainzData:
     recordings:
     - id: 7931c56f-88f0-4e10-bb46-07916d36df17

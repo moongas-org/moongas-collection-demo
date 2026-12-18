@@ -2,7 +2,7 @@ trackData:
   album: Cuts for Luck and Scars for Freedom
   albumartist: Mystic
   artist: Mystic
-  genre: Hip Hop
+  genre: Hip-Hop
   title: The Life
   year: 2001
 trackIdData:
@@ -11,16 +11,16 @@ trackIdData:
     - id: 99a501a1-fe05-4047-8c42-ec9d0005e71a
       title: The Life
       length: 213333
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2001-08-21'
       isrcs:
       - USLIC0601320
     - id: 8f10b116-171f-4463-95b2-452dfb7996e1
       title: The Life
       length: 220293
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2001-06-19'
       isrcs: []
   streamingData:
@@ -28,4 +28,66 @@ trackIdData:
     trackUrl: https://open.spotify.com/track/7m8953z6jic9AxnJqGF4AK
     trackId: 7m8953z6jic9AxnJqGF4AK
     apiData:
-    isrc:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSLIC0601320&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0xJc5nGqDkW5Fq0v3g1G2A
+              href: https://api.spotify.com/v1/artists/0xJc5nGqDkW5Fq0v3g1G2A
+              id: 0xJc5nGqDkW5Fq0v3g1G2A
+              name: Mystic
+              type: artist
+              uri: spotify:artist:0xJc5nGqDkW5Fq0v3g1G2A
+            external_urls:
+              spotify: https://open.spotify.com/album/1Kx2H5g7Qy8g1xK6J8Y8g6
+            href: https://api.spotify.com/v1/albums/1Kx2H5g7Qy8g1xK6J8Y8g6
+            id: 1Kx2H5g7Qy8g1xK6J8Y8g6
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273e4c5d6e1c2c5e1e4e4e4e4e
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02e4c5d6e1c2c5e1e4e4e4e4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851e4c5d6e1c2c5e1e4e4e4e4
+            is_playable: true
+            name: Cuts for Luck and Scars for Freedom
+            release_date: '2001-08-21'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:1Kx2H5g7Qy8g1xK6J8Y8g6
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0xJc5nGqDkW5Fq0v3g1G2A
+            href: https://api.spotify.com/v1/artists/0xJc5nGqDkW5Fq0v3g1G2A
+            id: 0xJc5nGqDkW5Fq0v3g1G2A
+            name: Mystic
+            type: artist
+            uri: spotify:artist:0xJc5nGqDkW5Fq0v3g1G2A
+          disc_number: 1
+          duration_ms: 213333
+          explicit: false
+          external_ids:
+            isrc: USLIC0601320
+          external_urls:
+            spotify: https://open.spotify.com/track/7m8953z6jic9AxnJqGF4AK
+          href: https://api.spotify.com/v1/tracks/7m8953z6jic9AxnJqGF4AK
+          id: 7m8953z6jic9AxnJqGF4AK
+          is_local: false
+          is_playable: true
+          name: The Life
+          track_number: 5
+          type: track
+          uri: spotify:track:7m8953z6jic9AxnJqGF4AK
+    isrc: USLIC0601320

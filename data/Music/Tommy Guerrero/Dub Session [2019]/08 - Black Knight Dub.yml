@@ -27,6 +27,74 @@ mediaFileData:
   duration: 219.72
   modTime: 2024-11-08 19:45:13.811337+00:00
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5H1r8s1Y9J9Y6b6G7c3J4Z
+    trackId: 5H1r8s1Y9J9Y6b6G7c3J4Z
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUS4M31908935&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1gG8z1k2g9G0y9J9g9G0g0
+              href: https://api.spotify.com/v1/artists/1gG8z1k2g9G0y9J9g9G0g0
+              id: 1gG8z1k2g9G0y9J9g9G0g0
+              name: Tommy Guerrero
+              type: artist
+              uri: spotify:artist:1gG8z1k2g9G0y9J9g9G0g0
+            external_urls:
+              spotify: https://open.spotify.com/album/1gG8z1k2g9G0y9J9g9G0g0
+            href: https://api.spotify.com/v1/albums/1gG8z1k2g9G0y9J9g9G0g0
+            id: 1gG8z1k2g9G0y9J9g9G0g0
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27322dc4d39d74c4c541f495103
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0222dc4d39d74c4c541f495103
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485122dc4d39d74c4c541f495103
+            is_playable: true
+            name: Dub Session
+            release_date: '2019-05-08'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:1gG8z1k2g9G0y9J9g9G0g0
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1gG8z1k2g9G0y9J9g9G0g0
+            href: https://api.spotify.com/v1/artists/1gG8z1k2g9G0y9J9g9G0g0
+            id: 1gG8z1k2g9G0y9J9g9G0g0
+            name: Tommy Guerrero
+            type: artist
+            uri: spotify:artist:1gG8z1k2g9G0y9J9g9G0g0
+          disc_number: 1
+          duration_ms: 219000
+          explicit: false
+          external_ids:
+            isrc: US4M31908935
+          external_urls:
+            spotify: https://open.spotify.com/track/5H1r8s1Y9J9Y6b6G7c3J4Z
+          href: https://api.spotify.com/v1/tracks/5H1r8s1Y9J9Y6b6G7c3J4Z
+          id: 5H1r8s1Y9J9Y6b6G7c3J4Z
+          is_local: false
+          is_playable: true
+          name: Black Knight Dub
+          track_number: 8
+          type: track
+          uri: spotify:track:5H1r8s1Y9J9Y6b6G7c3J4Z
+    isrc: US4M31908935
   musicBrainzData:
     recordings:
     - id: 9bbc67d2-5f6e-4d19-aa21-3e9b44eb9459

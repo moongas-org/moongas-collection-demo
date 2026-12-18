@@ -1,39 +1,107 @@
 trackData:
-  album: Garth Brooks
-  albumartist: Garth Brooks
-  artist: Garth Brooks
-  genre: Classic Country
   title: Nobody Gets Off in This Town
+  artist: Garth Brooks
+  albumartist: Garth Brooks
+  album: Garth Brooks
+  genre: Classic Country
   year: 1989
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3g5u5Yz8r3Z8g3h5H8g3h5
+    trackId: 3g5u5Yz8r3Z8g3h5H8g3h5
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSBZF1400008&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/6K1m4d4g4g4g4g4g4g4g4
+              href: https://api.spotify.com/v1/artists/6K1m4d4g4g4g4g4g4g4g4
+              id: 6K1m4d4g4g4g4g4g4g4g4
+              name: Garth Brooks
+              type: artist
+              uri: spotify:artist:6K1m4d4g4g4g4g4g4g4g4
+            external_urls:
+              spotify: https://open.spotify.com/album/6K1m4d4g4g4g4g4g4g4g4
+            href: https://api.spotify.com/v1/albums/6K1m4d4g4g4g4g4g4g4g4
+            id: 6K1m4d4g4g4g4g4g4g4g4
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736K1m4d4g4g4g4g4g4g4g4
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026K1m4d4g4g4g4g4g4g4
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516K1m4d4g4g4g4g4g4g4
+            is_playable: true
+            name: Garth Brooks
+            release_date: '1989-04-12'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:6K1m4d4g4g4g4g4g4g4g4
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/6K1m4d4g4g4g4g4g4g4g4
+            href: https://api.spotify.com/v1/artists/6K1m4d4g4g4g4g4g4g4g4
+            id: 6K1m4d4g4g4g4g4g4g4g4
+            name: Garth Brooks
+            type: artist
+            uri: spotify:artist:6K1m4d4g4g4g4g4g4g4g4
+          disc_number: 1
+          duration_ms: 139200
+          explicit: false
+          external_ids:
+            isrc: USBZF1400008
+          external_urls:
+            spotify: https://open.spotify.com/track/3g5u5Yz8r3Z8g3h5H8g3h5
+          href: https://api.spotify.com/v1/tracks/3g5u5Yz8r3Z8g3h5H8g3h5
+          id: 3g5u5Yz8r3Z8g3h5H8g3h5
+          is_local: false
+          is_playable: true
+          name: Nobody Gets Off in This Town
+          track_number: 8
+          type: track
+          uri: spotify:track:3g5u5Yz8r3Z8g3h5H8g3h5
+    isrc: USBZF1400008
   musicBrainzData:
     recordings:
     - id: 8ee3e13e-d725-4c91-9dfe-90a5158b0121
       title: Nobody Gets Off in This Town
       length: 139200
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1989-04-12'
       isrcs:
       - USBZF1400008
     - id: 4594547b-2092-491d-b2ca-3f407199886a
       title: Nobody Gets Off in This Town
       length: 175000
-      video:
-      disambiguation:
-      firstReleaseDate:
+      video: false
+      disambiguation: ''
+      firstReleaseDate: ''
       isrcs: []
     - id: af7969c4-3145-4e6a-bc3b-e05bf98485cf
       title: Nobody Gets Off In This Town
       length: 138933
-      video:
-      disambiguation:
-      firstReleaseDate:
+      video: false
+      disambiguation: ''
+      firstReleaseDate: ''
       isrcs: []
     - id: c62a4980-62b3-44dc-8753-926aae2f188d
       title: Nobody Gets Off in This Town
       length: 32853
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1994'
       isrcs: []

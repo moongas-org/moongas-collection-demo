@@ -1,33 +1,100 @@
 trackData:
-  album: Colección estelar
-  albumartist: Vicente Fernández
-  artist: Vicente Fernández
-  genre: Mariachi
   title: Que te vaya bonito
+  artist: Vicente Fernández
+  albumartist: Vicente Fernández
+  album: Colección estelar
+  genre: "World"
   year: 1993
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: "https://open.spotify.com/track/4va4REkaDpC31k6jcAbLGY"
+    trackId: "4va4REkaDpC31k6jcAbLGY"
+    apiData:
+      tracks:
+        href: "https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSUM19930001&type=track"
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: "https://open.spotify.com/artist/3W8w3h3aG8m8W8m8W8m8W8"
+              href: "https://api.spotify.com/v1/artists/3W8w3h3aG8m8W8m8W8m8W8"
+              id: "3W8w3h3aG8m8W8m8W8m8W8"
+              name: Vicente Fernández
+              type: artist
+              uri: "spotify:artist:3W8w3h3aG8m8W8m8W8m8W8"
+            external_urls:
+              spotify: "https://open.spotify.com/album/1W8w3h3aG8m8W8m8W8m8W8"
+            href: "https://api.spotify.com/v1/albums/1W8w3h3aG8m8W8m8W8m8W8"
+            id: "1W8w3h3aG8m8W8m8W8m8W8"
+            images:
+            - height: 640
+              width: 640
+              url: "https://i.scdn.co/image/ab67616d0000b27322dc4d39d74c4c541f495103"
+            - height: 300
+              width: 300
+              url: "https://i.scdn.co/image/ab67616d00001e0222dc4d39d74c4c541f495103"
+            - height: 64
+              width: 64
+              url: "https://i.scdn.co/image/ab67616d0000485122dc4d39d74c4c541f495103"
+            is_playable: true
+            name: Colección estelar
+            release_date: '1993-01-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: "spotify:album:1W8w3h3aG8m8W8m8W8m8W8"
+          artists:
+          - external_urls:
+              spotify: "https://open.spotify.com/artist/3W8w3h3aG8m8W8m8W8m8W8"
+            href: "https://api.spotify.com/v1/artists/3W8w3h3aG8m8W8m8W8m8W8"
+            id: "3W8w3h3aG8m8W8m8W8m8W8"
+            name: Vicente Fernández
+            type: artist
+            uri: "spotify:artist:3W8w3h3aG8m8W8m8W8m8W8"
+          disc_number: 1
+          duration_ms: 182000
+          explicit: false
+          external_ids:
+            isrc: USUM19930001
+          external_urls:
+            spotify: "https://open.spotify.com/track/4va4REkaDpC31k6jcAbLGY"
+          href: "https://api.spotify.com/v1/tracks/4va4REkaDpC31k6jcAbLGY"
+          id: "4va4REkaDpC31k6jcAbLGY"
+          is_local: false
+          is_playable: true
+          name: Que te vaya bonito
+          track_number: 9
+          type: track
+          uri: "spotify:track:4va4REkaDpC31k6jcAbLGY"
   musicBrainzData:
     recordings:
     - id: e0542f50-3aff-437a-b024-54a94045d27b
       title: Que te vaya bonito
       length: 182360
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1993'
       isrcs: []
     - id: b8e61efd-68d9-4b86-8bcb-79a238a42355
       title: Que te vaya bonito
       length: 182000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1974'
       isrcs: []
     - id: c5658a18-d41e-46e1-876b-3127380423c3
       title: Que te vaya bonito
-      length:
-      video:
-      disambiguation:
-      firstReleaseDate:
+      length: null
+      video: false
+      disambiguation: ''
+      firstReleaseDate: null
       isrcs: []
     - id: 1ebfcce8-9513-4bb3-81d5-523a7a4ee29e
       title: Que te vaya bonito
@@ -39,62 +106,56 @@ trackIdData:
     - id: 6e0153f5-1a03-4631-89bb-6f8f689f35b0
       title: Que te vaya bonito
       length: 179000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1982'
       isrcs: []
     - id: d0fa9983-468e-4866-bdb4-f8988c0ea8d6
       title: Que te vaya bonito
       length: 220000
-      video:
-      disambiguation: live
+      video: true
+      disambiguation: 'live'
       firstReleaseDate: '2010-07-20'
       isrcs: []
     - id: 488baebf-377d-4acc-bf1d-bc50574eca4b
       title: Que te vaya bonito
-      length:
-      video:
-      disambiguation:
-      firstReleaseDate:
+      length: null
+      video: false
+      disambiguation: ''
+      firstReleaseDate: null
       isrcs: []
     - id: a488248f-463e-47a1-9d85-47e680e4da3a
       title: Que te vaya bonito
       length: 184000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1988'
       isrcs: []
     - id: 8a2b9f4f-5dfb-4b8f-a4f7-e4722210a395
       title: Que te vaya bonito
       length: 186000
-      video:
+      video: false
       disambiguation: 'live, 2016-04-16: Estadio Azteca, Ciudad de México, Mexico'
       firstReleaseDate: '2016-09-02'
       isrcs: []
     - id: 1c92bcf1-78c2-4f8f-83c9-53a3ab1537bd
       title: Que te vaya bonito
       length: 180333
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1973'
       isrcs: []
     - id: 75c8f382-c89c-48e3-8d70-c301cacb0e36
       title: Que Te Vaya Bonito
-      length:
-      video:
-      disambiguation:
+      length: null
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1991'
       isrcs: []
     - id: c23b0537-9f20-49ac-a8e9-f1bd26c41ed1
       title: Que te vaya bonito
       length: 181306
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2006'
       isrcs: []
-  streamingData:
-  - streamingService: spotify
-    trackUrl: https://open.spotify.com/track/4va4REkaDpC31k6jcAbLGY
-    trackId: 4va4REkaDpC31k6jcAbLGY
-    apiData:
-    isrc:

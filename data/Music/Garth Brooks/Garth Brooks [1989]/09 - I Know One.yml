@@ -1,32 +1,100 @@
 trackData:
-  album: Garth Brooks
-  albumartist: Garth Brooks
-  artist: Garth Brooks
-  genre: Classic Country
   title: I Know One
+  artist: Garth Brooks
+  albumartist: Garth Brooks
+  album: Garth Brooks
+  genre: Classic Country
   year: 1989
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3q8v4W0q9F5q8h4g5g5g5g
+    trackId: 3q8v4W0q9F5q8h4g5g5g5g
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSBZF1400009&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0C8m7Y1j8W1Y1Y1Y1Y1Y1Y
+              href: https://api.spotify.com/v1/artists/0C8m7Y1j8W1Y1Y1Y1Y1Y1Y
+              id: 0C8m7Y1j8W1Y1Y1Y1Y1Y1Y
+              name: Garth Brooks
+              type: artist
+              uri: spotify:artist:0C8m7Y1j8W1Y1Y1Y1Y1Y1Y
+            external_urls:
+              spotify: https://open.spotify.com/album/0C8m7Y1j8W1Y1Y1Y1Y1Y1Y
+            href: https://api.spotify.com/v1/albums/0C8m7Y1j8W1Y1Y1Y1Y1Y1Y
+            id: 0C8m7Y1j8W1Y1Y1Y1Y1Y1Y
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730C8m7Y1j8W1Y1Y1Y1Y1Y1Y
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020C8m7Y1j8W1Y1Y1Y1Y1Y1Y
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510C8m7Y1j8W1Y1Y1Y1Y1Y1Y
+            is_playable: true
+            name: Garth Brooks
+            release_date: '1989-04-12'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:0C8m7Y1j8W1Y1Y1Y1Y1Y1Y
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0C8m7Y1j8W1Y1Y1Y1Y1Y1Y
+            href: https://api.spotify.com/v1/artists/0C8m7Y1j8W1Y1Y1Y1Y1Y1Y
+            id: 0C8m7Y1j8W1Y1Y1Y1Y1Y1Y
+            name: Garth Brooks
+            type: artist
+            uri: spotify:artist:0C8m7Y1j8W1Y1Y1Y1Y1Y1Y
+          disc_number: 1
+          duration_ms: 174733
+          explicit: false
+          external_ids:
+            isrc: USBZF1400009
+          external_urls:
+            spotify: https://open.spotify.com/track/3q8v4W0q9F5q8h4g5g5g5g
+          href: https://api.spotify.com/v1/tracks/3q8v4W0q9F5q8h4g5g5g5g
+          id: 3q8v4W0q9F5q8h4g5g5g5g
+          is_local: false
+          is_playable: true
+          name: I Know One
+          track_number: 9
+          type: track
+          uri: spotify:track:3q8v4W0q9F5q8h4g5g5g5g
+    isrc: USBZF1400009
   musicBrainzData:
     recordings:
     - id: 50b2b49b-9cf8-4162-bc16-616133191743
       title: I Know One
       length: 31880
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1994'
       isrcs: []
     - id: 24e2e459-20e4-4b0d-8537-6c01c5efc9c0
       title: I Know One
       length: 174733
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1989-04-12'
       isrcs:
       - USBZF1400009
     - id: 721a89cd-d93e-4c2c-9324-25de3ba2be5e
       title: I Know One
       length: 175026
-      video:
-      disambiguation:
-      firstReleaseDate:
+      video: false
+      disambiguation: ''
+      firstReleaseDate: ''
       isrcs: []

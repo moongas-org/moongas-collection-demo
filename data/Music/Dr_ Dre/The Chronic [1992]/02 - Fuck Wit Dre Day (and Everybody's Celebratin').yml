@@ -2,7 +2,7 @@ trackData:
   album: The Chronic
   albumartist: Dr. Dre
   artist: Dr. Dre
-  genre: Hip Hop
+  genre: Hip-Hop
   title: Fuck Wit Dre Day (and Everybody’s Celebratin’)
   year: 1992
 trackIdData:
@@ -11,7 +11,7 @@ trackIdData:
     - id: de0e7296-c7e5-465d-a692-7cfa0bab3f6d
       title: Fuck Wit Dre Day (and Everybody’s Celebratin’)
       length: 386400
-      video:
+      video: false
       disambiguation: part of “3 ’n the Mornin’, Part One” DJ-mix
       firstReleaseDate: '1994-07-27'
       isrcs: []
@@ -19,13 +19,13 @@ trackIdData:
       title: Fuck Wit Dre Day (and Everybody’s Celebratin’)
       length: 373000
       video: true
-      disambiguation:
-      firstReleaseDate:
+      disambiguation: ''
+      firstReleaseDate: ''
       isrcs: []
     - id: f5a66ea2-5122-4ce3-a71e-ef68240c1488
       title: Fuck Wit Dre Day (And Everybody’s Celebratin’)
       length: 292200
-      video:
+      video: false
       disambiguation: explicit
       firstReleaseDate: '1992-12-15'
       isrcs:
@@ -39,9 +39,9 @@ trackIdData:
       tracks:
         href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSIR19200846&type=track
         limit: 5
-        next:
+        next: null
         offset: 0
-        previous:
+        previous: null
         total: 1
         items:
         - album:

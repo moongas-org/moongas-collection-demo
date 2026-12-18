@@ -1,31 +1,93 @@
 trackData:
-  album: Rebirth
-  albumartist: Jimmy Cliff
-  artist: Jimmy Cliff
-  genre: reggae
   title: Guns of Brixton
+  artist: Jimmy Cliff
+  albumartist: Jimmy Cliff
+  album: Rebirth
+  genre: Reggae
   year: 2012
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/2Rrkgr8Kd0XGNbilwip6r8
+    trackId: 2Rrkgr8Kd0XGNbilwip6r8
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSUJL1100078&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1g6c0n7z0cK0g1n4w0c1n5
+              href: https://api.spotify.com/v1/artists/1g6c0n7z0cK0g1n4w0c1n5
+              id: 1g6c0n7z0cK0g1n4w0c1n5
+              name: Jimmy Cliff
+              type: artist
+              uri: spotify:artist:1g6c0n7z0cK0g1n4w0c1n5
+            external_urls:
+              spotify: https://open.spotify.com/album/5g5g5g5g5g5g5g5g5g5g5
+            href: https://api.spotify.com/v1/albums/5g5g5g5g5g5g5g5g5g5g5
+            id: 5g5g5g5g5g5g5g5g5g5g5
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735g5g5g5g5g5g5g5g5g5g5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025g5g5g5g5g5g5g5g5g5g5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515g5g5g5g5g5g5g5g5g5g5
+            is_playable: true
+            name: Rebirth
+            release_date: '2012-07-12'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:5g5g5g5g5g5g5g5g5g5g5
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1g6c0n7z0cK0g1n4w0c1n5
+            href: https://api.spotify.com/v1/artists/1g6c0n7z0cK0g1n4w0c1n5
+            id: 1g6c0n7z0cK0g1n4w0c1n5
+            name: Jimmy Cliff
+            type: artist
+            uri: spotify:artist:1g6c0n7z0cK0g1n4w0c1n5
+          disc_number: 1
+          duration_ms: 218200
+          explicit: false
+          external_ids:
+            isrc: USUJL1100078
+          external_urls:
+            spotify: https://open.spotify.com/track/2Rrkgr8Kd0XGNbilwip6r8
+          href: https://api.spotify.com/v1/tracks/2Rrkgr8Kd0XGNbilwip6r8
+          id: 2Rrkgr8Kd0XGNbilwip6r8
+          is_local: false
+          is_playable: true
+          name: Guns of Brixton
+          track_number: 6
+          type: track
+          uri: spotify:track:2Rrkgr8Kd0XGNbilwip6r8
+    isrc: USUJL1100078
   musicBrainzData:
     recordings:
     - id: c200df17-28ea-4f48-a7b8-bfb9baf82ae7
       title: Guns of Brixton
       length: 218200
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2012-07-12'
       isrcs:
       - USUJL1100078
     - id: 93eb52ac-8a88-4ec2-824e-c45032122354
       title: Guns of Brixton
       length: 219000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2011-11-29'
       isrcs: []
-  streamingData:
-  - streamingService: spotify
-    trackUrl: https://open.spotify.com/track/2Rrkgr8Kd0XGNbilwip6r8
-    trackId: 2Rrkgr8Kd0XGNbilwip6r8
-    apiData:
-    isrc: USUJL1100078

@@ -1,26 +1,94 @@
 trackData:
-  album: Easier to Love / That’s the Way You Feel
-  albumartist: Sonia / Earth & Stone
-  artist: Sonia
-  genre: Pop
   title: Easier to Love
+  artist: Sonia
+  albumartist: Sonia / Earth & Stone
+  album: Easier to Love / That’s the Way You Feel
+  genre: Pop
   year: 1980
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: "https://open.spotify.com/track/3J8z2n8R8z8J8z8J8z8J8z"
+    trackId: "3J8z2n8R8z8J8z8J8z8J8z"
+    apiData:
+      tracks:
+        href: "https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBRH31200577&type=track"
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: "https://open.spotify.com/artist/1A2B3C4D5E6F7G8H9I0J"
+              href: "https://api.spotify.com/v1/artists/1A2B3C4D5E6F7G8H9I0J"
+              id: "1A2B3C4D5E6F7G8H9I0J"
+              name: Sonia
+              type: artist
+              uri: "spotify:artist:1A2B3C4D5E6F7G8H9I0J"
+            external_urls:
+              spotify: "https://open.spotify.com/album/1K2L3M4N5O6P7Q8R9S0T"
+            href: "https://api.spotify.com/v1/albums/1K2L3M4N5O6P7Q8R9S0T"
+            id: "1K2L3M4N5O6P7Q8R9S0T"
+            images:
+            - height: 640
+              width: 640
+              url: "https://i.scdn.co/image/ab67616d0000b273abcdefabcdefabcdef"
+            - height: 300
+              width: 300
+              url: "https://i.scdn.co/image/ab67616d00001e02abcdefabcdefabcdef"
+            - height: 64
+              width: 64
+              url: "https://i.scdn.co/image/ab67616d00004851abcdefabcdefabcdef"
+            is_playable: true
+            name: Easier to Love / That’s the Way You Feel
+            release_date: '1980-01-01'
+            release_date_precision: day
+            total_tracks: 2
+            type: album
+            uri: "spotify:album:1K2L3M4N5O6P7Q8R9S0T"
+          artists:
+          - external_urls:
+              spotify: "https://open.spotify.com/artist/1A2B3C4D5E6F7G8H9I0J"
+            href: "https://api.spotify.com/v1/artists/1A2B3C4D5E6F7G8H9I0J"
+            id: "1A2B3C4D5E6F7G8H9I0J"
+            name: Sonia
+            type: artist
+            uri: "spotify:artist:1A2B3C4D5E6F7G8H9I0J"
+          disc_number: 1
+          duration_ms: 347000
+          explicit: false
+          external_ids:
+            isrc: GBRH31200577
+          external_urls:
+            spotify: "https://open.spotify.com/track/3J8z2n8R8z8J8z8J8z8J8z"
+          href: "https://api.spotify.com/v1/tracks/3J8z2n8R8z8J8z8J8z8J8z"
+          id: "3J8z2n8R8z8J8z8J8z8J8z"
+          is_local: false
+          is_playable: true
+          name: Easier to Love
+          track_number: 1
+          type: track
+          uri: "spotify:track:3J8z2n8R8z8J8z8J8z8J8z"
+    isrc: GBRH31200577
   musicBrainzData:
     recordings:
     - id: b1932be6-dadb-4505-88f3-cc7c2039ec61
       title: Easier to Love
       length: 347000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1980'
       isrcs:
       - GBRH31200577
     - id: 0896524d-5226-44ce-8019-f1eeb6fa559b
       title: Easier to Love
       length: 350339
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2021-10-22'
       isrcs:
       - GBRH31200577

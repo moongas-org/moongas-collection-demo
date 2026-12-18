@@ -1,31 +1,99 @@
 trackData:
-  album: Waiting for the Sun
-  albumartist: The Doors
-  artist: The Doors
-  genre: Rock
   title: Not to Touch the Earth
+  artist: The Doors
+  albumartist: The Doors
+  album: Waiting for the Sun
+  genre: Classic Rock
   year: 1999
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4CyqGx74ElL4WC5TaEbx0x
+    trackId: 4CyqGx74ElL4WC5TaEbx0x
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSEE10608976&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0Y5Y1g0x1c2n4G7Z3x1h4B
+              href: https://api.spotify.com/v1/artists/0Y5Y1g0x1c2n4G7Z3x1h4B
+              id: 0Y5Y1g0x1c2n4G7Z3x1h4B
+              name: The Doors
+              type: artist
+              uri: spotify:artist:0Y5Y1g0x1c2n4G7Z3x1h4B
+            external_urls:
+              spotify: https://open.spotify.com/album/1g1Qw8y4k0F2H4h3D3h3h3
+            href: https://api.spotify.com/v1/albums/1g1Qw8y4k0F2H4h3D3h3h3
+            id: 1g1Qw8y4k0F2H4h3D3h3h3
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cbed60cf0b3d30c4e10bd160
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cbed60cf0b3d30c4e10bd160
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cbed60cf0b3d30c4e10bd160
+            is_playable: true
+            name: Waiting for the Sun
+            release_date: '1999-07-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:1g1Qw8y4k0F2H4h3D3h3h3
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0Y5Y1g0x1c2n4G7Z3x1h4B
+            href: https://api.spotify.com/v1/artists/0Y5Y1g0x1c2n4G7Z3x1h4B
+            id: 0Y5Y1g0x1c2n4G7Z3x1h4B
+            name: The Doors
+            type: artist
+            uri: spotify:artist:0Y5Y1g0x1c2n4G7Z3x1h4B
+          disc_number: 1
+          duration_ms: 240000
+          explicit: false
+          external_ids:
+            isrc: USEE10608976
+          external_urls:
+            spotify: https://open.spotify.com/track/4CyqGx74ElL4WC5TaEbx0x
+          href: https://api.spotify.com/v1/tracks/4CyqGx74ElL4WC5TaEbx0x
+          id: 4CyqGx74ElL4WC5TaEbx0x
+          is_local: false
+          is_playable: true
+          name: Not to Touch the Earth
+          track_number: 3
+          type: track
+          uri: spotify:track:4CyqGx74ElL4WC5TaEbx0x
+    isrc: USEE10608976
   musicBrainzData:
     recordings:
     - id: f1d43d62-a185-4ea7-8efa-d613e5810af0
       title: Not to Touch the Earth
-      length:
-      video:
-      disambiguation:
+      length: 240000
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1991'
       isrcs: []
     - id: b84ab7a2-d910-459b-9e59-eefea0dada0f
       title: Not to Touch the Earth
       length: 235000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2005'
       isrcs: []
     - id: 4ae828f3-0786-4d9f-847c-fb0d6d6a5ccc
       title: Not to Touch the Earth
       length: 240506
-      video:
+      video: false
       disambiguation: 40th anniversary mix
       firstReleaseDate: '2006-11-21'
       isrcs:
@@ -33,14 +101,14 @@ trackIdData:
     - id: 0ae05e8a-fcbb-4db1-a530-e3d06176e593
       title: Not to Touch the Earth
       length: 235523
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2008'
       isrcs: []
     - id: 4009ba96-3966-434f-93ea-94219ead19f5
       title: Not to Touch the Earth
       length: 235000
-      video:
+      video: false
       disambiguation: original studio mix
       firstReleaseDate: 1968-07
       isrcs:
@@ -49,8 +117,8 @@ trackIdData:
     - id: be7713fd-6e88-480d-9f96-6c0eb56e47bd
       title: Not to Touch the Earth
       length: 254000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1991-05-21'
       isrcs:
       - USEE10001912
@@ -58,20 +126,14 @@ trackIdData:
     - id: 2adfa5c7-6100-4799-9a6c-1d1e1d0584dd
       title: Not to Touch the Earth
       length: 239240
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1991'
       isrcs: []
     - id: bec9b947-ac6c-476d-b86f-da9b3a9c5675
       title: Not to Touch the Earth
       length: 240506
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate:
       isrcs: []
-  streamingData:
-  - streamingService: spotify
-    trackUrl: https://open.spotify.com/track/4CyqGx74ElL4WC5TaEbx0x
-    trackId: 4CyqGx74ElL4WC5TaEbx0x
-    apiData:
-    isrc: USEE10608976

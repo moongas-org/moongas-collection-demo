@@ -34,6 +34,74 @@ mediaFileData:
   duration: 254.90285714285713
   modTime: 2023-04-03 00:59:44.890000+00:00
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1y8t1lYy9v0fQ8yZ1D1g0W
+    trackId: 1y8t1lYy9v0fQ8yZ1D1g0W
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSWB19700592&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1e2g1W0G2Y1d4o0r4Wz5pB
+              href: https://api.spotify.com/v1/artists/1e2g1W0G2Y1d4o0r4Wz5pB
+              id: 1e2g1W0G2Y1d4o0r4Wz5pB
+              name: Paula Cole
+              type: artist
+              uri: spotify:artist:1e2g1W0G2Y1d4o0r4Wz5pB
+            external_urls:
+              spotify: https://open.spotify.com/album/1p8g1W0G2Y1d4o0r4Wz5pB
+            href: https://api.spotify.com/v1/albums/1p8g1W0G2Y1d4o0r4Wz5pB
+            id: 1p8g1W0G2Y1d4o0r4Wz5pB
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cbed60cf0b3d30c4e10bd160
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cbed60cf0b3d30c4e10bd160
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cbed60cf0b3d30c4e10bd160
+            is_playable: true
+            name: This Fire
+            release_date: '1996-06-18'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:1p8g1W0G2Y1d4o0r4Wz5pB
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1e2g1W0G2Y1d4o0r4Wz5pB
+            href: https://api.spotify.com/v1/artists/1e2g1W0G2Y1d4o0r4Wz5pB
+            id: 1e2g1W0G2Y1d4o0r4Wz5pB
+            name: Paula Cole
+            type: artist
+            uri: spotify:artist:1e2g1W0G2Y1d4o0r4Wz5pB
+          disc_number: 1
+          duration_ms: 254900
+          explicit: false
+          external_ids:
+            isrc: USWB19700592
+          external_urls:
+            spotify: https://open.spotify.com/track/1y8t1lYy9v0fQ8yZ1D1g0W
+          href: https://api.spotify.com/v1/tracks/1y8t1lYy9v0fQ8yZ1D1g0W
+          id: 1y8t1lYy9v0fQ8yZ1D1g0W
+          is_local: false
+          is_playable: true
+          name: I Don't Want to Wait
+          track_number: 1
+          type: track
+          uri: spotify:track:1y8t1lYy9v0fQ8yZ1D1g0W
+    isrc: USWB19700592
   musicBrainzData:
     recordings:
     - id: 5144b85f-ea1e-4315-8f57-880abdf8db85

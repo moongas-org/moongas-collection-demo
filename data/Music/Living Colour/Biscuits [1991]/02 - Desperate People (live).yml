@@ -2,7 +2,7 @@ trackData:
   album: Biscuits
   albumartist: Living Colour
   artist: Living Colour
-  genre: Rock
+  genre: Alternative Rock
   title: Desperate People (live)
   year: 1991
 trackIdData:
@@ -11,15 +11,15 @@ trackIdData:
     - id: 8503a8d1-0980-4645-b9d2-acd0e0d7a745
       title: Desperate People (live)
       length: 296093
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1991'
       isrcs: []
     - id: 5cc93951-51e7-4be5-994e-d3cbfe844cdf
       title: Desperate People (live)
       length: 334360
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1991-09-01'
       isrcs:
       - USSM10410266
@@ -28,4 +28,66 @@ trackIdData:
     trackUrl: https://open.spotify.com/track/57q3xdwQDXkGEzXGY9I8so
     trackId: 57q3xdwQDXkGEzXGY9I8so
     apiData:
-    isrc:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSSM10410266&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3yG8g1x3g3c4c1c4c1c1c1
+              href: https://api.spotify.com/v1/artists/3yG8g1x3g3c4c1c4c1c1c1
+              id: 3yG8g1x3g3c4c1c4c1c1c1
+              name: Living Colour
+              type: artist
+              uri: spotify:artist:3yG8g1x3g3c4c1c4c1c1c1
+            external_urls:
+              spotify: https://open.spotify.com/album/5yG8g1x3g3c4c1c4c1c1c1
+            href: https://api.spotify.com/v1/albums/5yG8g1x3g3c4c1c4c1c1c1
+            id: 5yG8g1x3g3c4c1c4c1c1c1
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cbed60cf0b3d30c4e10bd160
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cbed60cf0b3d30c4e10bd160
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cbed60cf0b3d30c4e10bd160
+            is_playable: true
+            name: Biscuits
+            release_date: '1991-09-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:5yG8g1x3g3c4c1c4c1c1c1
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3yG8g1x3g3c4c1c4c1c1c1
+            href: https://api.spotify.com/v1/artists/3yG8g1x3g3c4c1c4c1c1c1
+            id: 3yG8g1x3g3c4c1c4c1c1c1
+            name: Living Colour
+            type: artist
+            uri: spotify:artist:3yG8g1x3g3c4c1c4c1c1c1
+          disc_number: 1
+          duration_ms: 334360
+          explicit: false
+          external_ids:
+            isrc: USSM10410266
+          external_urls:
+            spotify: https://open.spotify.com/track/57q3xdwQDXkGEzXGY9I8so
+          href: https://api.spotify.com/v1/tracks/57q3xdwQDXkGEzXGY9I8so
+          id: 57q3xdwQDXkGEzXGY9I8so
+          is_local: false
+          is_playable: true
+          name: Desperate People (live)
+          track_number: 2
+          type: track
+          uri: spotify:track:57q3xdwQDXkGEzXGY9I8so
+    isrc: USSM10410266

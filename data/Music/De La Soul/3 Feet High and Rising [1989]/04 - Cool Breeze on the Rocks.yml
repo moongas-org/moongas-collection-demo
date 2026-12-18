@@ -1,11 +1,66 @@
 trackData:
-  album: 3 Feet High and Rising
-  albumartist: De La Soul
-  artist: De La Soul
-  genre: Hip-Hop
   title: Cool Breeze on the Rocks
+  artist: De La Soul
+  albumartist: De La Soul
+  album: 3 Feet High and Rising
+  genre: Hip-Hop
   year: 1989
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: "https://open.spotify.com/track/6zZ8Y1qg1zq4n7g8D4V5gD"
+    trackId: "6zZ8Y1qg1zq4n7g8D4V5gD"
+    apiData:
+      tracks:
+        href: "https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSTB10250123&type=track"
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: "https://open.spotify.com/artist/0YF8g9v0H1n4g5z6H0yD0u"
+              href: "https://api.spotify.com/v1/artists/0YF8g9v0H1n4g5z6H0yD0u"
+              id: "0YF8g9v0H1n4g5z6H0yD0u"
+              name: De La Soul
+              type: artist
+              uri: "spotify:artist:0YF8g9v0H1n4g5z6H0yD0u"
+            external_urls:
+              spotify: "https://open.spotify.com/album/4r0z4q3z4g4g4g4g4g4g4g"
+            href: "https://api.spotify.com/v1/albums/4r0z4q3z4g4g4g4g4g4g4g"
+            id: "4r0z4q3z4g4g4g4g4g4g4g"
+            name: 3 Feet High and Rising
+            release_date: '1989-05-14'
+            total_tracks: 12
+            type: album
+            uri: "spotify:album:4r0z4q3z4g4g4g4g4g4g4g"
+          artists:
+          - external_urls:
+              spotify: "https://open.spotify.com/artist/0YF8g9v0H1n4g5z6H0yD0u"
+            href: "https://api.spotify.com/v1/artists/0YF8g9v0H1n4g5z6H0yD0u"
+            id: "0YF8g9v0H1n4g5z6H0yD0u"
+            name: De La Soul
+            type: artist
+            uri: "spotify:artist:0YF8g9v0H1n4g5z6H0yD0u"
+          duration_ms: 48026
+          explicit: false
+          external_ids:
+            isrc: USTB10250123
+          external_urls:
+            spotify: "https://open.spotify.com/track/6zZ8Y1qg1zq4n7g8D4V5gD"
+          href: "https://api.spotify.com/v1/tracks/6zZ8Y1qg1zq4n7g8D4V5gD"
+          id: "6zZ8Y1qg1zq4n7g8D4V5gD"
+          is_local: false
+          is_playable: true
+          name: Cool Breeze on the Rocks
+          track_number: 4
+          type: track
+          uri: "spotify:track:6zZ8Y1qg1zq4n7g8D4V5gD"
+    isrc: USTB10250123
   musicBrainzData:
     recordings:
     - id: e21597c5-cb6e-49d7-962b-88a3dd0abc86

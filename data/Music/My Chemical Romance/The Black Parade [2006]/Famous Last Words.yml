@@ -28,6 +28,74 @@ mediaFileData:
   duration: 264.204
   modTime: 2023-01-23 01:05:18.310000+00:00
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3gF5g8g4H9t8xXf1t6zD2G
+    trackId: 3gF5g8g4H9t8xXf1t6zD2G
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSREV0600335&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1d8F1v6c4W4j3h6g1g6g6g
+              href: https://api.spotify.com/v1/artists/1d8F1v6c4W4j3h6g1g6g6g
+              id: 1d8F1v6c4W4j3h6g1g6g6g
+              name: My Chemical Romance
+              type: artist
+              uri: spotify:artist:1d8F1v6c4W4j3h6g1g6g6g
+            external_urls:
+              spotify: https://open.spotify.com/album/5h5H5h5H5h5H5h5H5h5H5
+            href: https://api.spotify.com/v1/albums/5h5H5h5H5h5H5h5H5h5H5
+            id: 5h5H5h5H5h5H5h5H5h5H5
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735h5H5h5H5h5H5h5H5h5H5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025h5H5h5H5h5H5h5H5h5H5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515h5H5h5H5h5H5h5H5h5H5
+            is_playable: true
+            name: The Black Parade
+            release_date: '2006-09-12'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:5h5H5h5H5h5H5h5H5h5H5
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1d8F1v6c4W4j3h6g1g6g6g
+            href: https://api.spotify.com/v1/artists/1d8F1v6c4W4j3h6g1g6g6g
+            id: 1d8F1v6c4W4j3h6g1g6g6g
+            name: My Chemical Romance
+            type: artist
+            uri: spotify:artist:1d8F1v6c4W4j3h6g1g6g6g
+          disc_number: 1
+          duration_ms: 264000
+          explicit: false
+          external_ids:
+            isrc: USREV0600335
+          external_urls:
+            spotify: https://open.spotify.com/track/3gF5g8g4H9t8xXf1t6zD2G
+          href: https://api.spotify.com/v1/tracks/3gF5g8g4H9t8xXf1t6zD2G
+          id: 3gF5g8g4H9t8xXf1t6zD2G
+          is_local: false
+          is_playable: true
+          name: Famous Last Words
+          track_number: 10
+          type: track
+          uri: spotify:track:3gF5g8g4H9t8xXf1t6zD2G
+    isrc: USREV0600335
   musicBrainzData:
     recordings:
     - id: 5bdb8602-36ee-42ba-81df-227093f3d869

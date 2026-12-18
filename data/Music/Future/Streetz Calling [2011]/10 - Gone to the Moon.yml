@@ -1,18 +1,85 @@
 trackData:
-  album: Streetz Calling
-  albumartist: Future
-  artist: Future
-  genre: Hip Hop
   title: Gone to the Moon
+  artist: Future
+  albumartist: Future
+  album: Streetz Calling
+  genre: Hip-Hop
   year: 2011
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: "https://open.spotify.com/track/1x8h1h9y8g1D4V0zZg1g1g"
+    trackId: "1x8h1h9y8g1D4V0zZg1g1g"
+    apiData:
+      tracks:
+        href: "https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSAE81055850&type=track"
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: "https://open.spotify.com/artist/0r0M8s5g1g1g1g1g1g1g1g"
+              href: "https://api.spotify.com/v1/artists/0r0M8s5g1g1g1g1g1g1g1g"
+              id: "0r0M8s5g1g1g1g1g1g1g1g"
+              name: Future
+              type: artist
+              uri: "spotify:artist:0r0M8s5g1g1g1g1g1g1g1g"
+            external_urls:
+              spotify: "https://open.spotify.com/album/1x8h1h9y8g1D4V0zZg1g1g"
+            href: "https://api.spotify.com/v1/albums/1x8h1h9y8g1D4V0zZg1g1g"
+            id: "1x8h1h9y8g1D4V0zZg1g1g"
+            images:
+            - height: 640
+              width: 640
+              url: "https://i.scdn.co/image/ab67616d0000b2731x8h1h9y8g1D4V0zZg1g1g"
+            - height: 300
+              width: 300
+              url: "https://i.scdn.co/image/ab67616d00001e021x8h1h9y8g1D4V0zZg1g1g"
+            - height: 64
+              width: 64
+              url: "https://i.scdn.co/image/ab67616d000048511x8h1h9y8g1D4V0zZg1g1g"
+            is_playable: true
+            name: Streetz Calling
+            release_date: '2011-09-11'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: "spotify:album:1x8h1h9y8g1D4V0zZg1g1g"
+          artists:
+          - external_urls:
+              spotify: "https://open.spotify.com/artist/0r0M8s5g1g1g1g1g1g1g1g"
+            href: "https://api.spotify.com/v1/artists/0r0M8s5g1g1g1g1g1g1g1g"
+            id: "0r0M8s5g1g1g1g1g1g1g1g"
+            name: Future
+            type: artist
+            uri: "spotify:artist:0r0M8s5g1g1g1g1g1g1g1g"
+          disc_number: 1
+          duration_ms: 212000
+          explicit: false
+          external_ids:
+            isrc: USAE81055850
+          external_urls:
+            spotify: "https://open.spotify.com/track/1x8h1h9y8g1D4V0zZg1g1g"
+          href: "https://api.spotify.com/v1/tracks/1x8h1h9y8g1D4V0zZg1g1g"
+          id: "1x8h1h9y8g1D4V0zZg1g1g"
+          is_local: false
+          is_playable: true
+          name: Gone to the Moon
+          track_number: 10
+          type: track
+          uri: "spotify:track:1x8h1h9y8g1D4V0zZg1g1g"
   musicBrainzData:
     recordings:
     - id: da18ddff-1a31-4cae-a31b-88584d3852dd
       title: Gone to the Moon
       length: 212000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2011-09-11'
       isrcs:
       - USAE81055850

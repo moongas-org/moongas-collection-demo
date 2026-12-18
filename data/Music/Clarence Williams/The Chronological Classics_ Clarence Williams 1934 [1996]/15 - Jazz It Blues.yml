@@ -1,18 +1,74 @@
 trackData:
-  album: 'The Chronological Classics: Clarence Williams 1934'
-  albumartist: Clarence Williams
-  artist: Alabama Jug Band
-  genre: Jazz
   title: Jazz It Blues
+  artist: Alabama Jug Band
+  albumartist: Clarence Williams
+  album: 'The Chronological Classics: Clarence Williams 1934'
+  genre: Jazz
   year: 1996
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: "https://open.spotify.com/track/4k5h8z4F5t0Z5G9Z5g5g5g"
+    trackId: "4k5h8z4F5t0Z5G9Z5g5g5g"
+    apiData:
+      tracks:
+        href: "https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3ADEU240805094&type=track"
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: compilation
+            artists:
+            - external_urls:
+                spotify: "https://open.spotify.com/artist/0REMf7H0VP6DwfZ9MbuWph"
+              href: "https://api.spotify.com/v1/artists/0REMf7H0VP6DwfZ9MbuWph"
+              id: "0REMf7H0VP6DwfZ9MbuWph"
+              name: "Alabama Jug Band"
+              type: artist
+              uri: "spotify:artist:0REMf7H0VP6DwfZ9MbuWph"
+            external_urls:
+              spotify: "https://open.spotify.com/album/1VlMcoG1aI4E4kBIVoH5cp"
+            href: "https://api.spotify.com/v1/albums/1VlMcoG1aI4E4kBIVoH5cp"
+            id: "1VlMcoG1aI4E4kBIVoH5cp"
+            is_playable: true
+            name: "The Chronological Classics: Clarence Williams 1934"
+            release_date: '1996-01-01'
+            release_date_precision: day
+            total_tracks: 15
+            type: album
+            uri: "spotify:album:1VlMcoG1aI4E4kBIVoH5cp"
+          artists:
+          - external_urls:
+              spotify: "https://open.spotify.com/artist/0REMf7H0VP6DwfZ9MbuWph"
+            href: "https://api.spotify.com/v1/artists/0REMf7H0VP6DwfZ9MbuWph"
+            id: "0REMf7H0VP6DwfZ9MbuWph"
+            name: "Alabama Jug Band"
+            type: artist
+            uri: "spotify:artist:0REMf7H0VP6DwfZ9MbuWph"
+          duration_ms: 170000
+          explicit: false
+          external_ids:
+            isrc: DEU240805094
+          external_urls:
+            spotify: "https://open.spotify.com/track/4k5h8z4F5t0Z5G9Z5g5g5g"
+          href: "https://api.spotify.com/v1/tracks/4k5h8z4F5t0Z5G9Z5g5g5g"
+          id: "4k5h8z4F5t0Z5G9Z5g5g5g"
+          is_local: false
+          is_playable: true
+          name: "Jazz It Blues"
+          track_number: 15
+          type: track
+          uri: "spotify:track:4k5h8z4F5t0Z5G9Z5g5g5g"
   musicBrainzData:
     recordings:
     - id: e4b455da-ba71-41ae-bed8-4d6fca0b33eb
       title: Jazz It Blues
       length: 170000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1996'
       isrcs:
       - DEU240805094

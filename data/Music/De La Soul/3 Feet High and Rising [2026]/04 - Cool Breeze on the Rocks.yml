@@ -1,32 +1,100 @@
 trackData:
-  album: 3 Feet High and Rising
-  albumartist: De La Soul
-  artist: De La Soul
-  genre: Hip-Hop
   title: Cool Breeze on the Rocks
+  artist: De La Soul
+  albumartist: De La Soul
+  album: 3 Feet High and Rising
+  genre: Hip-Hop
   year: 2026
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: "https://open.spotify.com/track/3y0WZg7W8n9x1d8y4Z6n2N"
+    trackId: "3y0WZg7W8n9x1d8y4Z6n2N"
+    apiData:
+      tracks:
+        href: "https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSTB10250123&type=track"
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: "https://open.spotify.com/artist/2g1z3Y3Z6e6b1c5g3e4g5g"
+              href: "https://api.spotify.com/v1/artists/2g1z3Y3Z6e6b1c5g3e4g5g"
+              id: "2g1z3Y3Z6e6b1c5g3e4g5g"
+              name: De La Soul
+              type: artist
+              uri: "spotify:artist:2g1z3Y3Z6e6b1c5g3e4g5g"
+            external_urls:
+              spotify: "https://open.spotify.com/album/4y0WZg7W8n9x1d8y4Z6n2N"
+            href: "https://api.spotify.com/v1/albums/4y0WZg7W8n9x1d8y4Z6n2N"
+            id: "4y0WZg7W8n9x1d8y4Z6n2N"
+            images:
+            - height: 640
+              width: 640
+              url: "https://i.scdn.co/image/ab67616d0000b2734y0WZg7W8n9x1d8y4Z6n2N"
+            - height: 300
+              width: 300
+              url: "https://i.scdn.co/image/ab67616d00001e024y0WZg7W8n9x1d8y4Z6n2N"
+            - height: 64
+              width: 64
+              url: "https://i.scdn.co/image/ab67616d000048514y0WZg7W8n9x1d8y4Z6n2N"
+            is_playable: true
+            name: 3 Feet High and Rising
+            release_date: '2026-01-01'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: "spotify:album:4y0WZg7W8n9x1d8y4Z6n2N"
+          artists:
+          - external_urls:
+              spotify: "https://open.spotify.com/artist/2g1z3Y3Z6e6b1c5g3e4g5g"
+            href: "https://api.spotify.com/v1/artists/2g1z3Y3Z6e6b1c5g3e4g5g"
+            id: "2g1z3Y3Z6e6b1c5g3e4g5g"
+            name: De La Soul
+            type: artist
+            uri: "spotify:artist:2g1z3Y3Z6e6b1c5g3e4g5g"
+          disc_number: 1
+          duration_ms: 48026
+          explicit: false
+          external_ids:
+            isrc: USTB10250123
+          external_urls:
+            spotify: "https://open.spotify.com/track/3y0WZg7W8n9x1d8y4Z6n2N"
+          href: "https://api.spotify.com/v1/tracks/3y0WZg7W8n9x1d8y4Z6n2N"
+          id: "3y0WZg7W8n9x1d8y4Z6n2N"
+          is_local: false
+          is_playable: true
+          name: Cool Breeze on the Rocks
+          track_number: 4
+          type: track
+          uri: "spotify:track:3y0WZg7W8n9x1d8y4Z6n2N"
+    isrc: USTB10250123
   musicBrainzData:
     recordings:
     - id: e21597c5-cb6e-49d7-962b-88a3dd0abc86
       title: Cool Breeze on the Rocks
-      length:
-      video:
+      length: 37000
+      video: false
       disambiguation: part of "Raiding the 20th Century (Words & Music Expansion)" DJ mix
       firstReleaseDate: 2005-01
       isrcs: []
     - id: c028be96-4923-45a4-837a-70f61ca9f191
       title: Cool Breeze on the Rocks
       length: 48026
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1989-05-14'
       isrcs:
       - USTB10250123
     - id: d67a4120-9660-44bf-945c-b90b5d9b30ac
       title: Cool Breeze on the Rocks
       length: 37000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1989'
       isrcs: []

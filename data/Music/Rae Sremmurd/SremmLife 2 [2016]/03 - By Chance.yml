@@ -1,31 +1,93 @@
 trackData:
-  album: SremmLife 2
-  albumartist: Rae Sremmurd
-  artist: Rae Sremmurd
-  genre: Hip-Hop/Rap
   title: By Chance
+  artist: Rae Sremmurd
+  albumartist: Rae Sremmurd
+  album: SremmLife 2
+  genre: Hip-Hop
   year: 2016
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: "https://open.spotify.com/track/6k3EkcvVRkThsNZhMamL6P"
+    trackId: "6k3EkcvVRkThsNZhMamL6P"
+    apiData:
+      tracks:
+        href: "https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSUM71603570&type=track"
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: "https://open.spotify.com/artist/2Y6s0X8m2g8t1g3gG3g3g3"
+              href: "https://api.spotify.com/v1/artists/2Y6s0X8m2g8t1g3gG3g3g3"
+              id: "2Y6s0X8m2g8t1g3gG3g3g3"
+              name: Rae Sremmurd
+              type: artist
+              uri: "spotify:artist:2Y6s0X8m2g8t1g3gG3g3g3"
+            external_urls:
+              spotify: "https://open.spotify.com/album/1y4s0JN8CQMRwPTJ64jCUp"
+            href: "https://api.spotify.com/v1/albums/1y4s0JN8CQMRwPTJ64jCUp"
+            id: "1y4s0JN8CQMRwPTJ64jCUp"
+            images:
+            - height: 640
+              width: 640
+              url: "https://i.scdn.co/image/ab67616d0000b27322dc4d39d74c4c541f495103"
+            - height: 300
+              width: 300
+              url: "https://i.scdn.co/image/ab67616d00001e0222dc4d39d74c4c541f495103"
+            - height: 64
+              width: 64
+              url: "https://i.scdn.co/image/ab67616d0000485122dc4d39d74c4c541f495103"
+            is_playable: true
+            name: SremmLife 2
+            release_date: '2016-08-12'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: "spotify:album:1y4s0JN8CQMRwPTJ64jCUp"
+          artists:
+          - external_urls:
+              spotify: "https://open.spotify.com/artist/2Y6s0X8m2g8t1g3gG3g3g3"
+            href: "https://api.spotify.com/v1/artists/2Y6s0X8m2g8t1g3gG3g3g3"
+            id: "2Y6s0X8m2g8t1g3gG3g3g3"
+            name: Rae Sremmurd
+            type: artist
+            uri: "spotify:artist:2Y6s0X8m2g8t1g3gG3g3g3"
+          disc_number: 1
+          duration_ms: 223000
+          explicit: false
+          external_ids:
+            isrc: USUM71603570
+          external_urls:
+            spotify: "https://open.spotify.com/track/6k3EkcvVRkThsNZhMamL6P"
+          href: "https://api.spotify.com/v1/tracks/6k3EkcvVRkThsNZhMamL6P"
+          id: "6k3EkcvVRkThsNZhMamL6P"
+          is_local: false
+          is_playable: true
+          name: By Chance
+          track_number: 3
+          type: track
+          uri: "spotify:track:6k3EkcvVRkThsNZhMamL6P"
+    isrc: USUM71603570
   musicBrainzData:
     recordings:
     - id: 933b18cc-3cbb-47a3-abcd-3b6b7668e1e5
       title: By Chance
       length: 223000
-      video:
+      video: false
       disambiguation: clean
       firstReleaseDate: '2016-08-12'
       isrcs: []
     - id: a7aba453-012f-4c7c-b6cc-b06aaadacf4e
       title: By Chance
       length: 223733
-      video:
+      video: false
       disambiguation: explicit
       firstReleaseDate: '2016-01-15'
       isrcs:
       - USUM71603570
-  streamingData:
-  - streamingService: spotify
-    trackUrl: https://open.spotify.com/track/6k3EkcvVRkThsNZhMamL6P
-    trackId: 6k3EkcvVRkThsNZhMamL6P
-    apiData:
-    isrc: USUM71603570

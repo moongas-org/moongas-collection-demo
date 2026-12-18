@@ -34,6 +34,74 @@ mediaFileData:
   duration: 224.391875
   modTime: 2024-10-24 01:12:46.671515+00:00
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/3fc36c4e-ea55-47d4-8314-f9e9201130e9
+    trackId: "3fc36c4e-ea55-47d4-8314-f9e9201130e9"
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSWB19900727&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0L1t0j6g4yYt3g8b5Y1L1y
+              href: https://api.spotify.com/v1/artists/0L1t0j6g4yYt3g8b5Y1L1y
+              id: 0L1t0j6g4yYt3g8b5Y1L1y
+              name: Red Hot Chili Peppers
+              type: artist
+              uri: spotify:artist:0L1t0j6g4yYt3g8b5Y1L1y
+            external_urls:
+              spotify: https://open.spotify.com/album/3g8L8q0Z0y8Z0y8Z0y8Z0y
+            href: https://api.spotify.com/v1/albums/3g8L8q0Z0y8Z0y8Z0y8Z0y
+            id: 3g8L8q0Z0y8Z0y8Z0y8Z0y
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273d878c652c54f455e862ed9d3
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02d878c652c54f455e862ed9d3
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851d878c652c54f455e862ed9d3
+            is_playable: true
+            name: Californication
+            release_date: '1999-06-08'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: spotify:album:3g8L8q0Z0y8Z0y8Z0y8Z0y
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0L1t0j6g4yYt3g8b5Y1L1y
+            href: https://api.spotify.com/v1/artists/0L1t0j6g4yYt3g8b5Y1L1y
+            id: 0L1t0j6g4yYt3g8b5Y1L1y
+            name: Red Hot Chili Peppers
+            type: artist
+            uri: spotify:artist:0L1t0j6g4yYt3g8b5Y1L1y
+          disc_number: 1
+          duration_ms: 224000
+          explicit: false
+          external_ids:
+            isrc: USWB19900727
+          external_urls:
+            spotify: https://open.spotify.com/track/3fc36c4e-ea55-47d4-8314-f9e9201130e9
+          href: https://api.spotify.com/v1/tracks/3fc36c4e-ea55-47d4-8314-f9e9201130e9
+          id: 3fc36c4e-ea55-47d4-8314-f9e9201130e9
+          is_local: false
+          is_playable: true
+          name: Gong Li
+          track_number: 2
+          type: track
+          uri: spotify:track:3fc36c4e-ea55-47d4-8314-f9e9201130e9
+    isrc: USWB19900727
   musicBrainzData:
     recordings:
     - id: 3fc36c4e-ea55-47d4-8314-f9e9201130e9

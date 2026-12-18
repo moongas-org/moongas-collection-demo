@@ -38,3 +38,70 @@ trackIdData:
       video: false
       disambiguation: ''
       firstReleaseDate: 1979-09
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5i8q1k3Xc3x6h0g2d7g9h1
+    trackId: 5i8q1k3Xc3x6h0g2d7g9h1
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBAWA0377145&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2g8U3y8e2U6b8G1p8J6c4D
+              href: https://api.spotify.com/v1/artists/2g8U3y8e2U6b8G1p8J6c4D
+              id: 2g8U3y8e2U6b8G1p8J6c4D
+              name: Funkadelic
+              type: artist
+              uri: spotify:artist:2g8U3y8e2U6b8G1p8J6c4D
+            external_urls:
+              spotify: https://open.spotify.com/album/3g8U3y8e2U6b8G1p8J6c4D
+            href: https://api.spotify.com/v1/albums/3g8U3y8e2U6b8G1p8J6c4D
+            id: 3g8U3y8e2U6b8G1p8J6c4D
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cbed60cf0b3d30c4e10bd160
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cbed60cf0b3d30c4e10bd160
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cbed60cf0b3d30c4e10bd160
+            is_playable: true
+            name: Uncle Jam Wants You
+            release_date: '1979-09-01'
+            release_date_precision: day
+            total_tracks: 8
+            type: album
+            uri: spotify:album:3g8U3y8e2U6b8G1p8J6c4D
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2g8U3y8e2U6b8G1p8J6c4D
+            href: https://api.spotify.com/v1/artists/2g8U3y8e2U6b8G1p8J6c4D
+            id: 2g8U3y8e2U6b8G1p8J6c4D
+            name: Funkadelic
+            type: artist
+            uri: spotify:artist:2g8U3y8e2U6b8G1p8J6c4D
+          disc_number: 1
+          duration_ms: 212333
+          explicit: false
+          external_ids:
+            isrc: GBAWA0377145
+          external_urls:
+            spotify: https://open.spotify.com/track/5i8q1k3Xc3x6h0g2d7g9h1
+          href: https://api.spotify.com/v1/tracks/5i8q1k3Xc3x6h0g2d7g9h1
+          id: 5i8q1k3Xc3x6h0g2d7g9h1
+          is_local: false
+          is_playable: true
+          name: Foot Soldiers (Star Spangled Funky)
+          track_number: 6
+          type: track
+          uri: spotify:track:5i8q1k3Xc3x6h0g2d7g9h1

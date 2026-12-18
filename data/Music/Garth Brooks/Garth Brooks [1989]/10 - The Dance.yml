@@ -6,55 +6,123 @@ trackData:
   title: The Dance
   year: 1989
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0cZg3G4Zs1m3W8W9W8W8W8
+    trackId: "0cZg3G4Zs1m3W8W9W8W8W8"
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSBZF1400010&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1nq8Q3m1z8z8z8z8z8z8z8
+              href: https://api.spotify.com/v1/artists/1nq8Q3m1z8z8z8z8z8z8
+              id: 1nq8Q3m1z8z8z8z8z8z8
+              name: Garth Brooks
+              type: artist
+              uri: spotify:artist:1nq8Q3m1z8z8z8z8z8z8
+            external_urls:
+              spotify: https://open.spotify.com/album/1nq8Q3m1z8z8z8z8z8z8
+            href: https://api.spotify.com/v1/albums/1nq8Q3m1z8z8z8z8z8z8
+            id: 1nq8Q3m1z8z8z8z8z8z8
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27322dc4d39d74c4c541f495103
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0222dc4d39d74c4c541f495103
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485122dc4d39d74c4c541f495103
+            is_playable: true
+            name: Garth Brooks
+            release_date: '1989-04-12'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:1nq8Q3m1z8z8z8z8z8z8
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1nq8Q3m1z8z8z8z8z8z8
+            href: https://api.spotify.com/v1/artists/1nq8Q3m1z8z8z8z8z8z8
+            id: 1nq8Q3m1z8z8z8z8z8z8
+            name: Garth Brooks
+            type: artist
+            uri: spotify:artist:1nq8Q3m1z8z8z8z8z8z8
+          disc_number: 1
+          duration_ms: 352000
+          explicit: false
+          external_ids:
+            isrc: USBZF1400010
+          external_urls:
+            spotify: https://open.spotify.com/track/0cZg3G4Zs1m3W8W9W8W8W8
+          href: https://api.spotify.com/v1/tracks/0cZg3G4Zs1m3W8W9W8W8W8
+          id: 0cZg3G4Zs1m3W8W9W8W8W8
+          is_local: false
+          is_playable: true
+          name: The Dance
+          track_number: 10
+          type: track
+          uri: spotify:track:0cZg3G4Zs1m3W8W9W8W8W8
+    isrc: USBZF1400010
   musicBrainzData:
     recordings:
     - id: a127e2df-e753-4f53-811d-69da422762a6
       title: The Dance
       length: 352000
-      video:
-      disambiguation:
-      firstReleaseDate:
+      video: false
+      disambiguation: ''
+      firstReleaseDate: '1989-04-12'
       isrcs: []
     - id: e5596779-1394-4217-bfba-355b25d0856a
       title: The Dance
       length: 415000
-      video:
+      video: false
       disambiguation: live
-      firstReleaseDate:
+      firstReleaseDate: ''
       isrcs: []
     - id: 893366cc-ba74-4aad-b11e-f0fee06ec875
       title: The Dance
       length: 356000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2006'
       isrcs: []
     - id: 634649d7-bd30-488a-ae9a-2b7e94d6c3b7
       title: The Dance
-      length:
+      length: 0
       video: true
-      disambiguation:
+      disambiguation: ''
       firstReleaseDate: '2013-11-28'
       isrcs: []
     - id: 9323aec4-a592-412c-899e-ea0f0b20845b
       title: The Dance
       length: 169000
-      video:
+      video: false
       disambiguation: (Acoustic)
-      firstReleaseDate:
+      firstReleaseDate: ''
       isrcs: []
     - id: 7ba822a0-9f2d-4706-8d7e-ddca72898ad1
       title: The Dance
       length: 415000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2019'
       isrcs: []
     - id: 85fb8bbc-9797-41f5-937a-e841cf48e2dd
       title: The Dance
       length: 220666
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1989-04-12'
       isrcs:
       - USBZF1400010
@@ -62,9 +130,9 @@ trackIdData:
     - id: c03df523-7350-45fb-8b29-104fead7555b
       title: The Dance
       length: 208240
-      video:
-      disambiguation:
-      firstReleaseDate:
+      video: false
+      disambiguation: ''
+      firstReleaseDate: ''
       isrcs: []
     - id: 88af17e9-2712-4d93-940f-002db577a432
       title: The Dance
@@ -76,21 +144,21 @@ trackIdData:
     - id: edba5360-4336-4f3f-80e9-5f03fb4cc948
       title: The Dance
       length: 246000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2006'
       isrcs: []
     - id: 93cdc6a4-eb4b-4542-bccf-e0170d774c91
       title: The Dance
       length: 352000
-      video:
+      video: false
       disambiguation: 'live, 2017-12-22: Bridgestone Arena, Nashville, TN'
       firstReleaseDate: '2018-08-27'
       isrcs:
       - USBZF1820026
     - id: f951ac74-9a3b-4861-a1fa-460ccfe01638
       title: The Dance
-      length:
+      length: 0
       video: true
       disambiguation: live
       firstReleaseDate: '2014-10-17'
@@ -98,70 +166,70 @@ trackIdData:
     - id: 138b801a-8b79-42e1-b239-2cc5b26f5cce
       title: The Dance
       length: 30466
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1994'
       isrcs: []
     - id: 45312233-4173-486a-aef9-d3780795a450
       title: The Dance
       length: 400000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2006'
       isrcs: []
     - id: 3ee6e836-95e6-4421-b82e-97e3baa20d74
       title: The Dance
       length: 298564
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2007-02-11'
       isrcs: []
     - id: 795b205e-aed7-45ad-bc5e-5facc51ecbbb
       title: The Dance
       length: 362000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2006'
       isrcs: []
     - id: aea1588c-dd36-49c5-8ef3-ab5c11d3b034
       title: The Dance
       length: 220306
-      video:
-      disambiguation:
-      firstReleaseDate:
+      video: false
+      disambiguation: ''
+      firstReleaseDate: ''
       isrcs: []
     - id: 04d558f6-1500-4c05-83dd-e385ababdd8a
       title: The Dance
-      length:
+      length: 0
       video: true
-      disambiguation:
+      disambiguation: ''
       firstReleaseDate: '2013-11-28'
       isrcs: []
     - id: 479081e5-026b-478a-bc58-b121829d4f26
       title: The Dance
       length: 194400
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1995'
       isrcs: []
     - id: 6335b419-daa2-46b4-a7fe-5a4ae1a33c23
       title: The Dance
       length: 360000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2006'
       isrcs: []
     - id: d9102aa4-ad4a-48b6-a624-823d62df96a3
       title: The Dance
       length: 189800
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1994'
       isrcs: []
     - id: 00958d16-40d6-4280-aa78-bfbdaed9856b
       title: The Dance
       length: 370000
-      video:
+      video: false
       disambiguation: live
       firstReleaseDate: 1997-08
       isrcs: []
@@ -169,13 +237,13 @@ trackIdData:
       title: The Dance
       length: 203000
       video: true
-      disambiguation:
+      disambiguation: ''
       firstReleaseDate: 1992-09
       isrcs: []
     - id: fb806c68-164a-4a72-b1ff-3cdca1e155f6
       title: The Dance
       length: 235800
-      video:
+      video: false
       disambiguation: World Tour live
       firstReleaseDate: '1998-11-17'
       isrcs:

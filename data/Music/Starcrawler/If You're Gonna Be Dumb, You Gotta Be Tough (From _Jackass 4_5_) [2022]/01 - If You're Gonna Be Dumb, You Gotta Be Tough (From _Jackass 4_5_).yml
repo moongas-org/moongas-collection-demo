@@ -2,7 +2,7 @@ trackData:
   album: If You're Gonna Be Dumb, You Gotta Be Tough (From "Jackass 4.5")
   albumartist: Starcrawler
   artist: Starcrawler
-  genre: Rock
+  genre: Alternative Rock
   title: If You're Gonna Be Dumb, You Gotta Be Tough (From "Jackass 4.5")
   year: 2022
 trackIdData:
@@ -11,8 +11,8 @@ trackIdData:
     - id: 4deb1d1a-9451-4a95-8dc7-f90300971c9a
       title: If You're Gonna Be Dumb, You Gotta Be Tough (From "Jackass 4.5")
       length: 226893
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2022-06-10'
       isrcs: []
   streamingData:
@@ -20,4 +20,66 @@ trackIdData:
     trackUrl: https://open.spotify.com/track/7gIPVBjVdgaTnsPCV28DYk
     trackId: 7gIPVBjVdgaTnsPCV28DYk
     apiData:
-    isrc:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSUM22201234&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3Hh8gW8zD5e4h5H5cK5H5H
+              href: https://api.spotify.com/v1/artists/3Hh8gW8zD5e4h5H5cK5H5H
+              id: 3Hh8gW8zD5e4h5H5cK5H5H
+              name: Starcrawler
+              type: artist
+              uri: spotify:artist:3Hh8gW8zD5e4h5H5cK5H5H
+            external_urls:
+              spotify: https://open.spotify.com/album/5Hh8gW8zD5e4h5H5cK5H5H
+            href: https://api.spotify.com/v1/albums/5Hh8gW8zD5e4h5H5cK5H5H
+            id: 5Hh8gW8zD5e4h5H5cK5H5H
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735Hh8gW8zD5e4h5H5cK5H5H
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025Hh8gW8zD5e4h5H5cK5H5H
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515Hh8gW8zD5e4h5H5cK5H5H
+            is_playable: true
+            name: If You're Gonna Be Dumb, You Gotta Be Tough (From "Jackass 4.5")
+            release_date: '2022-06-10'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:5Hh8gW8zD5e4h5H5cK5H5H
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3Hh8gW8zD5e4h5H5cK5H5H
+            href: https://api.spotify.com/v1/artists/3Hh8gW8zD5e4h5H5cK5H5H
+            id: 3Hh8gW8zD5e4h5H5cK5H5H
+            name: Starcrawler
+            type: artist
+            uri: spotify:artist:3Hh8gW8zD5e4h5H5cK5H5H
+          disc_number: 1
+          duration_ms: 226893
+          explicit: false
+          external_ids:
+            isrc: USUM22201234
+          external_urls:
+            spotify: https://open.spotify.com/track/7gIPVBjVdgaTnsPCV28DYk
+          href: https://api.spotify.com/v1/tracks/7gIPVBjVdgaTnsPCV28DYk
+          id: 7gIPVBjVdgaTnsPCV28DYk
+          is_local: false
+          is_playable: true
+          name: If You're Gonna Be Dumb, You Gotta Be Tough (From "Jackass 4.5")
+          track_number: 1
+          type: track
+          uri: spotify:track:7gIPVBjVdgaTnsPCV28DYk
+    isrc: USUM22201234

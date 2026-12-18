@@ -24,6 +24,74 @@ mediaFileData:
   duration: 201.76975
   modTime: 2023-04-28 11:03:03.370000+00:00
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5t5sH5t5sH5t5sH5t5sH5t5
+    trackId: "5t5sH5t5sH5t5sH5t5sH5t5"
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AFRW460700511&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1L0y9srZMyh9XUnYGv37IP
+              href: https://api.spotify.com/v1/artists/1L0y9srZMyh9XUnYGv37IP
+              id: 1L0y9srZMyh9XUnYGv37IP
+              name: Déportivo
+              type: artist
+              uri: spotify:artist:1L0y9srZMyh9XUnYGv37IP
+            external_urls:
+              spotify: https://open.spotify.com/album/1y4s0JN8CQMRwPTJ64jCUp
+            href: https://api.spotify.com/v1/albums/1y4s0JN8CQMRwPTJ64jCUp
+            id: 1y4s0JN8CQMRwPTJ64jCUp
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27322dc4d39d74c4c541f495103
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0222dc4d39d74c4c541f495103
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485122dc4d39d74c4c541f495103
+            is_playable: true
+            name: Déportivo
+            release_date: '2007-01-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:1y4s0JN8CQMRwPTJ64jCUp
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1L0y9srZMyh9XUnYGv37IP
+            href: https://api.spotify.com/v1/artists/1L0y9srZMyh9XUnYGv37IP
+            id: 1L0y9srZMyh9XUnYGv37IP
+            name: Déportivo
+            type: artist
+            uri: spotify:artist:1L0y9srZMyh9XUnYGv37IP
+          disc_number: 1
+          duration_ms: 201770
+          explicit: false
+          external_ids:
+            isrc: FRW460700511
+          external_urls:
+            spotify: https://open.spotify.com/track/5t5sH5t5sH5t5sH5t5sH5t5
+          href: https://api.spotify.com/v1/tracks/5t5sH5t5sH5t5sH5t5sH5t5
+          id: 5t5sH5t5sH5t5sH5t5sH5t5
+          is_local: false
+          is_playable: true
+          name: La Brise
+          track_number: 1
+          type: track
+          uri: spotify:track:5t5sH5t5sH5t5sH5t5sH5t5
+    isrc: FRW460700511
   musicBrainzData:
     recordings:
     - id: 4f4bacf9-c7a0-4837-80b9-d5b9496332f1

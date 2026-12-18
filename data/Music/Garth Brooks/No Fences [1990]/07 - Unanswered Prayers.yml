@@ -1,11 +1,78 @@
 trackData:
-  album: No Fences
-  albumartist: Garth Brooks
-  artist: Garth Brooks
-  genre: Classic Country
   title: Unanswered Prayers
+  artist: Garth Brooks
+  albumartist: Garth Brooks
+  album: No Fences
+  genre: Classic Country
   year: 1990
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/7b093771-f31f-414b-ba1c-6f56ed56be25
+    trackId: "7b093771-f31f-414b-ba1c-6f56ed56be25"
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSBZF1820012&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3n7c2Z2b5Tg4q4h4cZ5d5M
+              href: https://api.spotify.com/v1/artists/3n7c2Z2b5Tg4q4h4cZ5d5M
+              id: 3n7c2Z2b5Tg4q4h4cZ5d5M
+              name: Garth Brooks
+              type: artist
+              uri: spotify:artist:3n7c2Z2b5Tg4q4h4cZ5d5M
+            external_urls:
+              spotify: https://open.spotify.com/album/4d5cc22c-2a6b-4811-8760-6a8bb13d32af
+            href: https://api.spotify.com/v1/albums/4d5cc22c-2a6b-4811-8760-6a8bb13d32af
+            id: 4d5cc22c-2a6b-4811-8760-6a8bb13d32af
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2734d5cc22c2a6b4811-8760-6a8bb13d32af
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e024d5cc22c2a6b4811-8760-6a8bb13d32af
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048514d5cc22c2a6b4811-8760-6a8bb13d32af
+            is_playable: true
+            name: No Fences
+            release_date: '1990-08-27'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:4d5cc22c-2a6b-4811-8760-6a8bb13d32af
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3n7c2Z2b5Tg4q4h4cZ5d5M
+            href: https://api.spotify.com/v1/artists/3n7c2Z2b5Tg4q4h4cZ5d5M
+            id: 3n7c2Z2b5Tg4q4h4cZ5d5M
+            name: Garth Brooks
+            type: artist
+            uri: spotify:artist:3n7c2Z2b5Tg4q4h4cZ5d5M
+          disc_number: 1
+          duration_ms: 234000
+          explicit: false
+          external_ids:
+            isrc: USCN19000024
+          external_urls:
+            spotify: https://open.spotify.com/track/7b093771-f31f-414b-ba1c-6f56ed56be25
+          href: https://api.spotify.com/v1/tracks/7b093771-f31f-414b-ba1c-6f56ed56be25
+          id: 7b093771-f31f-414b-ba1c-6f56ed56be25
+          is_local: false
+          is_playable: true
+          name: Unanswered Prayers
+          track_number: 7
+          type: track
+          uri: spotify:track:7b093771-f31f-414b-ba1c-6f56ed56be25
   musicBrainzData:
     recordings:
     - id: a33b52d9-0b8b-4b48-b047-ef9dc3c63e3d

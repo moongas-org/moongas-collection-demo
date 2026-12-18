@@ -1,9 +1,9 @@
 trackData:
-  album: The Chronic
-  albumartist: Dr. Dre
-  artist: Dr. Dre
-  genre: Hip Hop
   title: The Doctor’s Office
+  artist: Dr. Dre
+  albumartist: Dr. Dre
+  album: The Chronic
+  genre: Hip-Hop
   year: 1992
 trackIdData:
   musicBrainzData:
@@ -11,15 +11,82 @@ trackIdData:
     - id: f34fcb52-1753-463e-b8db-56f744ace41d
       title: The Doctor’s Office
       length: 63000
-      video:
+      video: false
       disambiguation: clean
       firstReleaseDate: '2001-05-22'
       isrcs: []
     - id: 2421ac91-d401-4c69-9a4c-feca38b95d71
       title: The Doctor’s Office
       length: 64000
-      video:
+      video: false
       disambiguation: explicit
       firstReleaseDate: '1992-12-15'
       isrcs:
       - USKO10403568
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1M9Z1q5FZ9c8y1x9b1g0gD
+    trackId: 1M9Z1q5FZ9c8y1x9b1g0gD
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSKO10403568&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0S0yI6c2g8a0j7c2g8a0j7
+              href: https://api.spotify.com/v1/artists/0S0yI6c2g8a0j7c2g8a0j7
+              id: 0S0yI6c2g8a0j7c2g8a0j7
+              name: Dr. Dre
+              type: artist
+              uri: spotify:artist:0S0yI6c2g8a0j7c2g8a0j7
+            external_urls:
+              spotify: https://open.spotify.com/album/0S0yI6c2g8a0j7c2g8a0j7
+            href: https://api.spotify.com/v1/albums/0S0yI6c2g8a0j7c2g8a0j7
+            id: 0S0yI6c2g8a0j7c2g8a0j7
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2730d0f0b0f0b0f0b0f0b0f0b0
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e020d0f0b0f0b0f0b0f0b0f0b0
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048510d0f0b0f0b0f0b0f0b0f0b0
+            is_playable: true
+            name: The Chronic
+            release_date: '1992-12-15'
+            release_date_precision: day
+            total_tracks: 16
+            type: album
+            uri: spotify:album:0S0yI6c2g8a0j7c2g8a0j7
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0S0yI6c2g8a0j7c2g8a0j7
+            href: https://api.spotify.com/v1/artists/0S0yI6c2g8a0j7c2g8a0j7
+            id: 0S0yI6c2g8a0j7c2g8a0j7
+            name: Dr. Dre
+            type: artist
+            uri: spotify:artist:0S0yI6c2g8a0j7c2g8a0j7
+          disc_number: 1
+          duration_ms: 63000
+          explicit: true
+          external_ids:
+            isrc: USKO10403568
+          external_urls:
+            spotify: https://open.spotify.com/track/1M9Z1q5FZ9c8y1x9b1g0gD
+          href: https://api.spotify.com/v1/tracks/1M9Z1q5FZ9c8y1x9b1g0gD
+          id: 1M9Z1q5FZ9c8y1x9b1g0gD
+          is_local: false
+          is_playable: true
+          name: The Doctor’s Office
+          track_number: 13
+          type: track
+          uri: spotify:track:1M9Z1q5FZ9c8y1x9b1g0gD

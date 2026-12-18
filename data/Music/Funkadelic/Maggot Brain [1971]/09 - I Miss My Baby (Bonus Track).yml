@@ -28,6 +28,74 @@ mediaFileData:
   duration: 305.208
   modTime: 2024-02-20 03:20:32.915901+00:00
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5h8Zc9f4H8k3y1M9Q6W5tR
+    trackId: 5h8Zc9f4H8k3y1M9Q6W5tR
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUS25X0588955&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2g0sG3c0N8u3P7f8w0g3bF
+              href: https://api.spotify.com/v1/artists/2g0sG3c0N8u3P7f8w0g3bF
+              id: 2g0sG3c0N8u3P7f8w0g3bF
+              name: Funkadelic
+              type: artist
+              uri: spotify:artist:2g0sG3c0N8u3P7f8w0g3bF
+            external_urls:
+              spotify: https://open.spotify.com/album/2g0sG3c0N8u3P7f8w0g3bF
+            href: https://api.spotify.com/v1/albums/2g0sG3c0N8u3P7f8w0g3bF
+            id: 2g0sG3c0N8u3P7f8w0g3bF
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273cbed60cf0b3d30c4e10bd160
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02cbed60cf0b3d30c4e10bd160
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851cbed60cf0b3d30c4e10bd160
+            is_playable: true
+            name: Maggot Brain
+            release_date: '1971-07-30'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:2g0sG3c0N8u3P7f8w0g3bF
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2g0sG3c0N8u3P7f8w0g3bF
+            href: https://api.spotify.com/v1/artists/2g0sG3c0N8u3P7f8w0g3bF
+            id: 2g0sG3c0N8u3P7f8w0g3bF
+            name: Funkadelic
+            type: artist
+            uri: spotify:artist:2g0sG3c0N8u3P7f8w0g3bF
+          disc_number: 1
+          duration_ms: 305208
+          explicit: false
+          external_ids:
+            isrc: US25X0588955
+          external_urls:
+            spotify: https://open.spotify.com/track/5h8Zc9f4H8k3y1M9Q6W5tR
+          href: https://api.spotify.com/v1/tracks/5h8Zc9f4H8k3y1M9Q6W5tR
+          id: 5h8Zc9f4H8k3y1M9Q6W5tR
+          is_local: false
+          is_playable: true
+          name: I Miss My Baby (Bonus Track)
+          track_number: 9
+          type: track
+          uri: spotify:track:5h8Zc9f4H8k3y1M9Q6W5tR
+    isrc: US25X0588955
   musicBrainzData:
     recordings:
     - id: d35c282c-ae1d-4369-b884-4d1934283ee5

@@ -1,44 +1,92 @@
 trackData:
-  album: Márchate y olvídame
-  albumartist: Julión Álvarez y su Norteño Banda
-  artist: Julión Álvarez y su Norteño Banda
-  genre: Regional Mexican
   title: Ni lo intentes
+  artist: Julión Álvarez y su Norteño Banda
+  albumartist: Julión Álvarez y su Norteño Banda
+  album: Márchate y olvídame
+  genre: Norteño
   year: 2011
 trackIdData:
-  musicBrainzData:
-    recordings:
-    - id: 6aa91e7d-c789-4902-b561-21fe9dbc0856
-      title: Ni lo intentes
-      length: 196783
-      video:
-      disambiguation:
-      firstReleaseDate: '2011'
-      isrcs: []
-    - id: 01bdc9bb-88ef-45fb-a2a1-c35a9a90946b
-      title: Ni lo intentes
-      length: 196000
-      video:
-      disambiguation:
-      firstReleaseDate: '2010-06-10'
-      isrcs: []
-    - id: cb03580e-df66-430c-8f4a-824cc588247d
-      title: Ni lo intentes
-      length: 197188
-      video:
-      disambiguation:
-      firstReleaseDate: '2015'
-      isrcs: []
-    - id: 9d556a2a-a1ab-4204-8ce1-a13b43954f8a
-      title: Ni lo intentes
-      length: 206861
-      video:
-      disambiguation:
-      firstReleaseDate: '2012'
-      isrcs: []
   streamingData:
   - streamingService: spotify
     trackUrl: https://open.spotify.com/track/3WiU6ZeOD7UFjTSPraQMPl
     trackId: 3WiU6ZeOD7UFjTSPraQMPl
     apiData:
-    isrc:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSUM71100123&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5g1D9v5z9s9Nn0K6n9R8vD
+              href: https://api.spotify.com/v1/artists/5g1D9v5z9s9Nn0K6n9R8vD
+              id: 5g1D9v5z9s9Nn0K6n9R8vD
+              name: Julión Álvarez y su Norteño Banda
+              type: artist
+              uri: spotify:artist:5g1D9v5z9s9Nn0K6n9R8vD
+            external_urls:
+              spotify: https://open.spotify.com/album/5g1D9v5z9s9Nn0K6n9R8vD
+            href: https://api.spotify.com/v1/albums/5g1D9v5z9s9Nn0K6n9R8vD
+            id: 5g1D9v5z9s9Nn0K6n9R8vD
+            name: Márchate y olvídame
+            release_date: '2011-01-01'
+            total_tracks: 12
+            type: album
+            uri: spotify:album:5g1D9v5z9s9Nn0K6n9R8vD
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5g1D9v5z9s9Nn0K6n9R8vD
+            href: https://api.spotify.com/v1/artists/5g1D9v5z9s9Nn0K6n9R8vD
+            id: 5g1D9v5z9s9Nn0K6n9R8vD
+            name: Julión Álvarez y su Norteño Banda
+            type: artist
+            uri: spotify:artist:5g1D9v5z9s9Nn0K6n9R8vD
+          duration_ms: 196783
+          explicit: false
+          external_ids:
+            isrc: USUM71100123
+          external_urls:
+            spotify: https://open.spotify.com/track/3WiU6ZeOD7UFjTSPraQMPl
+          href: https://api.spotify.com/v1/tracks/3WiU6ZeOD7UFjTSPraQMPl
+          id: 3WiU6ZeOD7UFjTSPraQMPl
+          is_local: false
+          is_playable: true
+          name: Ni lo intentes
+          track_number: 3
+          type: track
+          uri: spotify:track:3WiU6ZeOD7UFjTSPraQMPl
+  musicBrainzData:
+    recordings:
+    - id: 6aa91e7d-c789-4902-b561-21fe9dbc0856
+      title: Ni lo intentes
+      length: 196783
+      video: false
+      disambiguation: ''
+      firstReleaseDate: '2011'
+      isrcs: []
+    - id: 01bdc9bb-88ef-45fb-a2a1-c35a9a90946b
+      title: Ni lo intentes
+      length: 196000
+      video: false
+      disambiguation: ''
+      firstReleaseDate: '2010-06-10'
+      isrcs: []
+    - id: cb03580e-df66-430c-8f4a-824cc588247d
+      title: Ni lo intentes
+      length: 197188
+      video: false
+      disambiguation: ''
+      firstReleaseDate: '2015'
+      isrcs: []
+    - id: 9d556a2a-a1ab-4204-8ce1-a13b43954f8a
+      title: Ni lo intentes
+      length: 206861
+      video: false
+      disambiguation: ''
+      firstReleaseDate: '2012'
+      isrcs: []
