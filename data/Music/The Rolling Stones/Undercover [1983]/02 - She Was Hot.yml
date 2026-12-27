@@ -35,6 +35,74 @@ mediaFileData:
   duration: 281.17333333333335
   modTime: 2023-06-11 23:01:18+00:00
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1v3g5b5w8g9c2g5g5g5g5g
+    trackId: "1v3g5b5w8g9c2g5g5g5g5g"
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBCJN8300002&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3fM7g3g5g5g5g5g5g5g5g
+              href: https://api.spotify.com/v1/artists/3fM7g3g5g5g5g5g5g5g5g
+              id: 3fM7g3g5g5g5g5g5g5g5g
+              name: The Rolling Stones
+              type: artist
+              uri: spotify:artist:3fM7g3g5g5g5g5g5g5g5g
+            external_urls:
+              spotify: https://open.spotify.com/album/3fM7g3g5g5g5g5g5g5g5g
+            href: https://api.spotify.com/v1/albums/3fM7g3g5g5g5g5g5g5g
+            id: 3fM7g3g5g5g5g5g5g5g
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2733fM7g3g5g5g5g5g5g5g
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e023fM7g3g5g5g5g5g5g5g
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048513fM7g3g5g5g5g5g5g5g
+            is_playable: true
+            name: Undercover
+            release_date: '1983-11-07'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:3fM7g3g5g5g5g5g5g5g5g
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3fM7g3g5g5g5g5g5g5g5g
+            href: https://api.spotify.com/v1/artists/3fM7g3g5g5g5g5g5g5g5g
+            id: 3fM7g3g5g5g5g5g5g5g5g
+            name: The Rolling Stones
+            type: artist
+            uri: spotify:artist:3fM7g3g5g5g5g5g5g5g5g
+          disc_number: 1
+          duration_ms: 281040
+          explicit: false
+          external_ids:
+            isrc: GBCJN8300002
+          external_urls:
+            spotify: https://open.spotify.com/track/1v3g5b5w8g9c2g5g5g5g
+          href: https://api.spotify.com/v1/tracks/1v3g5b5w8g9c2g5g5g5g
+          id: 1v3g5b5w8g9c2g5g5g5g
+          is_local: false
+          is_playable: true
+          name: She Was Hot
+          track_number: 2
+          type: track
+          uri: spotify:track:1v3g5b5w8g9c2g5g5g5g
+    isrc: GBCJN8300002
   musicBrainzData:
     recordings:
     - id: 246a623e-2c2c-4dc4-bcf4-b88ed156e5a4

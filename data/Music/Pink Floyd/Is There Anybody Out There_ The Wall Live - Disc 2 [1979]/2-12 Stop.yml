@@ -41,6 +41,74 @@ mediaFileData:
   duration: 33.82855
   modTime: 2023-05-14 14:10:50.870000+00:00
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1h8xGf9FZ8g5g8c8g8g8g8
+    trackId: "1h8xGf9FZ8g5g8c8g8g8g8"
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBDJQ0000028&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/1h8xGf9FZ8g5g8c8g8g8g8
+              href: https://api.spotify.com/v1/artists/1h8xGf9FZ8g5g8c8g8g8g8
+              id: "1h8xGf9FZ8g5g8c8g8g8g8"
+              name: Pink Floyd
+              type: artist
+              uri: spotify:artist:1h8xGf9FZ8g5g8c8g8g8g8
+            external_urls:
+              spotify: https://open.spotify.com/album/1h8xGf9FZ8g5g8c8g8g8g8
+            href: https://api.spotify.com/v1/albums/1h8xGf9FZ8g5g8c8g8g8g8
+            id: "1h8xGf9FZ8g5g8c8g8g8g8"
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2731h8xGf9FZ8g5g8c8g8g8g8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e021h8xGf9FZ8g5g8c8g8g8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048511h8xGf9FZ8g5g8c8g8g8
+            is_playable: true
+            name: Is There Anybody Out There? The Wall Live 1980-81 (Disc 2)
+            release_date: '1981-01-01'
+            release_date_precision: day
+            total_tracks: 26
+            type: album
+            uri: spotify:album:1h8xGf9FZ8g5g8c8g8g8
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/1h8xGf9FZ8g5g8c8g8g8g8
+            href: https://api.spotify.com/v1/artists/1h8xGf9FZ8g5g8c8g8g8g8
+            id: "1h8xGf9FZ8g5g8c8g8g8g8"
+            name: Pink Floyd
+            type: artist
+            uri: spotify:artist:1h8xGf9FZ8g5g8c8g8g8g8
+          disc_number: 2
+          duration_ms: 33830
+          explicit: false
+          external_ids:
+            isrc: GBDJQ0000028
+          external_urls:
+            spotify: https://open.spotify.com/track/1h8xGf9FZ8g5g8c8g8g8g8
+          href: https://api.spotify.com/v1/tracks/1h8xGf9FZ8g5g8c8g8g8g8
+          id: "1h8xGf9FZ8g5g8c8g8g8g8"
+          is_local: false
+          is_playable: true
+          name: Stop
+          track_number: 12
+          type: track
+          uri: spotify:track:1h8xGf9FZ8g5g8c8g8g8g8
+    isrc: GBDJQ0000028
   musicBrainzData:
     recordings:
     - id: 8082237a-d811-4692-b067-f0253e66b8ab

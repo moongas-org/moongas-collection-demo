@@ -28,6 +28,74 @@ mediaFileData:
   duration: 223.58203125
   modTime: 2026-10-23 21:09:51.064726+00:00
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6f79df45-115b-41ee-bf1e-2ed5599117b9
+    trackId: "6f79df45-115b-41ee-bf1e-2ed5599117b9"
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBAYE0800817&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/4gzpq5DPG7vG7H8g8g1Y1G
+              href: https://api.spotify.com/v1/artists/4gzpq5DPG7vG7H8g8g1Y1G
+              id: 4gzpq5DPG7vG7H8g8g1Y1G
+              name: Coldplay
+              type: artist
+              uri: spotify:artist:4gzpq5DPG7vG7H8g8g1Y1G
+            external_urls:
+              spotify: https://open.spotify.com/album/3mYgG7H8g8g1Y1G
+            href: https://api.spotify.com/v1/albums/3mYgG7H8g8g1Y1G
+            id: 3mYgG7H8g8g1Y1G
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2736f79df45
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e026f79df45
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048516f79df45
+            is_playable: true
+            name: Viva La Vida or Death and All His Friends
+            release_date: '2008-06-12'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:3mYgG7H8g8g1Y1G
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/4gzpq5DPG7vG7H8g8g1Y1G
+            href: https://api.spotify.com/v1/artists/4gzpq5DPG7vG7H8g8g1Y1G
+            id: 4gzpq5DPG7vG7H8g8g1Y1G
+            name: Coldplay
+            type: artist
+            uri: spotify:artist:4gzpq5DPG7vG7H8g8g1Y1G
+          disc_number: 1
+          duration_ms: 235000
+          explicit: false
+          external_ids:
+            isrc: GBAYE0800817
+          external_urls:
+            spotify: https://open.spotify.com/track/6f79df45-115b-41ee-bf1e-2ed5599117b9
+          href: https://api.spotify.com/v1/tracks/6f79df45-115b-41ee-bf1e-2ed5599117b9
+          id: 6f79df45-115b-41ee-bf1e-2ed5599117b9
+          is_local: false
+          is_playable: true
+          name: Lovers In Japan (Acoustic)
+          track_number: 12
+          type: track
+          uri: spotify:track:6f79df45-115b-41ee-bf1e-2ed5599117b9
+    isrc: GBAYE0800817
   musicBrainzData:
     recordings:
     - id: 6f79df45-115b-41ee-bf1e-2ed5599117b9

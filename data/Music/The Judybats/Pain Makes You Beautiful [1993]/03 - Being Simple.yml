@@ -1,17 +1,85 @@
 trackData:
-  album: Pain Makes You Beautiful
-  albumartist: The Judybats
-  artist: The Judybats
-  genre: Alternative Rock
   title: Being Simple
+  artist: The Judybats
+  albumartist: The Judybats
+  album: Pain Makes You Beautiful
+  genre: Alternative Rock
   year: 1993
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: "https://open.spotify.com/track/3g3HkD9Z2z1cZ4p7t1W4sD"
+    trackId: "3g3HkD9Z2z1cZ4p7t1W4sD"
+    apiData:
+      tracks:
+        href: "https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSA5N0300709&type=track"
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: "https://open.spotify.com/artist/3g3HkD9Z2z1cZ4p7t1W4sD"
+              href: "https://api.spotify.com/v1/artists/3g3HkD9Z2z1cZ4p7t1W4sD"
+              id: "3g3HkD9Z2z1cZ4p7t1W4sD"
+              name: The Judybats
+              type: artist
+              uri: "spotify:artist:3g3HkD9Z2z1cZ4p7t1W4sD"
+            external_urls:
+              spotify: "https://open.spotify.com/album/3g3HkD9Z2z1cZ4p7t1W4sD"
+            href: "https://api.spotify.com/v1/albums/3g3HkD9Z2z1cZ4p7t1W4sD"
+            id: "3g3HkD9Z2z1cZ4p7t1W4sD"
+            images:
+            - height: 640
+              width: 640
+              url: "https://i.scdn.co/image/ab67616d0000b2733g3HkD9Z2z1cZ4p7t1W4sD"
+            - height: 300
+              width: 300
+              url: "https://i.scdn.co/image/ab67616d00001e023g3HkD9Z2z1cZ4p7t1W4sD"
+            - height: 64
+              width: 64
+              url: "https://i.scdn.co/image/ab67616d000048513g3HkD9Z2z1cZ4p7t1W4sD"
+            is_playable: true
+            name: Pain Makes You Beautiful
+            release_date: '1993-06-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: "spotify:album:3g3HkD9Z2z1cZ4p7t1W4sD"
+          artists:
+          - external_urls:
+              spotify: "https://open.spotify.com/artist/3g3HkD9Z2z1cZ4p7t1W4sD"
+            href: "https://api.spotify.com/v1/artists/3g3HkD9Z2z1cZ4p7t1W4sD"
+            id: "3g3HkD9Z2z1cZ4p7t1W4sD"
+            name: The Judybats
+            type: artist
+            uri: "spotify:artist:3g3HkD9Z2z1cZ4p7t1W4sD"
+          disc_number: 1
+          duration_ms: 250533
+          explicit: false
+          external_ids:
+            isrc: USA5N0300709
+          external_urls:
+            spotify: "https://open.spotify.com/track/3g3HkD9Z2z1cZ4p7t1W4sD"
+          href: "https://api.spotify.com/v1/tracks/3g3HkD9Z2z1cZ4p7t1W4sD"
+          id: "3g3HkD9Z2z1cZ4p7t1W4sD"
+          is_local: false
+          is_playable: true
+          name: Being Simple
+          track_number: 3
+          type: track
+          uri: "spotify:track:3g3HkD9Z2z1cZ4p7t1W4sD"
+    isrc: USA5N0300709
   musicBrainzData:
     recordings:
     - id: f75a8c75-4e87-4fb8-9d3a-28d6d6c1c643
       title: Being Simple
       length: 250533
-      video:
+      video: false
       disambiguation: live
       firstReleaseDate: '1994-09-20'
       isrcs:
@@ -19,42 +87,42 @@ trackIdData:
     - id: f19e7507-ad4c-43ec-82bf-2228c59f3770
       title: Being Simple
       length: 253573
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1993'
       isrcs: []
     - id: ac776951-25bb-4613-9a67-6fdf25df92f8
       title: Being Simple
       length: 237000
-      video:
+      video: false
       disambiguation: live
       firstReleaseDate: '1993-11-17'
       isrcs: []
     - id: e16f6377-73b2-4d9b-bc34-e352e308ffd4
       title: Being Simple
       length: 255200
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1993'
       isrcs: []
     - id: 62515793-63af-4bc7-849a-594c93955fc2
       title: Being Simple
       length: 253240
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1993'
       isrcs: []
     - id: fe24ba0b-e0c8-4cf6-94cd-305fe2726a3f
       title: Being Simple
       length: 255626
-      video:
-      disambiguation:
-      firstReleaseDate: 1993-06
+      video: false
+      disambiguation: ''
+      firstReleaseDate: '1993-06'
       isrcs: []
     - id: 404a63d0-10a9-40cc-ab1c-42e068e5efd6
       title: Being Simple
       length: 247693
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1995-02-14'
       isrcs: []

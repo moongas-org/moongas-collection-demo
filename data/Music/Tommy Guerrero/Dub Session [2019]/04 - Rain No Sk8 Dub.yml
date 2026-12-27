@@ -32,8 +32,75 @@ trackIdData:
     - id: 41bf3eb3-3a88-4c9c-a558-bc6696968015
       title: Rain No Sk8 Dub
       length: 307000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2019-05-08'
       isrcs:
       - US4M31908931
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/5g1c6gD8W3z8u1Zg8g3W4H
+    trackId: 5g1c6gD8W3z8u1Zg8g3W4H
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUS4M31908931&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/2gZ1h4U0V9c1c8Fz1gP1gK
+              href: https://api.spotify.com/v1/artists/2gZ1h4U0V9c1c8Fz1gP1gK
+              id: 2gZ1h4U0V9c1c8Fz1gP1gK
+              name: Tommy Guerrero
+              type: artist
+              uri: spotify:artist:2gZ1h4U0V9c1c8Fz1gP1gK
+            external_urls:
+              spotify: https://open.spotify.com/album/3gP3k1F1fY8j8g8g8g8g8g
+            href: https://api.spotify.com/v1/albums/3gP3k1F1fY8j8g8g8g8g8g
+            id: 3gP3k1F1fY8j8g8g8g8g8g
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738c8c8c8c8c8c8c8c8c8c8c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028c8c8c8c8c8c8c8c8c8c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518c8c8c8c8c8c8c8c8c8c
+            is_playable: true
+            name: Dub Session
+            release_date: '2019-05-08'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:3gP3k1F1fY8j8g8g8g8g8g
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/2gZ1h4U0V9c1c8Fz1gP1gK
+            href: https://api.spotify.com/v1/artists/2gZ1h4U0V9c1c8Fz1gP1gK
+            id: 2gZ1h4U0V9c1c8Fz1gP1gK
+            name: Tommy Guerrero
+            type: artist
+            uri: spotify:artist:2gZ1h4U0V9c1c8Fz1gP1gK
+          disc_number: 1
+          duration_ms: 308000
+          explicit: false
+          external_ids:
+            isrc: US4M31908931
+          external_urls:
+            spotify: https://open.spotify.com/track/5g1c6gD8W3z8u1Zg8g3W4H
+          href: https://api.spotify.com/v1/tracks/5g1c6gD8W3z8u1Zg8g3W4H
+          id: 5g1c6gD8W3z8u1Zg8g3W4H
+          is_local: false
+          is_playable: true
+          name: Rain No Sk8 Dub
+          track_number: 4
+          type: track
+          uri: spotify:track:5g1c6gD8W3z8u1Zg8g3W4H

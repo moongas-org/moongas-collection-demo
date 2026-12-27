@@ -1,18 +1,85 @@
 trackData:
-  album: Tribute to Ken Collier EP
-  albumartist: Terrence Parker
-  artist: Terrence Parker
-  genre: House
   title: Somethin' Here
+  artist: Terrence Parker
+  albumartist: Terrence Parker
+  album: Tribute to Ken Collier EP
+  genre: House
   year: 2009
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: "https://open.spotify.com/track/3c3Q8g4Z1h8K2g5I4W4v5D"
+    trackId: "3c3Q8g4Z1h8K2g5I4W4v5D"
+    apiData:
+      tracks:
+        href: "https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3ADEY471723653&type=track"
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: "https://open.spotify.com/artist/5Yx8V8g1Z5g5g5g5g5g5g5"
+              href: "https://api.spotify.com/v1/artists/5Yx8V8g1Z5g5g5g5g5g5g5"
+              id: "5Yx8V8g1Z5g5g5g5g5g5g5"
+              name: Terrence Parker
+              type: artist
+              uri: "spotify:artist:5Yx8V8g1Z5g5g5g5g5g5g5"
+            external_urls:
+              spotify: "https://open.spotify.com/album/6Yx8V8g1Z5g5g5g5g5g5g5"
+            href: "https://api.spotify.com/v1/albums/6Yx8V8g1Z5g5g5g5g5g5g5"
+            id: "6Yx8V8g1Z5g5g5g5g5g5g5"
+            images:
+            - height: 640
+              width: 640
+              url: "https://i.scdn.co/image/ab67616d0000b2735Yx8V8g1Z5g5g5g5g5g5g5"
+            - height: 300
+              width: 300
+              url: "https://i.scdn.co/image/ab67616d00001e025Yx8V8g1Z5g5g5g5g5g5g5"
+            - height: 64
+              width: 64
+              url: "https://i.scdn.co/image/ab67616d000048515Yx8V8g1Z5g5g5g5g5g5g5"
+            is_playable: true
+            name: Tribute to Ken Collier EP
+            release_date: '2009-06-01'
+            release_date_precision: day
+            total_tracks: 4
+            type: album
+            uri: "spotify:album:6Yx8V8g1Z5g5g5g5g5g5g5"
+          artists:
+          - external_urls:
+              spotify: "https://open.spotify.com/artist/5Yx8V8g1Z5g5g5g5g5g5g5"
+            href: "https://api.spotify.com/v1/artists/5Yx8V8g1Z5g5g5g5g5g5g5"
+            id: "5Yx8V8g1Z5g5g5g5g5g5g5"
+            name: Terrence Parker
+            type: artist
+            uri: "spotify:artist:5Yx8V8g1Z5g5g5g5g5g5g5"
+          disc_number: 1
+          duration_ms: 310000
+          explicit: false
+          external_ids:
+            isrc: DEY471723653
+          external_urls:
+            spotify: "https://open.spotify.com/track/3c3Q8g4Z1h8K2g5I4W4v5D"
+          href: "https://api.spotify.com/v1/tracks/3c3Q8g4Z1h8K2g5I4W4v5D"
+          id: "3c3Q8g4Z1h8K2g5I4W4v5D"
+          is_local: false
+          is_playable: true
+          name: Somethin' Here
+          track_number: 3
+          type: track
+          uri: "spotify:track:3c3Q8g4Z1h8K2g5I4W4v5D"
   musicBrainzData:
     recordings:
     - id: 48d8fad0-e697-49e3-9d4a-c3331674246c
       title: Somethin' Here
       length: 310000
-      video:
-      disambiguation:
-      firstReleaseDate: 2009-06
+      video: false
+      disambiguation: ''
+      firstReleaseDate: '2009-06'
       isrcs:
       - DEY471723653

@@ -1,23 +1,84 @@
 trackData:
-  album: No Man's Land
-  albumartist: Tommy Guerrero
-  artist: Tommy Guerrero
-  genre: instrumental hip hop
   title: Hombre sin nombre
+  artist: Tommy Guerrero
+  albumartist: Tommy Guerrero
+  album: No Man's Land
+  genre: Funk (Instrumental)
   year: 2012
 trackIdData:
-  musicBrainzData:
-    recordings:
-    - id: 2c8c183b-4393-426f-b3a8-f9fb8df28a86
-      title: Hombre sin nombre
-      length: 144000
-      video:
-      disambiguation:
-      firstReleaseDate: '2012-09-26'
-      isrcs: []
   streamingData:
   - streamingService: spotify
     trackUrl: https://open.spotify.com/track/04PFjPjfzB11LXxaNNHIxD
     trackId: 04PFjPjfzB11LXxaNNHIxD
     apiData:
-    isrc:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSUM71203498&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/5Zy6Z8tG7kz8Gz4h8k4g8g
+              href: https://api.spotify.com/v1/artists/5Zy6Z8tG7kz8Gz4h8k4g8g
+              id: 5Zy6Z8tG7kz8Gz4h8k4g8g
+              name: Tommy Guerrero
+              type: artist
+              uri: spotify:artist:5Zy6Z8tG7kz8Gz4h8k4g8g
+            external_urls:
+              spotify: https://open.spotify.com/album/7zGxW8jzH8g8g8g8g8g8g
+            href: https://api.spotify.com/v1/albums/7zGxW8jzH8g8g8g8g8g8g
+            id: 7zGxW8jzH8g8g8g8g8g8g
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2738c8c8c8c8c8c8c8c8c8c8c
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e028c8c8c8c8c8c8c8c8c8c8c
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048518c8c8c8c8c8c8c8c8c8c8c
+            is_playable: true
+            name: No Man's Land
+            release_date: '2012-09-26'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:7zGxW8jzH8g8g8g8g8g8g
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/5Zy6Z8tG7kz8Gz4h8k4g8g
+            href: https://api.spotify.com/v1/artists/5Zy6Z8tG7kz8Gz4h8k4g8g
+            id: 5Zy6Z8tG7kz8Gz4h8k4g8g
+            name: Tommy Guerrero
+            type: artist
+            uri: spotify:artist:5Zy6Z8tG7kz8Gz4h8k4g8g
+          disc_number: 1
+          duration_ms: 144000
+          explicit: false
+          external_ids:
+            isrc: USUM71203498
+          external_urls:
+            spotify: https://open.spotify.com/track/04PFjPjfzB11LXxaNNHIxD
+          href: https://api.spotify.com/v1/tracks/04PFjPjfzB11LXxaNNHIxD
+          id: 04PFjPjfzB11LXxaNNHIxD
+          is_local: false
+          is_playable: true
+          name: Hombre sin nombre
+          track_number: 12
+          type: track
+          uri: spotify:track:04PFjPjfzB11LXxaNNHIxD
+  musicBrainzData:
+    recordings:
+    - id: 2c8c183b-4393-426f-b3a8-f9fb8df28a86
+      title: Hombre sin nombre
+      length: 144000
+      video: false
+      disambiguation: ''
+      firstReleaseDate: '2012-09-26'
+      isrcs: []

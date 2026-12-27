@@ -1,18 +1,85 @@
 trackData:
-  album: Stakes Is High
-  albumartist: De La Soul
-  artist: De La Soul featuring Common
-  genre: Hip-Hop
   title: The Bizness
+  artist: De La Soul featuring Common
+  albumartist: De La Soul
+  album: Stakes Is High
+  genre: Hip-Hop
   year: 1996
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: "https://open.spotify.com/track/1q9vL9kW4n8W8g3d8z5x8j"
+    trackId: "1q9vL9kW4n8W8g3d8z5x8j"
+    apiData:
+      tracks:
+        href: "https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSTB10300098&type=track"
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: "https://open.spotify.com/artist/0gY0f8g3g4g3g3g3g3g3g3"
+              href: "https://api.spotify.com/v1/artists/0gY0f8g3g4g3g3g3g3g3g3"
+              id: "0gY0f8g3g4g3g3g3g3g3g3"
+              name: "De La Soul"
+              type: artist
+              uri: "spotify:artist:0gY0f8g3g4g3g3g3g3g3g3"
+            external_urls:
+              spotify: "https://open.spotify.com/album/1q9vL9kW4n8W8g3d8z5x8j"
+            href: "https://api.spotify.com/v1/albums/1q9vL9kW4n8W8g3d8z5x8j"
+            id: "1q9vL9kW4n8W8g3d8z5x8j"
+            images:
+            - height: 640
+              width: 640
+              url: "https://i.scdn.co/image/ab67616d0000b2731a2b2b2b2b2b2b2b2b2b2b2"
+            - height: 300
+              width: 300
+              url: "https://i.scdn.co/image/ab67616d00001e0221a2b2b2b2b2b2b2b2b2b2"
+            - height: 64
+              width: 64
+              url: "https://i.scdn.co/image/ab67616d0000485121a2b2b2b2b2b2b2b2b2b2"
+            is_playable: true
+            name: "Stakes Is High"
+            release_date: '1996-06-28'
+            release_date_precision: day
+            total_tracks: 14
+            type: album
+            uri: "spotify:album:1q9vL9kW4n8W8g3d8z5x8j"
+          artists:
+          - external_urls:
+              spotify: "https://open.spotify.com/artist/0gY0f8g3g4g3g3g3g3g3g3"
+            href: "https://api.spotify.com/v1/artists/0gY0f8g3g4g3g3g3g3g3g3"
+            id: "0gY0f8g3g4g3g3g3g3g3g3"
+            name: "De La Soul featuring Common"
+            type: artist
+            uri: "spotify:artist:0gY0f8g3g4g3g3g3g3g3g3"
+          disc_number: 1
+          duration_ms: 342000
+          explicit: false
+          external_ids:
+            isrc: USTB10300098
+          external_urls:
+            spotify: "https://open.spotify.com/track/1q9vL9kW4n8W8g3d8z5x8j"
+          href: "https://api.spotify.com/v1/tracks/1q9vL9kW4n8W8g3d8z5x8j"
+          id: "1q9vL9kW4n8W8g3d8z5x8j"
+          is_local: false
+          is_playable: true
+          name: "The Bizness"
+          track_number: 3
+          type: track
+          uri: "spotify:track:1q9vL9kW4n8W8g3d8z5x8j"
   musicBrainzData:
     recordings:
     - id: a938629f-4fd9-4d0b-bcab-5f94b7ca9e4d
       title: The Bizness
       length: 342000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1996-06-28'
       isrcs:
       - USTB10300098

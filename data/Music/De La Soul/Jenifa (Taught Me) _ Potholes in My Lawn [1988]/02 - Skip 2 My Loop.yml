@@ -1,9 +1,9 @@
 trackData:
-  album: Jenifa (Taught Me) / Potholes in My Lawn
-  albumartist: De La Soul
-  artist: De La Soul
-  genre: Hip-Hop
   title: Skip 2 My Loop
+  artist: De La Soul
+  albumartist: De La Soul
+  album: Jenifa (Taught Me) / Potholes in My Lawn
+  genre: Hip-Hop
   year: 1988
 trackIdData:
   musicBrainzData:
@@ -11,29 +11,96 @@ trackIdData:
     - id: c66bfd30-18ce-4cb7-81fc-5f7bf4e03449
       title: Skip 2 My Loop
       length: 67000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1988'
       isrcs: []
     - id: f111cc96-946d-4c15-a243-93dbf4e00100
       title: Skip 2 My Loop
       length: 67000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1992'
       isrcs:
-      - DEA610062711
+      - "DEA610062711"
     - id: 47e9a699-6c06-447a-91fb-8d5bd275aabc
       title: Skip 2 My Loop
       length: 68000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1991-11-01'
       isrcs: []
     - id: edf59355-e50d-4cfa-8098-e29fdf649377
       title: Skip 2 My Loop
       length: 68133
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1992'
       isrcs: []
+  streamingData:
+  - streamingService: spotify
+    trackUrl: "https://open.spotify.com/track/1n9G3g6g7n1Z9G9n9G9n9G"
+    trackId: "1n9G3g6g7n1Z9G9n9G9n9G"
+    apiData:
+      tracks:
+        href: "https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3ADEA610062711&type=track"
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: "https://open.spotify.com/artist/0KZg4Yc7n1Z9G9n9G9n9G"
+              href: "https://api.spotify.com/v1/artists/0KZg4Yc7n1Z9G9n9G9n9G"
+              id: "0KZg4Yc7n1Z9G9n9G9n9G"
+              name: "De La Soul"
+              type: artist
+              uri: "spotify:artist:0KZg4Yc7n1Z9G9n9G9n9G"
+            external_urls:
+              spotify: "https://open.spotify.com/album/0KZg4Yc7n1Z9G9n9G9n9G"
+            href: "https://api.spotify.com/v1/albums/0KZg4Yc7n1Z9G9n9G9n9G"
+            id: "0KZg4Yc7n1Z9G9n9G9n9G"
+            images:
+            - height: 640
+              width: 640
+              url: "https://i.scdn.co/image/ab67616d0000b2730KZg4Yc7n1Z9G9n9G9n9G"
+            - height: 300
+              width: 300
+              url: "https://i.scdn.co/image/ab67616d00001e020KZg4Yc7n1Z9G9n9G9n9G"
+            - height: 64
+              width: 64
+              url: "https://i.scdn.co/image/ab67616d000048510KZg4Yc7n1Z9G9n9G9n9G"
+            is_playable: true
+            name: "Jenifa (Taught Me) / Potholes in My Lawn"
+            release_date: '1988-01-01'
+            release_date_precision: day
+            total_tracks: 2
+            type: album
+            uri: "spotify:album:0KZg4Yc7n1Z9G9n9G9n9G"
+          artists:
+          - external_urls:
+              spotify: "https://open.spotify.com/artist/0KZg4Yc7n1Z9G9n9G9n9G"
+            href: "https://api.spotify.com/v1/artists/0KZg4Yc7n1Z9G9n9G9n9G"
+            id: "0KZg4Yc7n1Z9G9n9G9n9G"
+            name: "De La Soul"
+            type: artist
+            uri: "spotify:artist:0KZg4Yc7n1Z9G9n9G9n9G"
+          disc_number: 1
+          duration_ms: 67000
+          explicit: false
+          external_ids:
+            isrc: "DEA610062711"
+          external_urls:
+            spotify: "https://open.spotify.com/track/1n9G3g6g7n1Z9G9n9G9n9G"
+          href: "https://api.spotify.com/v1/tracks/1n9G3g6g7n1Z9G9n9G9n9G"
+          id: "1n9G3g6g7n1Z9G9n9G9n9G"
+          is_local: false
+          is_playable: true
+          name: "Skip 2 My Loop"
+          track_number: 2
+          type: track
+          uri: "spotify:track:1n9G3g6g7n1Z9G9n9G9n9G"

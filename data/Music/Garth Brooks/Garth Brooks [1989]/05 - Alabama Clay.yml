@@ -1,53 +1,119 @@
 trackData:
-  album: Garth Brooks
-  albumartist: Garth Brooks
-  artist: Garth Brooks
-  genre: Classic Country
   title: Alabama Clay
+  artist: Garth Brooks
+  albumartist: Garth Brooks
+  album: Garth Brooks
+  genre: Classic Country
   year: 1989
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/0Z2g6e1H2G4I1Z8P5w1h5D
+    trackId: 0Z2g6e1H2G4I1Z8P5w1h5D
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSBZF1400005&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0C8Z1g0Z4u2m1g1Y4m2Y2Y
+              href: https://api.spotify.com/v1/artists/0C8Z1g0Z4u2m1g1Y4m2Y2Y
+              id: 0C8Z1g0Z4u2m1g1Y4m2Y2Y
+              name: Garth Brooks
+              type: artist
+              uri: spotify:artist:0C8Z1g0Z4u2m1g1Y4m2Y2Y
+            external_urls:
+              spotify: https://open.spotify.com/album/1y4s0JN8CQMRwPTJ64jCUp
+            href: https://api.spotify.com/v1/albums/1y4s0JN8CQMRwPTJ64jCUp
+            id: 1y4s0JN8CQMRwPTJ64jCUp
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27322dc4d39d74c4c541f495103
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0222dc4d39d74c4c541f495103
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485122dc4d39d74c4c541f495103
+            is_playable: true
+            name: Garth Brooks
+            release_date: '1989-04-12'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:1y4s0JN8CQMRwPTJ64jCUp
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0C8Z1g0Z4u2m1g1Y4m2Y2Y
+            href: https://api.spotify.com/v1/artists/0C8Z1g0Z4u2m1g1Y4m2Y2Y
+            id: 0C8Z1g0Z4u2m1g1Y4m2Y2Y
+            name: Garth Brooks
+            type: artist
+            uri: spotify:artist:0C8Z1g0Z4u2m1g1Y4m2Y2Y
+          disc_number: 1
+          duration_ms: 219040
+          explicit: false
+          external_ids:
+            isrc: USBZF1400005
+          external_urls:
+            spotify: https://open.spotify.com/track/0Z2g6e1H2G4I1Z8P5w1h5D
+          href: https://api.spotify.com/v1/tracks/0Z2g6e1H2G4I1Z8P5w1h5D
+          id: 0Z2g6e1H2G4I1Z8P5w1h5D
+          is_local: false
+          is_playable: true
+          name: Alabama Clay
+          track_number: 5
+          type: track
+          uri: spotify:track:0Z2g6e1H2G4I1Z8P5w1h5D
+    isrc: USBZF1400005
   musicBrainzData:
     recordings:
     - id: c80b3462-67fd-42a7-8601-8d6c2d21a4df
       title: Alabama Clay
       length: 219373
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1992-02-03'
-      isrcs: []
     - id: 38c9d6e3-5f72-412b-905e-9c5b7c6b5c6a
       title: Alabama Clay
       length: 218386
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2016-11-11'
-      isrcs: []
     - id: 271781d5-8b7c-4ac6-852b-2533fa2bf438
       title: Alabama Clay
       length: 219040
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1989-04-12'
       isrcs:
       - USBZF1400005
     - id: a3a2e908-42d2-47c1-95ea-bbcd7e4ccdcb
       title: Alabama Clay
       length: 218933
-      video:
-      disambiguation:
-      firstReleaseDate:
+      video: false
+      disambiguation: ''
+      firstReleaseDate: ''
       isrcs: []
     - id: 837ad77a-e2ad-4d20-8798-b4003e20fdf3
       title: Alabama Clay
       length: 260000
-      video:
-      disambiguation:
-      firstReleaseDate:
+      video: false
+      disambiguation: ''
+      firstReleaseDate: ''
       isrcs: []
     - id: 5ef1eb5f-4a34-4087-b10f-46d55d75b40a
       title: Alabama Clay
       length: 30800
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1994'
       isrcs: []

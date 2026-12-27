@@ -28,6 +28,74 @@ mediaFileData:
   duration: 568.8140625
   modTime: 2023-09-27 22:41:22+00:00
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/4j0z9i7z0j0
+    trackId: "4j0z9i7z0j0"
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AGBCEL0100075&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3x6k1q9z0j0
+              href: https://api.spotify.com/v1/artists/3x6k1q9z0j0
+              id: 3x6k1q9z0j0
+              name: Jim O'Rourke
+              type: artist
+              uri: spotify:artist:3x6k1q9z0j0
+            external_urls:
+              spotify: https://open.spotify.com/album/5x6k1q9z0j0
+            href: https://api.spotify.com/v1/albums/5x6k1q9z0j0
+            id: 5x6k1q9z0j0
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735x6k1q9z0j0
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025x6k1q9z0j0
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515x6k1q9z0j0
+            is_playable: true
+            name: Bad Thing
+            release_date: '1997-08-25'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:5x6k1q9z0j0
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3x6k1q9z0j0
+            href: https://api.spotify.com/v1/artists/3x6k1q9z0j0
+            id: 3x6k1q9z0j0
+            name: Jim O'Rourke
+            type: artist
+            uri: spotify:artist:3x6k1q9z0j0
+          disc_number: 1
+          duration_ms: 577293
+          explicit: false
+          external_ids:
+            isrc: GBCEL0100075
+          external_urls:
+            spotify: https://open.spotify.com/track/4j0z9i7z0j0
+          href: https://api.spotify.com/v1/tracks/4j0z9i7z0j0
+          id: 4j0z9i7z0j0
+          is_local: false
+          is_playable: true
+          name: There's Hell in Hello but More in Goodbye
+          track_number: 5
+          type: track
+          uri: spotify:track:4j0z9i7z0j0
+    isrc: GBCEL0100075
   musicBrainzData:
     recordings:
     - id: 947b9333-9ee4-4c11-ab90-1b6edbb4da46

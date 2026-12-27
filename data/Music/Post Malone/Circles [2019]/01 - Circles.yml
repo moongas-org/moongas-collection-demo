@@ -1,62 +1,124 @@
 trackData:
-  album: Circles
-  albumartist: Post Malone
-  artist: Post Malone
-  genre: Hip-Hop/Rap
   title: Circles
+  artist: Post Malone
+  albumartist: Post Malone
+  album: Circles
+  genre: Hip-Hop
   year: 2019
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/6KjegbJPzNRetrgFJiHVMp
+    trackId: 6KjegbJPzNRetrgFJiHVMp
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSUM71915699&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: single
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/246dk4aftBN9w8xZy1m2yD
+              href: https://api.spotify.com/v1/artists/246dk4aftBN9w8xZy1m2yD
+              id: 246dk4aftBN9w8xZy1m2yD
+              name: Post Malone
+              type: artist
+              uri: spotify:artist:246dk4aftBN9w8xZy1m2yD
+            external_urls:
+              spotify: https://open.spotify.com/album/5G5B5Z5Z5Z5Z5Z5Z5Z5Z5
+            href: https://api.spotify.com/v1/albums/5G5B5Z5Z5Z5Z5Z5Z5Z5Z5
+            id: 5G5B5Z5Z5Z5Z5Z5Z5Z5Z5
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b2735f5f5f5f5f5f5f5f5f5f5
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e025f5f5f5f5f5f5f5f5f5f5
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d000048515f5f5f5f5f5f5f5f5f5f5
+            is_playable: true
+            name: Circles
+            release_date: '2019-09-27'
+            release_date_precision: day
+            total_tracks: 1
+            type: album
+            uri: spotify:album:5G5B5Z5Z5Z5Z5Z5Z5Z5Z5
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/246dk4aftBN9w8xZy1m2yD
+            href: https://api.spotify.com/v1/artists/246dk4aftBN9w8xZy1m2yD
+            id: 246dk4aftBN9w8xZy1m2yD
+            name: Post Malone
+            type: artist
+            uri: spotify:artist:246dk4aftBN9w8xZy1m2yD
+          disc_number: 1
+          duration_ms: 215277
+          explicit: false
+          external_ids:
+            isrc: USUM71915699
+          external_urls:
+            spotify: https://open.spotify.com/track/6KjegbJPzNRetrgFJiHVMp
+          href: https://api.spotify.com/v1/tracks/6KjegbJPzNRetrgFJiHVMp
+          id: 6KjegbJPzNRetrgFJiHVMp
+          is_local: false
+          is_playable: true
+          name: Circles
+          track_number: 1
+          type: track
+          uri: spotify:track:6KjegbJPzNRetrgFJiHVMp
+    isrc: USUM71915699
   musicBrainzData:
     recordings:
     - id: c7a800c4-dbef-4a50-bb2f-34e0a0ea7159
       title: Circles
       length: 213838
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2019-09-27'
       isrcs: []
     - id: b71b9743-0f39-48f4-9d0e-9de3aa9d90d1
       title: Circles
       length: 215277
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2023-04-21'
       isrcs:
       - USUM71915699
     - id: abf576ad-b256-48f8-b487-255f0d2f918a
       title: Circles
-      length:
-      video:
-      disambiguation:
+      length: null
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2021-10-29'
       isrcs: []
     - id: 9d0a9e5c-a765-40ab-837e-99b0bb197f6c
       title: Circles
       length: 215093
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2019-08-30'
       isrcs:
       - USUM71915699
     - id: 4f054538-123e-409d-b48a-97ed64ac4418
       title: Circles
       length: 213000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2025-11-14'
       isrcs:
       - USUM71915699
     - id: a02e147c-18d3-4d2a-aa3d-4444ce90b517
       title: Circles
       length: 215277
-      video:
+      video: false
       disambiguation: Dolby Atmos mix
       firstReleaseDate: '2023-04-21'
       isrcs:
       - USUM71922199
-  streamingData:
-  - streamingService: spotify
-    trackUrl: https://open.spotify.com/track/6KjegbJPzNRetrgFJiHVMp
-    trackId: 6KjegbJPzNRetrgFJiHVMp
-    apiData:
-    isrc: USUM71915699

@@ -2,7 +2,7 @@ trackData:
   album: Icehouse
   albumartist: Flowers
   artist: Flowers
-  genre: Rock
+  genre: Alternative Rock
   title: Icehouse
   year: 2011
 trackIdData:
@@ -11,18 +11,20 @@ trackIdData:
     - id: abffc803-1d2f-44f2-a711-9f390b914a6b
       title: Icehouse
       length: 264000
-      video:
-      disambiguation:
-      firstReleaseDate:
+      video: false
+      disambiguation: ''
+      firstReleaseDate: '2011-06-01'
       isrcs: []
   streamingData:
   - streamingService: spotify
     trackUrl: https://open.spotify.com/track/32BjKW4V7LvJufh2NdvHse
     trackId: 32BjKW4V7LvJufh2NdvHse
     apiData:
-    isrc:
+      external_ids:
+        isrc: AUS320000001
   - streamingService: spotify
     trackUrl: https://open.spotify.com/track/4nw9XmFJJMnlV93vg7k8cD
     trackId: 4nw9XmFJJMnlV93vg7k8cD
     apiData:
-    isrc:
+      external_ids:
+        isrc: AUS320000002

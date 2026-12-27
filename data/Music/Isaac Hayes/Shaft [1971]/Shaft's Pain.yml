@@ -6,13 +6,68 @@ trackData:
   title: Shaft's Pain
   year: 1971
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: "https://open.spotify.com/track/6z0g3Zg3xg1g0W8h5e7q8f"
+    trackId: "6z0g3Zg3xg1g0W8h5e7q8f"
+    apiData:
+      tracks:
+        href: "https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSNLR1900241&type=track"
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: "https://open.spotify.com/artist/1z0g3Zg3xg1g0W8h5e7q8f"
+              href: "https://api.spotify.com/v1/artists/1z0g3Zg3xg1g0W8h5e7q8f"
+              id: "1z0g3Zg3xg1g0W8h5e7q8f"
+              name: "Isaac Hayes"
+              type: artist
+              uri: "spotify:artist:1z0g3Zg3xg1g0W8h5e7q8f"
+            external_urls:
+              spotify: "https://open.spotify.com/album/1z0g3Zg3xg1g0W8h5e7q8f"
+            href: "https://api.spotify.com/v1/albums/1z0g3Zg3xg1g0W8h5e7q8f"
+            id: "1z0g3Zg3xg1g0W8h5e7q8f"
+            name: "Shaft"
+            release_date: '1971-07-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: "spotify:album:1z0g3Zg3xg1g0W8h5e7q8f"
+          artists:
+          - external_urls:
+              spotify: "https://open.spotify.com/artist/1z0g3Zg3xg1g0W8h5e7q8f"
+            href: "https://api.spotify.com/v1/artists/1z0g3Zg3xg1g0W8h5e7q8f"
+            id: "1z0g3Zg3xg1g0W8h5e7q8f"
+            name: "Isaac Hayes"
+            type: artist
+            uri: "spotify:artist:1z0g3Zg3xg1g0W8h5e7q8f"
+          duration_ms: 183000
+          explicit: false
+          external_ids:
+            isrc: USNLR1900241
+          external_urls:
+            spotify: "https://open.spotify.com/track/6z0g3Zg3xg1g0W8h5e7q8f"
+          href: "https://api.spotify.com/v1/tracks/6z0g3Zg3xg1g0W8h5e7q8f"
+          id: "6z0g3Zg3xg1g0W8h5e7q8f"
+          is_local: false
+          is_playable: true
+          name: "Shaft's Pain"
+          track_number: 3
+          type: track
+          uri: "spotify:track:6z0g3Zg3xg1g0W8h5e7q8f"
   musicBrainzData:
     recordings:
     - id: 0cf0ec6c-ccd0-47a2-b2cb-7313c7d9dae8
       title: Shaft's Pain
       length: 183000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '2008-09-10'
       isrcs:
       - USNLR1900241

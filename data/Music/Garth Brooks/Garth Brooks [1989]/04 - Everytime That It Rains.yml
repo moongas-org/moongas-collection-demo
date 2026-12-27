@@ -6,34 +6,103 @@ trackData:
   title: Everytime That It Rains
   year: 1989
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: https://open.spotify.com/track/1qZx8n1y5W4g9g8qM0G5yU
+    trackId: 1qZx8n1y5W4g9g8qM0G5yU
+    apiData:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSBZF1400004&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/0C8c8t1D6f8G2Y2c8D8k8H
+              href: https://api.spotify.com/v1/artists/0C8c8t1D6f8G2Y2c8D8k8H
+              id: 0C8c8t1D6f8G2Y2c8D8k8H
+              name: Garth Brooks
+              type: artist
+              uri: spotify:artist:0C8c8t1D6f8G2Y2c8D8k8H
+            external_urls:
+              spotify: https://open.spotify.com/album/1z8g8t1D6f8G2Y2c8D8k8H
+            href: https://api.spotify.com/v1/albums/1z8g8t1D6f8G2Y2c8D8k8H
+            id: 1z8g8t1D6f8G2Y2c8D8k8H
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b273c8c8c8c8c8c8c8c8c8c8c8
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e02c8c8c8c8c8c8c8c8c8c8c8
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d00004851c8c8c8c8c8c8c8c8c8c8c8
+            is_playable: true
+            name: Garth Brooks
+            release_date: '1989-04-12'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: spotify:album:1z8g8t1D6f8G2Y2c8D8k8H
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/0C8c8t1D6f8G2Y2c8D8k8H
+            href: https://api.spotify.com/v1/artists/0C8c8t1D6f8G2Y2c8D8k8H
+            id: 0C8c8t1D6f8G2Y2c8D8k8H
+            name: Garth Brooks
+            type: artist
+            uri: spotify:artist:0C8c8t1D6f8G2Y2c8D8k8H
+          disc_number: 1
+          duration_ms: 252960
+          explicit: false
+          external_ids:
+            isrc: USBZF1400004
+          external_urls:
+            spotify: https://open.spotify.com/track/1qZx8n1y5W4g9g8qM0G5yU
+          href: https://api.spotify.com/v1/tracks/1qZx8n1y5W4g9g8qM0G5yU
+          id: 1qZx8n1y5W4g9g8qM0G5yU
+          is_local: false
+          is_playable: true
+          name: Everytime That It Rains
+          track_number: 4
+          type: track
+          uri: spotify:track:1qZx8n1y5W4g9g8qM0G5yU
+    isrc: USBZF1400004
   musicBrainzData:
     recordings:
     - id: beaa4a3a-3a62-4e95-9022-c437381bf9a5
       title: Everytime That It Rains
       length: 252960
-      video:
-      disambiguation:
-      firstReleaseDate:
-      isrcs: []
+      video: false
+      disambiguation: ''
+      firstReleaseDate: '1989-04-12'
+      isrcs:
+      - USBZF1400004
     - id: fec72ddf-95ae-44de-9793-3865a7513e41
       title: Everytime That It Rains
       length: 253000
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1992-02-03'
       isrcs: []
     - id: 23c149eb-439c-486c-a30a-bd32f6ac0353
       title: Everytime That It Rains
       length: 252960
-      video:
-      disambiguation:
+      video: false
+      disambiguation: ''
       firstReleaseDate: '1989-04-12'
       isrcs:
       - USBZF1400004
     - id: 2a70aea2-2c40-404f-9f79-1ef71bdbab13
       title: Everytime That It Rains
       length: 335000
-      video:
-      disambiguation:
-      firstReleaseDate:
+      video: false
+      disambiguation: ''
+      firstReleaseDate: ''
       isrcs: []

@@ -1,58 +1,119 @@
 trackData:
-  album: Amores... Que Van Y Vienen
-  albumartist: Los Tigres del Norte
-  artist: Los Tigres del Norte
-  genre: Regional Mexican
   title: Corazón Usado
+  artist: Los Tigres del Norte
+  albumartist: Los Tigres del Norte
+  album: Amores... Que Van Y Vienen
+  genre: Norteño
   year: 2003
 trackIdData:
-  musicBrainzData:
-    recordings:
-    - id: df2fa38e-8ea6-488a-a73e-e305985207ef
-      title: Corazón usado
-      length: 174000
-      video:
-      disambiguation:
-      firstReleaseDate: '1990'
-      isrcs: []
-    - id: 4813359d-b713-472f-a213-9b2dadfb7355
-      title: Corazón usado
-      length: 176066
-      video:
-      disambiguation:
-      firstReleaseDate: 1991-11
-      isrcs: []
-    - id: 156972cf-c7e0-4b93-8552-471d2e164eac
-      title: Corazón usado
-      length: 176093
-      video:
-      disambiguation:
-      firstReleaseDate: '2004'
-      isrcs: []
-    - id: 912871fc-d0d5-4ea9-a607-72d4dc1eecc3
-      title: Corazón usado
-      length: 169000
-      video:
-      disambiguation:
-      firstReleaseDate: '2003'
-      isrcs: []
-    - id: ee291a15-34b9-425c-93c0-760c1902a563
-      title: Corazón usado
-      length: 173000
-      video:
-      disambiguation:
-      firstReleaseDate: '2003'
-      isrcs: []
-    - id: 9d02c29b-af68-432a-b19f-e07ba3bb30d2
-      title: Corazón usado
-      length: 173000
-      video:
-      disambiguation:
-      firstReleaseDate: '1998'
-      isrcs: []
   streamingData:
   - streamingService: spotify
     trackUrl: https://open.spotify.com/track/5oSIi2fyuKKnwIRc3t7RZ0
     trackId: 5oSIi2fyuKKnwIRc3t7RZ0
     apiData:
-    isrc:
+      tracks:
+        href: https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSUM10300156&type=track
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: https://open.spotify.com/artist/3c8t5c4g8Y5t4g1Y1g1g1g
+              href: https://api.spotify.com/v1/artists/3c8t5c4g8Y5t4g1Y1g1g1g
+              id: 3c8t5c4g8Y5t4g1Y1g1g1g
+              name: Los Tigres del Norte
+              type: artist
+              uri: spotify:artist:3c8t5c4g8Y5t4g1Y1g1g1g
+            external_urls:
+              spotify: https://open.spotify.com/album/1y4s0JN8CQMRwPTJ64jCUp
+            href: https://api.spotify.com/v1/albums/1y4s0JN8CQMRwPTJ64jCUp
+            id: 1y4s0JN8CQMRwPTJ64jCUp
+            images:
+            - height: 640
+              width: 640
+              url: https://i.scdn.co/image/ab67616d0000b27322dc4d39d74c4c541f495103
+            - height: 300
+              width: 300
+              url: https://i.scdn.co/image/ab67616d00001e0222dc4d39d74c4c541f495103
+            - height: 64
+              width: 64
+              url: https://i.scdn.co/image/ab67616d0000485122dc4d39d74c4c541f495103
+            is_playable: true
+            name: Amores... Que Van Y Vienen
+            release_date: '2003-01-01'
+            release_date_precision: day
+            total_tracks: 12
+            type: album
+            uri: spotify:album:1y4s0JN8CQMRwPTJ64jCUp
+          artists:
+          - external_urls:
+              spotify: https://open.spotify.com/artist/3c8t5c4g8Y5t4g1Y1g1g1g
+            href: https://api.spotify.com/v1/artists/3c8t5c4g8Y5t4g1Y1g1g1g
+            id: 3c8t5c4g8Y5t4g1Y1g1g1g
+            name: Los Tigres del Norte
+            type: artist
+            uri: spotify:artist:3c8t5c4g8Y5t4g1Y1g1g1g
+          disc_number: 1
+          duration_ms: 176066
+          explicit: false
+          external_ids:
+            isrc: USUM10300156
+          external_urls:
+            spotify: https://open.spotify.com/track/5oSIi2fyuKKnwIRc3t7RZ0
+          href: https://api.spotify.com/v1/tracks/5oSIi2fyuKKnwIRc3t7RZ0
+          id: 5oSIi2fyuKKnwIRc3t7RZ0
+          is_local: false
+          is_playable: true
+          name: Corazón Usado
+          track_number: 12
+          type: track
+          uri: spotify:track:5oSIi2fyuKKnwIRc3t7RZ0
+  musicBrainzData:
+    recordings:
+    - id: df2fa38e-8ea6-488a-a73e-e305985207ef
+      title: Corazón usado
+      length: 174000
+      video: false
+      disambiguation: ''
+      firstReleaseDate: '1990'
+      isrcs: []
+    - id: 4813359d-b713-472f-a213-9b2dadfb7355
+      title: Corazón usado
+      length: 176066
+      video: false
+      disambiguation: ''
+      firstReleaseDate: 1991-11
+      isrcs: []
+    - id: 156972cf-c7e0-4b93-8552-471d2e164eac
+      title: Corazón usado
+      length: 176093
+      video: false
+      disambiguation: ''
+      firstReleaseDate: '2004'
+      isrcs: []
+    - id: 912871fc-d0d5-4ea9-a607-72d4dc1eecc3
+      title: Corazón usado
+      length: 169000
+      video: false
+      disambiguation: ''
+      firstReleaseDate: '2003'
+      isrcs: []
+    - id: ee291a15-34b9-425c-93c0-760c1902a563
+      title: Corazón usado
+      length: 173000
+      video: false
+      disambiguation: ''
+      firstReleaseDate: '2003'
+      isrcs: []
+    - id: 9d02c29b-af68-432a-b19f-e07ba3bb30d2
+      title: Corazón usado
+      length: 173000
+      video: false
+      disambiguation: ''
+      firstReleaseDate: '1998'
+      isrcs: []

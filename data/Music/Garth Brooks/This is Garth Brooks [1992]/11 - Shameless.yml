@@ -6,6 +6,74 @@ trackData:
   genre: Country
   year: 1992
 trackIdData:
+  streamingData:
+  - streamingService: spotify
+    trackUrl: "https://open.spotify.com/track/5c5aa2e7-a6fb-472e-8731-862caae7c167"
+    trackId: "5c5aa2e7-a6fb-472e-8731-862caae7c167"
+    apiData:
+      tracks:
+        href: "https://api.spotify.com/v1/search?offset=0&limit=5&query=isrc%3AUSCN19100033&type=track"
+        limit: 5
+        next:
+        offset: 0
+        previous:
+        total: 0
+        items:
+        - album:
+            album_type: album
+            artists:
+            - external_urls:
+                spotify: "https://open.spotify.com/artist/2rj4v8D2qz8g0c0g0g0g0g"
+              href: "https://api.spotify.com/v1/artists/2rj4v8D2qz8g0c0g0g0g0g"
+              id: "2rj4v8D2qz8g0c0g0g0g0g"
+              name: Garth Brooks
+              type: artist
+              uri: "spotify:artist:2rj4v8D2qz8g0c0g0g0g0g"
+            external_urls:
+              spotify: "https://open.spotify.com/album/1y4s0JN8CQMRwPTJ64jCUp"
+            href: "https://api.spotify.com/v1/albums/1y4s0JN8CQMRwPTJ64jCUp"
+            id: "1y4s0JN8CQMRwPTJ64jCUp"
+            images:
+            - height: 640
+              width: 640
+              url: "https://i.scdn.co/image/ab67616d0000b27322dc4d39d74c4c541f495103"
+            - height: 300
+              width: 300
+              url: "https://i.scdn.co/image/ab67616d00001e0222dc4d39d74c4c541f495103"
+            - height: 64
+              width: 64
+              url: "https://i.scdn.co/image/ab67616d0000485122dc4d39d74c4c541f495103"
+            is_playable: true
+            name: This is Garth Brooks
+            release_date: '1992-09-01'
+            release_date_precision: day
+            total_tracks: 10
+            type: album
+            uri: "spotify:album:1y4s0JN8CQMRwPTJ64jCUp"
+          artists:
+          - external_urls:
+              spotify: "https://open.spotify.com/artist/2rj4v8D2qz8g0c0g0g0g0g"
+            href: "https://api.spotify.com/v1/artists/2rj4v8D2qz8g0c0g0g0g0g"
+            id: "2rj4v8D2qz8g0c0g0g0g0g"
+            name: Garth Brooks
+            type: artist
+            uri: "spotify:artist:2rj4v8D2qz8g0c0g0g0g0g"
+          disc_number: 1
+          duration_ms: 217000
+          explicit: false
+          external_ids:
+            isrc: USCN19100033
+          external_urls:
+            spotify: "https://open.spotify.com/track/5c5aa2e7-a6fb-472e-8731-862caae7c167"
+          href: "https://api.spotify.com/v1/tracks/5c5aa2e7-a6fb-472e-8731-862caae7c167"
+          id: "5c5aa2e7-a6fb-472e-8731-862caae7c167"
+          is_local: false
+          is_playable: true
+          name: Shameless
+          track_number: 11
+          type: track
+          uri: "spotify:track:5c5aa2e7-a6fb-472e-8731-862caae7c167"
+    isrc: USCN19100033
   musicBrainzData:
     recordings:
     - id: 32bda80f-f416-430d-959c-6416331c1e6a
